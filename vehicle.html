@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;padding-bottom:2rem}
+.rel-grid .card .thumb{aspect-ratio:16/9}
+.fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem;margin:1rem 0}
+.fact{border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;background:rgba(255,255,255,.015)}
+.fact small{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
+.fact b{font-size:.82rem;color:var(--text);font-weight:600}
+.map-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.8rem;font-weight:700;color:var(--cyan);text-decoration:none}
+.map-link:hover{text-decoration:underline}
+.map-link.cta{padding:.62rem .9rem;border:1px solid rgba(60,216,232,.45);border-radius:8px;background:rgba(60,216,232,.08);color:var(--cyan)}
+.map-link.cta:hover{background:rgba(60,216,232,.15);text-decoration:none}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide">
+<meta property="og:description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide">
+<meta name="twitter:description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<div class="container">
+  <div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="garage.html">The Leonida Garage</a><span>›</span><a href="#" id="crumbCat">Vehicles</a><span>›</span><span id="crumbName">Vehicle</span></div>
+
+  <div class="detail-wrap" id="detail"></div>
+
+  <h2 class="sec-title">More <span style="color:var(--pink)" id="relTitle">vehicles</span> <span class="n">/ similar</span></h2>
+  <div class="rel-grid" id="related"></div>
+</div>
+
+<div id="siteFooter"></div>
+
+<script src="data/standout.js"></script>
+<script src="data/all-vehicles.js"></script>
+<script src="data/garage-vehicles.js"></script>
+<script src="assets/page-shell.js"></script>
+<script>
+PageShell.mount('Vehicles');
+
+const qps = new URLSearchParams(location.search);
+const id = qps.get('id') || '';
+const isGarage = qps.get('src') === 'garage' || id.indexOf('vehicle-heatmap/') === 0;
+const isStd = !isGarage && (qps.get('src') === 'standout' || STANDOUTS.some(x=>x.id===id));
+
+// Source priority: garage > standout > all-vehicles
+const v = isGarage
+  ? (GARAGE_VEHICLES.find(x=>x.id===id) || GARAGE_VEHICLES[0])
+  : isStd
+    ? (STANDOUTS.find(x=>x.id===id) || STANDOUTS[0])
+    : (ALL_VEHICLES.find(x=>x.id===id) || ALL_VEHICLES[0]);
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+if(!v){ document.getElementById('detail').innerHTML='<div class="empty"><b>Vehicle not found</b></div>'; }
+
+// Breadcrumb
+const crumbCat = document.getElementById('crumbCat');
+if (isGarage){
+  const catMeta = GARAGE_CATS.find(c=>c.id===v.cat);
+  const sub = v.sub && v.sub!=='all' ? '&sub=' + encodeURIComponent(v.sub) : '';
+  crumbCat.href = 'category.html?cat=' + encodeURIComponent(v.cat) + sub;
+  crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
+} else if (isStd){
+  crumbCat.href = 'category.html?cat=standout-vehicle';
+  crumbCat.textContent = 'Standout Vehicles';
+} else {
+  const CAT_URL = c => 'category.html?cat=' + encodeURIComponent(c==='Standout'?'standout-vehicle':c);
+  crumbCat.href = CAT_URL(v.cat);
+  crumbCat.textContent = v.catName || v.cat;
+}
+document.getElementById('crumbName').textContent = v.name;
+document.title = v.name + ' — GTA 6 ' + (v.cls || v.grp || 'Vehicle') + ' Stats & Locations | GTA VI Guide';
+document.querySelector('meta[name="description"]').content =
+  'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.';
+document.getElementById('relTitle').textContent = (isGarage ? (v.grp||v.sub||'vehicles') : (v.cls||v.grp||'vehicles')).toLowerCase();
+
+// Parameter bar
+const STAT_LABELS = [
+  ['Speed','Top speed'],['Acceleration','Acceleration'],
+  ['Handling (road)','Road handling'],['Handling (off-road)','Off-road handling'],['Strength','Strength']
+];
+function barHTML(label,val){
+  const pct = val==null?0:Math.max(0,Math.min(10,val))*10;
+  return `<div class="stat-line"><div class="top"><span>${label}</span><b>${val==null?'—':val+'/10'}</b></div><div class="bar"><i style="width:${pct}%"></i></div></div>`;
+}
+let statsHTML = '', hasStats = v.stats && Object.keys(v.stats).length;
+if(hasStats){
+  // all-vehicles uses "Asphalt Handling"/"Off-Road Handling"; standout uses "Handling (road)" etc.
+  const get = k => v.stats[k] != null ? v.stats[k]
+    : (k==='Handling (road)' ? v.stats['Asphalt Handling'] : k==='Handling (off-road)' ? v.stats['Off-Road Handling'] : null);
+  statsHTML = STAT_LABELS.map(([k,l])=>barHTML(l,get(k))).join('');
+  const off = v.ratings && v.ratings['Off-road rating'];
+  const on  = v.ratings && v.ratings['Street rating'];
+  const offR = off || v.stats['Off-Road Rating'];
+  const onR  = on  || v.stats['On-Road Rating'] || v.stats['Asphalt Rating'];
+  statsHTML += `<div class="stat-foot">
+    ${offR!=null?`<div class="sf"><b>${offR}</b><small>Off-road rating</small></div>`:''}
+    ${onR!=null?`<div class="sf"><b>${onR}</b><small>Street rating</small></div>`:''}
+  </div>`;
+} else {
+  statsHTML = '<p style="color:var(--muted);font-size:.85rem">' + (isGarage
+    ? 'This model is marked on the Leonida map, but its Progress-menu figures have not been recorded in the database yet.'
+    : 'Full in-game figures for this vehicle have not been recorded yet. Check back as the database grows.') + '</p>';
+}
+
+// Original intro
+function describe(v){
+  if (!isGarage && isStd && v.desc) return v.desc;
+  const cls = (isGarage ? (v.grp || v.sub || 'vehicle') : (v.cls || v.grp || 'vehicle')).toLowerCase();
+  const sp = v.stats && v.stats.Speed;
+  const acc = v.stats && v.stats.Acceleration;
+  const oh = v.stats && (v.stats['Off-Road Handling'] || v.stats['Handling (off-road)']);
+  const real = isGarage && v.desc
+    ? ' ' + v.desc.replace(/^Real-life basis:\s*/i, 'Real-life basis: ')
+    : '';
+  let s = isGarage
+    ? `${v.name} is a ${cls} listed in Leonida's vehicle heatmap, with ${v.n} recorded spawn point${v.n===1?'':'s'}.${real}`
+    : `${v.maker || 'This manufacturer'} ${v.name} is a ${cls} that shows up in Leonida's vehicle roster. `;
+  if(sp!=null && acc!=null){
+    s += ` In the game's Progress menu it posts a speed rating of ${sp}/10 with acceleration at ${acc}/10, `;
+    if(sp>=8) s += `which puts it among the quicker machines in the state. `;
+    else if(sp>=6) s += `enough to hold its own on the highway without being the fastest option around. `;
+    else s += `so it's built more for getting around than for outrunning anyone. `;
+  } else {
+    s += ` A full Progress-menu stat card is not in the database yet, so treat the numbers as a work in progress. `;
+  }
+  if(oh!=null){
+    if(oh>=5.5) s += `The off-road handling score of ${oh}/10 means it's just as happy off the pavement as on it. `;
+    else s += `With off-road handling at ${oh}/10, it prefers paved roads to dirt. `;
+  }
+  return s.trim();
+}
+
+function whereText(v){
+  const count = v.n != null ? `This model has ${v.n} recorded spawn point${v.n===1?'':'s'} across Leonida.` : '';
+  if (isGarage){
+    const w = (v.where||'').replace(/<[^>]+>/g,'').trim();
+    return count + (w ? ' ' + w : ' Open the vehicle heatmap to inspect the exact locations.');
+  }
+  let w = (v.where||'').replace(/<[^>]+>/g,'').trim();
+  if(!w) return 'This vehicle appears across Leonida — check the interactive map for known spawn points.';
+  return w;
+}
+const priceHTML = v.price ? `<div class="price-box"><span>Register / sell value:</span> <b>${esc(v.price)}</b></div>` : '';
+
+// Dedicated fact cards
+let factsHTML = '';
+if (isGarage){
+  const subLabel = (CAR_SUBS.find(s=>s.id===carStyleId(v))||{}).label || '';
+  const facts = [
+    ['Class', v.grp], ['Body style', v.cat==='cars' ? subLabel : ''],
+    ['Spawn points', v.n], ['Catalog name', v.statRef && v.statRef.name]
+  ].filter(([k,val])=>val);
+  factsHTML = `<div class="fact-grid">${facts.map(([k,val])=>`<div class="fact"><small>${esc(k)}</small><b>${esc(val)}</b></div>`).join('')}</div>`;
+} else if (isStd){
+  const facts = [
+    ['Class', v.cls], ['Collection', v.set], ['Era', v.era], ['Model year', v.year],
+    ['Base model', v.base], ['Seats', v.seats], ['Drivetrain', v.drivetrain], ['Security', v.lock]
+  ].filter(([k,val])=>val);
+  factsHTML = `<div class="fact-grid">${facts.map(([k,val])=>`<div class="fact"><small>${esc(k)}</small><b>${esc(val)}</b></div>`).join('')}</div>`;
+}
+
+const imgSrc = v.img || '';
+const mapLink = isGarage
+  ? `<a class="map-link cta" href="map.html?heatitem=${encodeURIComponent(v.id)}">📍 View spawn heatmap →</a>`
+  : isStd
+    ? `<a class="map-link" href="map.html?focus=${encodeURIComponent(v.id)}">📍 Find it on the interactive map →</a>`
+    : '';
+
+document.getElementById('detail').innerHTML = `
+  <div>
+    <div class="detail-hero-img">${imgSrc?`<img src="${imgSrc}" alt="${esc(v.name)}">`:'<div class="noimg">V</div>'}</div>
+    <div class="detail-title" style="margin-top:1.4rem">
+      <div class="maker">${esc(isGarage ? (v.statRef && v.statRef.name ? v.statRef.name : 'GTA VI · Leonida') : (v.maker||'GTA VI'))}</div>
+      <h1>${esc(v.name)}</h1>
+    </div>
+    <div class="detail-badges">
+      <span class="badge gold">${isGarage?'Leonida Garage':isStd?'Standout':esc(v.catName||v.cat)}</span>
+      <span class="badge">${esc(isGarage?(v.grp||v.sub||'Vehicle'):(v.cls||v.grp||'Vehicle'))}</span>
+      ${v.set?`<span class="badge">${esc(v.set)}</span>`:''}
+    </div>
+    <p class="detail-desc">${esc(describe(v))}</p>
+    ${factsHTML}
+    <div class="price-box-wrap">${priceHTML}</div>
+    <div class="find-box"><h2>Where to find it</h2><p>${esc(whereText(v))}</p>${mapLink}</div>
+    <p class="disc-note">Figures shown are the stock-model values listed in the game's Progress menu and community catalogs. Real-world performance may differ once you start tuning. GTA VI Guide is an unofficial fan project, not affiliated with Rockstar Games.</p>
+  </div>
+  <div>
+    <div class="stat-panel">
+      <h2>In-game performance</h2>
+      ${statsHTML}
+    </div>
+  </div>`;
+
+// Related vehicles
+let rel;
+if (isGarage){
+  rel = GARAGE_VEHICLES.filter(x=>x.id!==v.id && (x.sub===v.sub || x.grp===v.grp)).slice(0,8);
+  if(!rel.length) rel = GARAGE_VEHICLES.filter(x=>x.id!==v.id && x.cat===v.cat).slice(0,8);
+} else if (isStd){
+  rel = STANDOUTS.filter(x=>x.id!==v.id && (x.cls===v.cls || x.set===v.set)).slice(0,8);
+  if(!rel.length) rel = STANDOUTS.filter(x=>x.id!==v.id && x.group===v.group).slice(0,8);
+} else {
+  rel = ALL_VEHICLES.filter(x=>x.id!==v.id && (x.cls===v.cls || x.grp===v.grp)).slice(0,8);
+  if(!rel.length) rel = ALL_VEHICLES.filter(x=>x.id!==v.id && x.cat===v.cat).slice(0,8);
+}
+document.getElementById('related').innerHTML = rel.map(x=>{
+  const href = isGarage
+    ? `vehicle.html?id=${encodeURIComponent(x.id)}&src=garage`
+    : isStd ? `vehicle.html?id=${encodeURIComponent(x.id)}&src=standout` : `vehicle.html?id=${encodeURIComponent(x.id)}`;
+  const sp = x.stats && x.stats.Speed;
+  const img = x.img || '';
+  return `<a class="card" href="${href}">
+    <div class="thumb">${img?`<img src="${img}" alt="${esc(x.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(isGarage?(x.grp||x.sub||'Vehicle'):(x.cls||'Vehicle'))}</span></div>
+    <div class="body"><span class="maker">${esc(isGarage?(x.grp||''):(x.maker||''))}</span><h3>${esc(x.name)}</h3>
+      <div class="meta"><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div></div>
+  </a>`;
+}).join('');
+</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>

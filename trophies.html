@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6 100% trophy guide — all 55 offline trophies, the complete 100% completion checklist, a platinum roadmap and the missables to watch. One clean route to Vice Got a Price!, no second playthrough required.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 100% Trophy Guide — All 55 Trophies &amp; Checklist | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+/* trophy cards */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.9rem;padding-bottom:2rem}
+.tcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem}
+.tcard.hidden-t{border-style:dashed}
+.tcard .thead{display:flex;align-items:center;gap:.55rem}
+.tcard .cup{width:26px;height:26px;flex:0 0 auto}
+.tcard h3{font-size:.9rem;font-weight:700;line-height:1.25;margin:0;flex:1}
+.tcard p{font-size:.76rem;color:var(--muted);line-height:1.55;margin:0}
+.tcard .tmeta{margin-top:auto;padding-top:.5rem;border-top:1px solid var(--line);display:flex;gap:.5rem;align-items:center;font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.rar{padding:.2rem .5rem;border-radius:5px}
+.rar.platinum{color:#e8e8f2;background:rgba(232,232,242,.1);border:1px solid rgba(232,232,242,.3)}
+.rar.gold{color:var(--gold);background:rgba(255,210,74,.09);border:1px solid rgba(255,210,74,.3)}
+.rar.silver{color:#cfd6e4;background:rgba(207,214,228,.09);border:1px solid rgba(207,214,228,.28)}
+.rar.bronze{color:#e0a172;background:rgba(224,161,114,.09);border:1px solid rgba(224,161,114,.3)}
+.tmeta .hid{color:var(--muted-2);font-weight:600;margin-left:auto}
+/* checklist tables */
+.ck-section{margin:1.6rem 0 2.2rem}
+.ck-section h3{font-size:1.05rem;font-weight:700;margin-bottom:.7rem}
+.ck-section h3 small{color:var(--muted-2);font-weight:500;font-size:.74rem;margin-left:.6rem}
+.ck-table{width:100%;border-collapse:separate;border-spacing:0;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.ck-table th,.ck-table td{padding:.72rem .95rem;text-align:left;font-size:.8rem;border-bottom:1px solid var(--line)}
+.ck-table th{font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);background:rgba(90,200,255,.06)}
+.ck-table tr:last-child td{border-bottom:0}
+.ck-table td:first-child{width:44%;color:var(--text)}
+.ck-table td:nth-child(2){white-space:nowrap;color:var(--gold);font-weight:700;font-size:.74rem}
+.ck-table td:last-child{color:var(--muted)}
+.ck-table td a{color:var(--cyan);text-decoration:none}
+.ck-table td a:hover{text-decoration:underline}
+.ck-table tr.full td:nth-child(2){color:#7fe08f}
+/* roadmap steps */
+.road{display:grid;gap:1rem;margin:1.4rem 0 2rem}
+.road .step{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1.15rem 1.3rem;display:flex;gap:1.1rem}
+.road .step .n{font-family:var(--font-display);font-style:italic;font-size:1.9rem;color:var(--pink);line-height:1;flex:0 0 auto;width:2.4rem}
+.road .step h3{margin:0 0 .35rem;font-size:.98rem}
+.road .step p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.6}
+.road .step a{color:var(--cyan);text-decoration:none}
+/* tips */
+.tip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin:1.4rem 0 2.4rem}
+.tip{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1.05rem 1.15rem}
+.tip h3{margin:0 0 .4rem;font-size:.85rem;color:var(--cyan)}
+.tip p{margin:0;font-size:.78rem;color:var(--muted);line-height:1.6}
+.tip p a{color:var(--cyan);text-decoration:none}
+.src-note{font-size:.72rem;color:var(--muted-2);line-height:1.6;margin:.6rem 0 2.4rem;max-width:75ch}
+@media (max-width:640px){.ck-table td:first-child{width:auto}.road .step{flex-direction:column;gap:.4rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 100% Trophy Guide — All 55 Trophies &amp; Checklist | GTA VI Guide">
+<meta property="og:description" content="GTA 6 100% trophy guide — all 55 offline trophies, the complete 100% completion checklist, a platinum roadmap and the missables to watch. One clean route to Vice Got a Price!, no second playthrough required.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 100% Trophy Guide — All 55 Trophies &amp; Checklist | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 100% trophy guide — all 55 offline trophies, the complete 100% completion checklist, a platinum roadmap and the missables to watch. One clean route to Vice Got a Price!, no second playthrough required.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<div class="page-hero">
+  <img class="hero-art" src="assets/trophies.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>Trophies</span></div>
+    <div class="kicker">Trophy Guide · Leonida</div>
+    <h1>GTA 6 <span class="grad">100% Trophy Guide</span></h1>
+    <p class="lead">55 offline trophies, one platinum and a 35-line 100% checklist — with a route that needs no second playthrough. Nothing on the 100% list is missable, the checklist is far more forgiving than it looks, and we flag every hidden trophy so you know what you're chasing before it pops.</p>
+    <div class="stat-row">
+      <div class="st"><b>55</b><small>TROPHIES AT LAUNCH</small></div>
+      <div class="st"><b>35</b><small>CHECKLIST LINES</small></div>
+      <div class="st"><b>28</b><small>HIDDEN</small></div>
+      <div class="st"><b>100–120h</b><small>PLATINUM ESTIMATE</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== ROADMAP ======== -->
+  <h2 class="sec-title">Platinum <span style="color:var(--gold)">roadmap</span></h2>
+  <div class="road rv">
+    <div class="step">
+      <div class="n">01</div>
+      <div>
+        <h3>During the story — build habits, not checklists</h3>
+        <p>Finish the story first; the 100% checklist only appears under <b>Progress › Stats › 100% Completion</b> after the credits, and everything you did before counts. While you play, build three habits: scan every new vehicle with the <b>WAiNK</b> app (200 of 277 base models needed, boats and aircraft included), study unfamiliar animals with the binoculars (100 of 255 — no hunting or skinning required), and grab optional tasks as they appear. Do the <a href="weapons.html">unique weapons</a> and <a href="garage.html">garage</a> browsing on a second screen, not a second playthrough.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="n">02</div>
+      <div>
+        <h3>Right after the credits — mop up the trophy-shaped stuff</h3>
+        <p>Knock out the activity and economy trophies that don't wait for 100%: <b>Maximum Withdrawal</b> (5 vaults), <b>Don't Touch My Deck</b> (3 card sets), <b>You WAiNKer!</b> (100 scans), <b>Dime on the Dollar</b> ($250K in marked bills — unlocked for laundering after Chapter 3's Credit Check), <b>Personal Best</b> (max Strength as both Jason and Lucia — train together, the partner auto-trains and you get double progress). The stranger strands for Andy, Kenton, Billy, Randy and Tyrone all wrap post-story too.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="n">03</div>
+      <div>
+        <h3>The long grind — work the checklist by region</h3>
+        <p>Open the checklist and clear it line by line using our interactive map filters. Only seven categories must be fully complete (<b>gang operations, bank jobs, underwater discoveries, shooting ranges, drone races, Bret's hunts</b> and the payday loans); everything else asks for 60–90% of the total. The 100% checklist works out to roughly 60% of true game completion — most collectible series are barely touched by it. Estimates land between 100 and 120 hours, with some players reporting up to 200.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== 100% CHECKLIST ======== -->
+  <h2 class="sec-title">The 100% <span style="color:var(--cyan)">checklist</span> <span class="n">35 lines</span></h2>
+  <p class="src-note" style="margin-top:.6rem">Three groups: story &amp; tasks, exploration &amp; activities, discovery. When the target is below the total, you can leave some behind — green rows are all-or-nothing. Links jump to the matching page or map category.</p>
+
+  <div class="ck-section rv">
+    <h3>Story &amp; tasks <small>12 lines</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>Requirement</th><th>Target</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Finish the story</td><td>Complete</td><td>All 94 Story Recap missions across 5 chapters — 91 required, 3 optional</td></tr>
+        <tr><td>Optional tasks</td><td>100</td><td>Of 200–300+ available — purple icons and dark-icon pink-letter jobs; Moses/Randy deliveries and Tyrone's labs count</td></tr>
+        <tr class="full"><td><a href="category.html?cat=gang-operation">Gang operations</a></td><td>39 / 39</td><td>Every illegal operation stripped of its key valuables (our map marks 40 spots — one is counted differently by the checklist)</td></tr>
+        <tr class="full"><td><a href="category.html?cat=bank">Bank jobs</a></td><td>22 / 22</td><td>Every teller job at all 14 small banks + 8 big banks</td></tr>
+        <tr class="full"><td><a href="category.html?cat=payday-loan">Payday loan jobs</a></td><td>7 / 7</td><td>Full job at every store</td></tr>
+        <tr><td><a href="category.html?cat=smash-n-grab">Smash &amp; grabs</a></td><td>34 / 35</td><td>One jewelry store can stay untouched</td></tr>
+        <tr><td>Stick-ups</td><td>50 / 91</td><td>Armed robberies of the smaller marks</td></tr>
+        <tr class="full"><td><a href="category.html?cat=big-bank">Bank vaults</a></td><td>8 / 8</td><td>One full vault run at each big bank</td></tr>
+        <tr><td>Fence narcotics</td><td>$100,000</td><td>Sell to <a href="category.html?cat=fence">fences</a>; rates improve after Chapter 1</td></tr>
+        <tr><td>Fence jewelry</td><td>$100,000</td><td>Smash &amp; grab loot</td></tr>
+        <tr><td>Launder marked bills</td><td>$250,000</td><td>Unlocked by Chapter 3's Credit Check — also feeds the Dime on the Dollar trophy</td></tr>
+        <tr><td>Sell stolen vehicles</td><td>$200,000</td><td>Moses pays best; his deliveries also count as optional tasks</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ck-section rv">
+    <h3>Exploration &amp; activities <small>20 lines</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>Requirement</th><th>Target</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Kenton's treasure sets</td><td>5 / 7</td><td><a href="category.html?cat=kenton-treasure">Kenton treasure</a> collections on the map</td></tr>
+        <tr><td><a href="category.html?cat=cards">Collectible card sets</a></td><td>15 / 18</td><td>Three full sets can stay in the boxes</td></tr>
+        <tr><td>WAiNK locations scanned</td><td>100</td><td>Any scanned spots — doubles as You WAiNKer! trophy progress</td></tr>
+        <tr class="full"><td><a href="category.html?cat=underwater-discovery">Underwater discoveries</a></td><td>33 / 33</td><td>All of them</td></tr>
+        <tr><td>Magazines, books &amp; comics</td><td>30 / 34</td><td>Includes <a href="category.html?cat=magazine">magazines</a> and <a href="category.html?cat=book-swap">book swaps</a></td></tr>
+        <tr><td><a href="category.html?cat=meditation">Meditations</a></td><td>15 / 18</td><td>Each spot counts once as Jason and once as Lucia</td></tr>
+        <tr><td><a href="category.html?cat=cocaine-flamingo">Cocaine flamingos</a></td><td>100 / 125</td><td>Smash 25 can be ignored</td></tr>
+        <tr class="full"><td><a href="category.html?cat=playlist">Unique playlists</a></td><td>2 / 2</td><td>Both radio-story sets</td></tr>
+        <tr><td><a href="category.html?cat=style">Styles discovered</a></td><td>70 / 79</td><td>Haircuts, tattoos, fits — the Style group on the map</td></tr>
+        <tr><td><a href="category.html?cat=race">Unique races won</a></td><td>30 / 40</td><td>Distinct race events, also feeds Earn Cash, Not Kudos</td></tr>
+        <tr><td>Race challenge golds</td><td>10 / 13</td><td>Time-trial style challenges</td></tr>
+        <tr class="full"><td><a href="category.html?cat=shooting-range">Shooting range golds</a></td><td>42 / 42</td><td>Gold in every challenge — also The Shootist trophy</td></tr>
+        <tr class="full"><td><a href="category.html?cat=arcade">Arcade games played</a></td><td>4 / 4</td><td>One credit on each cabinet</td></tr>
+        <tr><td><a href="category.html?cat=pool">Pool opponents beaten</a></td><td>5 / 7</td><td>Table rivals in the bars</td></tr>
+        <tr><td><a href="category.html?cat=golf">Mini-golf locations</a></td><td>2 / 3</td><td>Play a round at two of the three courses</td></tr>
+        <tr><td><a href="category.html?cat=basketball">Basketball hoops</a></td><td>90 / 100</td><td>Score at 100 different hoops</td></tr>
+        <tr class="full"><td><a href="category.html?cat=drone-race">Drone time trials</a></td><td>42 / 42</td><td>Every Top Fun trial — also the Top Fun trophy</td></tr>
+        <tr><td><a href="category.html?cat=stunt-jump">Stunts</a></td><td>300 / 397</td><td>130 stunt jumps + 202 under-the-bridge + 40 knife flights + 25 base jumps; the trophy needs only 250 of them</td></tr>
+        <tr><td>Challenges</td><td>70 / 80</td><td>Map-icon challenges (don't confuse with the 80 used by One Last Thing's 50)</td></tr>
+        <tr class="full"><td>Bret's target decks</td><td>15 / 15</td><td>The hunting strand — the only 100% line that requires actual hunting</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ck-section rv">
+    <h3>Discovery <small>3 lines</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>Requirement</th><th>Target</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Base vehicles scanned</td><td>200 / 277</td><td>WAiNK scan — cars, boats and aircraft all count; also feeds Whip It Good</td></tr>
+        <tr><td>Standard weapons obtained</td><td>50 / 66</td><td>53 guns, 9 melee, 4 throwable/explosive — the <a href="weapons.html">129 unique variants</a> are separate</td></tr>
+        <tr><td>Animals studied</td><td>100 / 255</td><td>Binoculars only, no hunting — every dog and cat breed counts separately; see the <a href="animals.html">wildlife database</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ======== TROPHY LIST ======== -->
+  <h2 class="sec-title">All <span style="color:var(--gold)">55 trophies</span> <span class="n" id="tCount"></span></h2>
+  <div class="filters" id="tFilters"></div>
+  <div class="searchbar"><input type="search" id="tq" placeholder="Search trophies…" aria-label="Search trophies"></div>
+  <div class="tgrid" id="tGrid"></div>
+
+  <!-- ======== TIPS ======== -->
+  <h2 class="sec-title">Tips that <span style="color:var(--pink)">save hours</span></h2>
+  <div class="tip-grid rv">
+    <div class="tip"><h3>Cheats turn trophies off</h3><p>Activating any cheat disables trophy progress for that session. Save the <a href="cheats.html">61 codes</a> for a post-platinum chaos file.</p></div>
+    <div class="tip"><h3>Nothing is truly missable</h3><p>Every 100% line can be finished in free roam after the credits. A handful of optional tasks do vanish per chapter — keep separate saves (15 slots plus autosave) around Shirley's rum run, Lucia's Chapter 1 meditation and Race Against Yago.</p></div>
+    <div class="tip"><h3>Meditation double-dips</h3><p>Meditating at each spot as Jason and again as Lucia counts as two checklist entries — and the Positive Mental Attitude trophy wants every spot anyway.</p></div>
+    <div class="tip"><h3>Scan and study as you go</h3><p>WAiNK-scan every new vehicle (including boats and aircraft) and study every new animal with binoculars. Started in Chapter 1, both discovery lines finish themselves by mid-game.</p></div>
+    <div class="tip"><h3>Turn on crime dossier notifications</h3><p>Settings › Interface › HUD notifications › Crime dossier. Actions Speak Louder needs 500 reputation-affecting choices — the little devil-face counter keeps score so you're not guessing.</p></div>
+    <div class="tip"><h3>Train together for Personal Best</h3><p>Call your partner to any <a href="category.html?cat=gym">gym</a> — when one trains, the other auto-trains, doubling Strength progress toward max on both characters.</p></div>
+    <div class="tip"><h3>Gang operations respawn</h3><p>Missed a key valuable? The operation respawns after a long cooldown, so Pest Control and the 39/39 line can't be permanently locked out.</p></div>
+    <div class="tip"><h3>Stunt math</h3><p>Cunning Stunts needs 250 of 397 stunts; 100% needs 300. Under-the-bridge flights are the fastest per-hour — pair them with a helicopter and sweep county by county on our map.</p></div>
+  </div>
+
+  <p class="src-note">Trophy list and 100% targets cross-checked against community sources (PowerPyx, Game8, GTABase, gamersky) in December 2026, after the 117-fix patch. Hidden-trophy requirements marked "believed" are community consensus, not Rockstar-confirmed. The in-game checklist under Progress › Stats is the final word — figures that differ between sources are flagged in the notes.</p>
+
+</div>
+
+<div id="siteFooter"></div>
+
+<script src="assets/page-shell.js"></script>
+<script>
+PageShell.mount('Trophies');
+
+/* ---- trophy data: 55 offline trophies (1 platinum / 2 gold / 6 silver / 46 bronze) ---- */
+const TROPHIES = [
+  {n:"Vice Got a Price!", r:"platinum", d:"Congratulations! You're a Leonida legend. Unlock every other offline trophy."},
+  {n:"You Gotta Know When to Get Off", r:"gold", h:1, d:"Complete the final mission. Hidden story trophy — the credits roll here."},
+  {n:"A Long Road", r:"gold", d:"Attain 100% Completion. The 35-line checklist above; unlocks after the story under Progress › Stats."},
+  {n:"Cunning Stunts", r:"silver", d:"Complete 250 of the 397 stunts — stunt jumps, under-the-bridge flights, knife flights and base jumps combined."},
+  {n:"The Shootist", r:"silver", d:"Earn a gold medal in every shooting range challenge — 42 medals across 12 challenges."},
+  {n:"Strangers & Freaks", r:"silver", d:"Complete 8 stranger mission strands across Leonida — the Kirk, Kyle, Iago and Pilot Pete lines all count."},
+  {n:"Don't Touch My Deck", r:"silver", d:"Complete 3 collectible card sets — 18 series run around the state, 299 cards in total."},
+  {n:"You WAiNKer!", r:"silver", d:"WAiNK-scan 100 locations across Leonida."},
+  {n:"Maximum Withdrawal", r:"silver", d:"Rob 5 bank vaults and escape with the take."},
+  {n:"Just Like Paradise", r:"bronze", h:1, d:"Complete Gone Fishing — the opening beat of Chapter 1."},
+  {n:"Paradise Lost", r:"bronze", h:1, d:"Complete Chapter 1."},
+  {n:"T**s Ass Drug Money", r:"bronze", h:1, d:"Complete Chapter 2."},
+  {n:"Vice City, Baby!", r:"bronze", h:1, d:"Complete Chapter 3."},
+  {n:"Top Of The World, Ma", r:"bronze", h:1, d:"Complete Chapter 4."},
+  {n:"Trust", r:"bronze", h:1, d:"Complete Breakfast Run."},
+  {n:"Break the Bank", r:"bronze", h:1, d:"Complete The Cartel Heist."},
+  {n:"Family Matters", r:"bronze", h:1, d:"Complete Child's Play."},
+  {n:"DWNFALL", r:"bronze", h:1, d:"Complete Headliners in Chapter 4."},
+  {n:"Hi-Jacked", r:"bronze", h:1, d:"Complete VCIA Takedown in Chapter 4."},
+  {n:"Snow Storm", r:"bronze", h:1, d:"Complete Operation Savage Glory in Chapter 5."},
+  {n:"Road to Rehabilitation", r:"bronze", h:1, d:"Complete Andy's final mission — her five jobs are Lucia-only."},
+  {n:"This Was No Boat Accident", r:"bronze", h:1, d:"Complete Kenton's final mission and explore the seven shipwrecks. He goes quiet after Chapter 1."},
+  {n:"The Lone Rider", r:"bronze", h:1, d:"Complete Billy's final mission — his five-job strand starts at the Thrillbillies club."},
+  {n:"Supply & Demand", r:"bronze", h:1, d:"Complete Randy's final mission and deliver the 16 sports cars on his list."},
+  {n:"Spin On This!", r:"bronze", h:1, d:"Complete Tyrone's final mission."},
+  {n:"Master of None", r:"bronze", d:"Try each of the nine activity types at least once — usually pops naturally."},
+  {n:"Top Fun", r:"bronze", d:"Win a Top Fun drone race at every location — 14 venues, 42 trials."},
+  {n:"Earn Cash, Not Kudos", r:"bronze", d:"Win 20 different races. 40 are enterable; 30 wins also feed the 100% checklist."},
+  {n:"Baited My Tackle", r:"bronze", d:"Beat Cal in a fishing challenge — he texts you the meet spot west of Key Lento."},
+  {n:"Stick Fiddler", r:"bronze", d:"Complete one of the four arcade games, any of them."},
+  {n:"Positive Mental Attitude", r:"bronze", d:"Meditate at every meditation spot across Leonida — each spot once as Jason and once as Lucia."},
+  {n:"Fair Game", r:"bronze", h:1, d:"Hunt a unique animal for Bret — the only strand that makes you actually hunt."},
+  {n:"One Last Thing", r:"bronze", d:"Complete 50 of the 80 map-icon challenges."},
+  {n:"Hot Together", r:"bronze", d:"Lose a 4-star Wanted Level with your partner and escape the heat together."},
+  {n:"Retail Therapy", r:"bronze", d:"Rob 3 shops back-to-back with your partner without losing the Wanted Level."},
+  {n:"Whip It Good", r:"bronze", d:"Discover 100 vehicles — WAiNK scans count here and on the 100% checklist."},
+  {n:"Gunslinger", r:"bronze", d:"Take down 5 enemies in a single use of Combat Focus."},
+  {n:"Catch Me If You Can", r:"bronze", h:1, d:"Make an unscheduled departure at VCIA — think stolen aircraft, active runway."},
+  {n:"Challenging Tank", r:"bronze", h:1, d:"\"Kinda hot in these Rhinos.\" Cause appropriate chaos in a Rhino tank."},
+  {n:"Sneakthief", r:"bronze", d:"Rob a jewelry store without being detected — cased, quiet, clean."},
+  {n:"A Classic Blitz Play", r:"bronze", d:"Rob an armored truck and escape."},
+  {n:"The Goodtime State", r:"bronze", d:"Explore all of Leonida — clear the fog on every region of the map."},
+  {n:"Pest Control", r:"bronze", d:"Rob an illegal operation belonging to each gang — the Kingfishers, and everyone else on the map."},
+  {n:"In The Beginning…", r:"bronze", h:1, d:"Enjoy a cocktail with a view on Ocean Beach."},
+  {n:"Capital Offense", r:"bronze", h:1, d:"Smash your way out of a vehicle showroom in classic style."},
+  {n:"Let's Go Bowling", r:"bronze", h:1, d:"Follow through at the Kolt & Associates' bowling alley."},
+  {n:"Personal Best", r:"bronze", h:1, d:"A partnership with mass appeal — max out Strength as both Jason and Lucia. Train together for double progress."},
+  {n:"Actions Speak Louder", r:"bronze", h:1, d:"Make 500 choices that affect your crime dossier — stealth, ruthless, violent or unhinged all count."},
+  {n:"Bad Luck, I Guess", r:"bronze", h:1, d:"\"Second time's the charm.\" Believed tied to a payday-loan store gone wrong in the prologue."},
+  {n:"The Truth Is Out There", r:"bronze", h:1, d:"\"What the hell just happened?\" Believed tied to the UFO mission strand."},
+  {n:"Ten Pin", r:"bronze", h:1, d:"Bowl 'em over with a melee drive-by — knock someone out from a moving vehicle."},
+  {n:"Dime on the Dollar", r:"bronze", d:"Launder $250,000 in marked bills through your contacts — unlocks after Chapter 3's Credit Check."},
+  {n:"Treat Yo Self", r:"bronze", d:"Spend $100,000 across all shops."},
+  {n:"Little Boxes", r:"bronze", d:"Purchase all garage properties — see the Leonida Garage for the full list."},
+  {n:"On the Spot", r:"bronze", d:"Register 10 vehicles in the Scooter Bros app."}
+];
+/* 1 + 2 + 6 + 46 = 55 */
+
+const CUP = {platinum:'#e8e8f2', gold:'#ffd24a', silver:'#cfd6e4', bronze:'#e0a172'};
+const cupSvg = r => `<svg class="cup" viewBox="0 0 24 24" fill="none" stroke="${CUP[r]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 5H4.5a0 0 0 0 0 0 0c0 3 1.4 4.6 3.2 5"/><path d="M17 5h2.5c0 3-1.4 4.6-3.2 5"/><path d="M12 14v3"/><path d="M8.5 20h7"/><path d="M10 17h4l.6 3H9.4l.6-3z"/></svg>`;
+
+const grid = document.getElementById('tGrid');
+const filtersEl = document.getElementById('tFilters');
+const qEl = document.getElementById('tq');
+let rar = 'all', query = '';
+const FILTERS = [{id:'all',label:'All'},{id:'platinum',label:'Platinum'},{id:'gold',label:'Gold'},{id:'silver',label:'Silver'},{id:'bronze',label:'Bronze'},{id:'hidden',label:'Hidden'}];
+
+function render(){
+  const q = query.trim().toLowerCase();
+  const list = TROPHIES.filter(t=>{
+    if (rar==='hidden' ? !t.h : (rar!=='all' && t.r!==rar)) return false;
+    if (q && !(t.n+' '+t.d).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('tCount').textContent = '/ ' + list.length;
+  grid.innerHTML = list.length ? list.map(t=>`
+    <div class="tcard${t.h?' hidden-t':''}">
+      <div class="thead">${cupSvg(t.r)}<h3>${t.n}</h3></div>
+      <p>${t.d}</p>
+      <div class="tmeta"><span class="rar ${t.r}">${t.r}</span>${t.h?'<span class="hid">Hidden</span>':''}</div>
+    </div>`).join('')
+    : '<div class="empty"><b>Nothing found</b>Try a different search.</div>';
+}
+filtersEl.innerHTML = FILTERS.map(f=>`<button data-r="${f.id}" class="${f.id==='all'?'on':''}">${f.label} <b>${f.id==='all'?TROPHIES.length:f.id==='hidden'?TROPHIES.filter(t=>t.h).length:TROPHIES.filter(t=>t.r===f.id).length}</b></button>`).join('');
+filtersEl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  rar=b.dataset.r;
+  filtersEl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  render();
+}));
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>

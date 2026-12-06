@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide">
+<meta property="og:description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide">
+<meta name="twitter:description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<div class="page-hero">
+  <img class="hero-art" src="assets/vehicles.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>The Leonida Garage</span></div>
+    <div class="kicker">Progress / Vehicles</div>
+    <h1>GTA 6 <span class="grad">Vehicles</span> — The Leonida Garage</h1>
+    <p class="lead">Every ride in Vice City and beyond, sorted the way the game does it. Start with the exceptional cars, then dig into the full roster — each entry comes with its in-game speed, handling and strength figures.</p>
+    <div class="stat-row" id="heroStats"></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="sec-title">Browse by <span style="color:var(--pink)">class</span> <span class="n">/ 6</span></h2>
+  <div class="garage-grid" id="garageGrid"></div>
+</div>
+
+<div id="siteFooter"></div>
+
+<script src="data/all-vehicles.js"></script>
+<script src="data/standout.js"></script>
+<script src="data/garage-vehicles.js"></script>
+<script src="assets/page-shell.js"></script>
+<script>
+PageShell.mount('Vehicles');
+
+// Representative image + description for each class (original copy)
+const CLASS_INFO = {
+  'standout-vehicle': {title:'Standout Vehicles', tag:'gold', tagText:'280 STANDOUTS',
+    desc:'The 280 one-off machines the game lists under Progress › Vehicles › Standout — customized lowriders, street racers and wild builds, each with its own in-game performance figures. Filter by cars, bikes, boats or aircraft.',
+    img:'assets/garage-covers/standout-rides.webp'},
+  'cars': {title:'Cars', tag:'cyan', tagText:'145 MODELS',
+    desc:'Supercars, sports cars, coupes, muscle, off-road, pickups, sedans, SUVs and vans — every car on the map, split by body style so you can find the one you want.',
+    img:'assets/garage-covers/cars.webp'},
+  'moto': {title:'Motorcycles & Other', tag:'pink', tagText:'30 RIDES',
+    desc:'Sport bikes, dirt bikes, scooters, ATVs and even bicycles. When the traffic jams, these are the way through.',
+    img:'assets/garage-covers/moto.webp'},
+  'water': {title:'Watercraft', tag:'cyan', tagText:'32 BOATS',
+    desc:'From speedboats to jet skis — Leonida\'s coastline and Keys are made to be crossed at speed.',
+    img:'assets/garage-covers/water.webp'},
+  'air': {title:'Aircraft', tag:'gold', tagText:'22 CRAFT',
+    desc:'Planes, helicopters and drones for the views you can\'t get from the ground — and the quickest way out of a hot situation.',
+    img:'assets/garage-covers/air.webp'},
+  'service': {title:'Service Vehicles', tag:'pink', tagText:'65 RIDES',
+    desc:'Buses, trucks, trailers, emergency responders and industrial hardware. Built for a job, not for a joyride.',
+    img:'assets/garage-covers/service.webp'}
+};
+
+// Feature card: Standout first, spanning the full row
+const ORDER = ['standout-vehicle','cars','moto','water','air','service'];
+const grid = document.getElementById('garageGrid');
+const nOf = key => key==='standout-vehicle' ? 280 : (GARAGE_CATS.find(c=>c.id===key)||{}).n;
+
+document.getElementById('heroStats').innerHTML = [
+  [GARAGE_VEHICLES.length + 280,'VEHICLES'],
+  [GARAGE_CATS.length,'CLASSES'],
+  [STANDOUTS.length,'STANDOUTS']
+].map(([n,l])=>`<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
+
+ORDER.forEach((key,i)=>{
+  const info = CLASS_INFO[key];
+  const href = 'category.html?cat=' + encodeURIComponent(key);
+  const card = document.createElement('a');
+  card.className = 'gcard' + (i===0?' feature':'');
+  card.href = href;
+  const img = info.img || ((GARAGE_VEHICLES.find(v=>v.cat===key && v.img) || {}).img || '');
+  card.innerHTML = `
+    <div class="bg" style="background-image:url('${img}')"></div>
+    <div class="inner">
+      <span class="tag ${info.tag}">${info.tagText}</span>
+      <h3>${info.title}</h3>
+      <p>${info.desc}</p>
+      <span class="go">Explore ${key==='standout-vehicle'?'standout vehicles':'this class'} →</span>
+    </div>`;
+  grid.appendChild(card);
+});</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>

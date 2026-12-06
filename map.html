@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
+<meta name="keywords" content="GTA6互动地图, GTA 6 interactive map, GTA VI map, Leonida map, Vice City map, GTA 6 locations, GTA 6 collectibles">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Interactive Map — Leonida Locations | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff4da6' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --bg:#0a0a12; --bg-2:#0e0e18; --panel:#131320; --panel-2:#181828;
+  --line:rgba(255,255,255,.09); --line-2:rgba(255,255,255,.16);
+  --text:#eef0fb; --muted:#9aa0b8; --muted-2:#6f7690;
+  --pink:#ff4da6; --pink-d:#c026d3; --purple:#a06bff;
+  --orange:#ff9f2e; --orange-d:#ff4d2e; --cyan:#2ad8ff;
+  --gold:#ffd24a; --green:#46e08a; --red:#ff3b5c;
+  --sea:#207ca1;
+  --font-body:"Chakra Petch",system-ui,sans-serif;
+  --font-display:"Anton","Arial Narrow",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --side-w:340px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input{font:inherit}:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.container{width:min(1400px,95%);margin-inline:auto}
+
+/* ============ HEADER ============ */
+.site-head{position:sticky;top:0;z-index:1000;background:rgba(10,10,18,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;gap:2rem;height:64px}
+.brand{display:flex;align-items:baseline;gap:.45rem;line-height:1}
+.brand-logo{font-family:var(--font-display);font-style:italic;font-size:1.8rem;text-shadow:0 2px 0 var(--pink-d),0 4px 0 rgba(0,0,0,.55)}
+.brand-logo b{background:linear-gradient(100deg,var(--orange),var(--pink) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:400}
+.brand-tag{font-weight:600;font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.main-nav ul{display:flex;gap:.2rem}
+.main-nav a{display:block;padding:.5em .9em;font-weight:600;font-size:.85rem;color:var(--muted);border-radius:8px;transition:color .15s,background .15s}
+.main-nav a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.main-nav a.active{color:var(--cyan);background:rgba(42,216,255,.08)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:.8rem}
+.btn-sm{display:inline-flex;align-items:center;gap:.45em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;padding:.6em 1.1em;border-radius:9px;background:linear-gradient(135deg,var(--orange),var(--orange-d));color:#1a0c00;transition:transform .18s,box-shadow .18s}
+.btn-sm:hover{transform:translateY(-2px);box-shadow:0 10px 26px -10px rgba(255,120,40,.7)}
+.burger{display:none;flex-direction:column;gap:5px;padding:.5rem}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.25s}
+body.nav-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.nav-open .burger span:nth-child(2){opacity:0}
+body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+
+/* ============ SHELL ============ */
+.map-shell{position:relative;display:flex;height:calc(100vh - 148px);min-height:520px;border-bottom:1px solid var(--line);overflow:hidden}
+
+.sidebar{position:relative;z-index:600;flex:none;width:var(--side-w);background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;transition:margin-left .34s var(--ease)}
+.map-shell.side-hidden .sidebar{margin-left:calc(var(--side-w) * -1)}
+.side-inner{display:flex;flex-direction:column;width:var(--side-w);height:100%}
+.side-head{padding:1.1rem 1.1rem .9rem;border-bottom:1px solid var(--line);flex:none}
+.side-head-top{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem;margin-bottom:.85rem}
+.side-kicker{font-weight:700;font-size:.6rem;letter-spacing:.28em;text-transform:uppercase;color:var(--pink);display:flex;align-items:center;gap:.5rem}
+.side-kicker::before{content:"";width:18px;height:2px;background:linear-gradient(90deg,var(--pink),transparent);flex:none}
+.side-head h1{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.72rem;line-height:.96;letter-spacing:.01em;margin-top:.42rem}
+.side-head h1 .grad{background:linear-gradient(100deg,var(--orange),var(--pink) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.side-fold{width:30px;height:30px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:8px;color:var(--muted);transition:.18s}
+.side-fold:hover{color:#fff;border-color:var(--line-2);background:rgba(255,255,255,.06)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--bg);border:1px solid var(--line-2);border-radius:9px;padding:.55rem .75rem;transition:border-color .2s}
+.search-box:focus-within{border-color:var(--pink)}
+.search-box input{background:none;border:0;outline:0;color:var(--text);width:100%;font-size:.85rem}
+.search-box input::placeholder{color:var(--muted-2)}
+.search-box svg{flex:none}
+.browse-head{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);margin:.95rem 0 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+#visCount{color:var(--pink);letter-spacing:.08em;flex:none}
+.bulk-row{display:flex;gap:.4rem;margin-top:.5rem}
+.bulk-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:.3rem;padding:.42rem .3rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);transition:.16s}
+.bulk-btn:hover{background:rgba(255,255,255,.05);border-color:var(--line-2);color:var(--text)}
+#allOn:hover{border-color:rgba(255,210,74,.55);color:var(--gold)}
+.browse,.listview{display:flex;flex-direction:column;flex:1;min-height:0}
+.browse[hidden]{display:none}
+.listview[hidden]{display:none}
+.cat-tree{flex:1;overflow-y:auto;padding:.15rem .1rem .5rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
+.cat-tree::-webkit-scrollbar{width:6px}
+.cat-tree::-webkit-scrollbar-thumb{background:#3a3a50;border-radius:6px}
+.grp{border-bottom:1px solid var(--line)}
+.grp:last-child{border-bottom:0}
+.grp-head{display:flex;align-items:center;gap:.2rem;padding:.5rem .2rem .5rem .1rem}
+.grp-toggle{display:flex;align-items:center;gap:.42rem;flex:1;min-width:0;text-align:left;color:var(--muted);font-weight:700;font-size:.64rem;letter-spacing:.15em;text-transform:uppercase;padding:.15rem 0}
+.grp-toggle:hover{color:var(--text)}
+.grp-toggle .chev{flex:none;color:var(--muted-2);transition:transform .2s var(--ease)}
+.grp.open .grp-toggle .chev{transform:rotate(90deg)}
+.grp-toggle em{font-style:normal;color:var(--muted-2);font-size:.6rem;letter-spacing:.04em;font-weight:600;margin-left:.1rem}
+.grp-body{display:none;padding:0 0 .45rem}
+.grp.open .grp-body{display:block}
+.grp-eye{width:26px;height:24px;display:grid;place-items:center;color:var(--muted-2);border-radius:6px;flex:none}
+.grp-eye:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.grp-eye.on{color:var(--cyan)}
+.grp-eye svg{width:14px;height:14px}
+.cat-row{display:flex;align-items:center;border-radius:8px}
+.cat-row:hover{background:rgba(255,255,255,.045)}
+.cat-row.on{background:rgba(255,77,166,.09);box-shadow:inset 2px 0 0 rgba(255,77,166,.75)}
+.cat-main{display:flex;align-items:center;gap:.55rem;flex:1;min-width:0;padding:.34rem .45rem;text-align:left;border-radius:8px}
+.cat-main img{width:22px;height:22px;flex:none;object-fit:contain;opacity:.9}
+.cat-main span{font-size:.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.cat-row.on .cat-main span{color:var(--text)}
+.cat-main b{font-weight:600;font-size:.64rem;color:var(--muted-2);flex:none;font-variant-numeric:tabular-nums}
+.cat-row.on .cat-main b{color:var(--pink)}
+.cat-main span.cat-glyph{flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:6px;font-size:.58rem;font-weight:700;letter-spacing:0;color:var(--muted-2);opacity:.9}
+.cat-main span.cat-swatch{flex:none;width:22px;height:22px;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 0 8px -2px currentColor;opacity:.95}
+.cat-row.focus{background:rgba(255,77,166,.1);box-shadow:inset 2px 0 0 var(--pink)}
+.cat-row.focus .cat-main span{color:#fff}
+
+/* ---- heat tree: section -> class group -> individual item ---- */
+.heat-sec{border-bottom:1px solid var(--line)}
+.heat-sec>.grp-head{padding:.5rem .2rem .5rem .1rem}
+.heat-sec .grp-toggle{color:var(--gold);letter-spacing:.15em}
+.heat-grp{margin:0 0 .15rem .55rem;border-left:1px solid var(--line);padding-left:.55rem}
+.heat-grp-head{display:flex;align-items:center;gap:.2rem}
+.hgrp-toggle{display:flex;align-items:center;gap:.42rem;flex:1;min-width:0;text-align:left;color:var(--muted);font-weight:600;font-size:.72rem;padding:.32rem 0}
+.hgrp-toggle:hover{color:var(--text)}
+.hgrp-toggle .chev{flex:none;color:var(--muted-2);transition:transform .2s var(--ease)}
+.heat-grp.open .hgrp-toggle .chev{transform:rotate(90deg)}
+.hgrp-toggle em{font-style:normal;color:var(--muted-2);font-size:.6rem;font-weight:600}
+.hgrp-toggle .hgrp-dot{flex:none;width:14px;height:14px;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.heat-items{display:none;padding-bottom:.3rem}
+.heat-grp.open .heat-items{display:block}
+.heat-items .cat-main{padding:.26rem .4rem}
+.heat-items .cat-main img{width:24px;height:18px;object-fit:cover;border-radius:4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.heat-items .cat-main span.cat-swatch{width:20px;height:14px;border-radius:4px}
+.heat-items .cat-main span{font-size:.73rem}
+/* heat detail card */
+.detail-card .detail-photo{aspect-ratio:2/1;object-fit:contain;background:#11111c;padding:6px 0}
+.list-head{display:flex;align-items:center;gap:.55rem;padding:.6rem .55rem .55rem;border-bottom:1px solid var(--line);flex:none}
+.back-btn{width:28px;height:28px;flex:none;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;color:var(--muted);transition:.16s}
+.back-btn:hover{color:#fff;border-color:var(--line-2);background:rgba(255,255,255,.06)}
+.list-title{flex:1;min-width:0}
+.list-title b{display:block;font-size:.86rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.list-title small{color:var(--muted-2);font-size:.66rem}
+
+.side-list{flex:1;overflow-y:auto;padding:.55rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
+.side-list::-webkit-scrollbar{width:6px}.side-list::-webkit-scrollbar-thumb{background:#3a3a50;border-radius:6px}
+.poi-item{display:flex;align-items:center;gap:.65rem;padding:.62rem .55rem;border-radius:9px;border:1px solid transparent;transition:.16s;cursor:pointer}
+.poi-item:hover{background:rgba(255,255,255,.04);border-color:var(--line)}
+.poi-item.active{background:rgba(255,210,74,.1);border-color:rgba(255,210,74,.5)}
+.poi-icon{width:21px;height:21px;flex:none;object-fit:contain;filter:drop-shadow(0 0 6px rgba(255,210,74,.5))}
+.poi-info{flex:1;min-width:0}
+.poi-info b{display:block;font-size:.8rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.poi-info small{color:var(--muted-2);font-size:.68rem;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.poi-num{font-family:var(--font-display);font-style:italic;font-size:.85rem;color:var(--gold);flex:none}
+.empty-state{padding:2rem 1rem;text-align:center;color:var(--muted-2);font-size:.84rem}
+.side-foot{padding:.7rem 1.1rem;border-top:1px solid var(--line);font-size:.66rem;color:var(--muted-2);line-height:1.55;flex:none}
+
+/* ============ MAP ============ */
+.map-area{position:relative;flex:1;min-width:0;background:var(--sea);overflow:hidden}
+#map{position:absolute;inset:0;background:var(--sea);z-index:1}
+.leaflet-container{background:var(--sea);font-family:var(--font-body)}
+.leaflet-container:focus,.leaflet-container:focus-visible{outline:none}
+.leaflet-control-zoom{margin-top:14px!important;margin-right:14px!important;border:1px solid var(--line-2)!important;box-shadow:0 14px 40px -12px rgba(0,0,0,.8)!important}
+.leaflet-control-zoom a{background:rgba(14,14,24,.94)!important;color:var(--text)!important;border-color:var(--line)!important;font-weight:600!important}
+.leaflet-control-zoom a:hover{background:rgba(255,77,166,.2)!important;color:#fff!important}
+.leaflet-control-attribution{background:rgba(10,10,18,.7)!important;color:var(--muted-2)!important;font-size:.6rem!important}
+.leaflet-control-attribution a{color:var(--muted)!important}
+
+.map-open{position:absolute;top:14px;left:14px;z-index:520;display:flex;align-items:center;gap:.5rem;padding:.58rem .88rem;border-radius:10px;background:rgba(14,14,24,.94);border:1px solid var(--line-2);backdrop-filter:blur(10px);font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text);box-shadow:0 14px 40px -14px rgba(0,0,0,.9);opacity:0;transform:translateX(-10px);pointer-events:none;transition:.24s var(--ease)}
+.map-open svg{color:var(--gold)}
+.map-shell.side-hidden .map-open{opacity:1;transform:none;pointer-events:auto}
+.map-open:hover{border-color:var(--gold);background:rgba(255,210,74,.14)}
+
+.car-marker{background:none;border:0}
+.car-marker img{width:24px;height:24px;display:block;filter:drop-shadow(0 3px 4px rgba(0,0,0,.85));transition:transform .16s var(--ease)}
+.car-marker:hover img{transform:scale(1.32)}
+.car-marker.sel img{transform:scale(1.6);filter:drop-shadow(0 0 9px rgba(255,210,74,.95)) drop-shadow(0 3px 4px rgba(0,0,0,.85))}
+
+/* anchored popup card — lives inside a Leaflet popup pinned to the selected marker */
+.detail-card{position:static;width:min(306px,calc(100vw - 48px));max-height:min(560px,calc(100vh - 140px));overflow-y:auto;background:rgba(14,14,24,.97);backdrop-filter:blur(12px);border:1px solid var(--line-2);border-radius:14px;box-shadow:0 26px 70px -18px rgba(0,0,0,.92);padding:.9rem .95rem}
+.detail-pop .leaflet-popup-content-wrapper{background:transparent;box-shadow:none;border-radius:0;padding:0;color:var(--text)}
+.detail-pop .leaflet-popup-content{margin:0;width:auto!important;line-height:inherit}
+.detail-pop .leaflet-popup-tip{display:none}
+/* fixed host for the heat card — heat items have no map anchor, so the card
+   is a panel pinned inside the map area, immune to fly/zoom animations */
+.heat-card-host{position:absolute;top:56px;right:14px;z-index:640;display:none}
+.heat-card-host.show{display:block}
+.detail-card.no-photo .detail-photo{display:none}
+.detail-card.no-photo{padding-top:1rem}
+.detail-photo{display:block;width:calc(100% + 1.9rem);margin:-.9rem -.95rem .7rem;aspect-ratio:832/468;object-fit:cover;background:#1a1a28;border-radius:14px 14px 0 0}
+.detail-photo[data-hidden]{display:none}
+.detail-close{position:absolute;top:.62rem;right:.68rem;width:26px;height:26px;border-radius:6px;display:grid;place-items:center;color:var(--muted-2);font-size:1.1rem;line-height:1}
+.detail-close:hover{color:#fff;background:rgba(255,255,255,.08)}
+.detail-tag{display:inline-block;font-size:.58rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.32em .72em;border-radius:999px;line-height:1;background:rgba(255,210,74,.16);color:var(--gold)}
+.detail-card h3{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.1rem;line-height:1.08;margin:.5rem 0 .15rem;padding-right:1.3rem}
+.detail-card h2#dName{font-size:1.17rem;font-weight:700;margin:.2rem 0 .55rem}
+.detail-card h2 a.detail-name-link{color:var(--text);text-decoration:none}
+.detail-card h2 a.detail-name-link[href]:not([href="#"]){cursor:pointer;text-decoration:underline;text-decoration-style:dashed;text-decoration-color:rgba(255,210,74,.55);text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+.detail-card h2 a.detail-name-link[href]:not([href="#"]):hover{color:var(--gold);text-decoration-color:var(--gold)}
+.detail-area{font-size:.72rem;color:var(--cyan);font-weight:600;margin-bottom:.55rem}
+.detail-row{display:flex;justify-content:space-between;gap:1rem;font-size:.72rem;padding:.28rem 0;border-top:1px dashed var(--line)}
+.detail-row span{color:var(--muted-2);flex:none}
+.detail-row b{font-weight:600;color:var(--text);text-align:right}
+.detail-note{font-size:.72rem;color:var(--muted);background:rgba(255,255,255,.03);border-left:2px solid var(--gold);padding:.5rem .6rem;margin:0 0 .3rem;border-radius:0 8px 8px 0;line-height:1.45;word-break:break-word}
+.kv-row{margin:.45rem 0 .35rem}
+.kv-title{font-size:.62rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.kv-chips{display:flex;flex-wrap:wrap;gap:6px}
+.kv-chip{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;line-height:1;padding:.38rem .6rem;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:var(--ink,#e8e6df)}
+.kv-chip img{width:14px;height:14px;object-fit:contain;flex:none}
+.kv-chip.kv-link{background:rgba(120,190,255,.10);border-color:rgba(120,190,255,.35);color:#9cc8ff;text-decoration:none;cursor:pointer}
+.kv-chip.kv-link:hover{background:rgba(120,190,255,.20)}
+.kv-chip.kv-link span{margin-left:2px;opacity:.7}
+.detail-wlink{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin:.55rem 0 .15rem;font-size:.72rem;font-weight:700;color:var(--gold);text-decoration:none;border:1px solid rgba(255,210,74,.35);border-radius:9px;padding:.55rem .75rem;transition:background .15s,border-color .15s}
+.detail-wlink[hidden]{display:none}
+.detail-wlink>span:first-child{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+.detail-wlink small{font-weight:500;color:var(--muted);font-size:.66rem;line-height:1.35}
+.detail-wlink img{width:17px;height:17px;object-fit:contain;flex:0 0 auto}
+.detail-wlink .wl-t{display:flex;align-items:center;gap:.4rem;min-width:0}
+.detail-wlink>span:last-child{flex:none;font-size:.85rem}
+.detail-wlink:hover{background:rgba(255,210,74,.1);border-color:var(--gold)}
+
+.map-legend{position:absolute;bottom:20px;left:14px;z-index:520;background:rgba(14,14,24,.9);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:10px;padding:.62rem .85rem;box-shadow:0 14px 40px -14px rgba(0,0,0,.8)}
+.map-legend b{display:block;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);margin-bottom:.42rem}
+/* canvas marker layer + hover tooltip */
+.poi-canvas{transition:opacity .15s}
+.poi-tip{position:absolute;z-index:800;pointer-events:none;display:none;background:rgba(18,16,26,.94);border:1px solid var(--line-2);border-radius:7px;padding:.3rem .6rem;font-size:.7rem;font-weight:600;color:var(--text);white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.5)}
+.legend-row{display:flex;flex-wrap:wrap;gap:.4rem .9rem;max-width:340px}
+.legend-row span{display:flex;align-items:center;gap:.35rem;font-size:.66rem;color:var(--muted)}
+.legend-row i{width:11px;height:11px;border-radius:2px;background:var(--gold);display:inline-block}
+.map-hint{position:absolute;top:14px;right:70px;z-index:520;background:rgba(14,14,24,.86);border:1px solid var(--line);border-radius:9px;padding:.46rem .76rem;font-size:.66rem;color:var(--muted-2)}
+.scrim{position:absolute;inset:0;z-index:590;background:rgba(4,4,10,.55);opacity:0;pointer-events:none;transition:opacity .28s}
+
+/* ============ BROWSE-BY-TYPE SECTION ============ */
+.browse-section{padding:3.6rem 0 1rem}
+.browse-lead{max-width:760px;color:var(--muted);font-size:.95rem;margin:.7rem 0 2rem;line-height:1.75}
+.browse-section .sec-eyebrow{font-weight:700;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--pink);display:flex;align-items:center;gap:.55rem}
+.browse-section .sec-eyebrow::before{content:"";width:20px;height:2px;background:linear-gradient(90deg,var(--pink),transparent);flex:none}
+.browse-section h2{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;letter-spacing:.01em;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.02;margin-top:.55rem}
+.browse-section h2 .grad{background:linear-gradient(100deg,var(--orange),var(--pink) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.browse-groups{display:flex;flex-wrap:wrap;gap:.9rem 2.4rem;align-items:flex-start}
+.browse-group{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .6rem}
+.browse-group h3{font-size:.92rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:inline-flex;align-items:baseline;gap:.45rem;white-space:nowrap}
+.browse-group h3 .g-num{font-family:var(--font-display);font-style:normal;font-size:.82rem;color:var(--muted-2);letter-spacing:0;font-weight:400}
+.browse-cats{display:flex;flex-wrap:wrap;gap:.5rem}
+.browse-cats button{display:inline-flex;align-items:center;gap:.42rem;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.45rem .72rem;font-size:.84rem;font-weight:600;color:var(--muted);transition:.15s;cursor:pointer}
+.browse-cats button:hover{border-color:var(--pink);color:var(--text);background:rgba(255,77,166,.07)}
+.browse-cats button.on{color:var(--gold);border-color:rgba(255,210,74,.45);background:rgba(255,210,74,.08)}
+.browse-cats button img{width:22px;height:22px;object-fit:contain;flex:none}
+.browse-cats button .cat-glyph{flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:6px;font-size:.62rem;font-weight:700;color:var(--muted-2)}
+.browse-cats button b{font-size:.62rem;color:var(--muted-2);font-weight:600}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--bg-2),#08080f);padding:3.6rem 0 1.8rem;margin-top:2.5rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2.5rem}
+.foot-brand .brand-logo{font-size:1.6rem}
+.foot-brand p{color:var(--muted);font-size:.86rem;margin-top:1rem;max-width:300px}
+.foot h3{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2);margin-bottom:1.1rem;font-weight:700}
+.foot li{margin-bottom:.55rem}
+.foot a{color:var(--muted);font-size:.88rem;transition:color .15s}
+.foot a:hover{color:var(--pink)}
+.foot-legal{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem;font-size:.74rem;color:var(--muted-2);line-height:1.7}
+.foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-bottom:.3rem}
+.foot-links a{color:var(--cyan);font-size:.76rem;border-bottom:1px dotted rgba(42,216,255,.5);padding-bottom:1px}
+.foot-links a:hover{color:#fff;border-color:#fff}
+.star6{color:var(--pink);font-weight:700}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:960px){
+  .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  .browse-section{padding-top:2.4rem}
+  .main-nav{position:fixed;inset:64px 0 auto 0;background:rgba(10,10,18,.97);border-bottom:1px solid var(--line);padding:1rem 4%;transform:translateY(-130%);transition:transform .3s var(--ease);z-index:999}
+  body.nav-open .main-nav{transform:none}
+  .main-nav ul{flex-direction:column}
+  .burger{display:flex;order:3}
+  .map-shell{display:block;height:calc(100vh - 64px);height:calc(100dvh - 64px);min-height:480px}
+  .map-area{position:absolute;inset:0}
+  .sidebar{position:absolute;inset:0 auto 0 0;margin-left:0!important;transform:translateX(-101%);box-shadow:26px 0 60px -20px rgba(0,0,0,.9);border-right:1px solid var(--line-2)}
+  .map-shell.side-open .sidebar{transform:none}
+  .map-shell.side-open .scrim{opacity:1;pointer-events:auto}
+  .side-inner{width:min(86vw,var(--side-w))}
+  .map-open{top:12px;left:12px}
+  .map-legend{display:none}
+  .map-hint{display:none}
+  .heat-card-host{top:12px;right:12px}
+}
+@media(max-width:520px){
+  .cat-btn{font-size:.7rem;padding:.48rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Interactive Map — Leonida Locations | GTA VI Guide">
+<meta property="og:description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Interactive Map — Leonida Locations | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand" aria-label="GTA VI Guide home">
+      <span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#guides">Guides</a></li>
+        <li><a href="map.html" class="active">Interactive Map</a></li>
+        <li><a href="garage.html">Vehicles</a></li>
+        <li><a href="weapons.html">Weapons</a></li>
+        <li><a href="cheats.html">Cheats</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="btn-sm" href="index.html">Back to site</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="map-shell" id="mapShell">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-inner">
+      <div class="side-head">
+        <div class="side-head-top">
+          <div>
+            <p class="side-kicker">Explore Leonida</p>
+            <h1>GTA 6 <span class="grad">Interactive Map</span></h1>
+          </div>
+          <button class="side-fold" id="sideFold" aria-label="Hide map browser" title="Hide map browser">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg>
+          </button>
+        </div>
+        <label class="search-box">
+          <input type="search" id="searchInput" placeholder="Search places, categories…" aria-label="Search the map">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        </label>
+        <p class="browse-head"><span id="treeMeta">Leonida places</span><span id="visCount">2 on</span></p>
+        <div class="bulk-row">
+          <button type="button" class="bulk-btn" id="allOn" title="Turn every category on">Show all</button>
+          <button type="button" class="bulk-btn" id="allOff" title="Turn every category off">Hide all</button>
+        </div>
+      </div>
+
+      <div class="browse" id="browseView">
+        <div class="cat-tree" id="catTree"></div>
+      </div>
+
+      <div class="listview" id="listView" hidden>
+        <div class="list-head">
+          <button class="back-btn" id="listBack" aria-label="Back to categories">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg>
+          </button>
+          <div class="list-title"><b id="listTitle">Category</b><small id="listSub">0 places</small></div>
+        </div>
+        <div class="side-list" id="poiList"></div>
+      </div>
+      <div class="side-foot" id="sideFoot">Loading map data…</div>
+    </div>
+  </aside>
+
+  <div class="map-area">
+    <div id="map"></div>
+
+    <button class="map-open" id="mapOpen" aria-label="Browse categories">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      Browse
+    </button>
+
+    <div class="heat-card-host" id="heatCardHost">
+      <div class="detail-card" id="detailCard" role="dialog" aria-label="Place details">
+        <button class="detail-close" id="detailClose" aria-label="Close">×</button>
+        <img class="detail-photo" id="dPhoto" alt="">
+        <span class="detail-tag" id="dTag">Class</span>
+        <h2 id="dName"><a id="dNameLink" class="detail-name-link" href="#">Vehicle</a></h2>
+        <div class="detail-area" id="dArea">—</div>
+        <p class="detail-note" id="dWhere">—</p>
+        <div class="kv-row" id="dKv" hidden></div>
+        <a class="detail-wlink" id="dWlink" href="weapons.html" hidden><span>🗡️ Browse all weapons<small>Full list with stats &amp; locations</small></span><span>→</span></a>
+        <a class="detail-wlink" id="dHeatLink" href="#" hidden><span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span></a>
+        <a class="detail-wlink" id="dEggLink" href="secrets.html" hidden><span>🥚 View all 68 easter eggs<small>Full list: triggers, rewards &amp; how to find them</small></span><span>→</span></a>
+        <a class="detail-wlink" id="dCatLink" href="#" hidden><span>📍 View all<small>Full list with every location</small></span><span>→</span></a>
+        <div class="detail-row" id="rowEntry"><span>Entry</span><b id="dNum">—</b></div>
+        <div class="detail-row" id="rowCls"><span>Class</span><b id="dCls">—</b></div>
+        <div class="detail-row" id="rowEra"><span>Era</span><b id="dEra">—</b></div>
+        <div class="detail-row" id="rowCond"><span>Body</span><b id="dCond">—</b></div>
+        <div class="detail-row" id="rowState"><span>Status</span><b id="dState">—</b></div>
+      </div>
+    </div>
+
+    <div class="map-legend">
+      <b>Map key</b>
+      <div class="legend-row"><span><i></i> Click any marker for details</span></div>
+    </div>
+    <div class="map-hint">Scroll to zoom · drag to pan</div>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+</div>
+
+<!-- ============ BROWSE BY TYPE (SEO + quick nav) ============ -->
+<section class="browse-section" id="browseByType">
+  <div class="container">
+    <p class="sec-eyebrow">Explore the map</p>
+    <h2>Find GTA 6 Locations by <span class="grad">Type</span></h2>
+    <p class="browse-lead">Browse every point of interest in the GTA 6 Leonida interactive map. Pick a category below to light it up on the map — from Vice City safehouses and weapons to collectible cards, vehicles and Port Gellhorn landmarks.</p>
+    <div class="browse-groups" id="browseGroups"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a>
+        <p>The unofficial fan guide to Grand Theft Auto VI. Built by players, for players — with neon, grit and questionable decisions.</p>
+      </div>
+      <div class="foot">
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="index.html#guides">Story Walkthrough</a></li>
+          <li><a href="cheats.html">Cheat Codes</a></li>
+          <li><a href="garage.html">Vehicles Database</a></li>
+          <li><a href="index.html#guides">Trophy Roadmaps</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#top">Most Wanted</a></li>
+          <li><a href="map.html">Interactive Map</a></li>
+          <li><a href="contact.html">Submit a Tip</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h3>Explore Leonida</h3>
+        <ul>
+          <li><a href="#browseByType">Locations by Type</a></li>
+          <li><a href="index.html#categories">All Categories</a></li>
+          <li><a href="index.html#guides">Vice City Guides</a></li>
+          <li><a href="index.html#guides">Port Gellhorn Guides</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="foot-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="credits.html">Credits &amp; Sources</a><a href="contact.html">Contact Us</a></p>
+      <p><span class="star6">★</span> GTA VI GUIDE is an unofficial, fan-made project. Not affiliated with, endorsed by, or connected to Rockstar Games or Take-Two Interactive. GTA, Grand Theft Auto, and all related marks are trademarks of their respective owners. Game facts and figures shown before launch are community estimates and rumors.</p>
+      <p>© 2026 GTA VI Guide. All rights reserved. <span style="white-space:nowrap">Made with <span style="color:var(--red)">♥</span> in Vice Beach.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/leaflet.js"></script>
+<script src="data/vehicles.js"></script>
+<script src="data/heatmap.js"></script>
+<script src="data/places.js"></script>
+<script src="data/kv-lookup.js"></script>
+<script src="data/weapon-images.js"></script>
+<script>
+/* ---------- Nav ---------- */
+const burger = document.getElementById('burger');
+burger.addEventListener('click', () => {
+  const open = document.body.classList.toggle('nav-open');
+  burger.setAttribute('aria-expanded', String(open));
+});
+
+/* ---------- Map ----------
+   Tiles live in Leonida game units: origin (-16384, 16384), 8192/2^z units per tile.
+   So 1 unit = 1/32 px at z0 and the world is 32768 units wide. */
+const GameCRS = L.extend({}, L.CRS.Simple, {
+  transformation: new L.Transformation(1 / 32, 512, -1 / 32, 512)
+});
+
+const map = L.map('map', {
+  crs: GameCRS,
+  minZoom: 0,
+  maxZoom: 8,
+  zoomSnap: 1,
+  zoomDelta: 1,
+  maxBounds: L.latLngBounds([-11400, -13000], [13000, 6200]).pad(0.2),
+  maxBoundsViscosity: 0.7,
+  zoomControl: true,
+  attributionControl: true
+});
+
+map.zoomControl.setPosition('topright');
+
+/* 1024px packed tiles: label F = 4x4 merge of native F+2.
+   CRS untouched, so URL label = mapZoom - 2 (zoomOffset -2, tileSize 1024). */
+L.tileLayer('assets/map1024/{z}/{x}/{y}.jpg', {
+  minNativeZoom: 2,
+  maxNativeZoom: 6,
+  maxZoom: 8,
+  minZoom: 0,
+  tileSize: 1024,
+  zoomOffset: -2,
+  noWrap: true,
+  keepBuffer: 3,
+  bounds: L.latLngBounds([-11000, -12600], [12600, 5900]),
+  errorTileUrl: 'assets/map1024/blank.jpg',
+  attribution: 'Map tiles &copy; <a href="https://gtadb.org" target="_blank" rel="noopener noreferrer">gtadb.org</a> &amp; contributors (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>) &middot; <a href="credits.html">Credits</a>'
+}).addTo(map);
+
+/* ---------- Data index ---------- */
+/* Heat layers (Vehicle/Animal Heatmap) merge into the same group/cat system:
+   they render as colored dots on the same canvas, not as icons.
+   3-level hierarchy: HEAT_SECTIONS -> HEAT_GROUPS (class) -> HEAT_ITEMS (individual). */
+const HEAT_BY_CAT = new Map();       /* itemId -> flat [x,y,...] in game units */
+const HEAT_ALL_IDS = [];             /* every heat item id, for quick scans */
+/* global heat-layer nudge (game units): at max zoom the dots sat a bit more
+   than one dot-diameter right of their true spot — shifted LEFT 8, backed off
+   1/3 toward up-right, then backed off 1/3 of that toward down-left.
+   Tune by editing these constants (X negative = left, Y positive = up). */
+const HEAT_SHIFT_X = -8 + 8 / 3 - 8 / 9;
+const HEAT_SHIFT_Y = 8 / 3 - 8 / 9;
+if (typeof HEAT_SECTIONS !== 'undefined') {
+  HEAT_SECTIONS.forEach(sec => {
+    const grp = { id: sec.id, name: sec.name, noPage: true, isHeatSec: true, section: sec,
+                  cats: [] };
+    sec.groups.forEach(gid => {
+      const g = HEAT_GROUPS[gid];
+      g.items.forEach(iid => {
+        const it = HEAT_ITEMS[iid];
+        MAP_CATS[iid] = { name: it.name, color: g.color, n: it.n, group: gid, section: sec.id };
+        const raw = HEAT_PTS[iid], shifted = new Array(raw.length);
+        for (let i = 0; i < raw.length; i += 2){ shifted[i] = raw[i] + HEAT_SHIFT_X; shifted[i + 1] = raw[i + 1] + HEAT_SHIFT_Y; }
+        HEAT_BY_CAT.set(iid, shifted);
+        HEAT_ALL_IDS.push(iid);
+        grp.cats.push(iid);
+      });
+    });
+    MAP_GROUPS.push(grp);
+  });
+}
+
+const GROUP_OF = {}, GROUP_NAME = {};
+MAP_GROUPS.forEach(g => { GROUP_NAME[g.id] = g.name; g.cats.forEach(c => GROUP_OF[c] = g.id); });
+
+const catName = c => (MAP_CATS[c] ? MAP_CATS[c].name : c);
+const pad3 = n => String(n).padStart(3, '0');
+const TOTAL_PLACES = PLACES.length + VEHICLES.length;
+
+const PLACE_BY_CAT = {};
+PLACES.forEach(p => { (PLACE_BY_CAT[p.c] = PLACE_BY_CAT[p.c] || []).push(p); });
+
+const ITEM = new Map();
+PLACES.forEach(p => ITEM.set(p.i, { id: p.i, kind: 'place', name: p.n, cat: p.c, x: p.x, y: p.y, desc: p.d, img: (typeof WEAPON_IMAGES !== 'undefined' && WEAPON_IMAGES[p.n]) || (typeof PLACE_IMAGES !== 'undefined' && PLACE_IMAGES[p.n]) || '' }));
+VEHICLES.forEach(v => ITEM.set(v.id, { id: v.id, kind: 'vehicle', name: v.name, cat: 'standout-vehicle', x: v.x, y: v.y, raw: v }));
+
+/* Global search index: name + category + description (vehicles add stats) */
+const SEARCH = [];
+ITEM.forEach(it => {
+  const extra = it.kind === 'vehicle'
+    ? [it.raw.cls, it.raw.set, it.raw.region, it.raw.where].filter(Boolean).join(' ')
+    : '';
+  SEARCH.push({
+    it,
+    name: it.name.toLowerCase(),
+    cat: catName(it.cat).toLowerCase(),
+    hay: (it.name + ' ' + catName(it.cat) + ' ' + (it.desc || '') + ' ' + extra).toLowerCase()
+  });
+});
+
+/* ---------- Marker rendering: one canvas, direct icons ----------
+   Every marker is drawn as an image on a single canvas overlay instead of a
+   DOM node — thousands of pins are one bitmap blit, so panning/zooming stays
+   smooth with "show all". Text layers (city names, landmarks, marinas) are
+   drawn as stroked text on the same canvas. */
+const LABEL_CATS = new Set(['city-town', 'landmark', 'marina']);
+/* big city names get a larger font; labels fade out before max zoom so they
+   never cover the POI icons when zoomed in */
+const MAJOR_LABELS = new Set(['Vice City', 'Vice Beach', 'Port Gellhorn', 'Leonida Keys', 'Lake Leonida']);
+const LABEL_HIDE_ZOOM = 7;
+
+function catItems(cat){
+  return cat === 'standout-vehicle'
+    ? VEHICLES.map(v => ITEM.get(v.id))
+    : (PLACE_BY_CAT[cat] || []).map(p => ITEM.get(p.i));
+}
+
+const ICON_IMG = {};
+const ICON_URL = cat => cat === 'standout-vehicle'
+  ? 'assets/car_icon.png'
+  : (MAP_CATS[cat].icon || 'assets/car_icon.png');
+function iconImg(cat){
+  let img = ICON_IMG[cat];
+  if (!img){
+    img = new Image();
+    img.decoding = 'async';
+    img.onload = scheduleRedraw;
+    img.src = ICON_URL(cat);
+    ICON_IMG[cat] = img;
+  }
+  return img;
+}
+const ICON_SIZE = cat => cat === 'standout-vehicle' ? 30 : 26;
+
+/* the full display list: every marker in an ON category that passed zoom gating */
+let selectedId = null;
+const drawList = [];
+const drawById = new Map();
+/* heat layers currently ON: [{cat, pts, color}] — rendered as dots, kept out of drawList */
+let heatOn = [];
+function rebuildDrawList(){
+  drawList.length = 0;
+  drawById.clear();
+  heatOn = [];
+  MAP_GROUPS.forEach(g => g.cats.forEach(cat => {
+    if (!onCats.has(cat)) return;
+    if (HEAT_BY_CAT.has(cat)) { heatOn.push({ cat, pts: HEAT_BY_CAT.get(cat), color: MAP_CATS[cat].color }); return; }
+    const label = LABEL_CATS.has(cat);
+    catItems(cat).forEach(it => {
+      const rec = { id: it.id, lat: it.y, lng: it.x, cat, name: it.name, label };
+      drawList.push(rec);
+      drawById.set(it.id, rec);
+    });
+  }));
+  redraw();
+}
+
+/* canvas inside Leaflet's overlayPane: it travels with the map during drags,
+   we only reposition + redraw on moveend/zoomend (same scheme as L.Canvas) */
+const canvas = L.DomUtil.create('canvas', 'poi-canvas', map.getPane('overlayPane'));
+canvas.style.pointerEvents = 'auto';
+const tip = L.DomUtil.create('div', 'poi-tip', map.getContainer());
+
+let rafPending = false;
+function scheduleRedraw(){
+  if (rafPending) return;
+  rafPending = true;
+  requestAnimationFrame(() => { rafPending = false; redraw(); });
+}
+
+/* heatmap — classic accumulation pipeline (the look the user approved):
+   1. points are merged into small buckets (6px on screen); each bucket is a
+      soft radial blob whose weight and radius grow with its point count,
+      stacked with source-over so the accumulated ALPHA carries the density;
+   2. every pixel's alpha indexes a 256-entry colour ramp (lone point →
+      blue-violet, clusters merge into patches, only very dense cores hit red);
+   3. positions are re-projected from world coords every frame, so blobs stay
+      pinned to the map at any zoom — no snapshots, no drift, no pop-in. */
+const HEAT_BUF = document.createElement('canvas');   /* offscreen accumulation sheet, then colorized */
+const HEAT_BC = HEAT_BUF.getContext('2d', { willReadFrequently: true });
+
+/* accumulated alpha → colour ramp: deep blue-violet fringe → blue → green → yellow-green → yellow → red */
+const HEAT_LUT = (() => {
+  const STOPS = [
+    [0.00,   0,   0,   0,   0],
+    [0.08,  64,  58, 196,   0],
+    [0.20,  72,  70, 216, 205],
+    [0.34,  40, 148, 236, 230],
+    [0.50,  48, 220, 118, 238],
+    [0.66, 196, 240,  36, 244],
+    [0.80, 255, 214,   0, 246],
+    [0.90, 255, 112,  20, 248],
+    [1.00, 255,  42,  36, 248]
+  ];
+  const r = new Uint8ClampedArray(256), g = new Uint8ClampedArray(256),
+        b = new Uint8ClampedArray(256), a = new Uint8ClampedArray(256);
+  for (let i = 0; i < 256; i++){
+    const t = i / 255;
+    let s = 0;
+    while (s < STOPS.length - 2 && t > STOPS[s + 1][0]) s++;
+    const A = STOPS[s], B = STOPS[s + 1];
+    const f = (t - A[0]) / (B[0] - A[0]);
+    r[i] = A[1] + (B[1] - A[1]) * f;
+    g[i] = A[2] + (B[2] - A[2]) * f;
+    b[i] = A[3] + (B[3] - A[3]) * f;
+    a[i] = A[4] + (B[4] - A[4]) * f;
+  }
+  return { r, g, b, a };
+})();
+
+/* soft radial blob sprite — alpha profile only (colour comes from the ramp),
+   same falloff as the earlier well-received version */
+const HEAT_SPRITE = (() => {
+  const s = document.createElement('canvas'); s.width = s.height = 64;
+  const c = s.getContext('2d');
+  const g = c.createRadialGradient(32, 32, 0, 32, 32, 32);
+  g.addColorStop(0, 'rgba(255,255,255,1)');
+  g.addColorStop(.55, 'rgba(255,255,255,.5)');
+  g.addColorStop(.82, 'rgba(255,255,255,.16)');
+  g.addColorStop(1, 'rgba(255,255,255,0)');
+  c.fillStyle = g; c.fillRect(0, 0, 64, 64);
+  return s;
+})();
+
+/* per-blob weight & radius from its merged point count (classic curves):
+   a lone point → weight .3 / r 17px (reads blue-violet); big clusters grow
+   to weight 1 / r 38px, and red appears only where many blobs pile up */
+function heatWeight(t){
+  return Math.min(1, .3 + t * .1);
+}
+function heatRadN(t, k){
+  const base = 17 + Math.min(21, t * 2.6);
+  const zf = k >= 1 ? 1 + Math.min(.6, (k - 1) * .2)     /* zoomed-in dots read bigger */
+                    : Math.max(.8, 1 - (1 - k) * .18);
+  return base * zf;
+}
+
+/* paint cells [{x,y,t}] into the sheet (source-over alpha stacking) and
+   colorize. posFn(cell) → [x, y] CSS px relative to the sheet origin;
+   sc = sheet resolution scale (1 = full res); k = current zoom k factor */
+function heatPaintSheet(cells, posFn, w, h, sc, k){
+  sc = sc || 1;
+  const W = Math.max(1, Math.round(w * sc)), H = Math.max(1, Math.round(h * sc));
+  if (HEAT_BUF.width !== W || HEAT_BUF.height !== H){ HEAT_BUF.width = W; HEAT_BUF.height = H; }
+  const bc = HEAT_BC;
+  bc.clearRect(0, 0, W, H);
+  for (let i = 0; i < cells.length; i++){
+    const c = cells[i], r = heatRadN(c.t, k) * sc;
+    const p = posFn(c);
+    const x = p[0] * sc, y = p[1] * sc;
+    if (x < -r || y < -r || x > W + r || y > H + r) continue;
+    bc.globalAlpha = heatWeight(c.t);
+    bc.drawImage(HEAT_SPRITE, x - r, y - r, r * 2, r * 2);
+  }
+  bc.globalAlpha = 1;
+  /* colorize: accumulated alpha indexes the colour ramp.
+     Pixels whose alpha quantized to 0 must go fully transparent, or the
+     blob fringe would paint as an opaque black ring (putImageData replaces
+     every pixel, including the untouched ones). */
+  const img = bc.getImageData(0, 0, W, H), d = img.data, L = HEAT_LUT;
+  for (let i = 0; i < d.length; i += 4){
+    const a = d[i + 3];
+    if (a){ d[i] = L.r[a]; d[i + 1] = L.g[a]; d[i + 2] = L.b[a]; d[i + 3] = L.a[a]; }
+    else if (d[i] | d[i + 1] | d[i + 2]){ d[i] = d[i + 1] = d[i + 2] = d[i + 3] = 0; }
+  }
+  bc.putImageData(img, 0, 0);
+}
+
+function paintMarker(ctx, r, x, y){
+  if (r.label){
+    const major = MAJOR_LABELS.has(r.name);
+    ctx.font = (major ? '700 19px' : '700 12.5px') + ' var(--font-body, system-ui), sans-serif';
+    ctx.lineWidth = major ? 4 : 3;
+    ctx.strokeStyle = 'rgba(0,0,0,.92)';
+    ctx.fillStyle = r.id === selectedId ? '#ffd24a' : '#fff';
+    ctx.strokeText(r.name, x, y);
+    ctx.fillText(r.name, x, y);
+  } else {
+    const s = ICON_SIZE(r.cat);
+    if (r.id === selectedId){
+      ctx.save();
+      ctx.shadowColor = 'rgba(255,210,74,.95)';
+      ctx.shadowBlur = 12;
+      ctx.fillStyle = 'rgba(255,210,74,.35)';
+      ctx.beginPath();
+      ctx.arc(x, y, s * .62, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      ctx.drawImage(iconImg(r.cat), x - s * .72, y - s * .72, s * 1.44, s * 1.44);
+    } else {
+      ctx.drawImage(iconImg(r.cat), x - s / 2, y - s / 2, s, s);
+    }
+  }
+}
+
+function baseCtx(w, h){
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const bw = Math.round(w * dpr), bh = Math.round(h * dpr);
+  if (canvas.width !== bw || canvas.height !== bh){ canvas.width = bw; canvas.height = bh; canvas.style.width = w + 'px'; canvas.style.height = h + 'px'; }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, w, h);
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  return ctx;
+}
+
+function redraw(){
+  cancelAnimationFrame(animFrame); animFrame = null;   /* anim loop is superseded */
+  const size = map.getSize();
+  const PAD = 90;
+  const topLeft = map.containerPointToLayerPoint([-PAD, -PAD]);
+  const w = size.x + PAD * 2, h = size.y + PAD * 2;
+  L.DomUtil.setPosition(canvas, topLeft);
+
+  const ctx = baseCtx(w, h);
+  const b = map.getBounds().pad(0.18);
+  const showLabels = map.getZoom() < LABEL_HIDE_ZOOM;
+  /* pass 1: place-name text on the bottom layer, so it never covers icons */
+  if (showLabels) for (const r of drawList){
+    if (!r.label || !b.contains([r.lat, r.lng])) continue;
+    const p = map.latLngToLayerPoint([r.lat, r.lng]).subtract(topLeft);
+    paintMarker(ctx, r, p.x, p.y);
+  }
+  /* pass 1.5: heat dots — below icons, above place names */
+  if (heatOn.length) drawHeat(ctx, topLeft, w, h);
+  /* pass 2: category icons on top */
+  for (const r of drawList){
+    if (r.label || !b.contains([r.lat, r.lng])) continue;
+    const p = map.latLngToLayerPoint([r.lat, r.lng]).subtract(topLeft);
+    paintMarker(ctx, r, p.x, p.y);
+  }
+}
+
+/* ---------- Heat layers (Vehicle/Animal Heatmap) ----------
+   Up to ~100k points per class: far too many for per-point icons. The CRS is
+   linear, so points project with plain arithmetic and are aggregated into
+   ~6px screen-space buckets — one soft dot per bucket, drawn by density, so
+   the layer reads like a spawn heatmap at every zoom level. */
+
+/* container-space projection constants for the current zoom; screen.x = k*gx + bx, screen.y = -k*gy + by
+   (layer coords are Leaflet's absolute CRS px minus the moving pixel origin) */
+function heatView(){
+  const S = Math.pow(2, map.getZoom());
+  const o = map.getPixelOrigin();
+  return { k: S / 32, bx: 512 * S - o.x, by: 512 * S - o.y };
+}
+
+/* aggregate the ON heat points into grid cells of ~one sigma (game units):
+   count-weighted centers; the count is capped into the 6 sprite buckets
+   (n·0.399 ≥ 1 saturates the R channel → red core, like the GPU pass) */
+function heatCells(bb, cell){
+  const CS = 1 / cell;
+  const X0 = 65536, YS = 131072;
+  const cells = new Map();
+  for (const h of heatOn){
+    const pts = h.pts;
+    for (let i = 0; i < pts.length; i += 2){
+      const x = pts[i], y = pts[i + 1];
+      if (x < bb[0] || x > bb[2] || y < bb[1] || y > bb[3]) continue;
+      const key = (Math.floor(x * CS) + X0) * YS + (Math.floor(y * CS) + X0);
+      let c = cells.get(key);
+      if (!c) cells.set(key, c = { n: 0, sx: 0, sy: 0 });
+      c.n++; c.sx += x; c.sy += y;
+    }
+  }
+  const out = [];
+  cells.forEach(c => out.push({ gx: c.sx / c.n, gy: c.sy / c.n, n: Math.min(6, c.n) }));
+  return out;
+}
+
+function drawHeat(ctx, topLeft, w, h){
+  const v = heatView();
+  /* game-unit bbox with blob-radius overscan, merge cell = 6px on screen */
+  const M = 64;
+  const bb = [
+    (-M - v.bx + topLeft.x) / v.k, (v.by - topLeft.y - h - M) / v.k,
+    (w + M - v.bx + topLeft.x) / v.k, (v.by - topLeft.y + M) / v.k
+  ];
+  const cells = heatCells(bb, Math.max(6 / v.k, .6));
+  for (const c of cells) c.t = Math.log2(c.n + 1);
+  heatPaintSheet(cells, c => [v.k * c.gx + v.bx - topLeft.x, -v.k * c.gy + v.by - topLeft.y], w, h, 1, v.k);
+  ctx.drawImage(HEAT_BUF, 0, 0, w, h);
+  /* gold ring on the exact selected spawn point */
+  if (selectedId && selectedId.slice(0, 3) === 'hh:'){
+    const s = selectedId.slice(3), us = s.lastIndexOf('_');
+    const pts = HEAT_BY_CAT.get(s.slice(0, us));
+    const idx = +s.slice(us + 1);
+    if (pts && idx * 2 + 1 < pts.length){
+      const x = v.k * pts[idx * 2] + v.bx - topLeft.x;
+      const y = -v.k * pts[idx * 2 + 1] + v.by - topLeft.y;
+      if (x > -20 && y > -20 && x < w + 20 && y < h + 20){
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = 'rgba(20,8,40,.9)';
+        ctx.beginPath(); ctx.arc(x, y, 8.5, 0, Math.PI * 2); ctx.stroke();
+        ctx.strokeStyle = '#ffd24a';
+        ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI * 2); ctx.stroke();
+      }
+    }
+  }
+}
+
+/* zoom animation: cells are bucketed once from the OLD view (icon-style),
+   then every frame interpolates positions exactly like the icons and
+   re-projects the blobs at the interpolated zoom — the sheet re-renders per
+   frame and lands seamlessly on the static render at zoomend */
+function drawHeatAnim(ctx, k, w, h, a){
+  const Ft = 1 + (a.S - 1) * k;                 /* px scale factor at this frame */
+  const kt = a.k0 * Ft;                         /* zoom-interpolated k factor */
+  const half = a.half, dx = a.d.x * k, dy = a.d.y * k;
+  heatPaintSheet(a.cells, c => [
+    (c.x - half.x) * Ft + half.x + dx,
+    (c.y - half.y) * Ft + half.y + dy
+  ], w, h, 1, kt);
+  ctx.drawImage(HEAT_BUF, 0, 0, w, h);
+}
+
+/* spatial index for hover picking: coarse 256-unit grid of point indices */
+const HEAT_GRID = new Map();   /* cat -> Map<cellKey, [ptIdx,...]> */
+function heatGrid(cat){
+  let g = HEAT_GRID.get(cat);
+  if (g) return g;
+  g = new Map();
+  const pts = HEAT_BY_CAT.get(cat);
+  for (let i = 0; i < pts.length; i += 2){
+    const key = (Math.floor(pts[i] / 256) + 64) * 4096 + (Math.floor(pts[i + 1] / 256) + 64);
+    let a = g.get(key);
+    if (!a) g.set(key, a = []);
+    a.push(i >> 1);
+  }
+  HEAT_GRID.set(cat, g);
+  return g;
+}
+
+/* lazy detail-card item for a heat point: id = 'hh:<catId>_<ptIdx>' */
+function heatItem(id){
+  const s = id.slice(3), us = s.lastIndexOf('_');
+  const cat = s.slice(0, us), idx = +s.slice(us + 1);
+  const pts = HEAT_BY_CAT.get(cat);
+  if (!pts || idx * 2 + 1 >= pts.length) return null;
+  const m = MAP_CATS[cat];
+  return {
+    id, kind: 'place', name: m.name, cat,
+    x: pts[idx * 2], y: pts[idx * 2 + 1],
+    desc: 'One of ' + m.n.toLocaleString('en-US') + ' recorded ' + m.name.toLowerCase() + ' spawn points across Leonida (community heat dataset).'
+  };
+}
+
+/* ---------- Zoom animation: glide icons frame by frame ----------
+   Leaflet's CSS zoom anim only transitions the tile layers; without this the
+   canvas would sit still for 250ms and snap at zoomend ("one beat late").
+   We precompute each visible marker's old and new container point, then
+   redraw every frame interpolating between them — icons keep a constant
+   screen size and glide outward exactly like mapgenie's markers. */
+let animFrame = null;
+/* easing of leaflet.css zoom transition: cubic-bezier(0, 0, 0.25, 1) */
+const easeZoom = (() => {
+  const solveX = x => {           /* x(u) = 0.75(1-u)u^2 + u^3, monotonic 0..1 */
+    let lo = 0, hi = 1, u;
+    for (let i = 0; i < 18; i++){ u = (lo + hi) / 2; (0.75 * (1 - u) * u * u + u * u * u) < x ? lo = u : hi = u; }
+    return u;
+  };
+  return t => { if (t <= 0) return 0; if (t >= 1) return 1; const u = solveX(t); return 3 * (1 - u) * u * u + u * u * u; };
+})();
+
+map.on('zoomanim', e => {
+  cancelAnimationFrame(animFrame);
+  const z0 = map.getZoom(), c0 = map.getCenter();      /* still the OLD view: listener runs before Leaflet's _move */
+  const z1 = e.zoom, c1 = L.latLng(e.center);
+  const S = Math.pow(2, z1 - z0);
+  const half = map.getSize()._divideBy(2);
+  const d = map.project(c0, z1).subtract(map.project(c1, z1));   /* pan component in target px */
+
+  /* per-record screen positions: old (current view) and new (target view) */
+  const list = [], ox = [], oy = [], nx = [], ny = [];
+  for (const r of drawList){
+    const p = map.latLngToContainerPoint([r.lat, r.lng]);   /* old view */
+    list.push(r);
+    ox.push(p.x); oy.push(p.y);
+    nx.push((p.x - half.x) * S + half.x + d.x);
+    ny.push((p.y - half.y) * S + half.y + d.y);
+  }
+  /* heat: bucket once from the old view with dynamic overscan (covers the
+     target view after zoom-in/out), cells kept in container coords; every
+     animation frame re-renders the quarter-res sheet from interpolated
+     positions + interpolated zoom, landing exactly on the zoomend redraw */
+  let heatAnim = null;
+  if (heatOn.length){
+    const v = heatView();
+    const pp = map._getMapPanePos();                       /* container = layer + panePos (Leaflet: layerPointToContainerPoint ADDS it) */
+    const size0 = map.getSize();
+    const PX = half.x * Math.abs(S - 1) + Math.abs(d.x) + 140;
+    const PY = half.y * Math.abs(S - 1) + Math.abs(d.y) + 140;
+    /* padded container region → game-unit bbox: container.x = k*gx + bx + pp.x, container.y = -k*gy + by + pp.y */
+    const bb = [
+      (-PX - pp.x - v.bx) / v.k, (v.by + pp.y - size0.y - PY) / v.k,
+      (size0.x + PX - pp.x - v.bx) / v.k, (v.by + pp.y + PY) / v.k
+    ];
+    const cells = heatCells(bb, Math.max(6 / v.k, .6));
+    for (const c of cells){
+      c.t = Math.log2(c.n + 1);
+      c.x = v.k * c.gx + v.bx + pp.x;
+      c.y = -v.k * c.gy + v.by + pp.y;
+    }
+    heatAnim = { cells, S, d, half, k0: Math.pow(2, z0) / 32 };
+  }
+  /* park the canvas at container (0,0): pane offset is constant during the anim */
+  const panePos = map._getMapPanePos();
+  L.DomUtil.setPosition(canvas, panePos.multiplyBy(-1));
+  const w = map.getSize().x, h = map.getSize().y;
+  const ctx = baseCtx(w + 60, h + 60);
+
+  const t0 = performance.now(), DUR = 250;
+  const showLabels = Math.min(z0, z1) < LABEL_HIDE_ZOOM;
+  const step = now => {
+    const k = easeZoom(Math.min(1, (now - t0) / DUR));
+    ctx.clearRect(-60, -60, w + 180, h + 180);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    /* labels first (bottom), heat dots, then icons on top */
+    for (let pass = 0; pass < 2; pass++){
+      if (pass === 1 && heatAnim) drawHeatAnim(ctx, k, w, h, heatAnim);
+      for (let i = 0; i < list.length; i++){
+        const r = list[i];
+        if (r.label !== (pass === 0)) continue;              /* pass 0 = labels */
+        if (pass === 0 && !showLabels) continue;             /* hidden near max zoom */
+        const x = ox[i] + (nx[i] - ox[i]) * k;
+        const y = oy[i] + (ny[i] - oy[i]) * k;
+        if (x < -40 || y < -40 || x > w + 40 || y > h + 40) continue;
+        paintMarker(ctx, r, x, y);
+      }
+    }
+    if (k < 1) animFrame = requestAnimationFrame(step);
+  };
+  animFrame = requestAnimationFrame(step);
+});
+
+/* hit test: nearest icon within its radius; text labels use a looser box;
+   heat dots pick through a coarse spatial grid so hover stays fast at 100k pts */
+function hitTest(clientX, clientY){
+  const cp = map.mouseEventToContainerPoint({ clientX, clientY });
+  const lp = map.containerPointToLayerPoint(cp);
+  let best = null, bestD = 1e9;
+  for (const r of drawList){
+    const p = map.latLngToLayerPoint([r.lat, r.lng]);
+    const dx = lp.x - p.x, dy = lp.y - p.y;
+    const d = Math.sqrt(dx * dx + dy * dy);
+    const lim = r.label ? 60 : ICON_SIZE(r.cat) * .75 + 4;
+    if (d <= lim && d < bestD){ best = r; bestD = d; }
+  }
+  if (best) return best;
+  if (heatOn.length){
+    const S = Math.pow(2, map.getZoom());
+    const k = S / 32;
+    const o = map.getPixelOrigin();
+    /* game units from LAYER point: layer = abs CRS px - pixel origin */
+    const mgu_x = (lp.x + o.x - 512 * S) / k, mgu_y = (512 * S - o.y - lp.y) / k;
+    const limU2 = (8 / k) * (8 / k);          /* ~8px pick radius */
+    let hb = null, hd = limU2, hcat = null;
+    const cx = Math.floor(mgu_x / 256) + 64, cy = Math.floor(mgu_y / 256) + 64;
+    for (const h of heatOn){
+      const g = heatGrid(h.cat);
+      for (let gx = cx - 1; gx <= cx + 1; gx++){
+        for (let gy = cy - 1; gy <= cy + 1; gy++){
+          const arr = g.get(gx * 4096 + gy);
+          if (!arr) continue;
+          for (const pi of arr){
+            const dx = h.pts[pi << 1] - mgu_x;
+            const dy = h.pts[(pi << 1) + 1] - mgu_y;
+            const dd = dx * dx + dy * dy;
+            if (dd < hd){ hd = dd; hb = pi; hcat = h.cat; }
+          }
+        }
+      }
+    }
+    if (hb !== null){
+      const pts = HEAT_BY_CAT.get(hcat);
+      return { id: 'hh:' + hcat + '_' + hb, name: MAP_CATS[hcat].name, cat: hcat, heat: true, lat: pts[hb * 2 + 1], lng: pts[hb * 2] };
+    }
+  }
+  return null;
+}
+canvas.addEventListener('click', e => {
+  if (suppressClick) return;
+  const hit = hitTest(e.clientX, e.clientY);
+  if (hit){ L.DomEvent.stop(e); select(hit.id, false); }
+});
+canvas.addEventListener('mousemove', e => {
+  const hit = hitTest(e.clientX, e.clientY);
+  canvas.style.cursor = hit ? 'pointer' : '';
+  if (hit){
+    tip.textContent = hit.name;
+    tip.style.display = 'block';
+    const rect = map.getContainer().getBoundingClientRect();
+    tip.style.left = Math.min(e.clientX - rect.left + 12, rect.width - 140) + 'px';
+    tip.style.top = (e.clientY - rect.top + 14) + 'px';
+  } else tip.style.display = 'none';
+});
+canvas.addEventListener('mouseleave', () => { tip.style.display = 'none'; });
+
+/* ---- pin edit mode (?edit=1): drag any icon to fine-tune its position.
+       Edits live in localStorage + a copyable report; nothing touches the
+       real data files until the report is applied to data/places.js ---- */
+const PIN_EDIT = new URLSearchParams(location.search).has('edit');
+let pinEdits = {}, pinDrag = null, suppressClick = false;
+if (PIN_EDIT){
+  try { pinEdits = JSON.parse(localStorage.getItem('pinEdits') || '{}'); } catch(err){ pinEdits = {}; }
+  const bar = document.createElement('div');
+  bar.style.cssText = 'position:absolute;z-index:1200;right:14px;bottom:14px;background:rgba(12,12,16,.94);border:1px solid #3a3a46;border-radius:10px;padding:10px 12px;color:#eee;font:12.5px/1.5 system-ui,sans-serif;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.5)';
+  bar.innerHTML = '<div style="font-weight:700;color:#ffd24a;margin-bottom:2px">✏️ Pin edit mode</div>'
+    + '<div style="opacity:.75;margin-bottom:8px">Drag any icon to move it. Zoom in first for precision.</div>'
+    + '<div id="peCount" style="margin-bottom:8px"></div>'
+    + '<button id="peCopy" style="background:#ffd24a;border:0;border-radius:6px;padding:5px 10px;font-weight:700;cursor:pointer;margin-right:6px">Copy changes</button>'
+    + '<button id="peClear" style="background:#2a2a34;color:#eee;border:1px solid #3a3a46;border-radius:6px;padding:5px 10px;cursor:pointer">Reset</button>';
+  map.getContainer().appendChild(bar);
+  const peCount = bar.querySelector('#peCount');
+  const refresh = () => {
+    const n = Object.keys(pinEdits).length;
+    peCount.textContent = n ? n + ' pin' + (n > 1 ? 's' : '') + ' moved' : 'No pins moved yet';
+  };
+  refresh();
+  bar.querySelector('#peCopy').addEventListener('click', () => {
+    const lines = Object.entries(pinEdits).map(([id, e]) =>
+      id + ' | ' + e.name + ' | x=' + e.x + ', y=' + e.y + '  (was ' + e.fx + ',' + e.fy + ')');
+    const txt = lines.length ? lines.join('\n') : 'No changes';
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject())
+      .then(() => { peCount.textContent = 'Copied to clipboard ✓'; })
+      .catch(() => { window.prompt('Copy the changes below:', txt); });
+  });
+  bar.querySelector('#peClear').addEventListener('click', () => { localStorage.removeItem('pinEdits'); location.reload(); });
+
+  const applyEdit = (id, x, y, record) => {
+    const it = ITEM.get(id);
+    if (!it) return;
+    const ox = it.x, oy = it.y;
+    const pl = PLACES.find(p => p.i === id);
+    if (pl){ pl.x = Math.round(x); pl.y = Math.round(y); }
+    it.x = Math.round(x); it.y = Math.round(y);
+    const dr = drawById.get(id);
+    if (dr){ dr.lat = Math.round(y); dr.lng = Math.round(x); }
+    if (record){
+      if (!pinEdits[id]) pinEdits[id] = { name: it.name, cat: it.cat, fx: ox, fy: oy };
+      pinEdits[id].x = Math.round(x); pinEdits[id].y = Math.round(y);
+    }
+  };
+  /* restore previous session's edits — deferred until the whole map
+     (onCats, drawList…) is initialized, this script block runs earlier */
+  const restoreSaved = () => {
+    const saved = Object.keys(pinEdits);
+    if (saved.length){
+      saved.forEach(id => applyEdit(id, pinEdits[id].x, pinEdits[id].y, false));
+      syncMarkers();
+    }
+  };
+  if (document.readyState === 'complete') setTimeout(restoreSaved, 0);
+  else window.addEventListener('load', restoreSaved);
+  const gameFromLayer = (lp) => {
+    const S = Math.pow(2, map.getZoom()), k = S / 32, o = map.getPixelOrigin();
+    return { x: (lp.x + o.x - 512 * S) / k, y: (512 * S - o.y - lp.y) / k };
+  };
+  canvas.addEventListener('mousedown', e => {
+    const hit = hitTest(e.clientX, e.clientY);
+    if (!hit || hit.heat || hit.label) return;
+    L.DomEvent.stop(e);
+    pinDrag = { id: hit.id, moved: false, sx: e.clientX, sy: e.clientY };
+    map.dragging.disable();
+    canvas.style.cursor = 'grabbing';
+  });
+  window.addEventListener('mousemove', e => {
+    if (!pinDrag) return;
+    if (!pinDrag.moved && Math.hypot(e.clientX - pinDrag.sx, e.clientY - pinDrag.sy) < 3) return;
+    pinDrag.moved = true;
+    suppressClick = true;
+    const cp = map.mouseEventToContainerPoint({ clientX: e.clientX, clientY: e.clientY });
+    const g = gameFromLayer(map.containerPointToLayerPoint(cp));
+    applyEdit(pinDrag.id, g.x, g.y, true);
+    refresh();
+    redraw();
+  });
+  window.addEventListener('mouseup', () => {
+    if (!pinDrag) return;
+    if (pinDrag.moved){
+      try { localStorage.setItem('pinEdits', JSON.stringify(pinEdits)); } catch(err){}
+    }
+    pinDrag = null;
+    map.dragging.enable();
+    canvas.style.cursor = '';
+    setTimeout(() => { suppressClick = false; }, 50);
+  });
+}
+
+/* default: every category on — the map opens fully lit.
+   A selection the visitor made in the sidebar is remembered in localStorage,
+   so coming back from another page (or a refresh) restores the same layers. */
+const ALL_CAT_IDS = [...new Set(PLACES.map(p => p.c)), 'standout-vehicle'];
+const CATS_KEY = 'mapCatsSel';
+const onCats = new Set(ALL_CAT_IDS);
+function readSavedCats(){
+  try {
+    const raw = localStorage.getItem(CATS_KEY);
+    if (!raw) return null;
+    const arr = JSON.parse(raw);
+    if (!Array.isArray(arr)) return null;
+    const valid = arr.filter(c => typeof c === 'string' && (MAP_CATS[c] || HEAT_BY_CAT.has(c)));
+    /* everything saved has been renamed/removed since — fall back to all on */
+    if (arr.length && !valid.length) return null;
+    return valid;
+  } catch(e){ return null; }
+}
+function saveCats(){
+  try { localStorage.setItem(CATS_KEY, JSON.stringify([...onCats])); } catch(e){}
+}
+const savedCats = readSavedCats();
+if (savedCats){
+  onCats.clear();
+  savedCats.forEach(c => onCats.add(c));
+}
+
+/* home view = bounds of the standout vehicles, keeps the island readable at z1 */
+const _gxs = VEHICLES.map(v => v.x), _gys = VEHICLES.map(v => v.y);
+const HOME = L.latLngBounds(
+  [Math.min(..._gys) - 700, Math.min(..._gxs) - 700],
+  [Math.max(..._gys) + 700, Math.max(..._gxs) + 700]
+);
+map.setView(HOME.getCenter(), 1);   // set before the sidebar code calls map.getCenter()
+
+function syncMarkers(){
+  rebuildDrawList();   /* gating depends on zoom, so rebuild every zoom change */
+}
+
+/* ---------- Sidebar: category tree ---------- */
+const treeEl = document.getElementById('catTree');
+const EYE_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/></svg>';
+
+function buildTree(){
+  MAP_GROUPS.forEach((g, gi) => {
+    if (g.isHeatSec) return;   /* heat sections get the 3-level tree below */
+    const total = g.cats.reduce((a, c) => a + MAP_CATS[c].n, 0);
+    const sec = document.createElement('section');
+    sec.className = 'grp' + (gi < 2 ? ' open' : '');
+    sec.dataset.grp = g.id;
+    sec.innerHTML =
+      '<div class="grp-head">' +
+        '<button class="grp-toggle" type="button" aria-expanded="' + (gi < 2) + '">' +
+          '<svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>' +
+          '<span>' + escapeHtml(g.name) + '</span><em>' + total + '</em>' +
+        '</button>' +
+        '<button class="grp-eye" type="button" aria-label="Toggle ' + escapeHtml(g.name) + '">' + EYE_SVG + '</button>' +
+      '</div><div class="grp-body"></div>';
+
+    const body = sec.querySelector('.grp-body');
+    g.cats.forEach(cat => {
+      const m = MAP_CATS[cat];
+      const row = document.createElement('div');
+      row.className = 'cat-row';
+      row.dataset.cat = cat;
+      const thumb = m.color
+        ? '<span class="cat-swatch" style="background:' + m.color + '" aria-hidden="true"></span>'
+        : LABEL_CATS.has(cat)
+        ? '<span class="cat-glyph" aria-hidden="true">Aa</span>'
+        : '<img src="' + (m.icon || 'assets/car_icon.png') + '" alt="" loading="lazy">';
+      row.innerHTML =
+        '<button class="cat-main" type="button" aria-pressed="false">' +
+          thumb +
+          '<span>' + escapeHtml(m.name) + '</span><b>' + m.n.toLocaleString('en-US') + '</b>' +
+        '</button>';
+      row.querySelector('.cat-main').addEventListener('click', () => toggleCat(cat));
+      body.appendChild(row);
+    });
+
+    const head = sec.querySelector('.grp-toggle');
+    head.addEventListener('click', () => {
+      const open = sec.classList.toggle('open');
+      head.setAttribute('aria-expanded', String(open));
+    });
+    sec.querySelector('.grp-eye').addEventListener('click', ev => { ev.stopPropagation(); toggleGroup(g); });
+    treeEl.appendChild(sec);
+  });
+}
+
+/* ---------- Sidebar: 3-level heat tree ----------
+   Section (Vehicle/Animal Heatmap) -> class group (Supercars, Mammals, ...)
+   -> individual item row (click name = show that item's heat + card). */
+function buildHeatTree(){
+  MAP_GROUPS.filter(g => g.isHeatSec).forEach((sec0, si) => {
+    const sec = document.createElement('section');
+    sec.className = 'grp heat-sec' + (si === 0 ? ' open' : '');
+    sec.dataset.grp = sec0.id;
+    const total = sec0.cats.reduce((a, c) => a + MAP_CATS[c].n, 0);
+    sec.innerHTML =
+      '<div class="grp-head">' +
+        '<button class="grp-toggle" type="button" aria-expanded="' + (si === 0) + '">' +
+          '<svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>' +
+          '<span>' + escapeHtml(sec0.name) + '</span><em>' + total.toLocaleString('en-US') + '</em>' +
+        '</button>' +
+      '</div><div class="grp-body"></div>';
+
+    const body = sec.querySelector('.grp-body');
+    sec0.section.groups.forEach(gid => {
+      const g = HEAT_GROUPS[gid];
+      const wrap = document.createElement('div');
+      wrap.className = 'heat-grp';
+      wrap.dataset.hgrp = gid;
+      wrap.innerHTML =
+        '<div class="heat-grp-head">' +
+          '<button class="hgrp-toggle" type="button" aria-expanded="false">' +
+            '<svg class="chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>' +
+            '<span class="hgrp-dot" style="background:' + g.color + '" aria-hidden="true"></span>' +
+            '<span>' + escapeHtml(g.name) + '</span><em>' + g.items.length + '</em>' +
+          '</button>' +
+        '</div><div class="heat-items"></div>';
+
+      const itemsEl = wrap.querySelector('.heat-items');
+      g.items.forEach(iid => {
+        const it = HEAT_ITEMS[iid];
+        const row = document.createElement('div');
+        row.className = 'cat-row';
+        row.dataset.cat = iid;
+        const thumb = it.img
+          ? '<img src="' + it.img + '" alt="" loading="lazy">'
+          : '<span class="cat-swatch" style="background:' + g.color + '" aria-hidden="true"></span>';
+        row.innerHTML =
+          '<button class="cat-main" type="button" aria-pressed="false">' +
+            thumb +
+            '<span>' + escapeHtml(it.name) + '</span><b>' + it.n.toLocaleString('en-US') + '</b>' +
+          '</button>';
+        row.querySelector('.cat-main').addEventListener('click', () => selectHeatItem(iid));
+        itemsEl.appendChild(row);
+      });
+
+      wrap.querySelector('.hgrp-toggle').addEventListener('click', () => {
+        const open = wrap.classList.toggle('open');
+        wrap.querySelector('.hgrp-toggle').setAttribute('aria-expanded', String(open));
+      });
+      body.appendChild(wrap);
+    });
+
+    const head = sec.querySelector('.grp-toggle');
+    head.addEventListener('click', () => {
+      const open = sec.classList.toggle('open');
+      head.setAttribute('aria-expanded', String(open));
+    });
+    treeEl.appendChild(sec);
+  });
+}
+
+/* ---------- Browse-by-type section (below the map) ---------- */
+function buildBrowseByType(){
+  const host = document.getElementById('browseGroups');
+  if (!host) return;
+  MAP_GROUPS.forEach((g, gi) => {
+    if (g.noPage) return;   /* heat layers are map-only, no location pages */
+    const total = g.cats.reduce((a, c) => a + MAP_CATS[c].n, 0);
+    const card = document.createElement('div');
+    card.className = 'browse-group';
+    const cats = g.cats.map(cat => {
+      const m = MAP_CATS[cat];
+      const icon = LABEL_CATS.has(cat)
+        ? '<span class="cat-glyph" aria-hidden="true">Aa</span>'
+        : '<img src="' + (m.icon || 'assets/car_icon.png') + '" alt="" loading="lazy">';
+      return '<button type="button" data-cat="' + cat + '" title="Show on map">' + icon +
+             '<span>' + escapeHtml(m.name) + '</span><b>' + m.n + '</b></button>';
+    }).join('');
+    card.innerHTML = '<h3>' + escapeHtml(g.name) + '<span class="g-num">' + total + '</span></h3>' +
+                     '<div class="browse-cats">' + cats + '</div>';
+    card.querySelectorAll('button[data-cat]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        window.location.href = 'category.html?cat=' + encodeURIComponent(btn.dataset.cat);
+      });
+    });
+    host.appendChild(card);
+  });
+}
+
+function paintTree(){
+  treeEl.querySelectorAll('.cat-row').forEach(row => {
+    const on = onCats.has(row.dataset.cat);
+    row.classList.toggle('on', on);
+    row.classList.toggle('focus', row.dataset.cat === focusCat);
+    const btn = row.querySelector('.cat-main');
+    if (btn) btn.setAttribute('aria-pressed', String(on));
+  });
+  const vc = document.getElementById('visCount');
+  if (vc) vc.textContent = onCats.size + ' on';
+  treeEl.querySelectorAll('.grp').forEach(sec => {
+    const g = MAP_GROUPS.find(x => x.id === sec.dataset.grp);
+    if (g && !g.isHeatSec) sec.querySelector('.grp-eye').classList.toggle('on', g.cats.every(c => onCats.has(c)));
+  });
+  /* keep the below-map directory buttons in sync with the sidebar */
+  document.querySelectorAll('#browseGroups button[data-cat]').forEach(btn => {
+    btn.classList.toggle('on', onCats.has(btn.dataset.cat));
+  });
+}
+
+function toggleCat(cat){
+  const turningOn = !onCats.has(cat);
+  if (turningOn) onCats.add(cat); else onCats.delete(cat);
+  saveCats();
+  syncMarkers(); paintTree();
+  if (turningOn && window.matchMedia('(max-width:960px)').matches) setSide(false);
+}
+
+/* click an individual vehicle/animal name: show ONLY its heat layer + card */
+function selectHeatItem(iid, persist){
+  const it = HEAT_ITEMS[iid];
+  if (!it) return;
+  /* toggling off is only valid while the card actually shows THIS item;
+     if the card was closed by a map click (heat still on), the next click
+     just shows it again instead of silently eating the click */
+  if (onCats.has(iid) && heatCardId === iid){
+    HEAT_ALL_IDS.forEach(id => onCats.delete(id));
+    if (persist !== false) saveCats();
+    syncMarkers(); paintTree();
+    closeDetail();
+    return;
+  }
+  HEAT_ALL_IDS.forEach(id => onCats.delete(id));   /* one heat layer at a time */
+  onCats.add(iid);
+  if (persist !== false) saveCats();
+  syncMarkers(); paintTree();
+  showHeatCard(iid);
+  if (window.matchMedia('(max-width:960px)').matches) setSide(false);
+}
+
+function toggleGroup(g){
+  const allOn = g.cats.every(c => onCats.has(c));
+  g.cats.forEach(c => allOn ? onCats.delete(c) : onCats.add(c));
+  saveCats();
+  syncMarkers(); paintTree();
+}
+
+function setAllCats(on){
+  /* SHOW ALL / HIDE ALL never touch heat layers — they are single-select */
+  const heatActive = [];
+  onCats.forEach(c => { if (HEAT_BY_CAT.has(c)) heatActive.push(c); });
+  onCats.clear();
+  if (on) MAP_GROUPS.forEach(g => g.cats.forEach(c => { if (!HEAT_BY_CAT.has(c)) onCats.add(c); }));
+  heatActive.forEach(c => onCats.add(c));
+  saveCats();
+  syncMarkers(); paintTree();
+}
+document.getElementById('allOn').addEventListener('click', () => {
+  setAllCats(true);
+  if (window.matchMedia('(max-width:960px)').matches) setSide(false);
+});
+document.getElementById('allOff').addEventListener('click', () => setAllCats(false));
+
+/* ---------- Sidebar: list view ---------- */
+const browseView = document.getElementById('browseView');
+const listViewEl = document.getElementById('listView');
+const listTitle = document.getElementById('listTitle');
+const listSub = document.getElementById('listSub');
+const listEl = document.getElementById('poiList');
+let view = 'browse';
+let focusCat = null;
+
+function showBrowse(){
+  view = 'browse';
+  focusCat = null;
+  browseView.hidden = false;
+  listViewEl.hidden = true;
+  paintTree();
+}
+
+function showList(title, sub, items, opts){
+  opts = opts || {};
+  view = opts.view || 'search';
+  browseView.hidden = true;
+  listViewEl.hidden = false;
+  listTitle.textContent = title;
+  listSub.textContent = sub;
+  renderList(items);
+  paintTree();
+}
+
+document.getElementById('listBack').addEventListener('click', showBrowse);
+
+/* ---------- Search ---------- */
+const searchInput = document.getElementById('searchInput');
+let searchTimer = null;
+searchInput.addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    const kw = searchInput.value.trim().toLowerCase();
+    if (!kw){ showBrowse(); return; }
+    /* rank: name prefix > name hit > category hit > word in description */
+    const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const wordRe = new RegExp('(^|[^a-z0-9])' + esc);
+    const hits = [];
+    for (const s of SEARCH){
+      let rank = -1;
+      if (s.name.startsWith(kw)) rank = 0;
+      else if (s.name.includes(kw)) rank = 1;
+      else if (s.cat.includes(kw)) rank = 2;
+      else if (wordRe.test(s.hay)) rank = 3;
+      if (rank >= 0) hits.push({ s, rank });
+    }
+    hits.sort((a, b) => a.rank - b.rank || a.s.it.name.localeCompare(b.s.it.name));
+    const res = hits.slice(0, 400).map(h => h.s.it);
+    focusCat = null;
+    showList('Search results', res.length + (hits.length > 400 ? '+ matches' : ' matches'), res, { view: 'search', hideEye: true });
+  }, 110);
+});
+
+/* ---------- List rendering ---------- */
+function escapeHtml(s){
+  return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+
+function renderList(items){
+  if (!items.length){
+    listEl.innerHTML = '<div class="empty-state">Nothing matches that search. Try a place, category or keyword.</div>';
+    return;
+  }
+  const frag = document.createDocumentFragment();
+  items.forEach(it => {
+    const el = document.createElement('div');
+    el.className = 'poi-item' + (it.id === selectedId ? ' active' : '');
+    el.dataset.id = it.id;
+    const icon = it.kind === 'vehicle'
+      ? 'assets/car_icon.png'
+      : (MAP_CATS[it.cat].icon || 'assets/icons/label.webp');
+    let sub, right = '';
+    if (it.kind === 'vehicle'){
+      sub = it.raw.region;
+      right = '#' + pad3(it.raw.n);
+    } else {
+      sub = view === 'search' ? catName(it.cat) : (it.desc || catName(it.cat));
+    }
+    el.innerHTML = '<img class="poi-icon" src="' + icon + '" alt="" loading="lazy">' +
+      '<div class="poi-info"><b>' + escapeHtml(it.name) + '</b><small>' + escapeHtml(sub) + '</small></div>' +
+      (right ? '<span class="poi-num">' + right + '</span>' : '');
+    el.addEventListener('click', () => select(it.id, true));
+    frag.appendChild(el);
+  });
+  listEl.replaceChildren(frag);
+  listEl.scrollTop = 0;
+}
+
+/* ---------- Detail card ---------- */
+const detailCard = document.getElementById('detailCard');
+const heatCardHost = document.getElementById('heatCardHost');
+let heatCardId = null;   /* heat item whose card is currently open (or null) */
+
+function fillVehicle(v){
+  detailCard.classList.remove('no-photo');
+  document.getElementById('dWlink').hidden = true;
+  document.getElementById('dHeatLink').hidden = true;
+  document.getElementById('dEggLink').hidden = true;
+  document.getElementById('dCatLink').hidden = true;
+  document.getElementById('dKv').hidden = true;
+  document.getElementById('dTag').textContent = v.cls || v.set || 'Standout';
+  const photo = document.getElementById('dPhoto');
+  photo.alt = v.name;
+  photo.onerror = () => photo.setAttribute('data-hidden', '');
+  photo.removeAttribute('data-hidden');
+  photo.src = (typeof VEHICLE_IMG2 !== 'undefined' && VEHICLE_IMG2[v.id]) || ('assets/vehicles/' + v.id + '.webp');
+  const nameLink = document.getElementById('dNameLink');
+  nameLink.textContent = v.name;
+  nameLink.href = 'vehicle.html?id=' + encodeURIComponent(v.id) + '&src=standout';
+  document.getElementById('dArea').textContent = v.region + (v.set ? ' · ' + v.set + ' set' : '');
+  document.getElementById('dWhere').textContent = v.where || ('Located in ' + v.region + '.');
+  document.getElementById('rowEntry').style.display = '';
+  document.getElementById('dNum').textContent = '#' + pad3(v.n) + ' / ' + VEHICLES.length;
+  const fill = (rowId, valId, val) => {
+    const row = document.getElementById(rowId);
+    row.style.display = val ? '' : 'none';
+    if (val) document.getElementById(valId).textContent = val;
+  };
+  fill('rowCls', 'dCls', v.cls);
+  fill('rowEra', 'dEra', v.era);
+  fill('rowCond', 'dCond', v.cond);
+  fill('rowState', 'dState', v.state);
+}
+
+/* Key-valuables chips for gang-operation cards. Matches each item in the
+   "Key valuables:" segment against the weapon/vehicle name lookup (both
+   directions, longest name first) so maker-less or type-suffixed spellings
+   like "Royal Ruby Emerus" or "Guardian ES18 Pistol" still resolve. */
+const KV_WEAPON_NAMES = KV_WEAPONS.map(x => x[0]).sort((a, b) => b.length - a.length);
+const KV_VEHICLE_NAMES = KV_VEHICLES.map(x => x[0]).sort((a, b) => b.length - a.length);
+const KV_TYPE_WORDS = /\s+(small game rifle|assault rifle|shotgun|sniper rifle|rifle|pistol|revolver|smg|lmg|machine gun|carbine|launcher|bow)\s*$/i;
+
+function kvMatch(item) {
+  const core = item.replace(/^\s*the\s+/i, '').replace(/\.\s*$/, '').replace(/\s*\(vehicle\)\s*$/i, '').trim();
+  const low = core.toLowerCase();
+  for (const n of KV_VEHICLE_NAMES) if (low.includes(n.toLowerCase())) return { type: 'vehicle', id: KV_VEHICLES.find(x => x[0] === n)[1], name: n };
+  for (const n of KV_VEHICLE_NAMES) if (low.length >= 12 && n.toLowerCase().includes(low)) return { type: 'vehicle', id: KV_VEHICLES.find(x => x[0] === n)[1], name: n };
+  const stripped = core.replace(KV_TYPE_WORDS, '').trim();
+  const lowS = stripped.toLowerCase();
+  for (const n of KV_WEAPON_NAMES) if (lowS.includes(n.toLowerCase())) return { type: 'weapon', id: KV_WEAPONS.find(x => x[0] === n)[1], name: n };
+  for (const n of KV_WEAPON_NAMES) if (lowS.length >= 10 && n.toLowerCase().includes(lowS)) return { type: 'weapon', id: KV_WEAPONS.find(x => x[0] === n)[1], name: n };
+  if (/^(a|two|three|\d+)?\s*safes?\b/i.test(item)) return { type: 'safe', label: /two|2/i.test(item) ? 'Safes ×2' : 'Safe' };
+  return { type: 'plain', label: core };
+}
+
+function renderKv(seg, host) {
+  const items = seg.replace(/\s+and\s+/i, ', ').split(/,\s*/).map(t => t.trim()).filter(Boolean);
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const chips = items.map(raw => {
+    const m = kvMatch(raw);
+    if (m.type === 'weapon') return `<a class="kv-chip kv-link" href="weapons.html?w=${m.id}" title="Weapon details"><img src="assets/icons/unique-weapon.webp" alt="">${esc(m.name)}<span>›</span></a>`;
+    if (m.type === 'vehicle') return `<a class="kv-chip kv-link" href="vehicle.html?id=${m.id}" title="Vehicle details"><img src="assets/icons/standout-vehicle.webp" alt="">${esc(m.name)}<span>›</span></a>`;
+    if (m.type === 'safe') return `<span class="kv-chip">🛡️ ${m.label}</span>`;
+    return `<span class="kv-chip">⌚ ${esc(m.label)}</span>`;
+  }).join('');
+  host.innerHTML = '<div class="kv-title">Key Valuables</div><div class="kv-chips">' + chips + '</div>';
+}
+
+function fillPlace(it){
+  const photo = document.getElementById('dPhoto');
+  if (it.img){
+    detailCard.classList.remove('no-photo');
+    photo.alt = it.name;
+    photo.onerror = () => photo.setAttribute('data-hidden', '');
+    photo.removeAttribute('data-hidden');
+    photo.src = it.img;
+  } else {
+    detailCard.classList.add('no-photo');
+    photo.removeAttribute('src');
+  }
+  document.getElementById('dTag').textContent = catName(it.cat);
+  const nameLink = document.getElementById('dNameLink');
+  nameLink.textContent = it.name;
+  nameLink.removeAttribute('href');
+  document.getElementById('dArea').textContent = GROUP_NAME[GROUP_OF[it.cat]] || 'Leonida';
+  const kvRow = document.getElementById('dKv');
+  const whereEl = document.getElementById('dWhere');
+  /* gang operations split their card: story text above, key valuables as
+     clickable chips (weapon -> weapons.html?w=, vehicle -> vehicle.html?id=) */
+  const kvIdx = it.desc ? it.desc.indexOf('Key valuables:') : -1;
+  if (it.cat === 'gang-operation' && kvIdx !== -1) {
+    whereEl.textContent = it.desc.slice(0, kvIdx).trim() || 'No notes for this spot yet.';
+    renderKv(it.desc.slice(kvIdx + 14), kvRow);
+    kvRow.hidden = false;
+  } else {
+    whereEl.textContent = it.desc || 'No notes for this spot yet.';
+    kvRow.hidden = true;
+    kvRow.innerHTML = '';
+  }
+  document.getElementById('rowEntry').style.display = 'none';
+  ['rowCls', 'rowEra', 'rowCond', 'rowState'].forEach(id => { document.getElementById(id).style.display = 'none'; });
+  /* weapon spots get a shortcut to the full weapons list — unique weapons
+     deep-link straight to that weapon's card on weapons.html */
+  const wlink = document.getElementById('dWlink');
+  document.getElementById('dHeatLink').hidden = true;
+  const eggLink = document.getElementById('dEggLink');
+  if (it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons') {
+    wlink.hidden = false;
+    wlink.href = it.cat === 'unique-weapon'
+      ? 'weapons.html?w=' + encodeURIComponent(it.id)
+      : 'weapons.html';
+  } else {
+    wlink.hidden = true;
+  }
+  /* easter-egg pins get a shortcut to the full 68-egg list on secrets.html */
+  eggLink.hidden = it.cat !== 'easter-egg';
+  /* every other place type gets a "view all" jump to its full category list
+     (banks, random events, collectible-card series, …) */
+  const catLink = document.getElementById('dCatLink');
+  const meta = MAP_CATS[it.cat] || {};
+  const skipCat = it.cat === 'easter-egg' || it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons' || it.cat === 'standout-vehicle';
+  if (skipCat) {
+    catLink.hidden = true;
+  } else {
+    const n = meta.n || PLACES.filter(p => p.c === it.cat).length;
+    const name = meta.name || catName(it.cat);
+    /* a single card set (NINE1NINE, Jack of Hearts…) would open a 36-item page —
+       card pins send you to the full 299-card collection instead */
+    let href = 'category.html?cat=' + encodeURIComponent(it.cat);
+    let label = /s$/i.test(name) ? `View all ${n} ${escapeHtml(name)}` : `View all ${n} in ${escapeHtml(name)}`;
+    let sub = 'Full list · every location, filterable';
+    if (GROUP_OF[it.cat] === 'cards') {
+      const cardsGrp = MAP_GROUPS.find(g => g.id === 'cards');
+      const total = cardsGrp ? cardsGrp.cats.reduce((a, c) => a + ((MAP_CATS[c] || {}).n || 0), 0) : n;
+      href = 'category.html?cat=cards';
+      label = `View all ${total} collectible cards`;
+      sub = `${escapeHtml(name)} · every card, filterable`;
+    }
+    catLink.href = href;
+    catLink.innerHTML = `<span><span class="wl-t">${meta.icon ? `<img src="${meta.icon}" alt="" loading="lazy">` : '📍'}${label}</span><small>${sub}</small></span><span>→</span>`;
+    catLink.hidden = false;
+  }
+}
+
+/* detail card for a heat item (vehicle / animal): in-game image + download */
+function showHeatCard(iid, latlng){
+  const it = HEAT_ITEMS[iid];
+  const m = MAP_CATS[iid];
+  if (!it || !m) return;
+  /* reconnect the card first — when the popup is closed Leaflet detaches
+     detailCard from the document and getElementById inside it would fail */
+  heatCardHost.appendChild(detailCard);
+  heatCardId = iid;
+  document.getElementById('dWlink').hidden = true;
+  document.getElementById('dEggLink').hidden = true;
+  document.getElementById('dCatLink').hidden = true;
+  document.getElementById('dKv').hidden = true;
+  const g = HEAT_GROUPS[m.group];
+  const sec = HEAT_SECTIONS.find(s => s.id === m.section);
+  detailCard.classList.remove('no-photo');
+  const photo = document.getElementById('dPhoto');
+  photo.alt = it.name;
+  photo.onerror = () => photo.setAttribute('data-hidden', '');
+  photo.removeAttribute('data-hidden');
+  if (it.img) photo.src = it.img; else photo.setAttribute('data-hidden', '');
+  document.getElementById('dTag').textContent = g ? g.name : '';
+  const nameLink = document.getElementById('dNameLink');
+  nameLink.textContent = it.name;
+  nameLink.removeAttribute('href');
+  document.getElementById('dArea').textContent = (sec ? sec.name + ' · ' : '') + it.n.toLocaleString('en-US') + ' spawn points';
+  document.getElementById('dWhere').textContent = it.desc || ('Spawn heat layer for ' + it.name + ' across Leonida.');
+  document.getElementById('rowEntry').style.display = 'none';
+  ['rowCls', 'rowEra', 'rowCond', 'rowState'].forEach(id => { document.getElementById(id).style.display = 'none'; });
+  /* heat cards link back to their source page: garage vehicles -> the vehicle
+     detail page, animals -> the full animal list (pre-filtered to its class) */
+  const hlink = document.getElementById('dHeatLink');
+  if (iid.indexOf('vehicle-heatmap/') === 0) {
+    hlink.hidden = false;
+    hlink.href = 'vehicle.html?id=' + encodeURIComponent(iid) + '&src=garage';
+    hlink.innerHTML = '<span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span>';
+  } else if (iid.indexOf('animal-heatmap/') === 0) {
+    hlink.hidden = false;
+    hlink.href = 'animals.html?cat=' + encodeURIComponent(it.group || 'animal-heatmap/其他');
+    const grpName = (HEAT_GROUPS[it.group] || {}).name || '';
+    hlink.innerHTML = '<span>🐾 Browse all animals<small>Full species list · ' + escapeHtml(grpName) + '</small></span><span>→</span>';
+  } else {
+    hlink.hidden = true;
+  }
+  if (latlng) {
+    /* clicked a heat dot on the map — anchored popup at the dot */
+    openDetailAt(latlng);
+  } else {
+    /* picked from the sidebar — fixed panel inside the map area (never
+     * affected by fly/zoom animation races) + bring the heat into view */
+    if (detailPopup && map.hasLayer(detailPopup)) map.closePopup(detailPopup);
+    heatCardHost.classList.add('show');
+    const pts = HEAT_BY_CAT.get(iid);
+    let sx = 0, sy = 0; const n = Math.max(1, pts.length / 2);
+    for (let i = 0; i < pts.length; i += 2){ sx += pts[i]; sy += pts[i + 1]; }
+    const c = L.latLng(sy / n, sx / n);
+    /* nudge the view only if the heat centroid is off-screen — never zoom */
+    if (!map.getBounds().pad(-.12).contains(c)) map.flyTo(c, map.getZoom(), { duration: .7 });
+  }
+}
+
+function select(id, fly){
+  const isHeat = /^hh:/.test(id);
+  const it = ITEM.get(id) || (isHeat ? heatItem(id) : null);
+  if (!it) return;
+  selectedId = id;
+
+  /* a marker from a hidden category still has to be on the map when picked from search */
+  if (!onCats.has(it.cat)) { onCats.add(it.cat); saveCats(); syncMarkers(); paintTree(); }
+
+  /* open the popup FIRST — closing detaches the card's DOM node */
+  if (isHeat) showHeatCard(it.cat, [it.y, it.x]);
+  else {
+    heatCardId = null;   /* card now shows an icon, not a heat item */
+    openDetailAt([it.y, it.x]);
+    if (it.kind === 'vehicle') fillVehicle(it.raw); else fillPlace(it);
+  }
+
+  document.querySelectorAll('.poi-item').forEach(el => el.classList.toggle('active', el.dataset.id === id));
+  scheduleRedraw();   /* selected pin gets a gold glow, drawn on the canvas */
+
+  if (fly){
+    map.flyTo([it.y, it.x], Math.max(map.getZoom(), it.kind === 'vehicle' ? 6.5 : 5.6), { duration: .6 });
+    if (window.innerWidth <= 960) setSide(false);
+  }
+}
+
+let detailPopup = null;
+function openDetailAt(latlng){
+  if (!detailPopup) {
+    detailPopup = L.popup({
+      closeButton: false,
+      autoPan: false,        /* card follows the icon even off-screen */
+      keepInView: false,
+      autoClose: false,
+      className: 'detail-pop',
+      maxWidth: 380,
+      offset: [0, -14]
+    }).setContent(detailCard);
+  }
+  detailPopup.setLatLng(latlng).openOn(map);
+  /* the popup just stole the card out of the fixed host — hide the empty host */
+  heatCardHost.classList.remove('show');
+  /* after any flight settles, pull the card back inside the viewport */
+  const settle = () => {
+    if (!map.hasLayer(detailPopup)) return;
+    const el = detailPopup.getElement();
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const area = document.getElementById('map').getBoundingClientRect();
+    let dx = 0, dy = 0;
+    if (r.left < area.left + 6) dx = r.left - area.left - 6;
+    else if (r.right > area.right - 6) dx = r.right - area.right + 6;
+    if (r.top < area.top + 6) dy = r.top - area.top - 6;
+    else if (r.bottom > area.bottom - 6) dy = r.bottom - area.bottom + 6;
+    if (dx || dy) map.panBy([dx, dy], { animate: true, duration: .4 });
+  };
+  /* don't fight an in-flight flyTo — wait for its moveend */
+  const safeSettle = () => { if (!map._flyToFrame) settle(); };
+  requestAnimationFrame(safeSettle);
+  if (detailPopup._fit) map.off('moveend', detailPopup._fit);
+  detailPopup._fit = safeSettle;
+  map.once('moveend', safeSettle);
+}
+
+function closeDetail(){
+  if (detailPopup && map.hasLayer(detailPopup)) map.closePopup(detailPopup);
+  heatCardHost.classList.remove('show');
+  heatCardId = null;
+  selectedId = null;
+  document.querySelectorAll('.poi-item').forEach(el => el.classList.remove('active'));
+  scheduleRedraw();
+}
+document.getElementById('detailClose').addEventListener('click', closeDetail);
+/* clicking anywhere on the map surface dismisses the card */
+map.on('click', closeDetail);
+
+/* ---------- Sidebar collapse ---------- */
+const shell = document.getElementById('mapShell');
+const scrim = document.getElementById('scrim');
+const isMobile = () => window.matchMedia('(max-width:960px)').matches;
+
+function setSide(open){
+  shell.classList.toggle('side-open', open);
+  shell.classList.toggle('side-hidden', !open);
+  document.getElementById('sideFold').setAttribute('aria-expanded', String(open));
+  /* invalidateSize() already keeps the current centre. Do NOT setView(c,z)
+     here: when a focus flyTo is running, its animation is still in progress
+     at capture time, so restoring the captured centre/zoom would snap the
+     map back and leave edge markers off-centre (seen on mobile deep-links). */
+  setTimeout(() => map.invalidateSize(), 360);
+}
+
+document.getElementById('sideFold').addEventListener('click', () => setSide(false));
+document.getElementById('mapOpen').addEventListener('click', () => setSide(true));
+scrim.addEventListener('click', () => { if (isMobile()) setSide(false); });
+
+/* mobile starts collapsed so the map fills the screen */
+setSide(!isMobile());
+let wasMobile = isMobile();
+window.addEventListener('resize', () => {
+  const now = isMobile();
+  if (now !== wasMobile) { wasMobile = now; setSide(!now); }
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && isMobile() && shell.classList.contains('side-open')) setSide(false);
+});
+
+/* ---------- Init ---------- */
+/* pre-seed deep-link filters BEFORE the first render so the map never
+   flashes every icon for a second before ?focus/?cats/?group narrows it */
+try {
+  const p0 = new URLSearchParams(location.search);
+  const f0 = p0.get('focus');
+  if (f0 && ITEM.has(f0)) {
+    onCats.clear();
+    onCats.add(ITEM.get(f0).cat);
+  } else {
+    const c0 = p0.get('cats'), g0 = p0.get('group');
+    if (c0) {
+      onCats.clear();
+      c0.split(',').forEach(c => { if (MAP_CATS[c] && !HEAT_BY_CAT.has(c)) onCats.add(c); });
+    } else if (g0) {
+      const grp0 = MAP_GROUPS.find(x => x.id === g0);
+      if (grp0) { onCats.clear(); grp0.cats.forEach(c => onCats.add(c)); }
+    }
+  }
+} catch(e){}
+buildTree();
+buildHeatTree();
+buildBrowseByType();
+document.getElementById('treeMeta').textContent = TOTAL_PLACES.toLocaleString('en-US') + ' places';
+document.getElementById('visCount').textContent = onCats.size + ' on';
+document.getElementById('sideFoot').textContent = 'Coordinates checked against in-game screenshots. Fan-made guide, not affiliated with Rockstar Games.';
+syncMarkers();
+paintTree();
+showBrowse();
+map.on('zoomend', syncMarkers);
+map.on('moveend', scheduleRedraw);   /* reposition the canvas for the new viewport */
+map.on('zoom', scheduleRedraw);      /* fractional frames from flyTo / pinch zoom */
+
+function fitShell(){
+  const head = document.querySelector('.site-head').offsetHeight;
+  shell.style.height = Math.max(430, window.innerHeight - head) + 'px';
+  map.invalidateSize();
+}
+fitShell();
+window.addEventListener('resize', fitShell);
+window.addEventListener('load', fitShell);
+
+/* expand the sidebar group that owns a category + scroll its row into view */
+function expandGroupOf(catId, scroll){
+  const g = MAP_GROUPS.find(x => x.id === (MAP_CATS[catId] || {}).group);
+  if (!g) return;
+  const sec = treeEl.querySelector('section[data-grp="' + g.id + '"]');
+  if (sec && !sec.classList.contains('open')){
+    sec.classList.add('open');
+    const t = sec.querySelector('.grp-toggle');
+    if (t) t.setAttribute('aria-expanded', 'true');
+  }
+  if (scroll !== false){
+    const row = treeEl.querySelector('.cat-row[data-cat="' + catId + '"]');
+    if (row) row.scrollIntoView({ block: 'nearest' });
+  }
+}
+
+/* deep-link: ?focus=<place id> — open & fly to a marker coming from a category page
+              ?heat=<heat cat ids> — turn on spawn-heat layers (from category.html redirect) */
+try {
+  const params = new URLSearchParams(location.search);
+  const focusId = params.get('focus');
+  if (focusId && ITEM.has(focusId)) {
+    /* arriving from a specific page (weapons.html, category.html …): show ONLY
+       that item's category — the source page decides which icons are visible */
+    const focusIt = ITEM.get(focusId);
+    onCats.clear();
+    onCats.add(focusIt.cat);
+    syncMarkers();
+    paintTree();
+    expandGroupOf(focusIt.cat);   /* unfold its group + scroll the row into view */
+    /* wait for tiles + fitShell's load handler so the flyTo animation isn't interrupted */
+    const go = () => setTimeout(() => select(focusId, true), 350);
+    if (document.readyState === 'complete') go();
+    else window.addEventListener('load', () => setTimeout(go, 400));
+  }
+  /* ?cats=<key1,key2,…> / ?group=<MAP_GROUP id> — deep-link from homepage category
+     chips: show ONLY those categories (heat layers excluded) */
+  const catsParam = params.get('cats');
+  const groupParam = params.get('group');
+  if (catsParam || groupParam) {
+    const applyCats = () => {
+      onCats.clear();
+      if (groupParam) {
+        const g = MAP_GROUPS.find(x => x.id === groupParam);
+        if (g) g.cats.forEach(c => { if (!HEAT_BY_CAT.has(c)) onCats.add(c); });
+      }
+      if (catsParam) catsParam.split(',').forEach(c => {
+        if (MAP_CATS[c] && !HEAT_BY_CAT.has(c)) onCats.add(c);
+      });
+      syncMarkers();
+      paintTree();
+      onCats.forEach(c => expandGroupOf(c, false));   /* unfold every group we lit up */
+    };
+    if (document.readyState === 'complete') setTimeout(applyCats, 300);
+    else window.addEventListener('load', () => setTimeout(applyCats, 450));
+  }
+  /* arriving from a vehicle / animal page (?heat= / ?heatitem=): show ONLY the
+     spawn heat layer — every place icon stays off */
+  const heatParam = params.get('heat');
+  const heatItemParam = params.get('heatitem');
+  if ((heatParam || heatItemParam) &&
+      (heatParam || (typeof HEAT_ITEMS !== 'undefined' && HEAT_ITEMS[heatItemParam]))) {
+    onCats.clear();
+    syncMarkers();
+    paintTree();
+  }
+  if (heatParam) {
+    const turnOn = () => heatParam.split(',').forEach(c => {
+      if (HEAT_BY_CAT.has(c)) onCats.add(c);                        /* single item id */
+      else if (typeof HEAT_GROUPS !== 'undefined' && HEAT_GROUPS[c]) /* whole class group */
+        HEAT_GROUPS[c].items.forEach(i => onCats.add(i));
+    });
+    const apply = () => { turnOn(); syncMarkers(); paintTree(); };
+    if (document.readyState === 'complete') setTimeout(apply, 300);
+    else window.addEventListener('load', () => setTimeout(apply, 450));
+  }
+  /* ?heatitem=<heat item id> — deep-link from animals.html etc.: select the
+     item exclusively (heat layer on + detail card open) */
+  if (heatItemParam && typeof HEAT_ITEMS !== 'undefined' && HEAT_ITEMS[heatItemParam]) {
+    const goItem = () => setTimeout(() => selectHeatItem(heatItemParam, false), 350);
+    if (document.readyState === 'complete') goItem();
+    else window.addEventListener('load', () => setTimeout(goItem, 400));
+  }
+} catch(e){}
+</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>

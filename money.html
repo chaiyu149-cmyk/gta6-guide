@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A chapter-by-chapter GTA 6 money guide: why Chapter 1 savings are a trap, the gang-hideout engine in Chapter 2, the dye-pack jammer and small banks in Chapter 3, and the $205K vault loop — with a safe carry/deposit range for every phase.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Money Guide — Getting Rich in Leonida | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+  .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 1rem}
+  .flow .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;overflow:hidden}
+  .flow .step::after{content:attr(data-n);position:absolute;right:.6rem;top:-.7rem;font-family:var(--font-display);font-size:4rem;color:rgba(255,255,255,.045)}
+  .flow .step b{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:.35rem}
+  .flow .step p{font-size:.82rem;color:var(--muted);line-height:1.55}
+  .flow .step p b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--text)}
+
+  .rule{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,210,74,.10),rgba(42,216,255,.06));border:1px solid rgba(255,210,74,.35);border-left:3px solid var(--gold);border-radius:12px;padding:.9rem 1.1rem;margin:1.2rem 0 0;font-size:.84rem;color:#ffe9ad}
+  .rule svg{flex:none;margin-top:3px;color:var(--gold)}
+  .rule b{color:#fff}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0 0;font-size:.83rem;color:#ffd8dd;line-height:1.6}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .warn b{color:#fff}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.10),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#c9f2d9;line-height:1.6}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .ok b{color:#fff}
+  .target{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.35);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#cfe9f5;line-height:1.6}
+  .target svg{flex:none;margin-top:3px;color:var(--cyan)}
+  .target b{color:#fff}
+
+  .phase{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;margin:1.4rem 0;position:relative;overflow:hidden}
+  .phase::before{content:attr(data-phase);position:absolute;right:.4rem;bottom:-1.6rem;font-family:var(--font-display);font-size:7rem;color:rgba(255,255,255,.035);letter-spacing:-.02em}
+  .phase-tag{display:inline-flex;align-items:center;gap:.45rem;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bg);background:var(--gold);border-radius:100px;padding:.3rem .7rem;margin-bottom:.7rem}
+  .phase-tag.blue{background:var(--cyan)}.phase-tag.pink{background:var(--pink)}.phase-tag.green{background:var(--green)}
+  .phase h2{font-family:var(--font-display);font-weight:400;font-size:1.45rem;letter-spacing:.02em;margin:0 0 .25rem}
+  .phase .sub{font-size:.8rem;color:var(--muted-2);margin-bottom:1rem}
+  .phase p{font-size:.85rem;color:#d5d8e8;line-height:1.7;margin:.6rem 0}
+  .phase p b{color:#fff}
+  .phase .amount{color:var(--gold);font-weight:700}
+  .phase ul{margin:.5rem 0 .6rem;padding-left:1.2rem}
+  .phase li{font-size:.84rem;color:#d5d8e8;line-height:1.7;margin:.3rem 0}
+  .phase li b{color:#fff}
+  .mlink{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none;font-size:inherit}
+  .mlink:hover{color:#fff;border-color:#fff}
+
+  .qlist{counter-reset:q;display:grid;gap:.55rem;margin:1rem 0 .4rem}
+  .qlist .q{display:flex;gap:.8rem;align-items:flex-start;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.82rem;color:#d5d8e8;line-height:1.55}
+  .qlist .q::before{counter-increment:q;content:counter(q);flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,210,74,.14);border:1px solid rgba(255,210,74,.4);color:var(--gold);display:grid;place-items:center;font-size:.72rem;font-weight:700;margin-top:1px}
+
+  .qtable{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.8rem}
+  .qtable th{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line-2)}
+  .qtable td{padding:.7rem;border-bottom:1px solid var(--line);color:#d5d8e8;line-height:1.5;vertical-align:top}
+  .qtable td:first-child{color:var(--gold);font-weight:700;white-space:nowrap}
+  .qtable td:last-child{font-variant-numeric:tabular-nums}
+  .qtable a{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none}
+  .qtable a:hover{color:#fff;border-color:#fff}
+
+  .mapgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.2rem 0}
+  .mapcard{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1rem;text-decoration:none;transition:.18s}
+  .mapcard:hover{border-color:var(--cyan);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .mapcard img{width:34px;height:34px;object-fit:contain}
+  .mapcard b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+  .mapcard small{font-size:.68rem;color:var(--muted-2)}
+  .mapcard .go{font-size:.68rem;color:var(--cyan);margin-top:auto}
+
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .source a{color:var(--cyan);border-bottom:1px dotted var(--cyan)}
+  .source a:hover{color:#fff;border-color:#fff}
+
+  @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.mapgrid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:680px){.flow{grid-template-columns:1fr}.mapgrid{grid-template-columns:1fr 1fr}.phase{padding:1.15rem 1.05rem}.qtable td{padding:.6rem .5rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Money Guide — Getting Rich in Leonida | GTA VI Guide">
+<meta property="og:description" content="A chapter-by-chapter GTA 6 money guide: why Chapter 1 savings are a trap, the gang-hideout engine in Chapter 2, the dye-pack jammer and small banks in Chapter 3, and the $205K vault loop — with a safe carry/deposit range for every phase.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Money Guide — Getting Rich in Leonida | GTA VI Guide">
+<meta name="twitter:description" content="A chapter-by-chapter GTA 6 money guide: why Chapter 1 savings are a trap, the gang-hideout engine in Chapter 2, the dye-pack jammer and small banks in Chapter 3, and the $205K vault loop — with a safe carry/deposit range for every phase.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<div class="page-hero">
+  <img class="hero-art" src="assets/money.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>Guides</span><span>›</span><span>Money</span></div>
+    <div class="kicker">Getting Rich in Leonida</div>
+    <h1>GTA 6 Money Guide</h1>
+    <p class="lead">GTA 6's economy is tightly woven into its narrative. Jason and Lucia are always chasing <i>"enough to walk away for good,"</i> but the game never lets you stack wealth without consequence — one story-driven wipeout in the early chapters makes every carefully saved dollar from Chapter 1 meaningless. Here's the chapter-by-chapter money rhythm, with a safe carry/deposit range for every phase.</p>
+    <div class="stat-row">
+      <div class="st"><b>$205K</b><small>Per vault run</small></div>
+      <div class="st"><b>$0</b><small>Chapter 1 savings target</small></div>
+      <div class="st"><b>$5,000</b><small>Fixed emergency fund</small></div>
+      <div class="st"><b>600+</b><small>Marked spots</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== HOW MONEY WORKS ======== -->
+  <h2 class="sec-title">How money <span style="color:var(--gold)">works</span></h2>
+  <section class="flow">
+    <div class="step" data-n="1"><b>Cash in your pocket</b><p><b>Gone when you go down.</b> Whatever you're carrying hits the pavement when you're killed or arrested. One unlucky death during a wanted-level escape can erase a chapter's work.</p></div>
+    <div class="step" data-n="2"><b>BuckMe transfers</b><p><b>The safe kind.</b> Your checking account lives in the BuckMe banking app — arrests, hospital bills and house fires can't touch what you've banked.</p></div>
+    <div class="step" data-n="3"><b>Loot &amp; stolen goods</b><p><b>Worthless until fenced.</b> Jewelry, drugs and marked bills only pay out when you sell them through the right channel — and the right channel matters at every stage.</p></div>
+  </section>
+  <div class="rule">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>
+    <div><b>Where your cash sits matters as much as how fast you earn it.</b> The game doesn't reward saving more — it rewards converting stolen goods into protected money through the right channel at the right stage. Early game, spend on survival. Mid game, turn stolen goods into bank-account digits. Late game, let vault proceeds serve what you actually want to buy.</div>
+  </div>
+
+  <!-- ======== PHASE 1 ======== -->
+  <h2 class="sec-title">The four <span style="color:var(--pink)">phases</span></h2>
+
+  <section class="phase" data-phase="01">
+    <span class="phase-tag">Phase 1 · Chapter 1 — Early Game</span>
+    <h2>Don't save — just keep the lights on</h2>
+    <div class="sub">Leonida Keys · spend to stay operational, not to stack cash</div>
+    <p>At the end of Chapter 1, in the <b>Home Sweet Home</b> mission, Jason's Key Lento house burns to the ground. Every dollar stored in the floorboard stash goes up with it — no refund, no recovery. The game deliberately sets a mechanical trap here: <b>the better you are at saving, the more you lose.</b></p>
+    <p>The earning methods available in Chapter 1 are limited on their own: robbing store registers, clearing scattered gang spots, winning races, and a few delivery or underwater-collectible odd jobs. Payouts per activity are low, and fences in Chapter 1 pay the worst rates of the entire game. Hoarding goods for later appreciation isn't worth it either — better-selling channels only open as the story progresses. Grinding for cash in Chapter 1 is both inefficient and guaranteed to be burned away at the chapter's end.</p>
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>Chapter 1 savings target: $0.</b> Every dollar you make should go into weapons, ammo, armor, or upgrading your current ride — convert cash into resources that help you finish missions alive. If you truly need an emergency buffer on hand, keep it to a few hundred dollars at most. Don't delay spending just to "save up for something big."</div>
+    </div>
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4m0 4h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><b>One thing worth remembering: the $5,000 emergency fund.</b> After the house burns, a fixed <span class="amount">$5,000</span> remains in the metal box under the floorboards — you can't retrieve it at the end of Chapter 1, because the area becomes a red police hotspot. The safer approach is to return <b>in Chapter 3</b>, around the <b>Top Billing</b> mission once the heat has died down: approach Key Lento from the water via <b>Brian's Marina</b>, cut through the neighbor's backyard, and open the stash to take the $5,000 and the photo. This is the only Chapter 1 cash that "survives," and the amount is fixed — it has nothing to do with how much you saved before the fire.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 2 ======== -->
+  <section class="phase" data-phase="02">
+    <span class="phase-tag blue">Phase 2 · Chapter 2 — Early-Mid Game</span>
+    <h2>Gang hideouts are the main engine</h2>
+    <div class="sub">Port Gellhorn · this is where cash starts to "stick"</div>
+    <p>Once Chapter 2 begins, the threat of a total cash wipe is gone for now — but Jason and Lucia are holed up in Port Gellhorn with almost nothing, and the story will soon ask for progression money. The key task this chapter is building a cash cushion fast, and the most effective method isn't mugging pedestrians. <b>It's hitting gang hideouts.</b></p>
+    <p>Gang hideouts are the highest-ceiling activity in Chapter 2. At least <b>10+ robbery opportunities</b> are scattered across Kelly County and Marion County, with some spots paying out five figures in a single run, plus unique weapon mods and rare vehicles. Spots worth prioritizing:</p>
+    <ul>
+      <li><b>Sunrise RV Camp</b> — safe code <span class="amount">6769</span>; also holds the Kingfish gang's Akurus revolver. Exfiltrating via the dock is the safest way out.</li>
+      <li><b>Manatee Motel</b> — a Kingfish hideout holding the exclusive <b>Laird 350</b> sniper, safe cash and cocaine product. Watch for the tiger in the courtyard and the reinforcement truck.</li>
+      <li><b>Kingpin Bowling Alley</b> — next door to Moses' garage. Slip in through the broken fence on the right or the open rear area, clear the Kolt &amp; Associates crew, and crack the safe holding cash and a shotgun variant.</li>
+    </ul>
+    <p>These hideouts <b>respawn</b> — you can come back and harvest them repeatedly through mid-to-late Chapter 2 as a steady cash flow.</p>
+    <p><b>Running parallel: Stick Ups.</b> Unlocked after the <b>Girls Trip</b> mission, the Robberies tab on your map shows every robbable store. The efficient routine:</p>
+    <div class="qlist">
+      <div class="q">Park your car behind the shop; put on a mask, hat and glasses.</div>
+      <div class="q">Walk in, aim at the clerk, empty the register.</div>
+      <div class="q">Loot the lockbox in the back room and destroy the security footage before leaving.</div>
+      <div class="q">Get in the car immediately, swap vehicles, change clothes, remove the facial accessories.</div>
+      <div class="q">Chain-rob the next store in the same area within a short window. Individual payouts aren't huge, but the speed of chaining makes it worthwhile.</div>
+    </div>
+    <p><b>Selling cars to Moses</b> is Chapter 2's most hassle-free income supplement. Moses only buys untracked vehicles at <b>Watkins Auto Parts</b> in Port Gellhorn: scan parked cars with the WAiNK app, confirm no tracker, pop it with a crowbar, and deliver it to his garage. Parking lots near the strip club regularly have cars worth around <span class="amount">$1,300</span>, and the sale proceeds go straight into your bank account — no gunfight risk required. Perfect for filling gaps while hideouts are on cooldown.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Chapter 2 deposit target:</b> keep <span class="amount">$2,000–$3,000</span> in pocket cash for immediate weapons, ammo and vehicle costs; deposit everything above that into your BuckMe checking account via ATM. Don't force money into Family Savings this chapter — the goal here is a working cash cycle, not a savings number. Hideout payouts are lumpy; bank the cash quickly so a random street shootout or wanted-level escape doesn't put a large pocket-cash balance at risk.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 3 ======== -->
+  <section class="phase" data-phase="03">
+    <span class="phase-tag pink">Phase 3 · Chapter 3 — Mid Game</span>
+    <h2>Dye pack jammer unlocked — bank jobs officially open</h2>
+    <div class="sub">Vice City · mid-game earning efficiency jumps a tier</div>
+    <p>Chapter 3 is where GTA 6's mid-game earning efficiency jumps a tier. Two things happen at once: jewelry store robberies are introduced, and the <b>Dye Pack Jammer</b> unlocks small bank jobs.</p>
+    <p><b>Jewelry stores first.</b> Early in Chapter 3, the <b>Yasmani's jewelry business</b> mission introduces jewelry store robberies, paying <span class="amount">$10,000–$25,000</span> per store. Yasmani buys jewelry at high rates in Little Cuba. You can chain multiple stores, crack the back-room safe if you can, and get out before the cops arrive if you're quick. Jewelry stores are the most reliable high-payout loop in early Chapter 3 — lower ceiling than the late-game vaults, but low barrier, short runs, and no special gear required.</p>
+    <p><b>The Dye Pack Jammer is the item that truly changes the money landscape.</b> After the main mission <b>Credit Check</b> (meeting Raul's crew), you receive this device. It automatically neutralizes the dye packs hidden in bank cash — without it, carrying marked bills out of a bank triggers a dye explosion and ruins the money entirely. Once you have the Jammer, <b>14 small banks</b> appear on the map with green icons. Each contains a cash drawer and a safe — clear both for a full bank job. Large banks can also be hit at this stage; you just can't get into the vault.</p>
+    <p><b>Small bank payouts vary by branch and how thoroughly you loot:</b> most branches fall in the <span class="amount">$5,000–$20,000</span> range; medium-security branches can reach <span class="amount">$10,000–$30,000</span>; and high-value targets like <b>Lombank</b> (Bayside / Ocean Beach) and <b>Drushers State Bank</b> can hit <span class="amount">$45,000</span> on the upper end. Small banks don't require tailing armored trucks or eating a four-star wanted level like the late-game vaults — the flow is closer to "walk in, control the room, loot, leave." A Snap Gun can quietly open teller gates; back-room safes may need sticky bombs, which will trip alarms. Marked bills processed through the Jammer are usable cash — sell them to <b>Yasmani</b> to convert.</p>
+    <p><b>Two more Chapter 3 boosts.</b> The spray shops and expanded vehicle channels can move more car types than Moses did in Chapter 2, with per-unit payouts noticeably higher — good-condition cars fetch <span class="amount">$4,000+</span>. On top of that, story progression in Chapter 3 hands you <span class="amount">$120,000</span> directly — a chapter payout that doesn't come from any robbery loop.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Chapter 3 deposit target:</b> keep <span class="amount">$3,000–$5,000</span> in pocket cash; after each jewelry store or small bank run, process the marked bills into clean money first, then deposit anything above immediate spending needs into BuckMe checking. You can start small, exploratory transfers into Family Savings — say, 20–30% of each bank job's proceeds — but don't lock large sums away yet, because the Chapter 4 vault jobs bring a far more efficient cash flow. The core financial goal of Chapter 3 is getting the Jammer into active use and turning the 14 small banks — and the large banks' drawers and safes — into repeatable ATMs.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 4 ======== -->
+  <section class="phase" data-phase="04">
+    <span class="phase-tag green">Phase 4 · Chapter 4 &amp; Post-Game — Late Game</span>
+    <h2>Bank vaults are the endgame — carry less pocket cash</h2>
+    <div class="sub">The most efficient repeatable income source currently known</div>
+    <p>The large bank vault jobs unlocked at the end of Chapter 4 are the most efficient repeatable income source currently known in GTA 6. After completing the optional mission <b>"That's Where the Money Is… (Wait at the Cafe)"</b>, the vault tutorial opens up. The loop: tail an armored cash truck, wait for the guard to open up and the vault to briefly swing open, rush in and clean it out, then eat an immediate <b>four-star wanted level</b>. You'll need a fast motorcycle to weave through traffic, a vehicle swap to break identification, and then hand the cash to Yasmani — or have him come pick it up.</p>
+    <p>Payout: up to <span class="amount">$205,000</span> per large bank vault run, roughly <b>5 minutes per cycle</b> — currently the strongest repeatable money loop on record. By the end of Chapter 4, a single successful vault hit theoretically covers the cost of <b>all eight garages</b> in the game (about <span class="amount">$160,000</span> total). You can keep running the loop post-game, and buy armored-truck intel from Yasmani for <span class="amount">$10,000</span> to improve your stakeout efficiency.</p>
+    <p><b>An easily overlooked late-game detail:</b> the only purchasable property in GTA 6 is garages — and they generate no passive income. There are no business acquisitions, no stock market, and no GTA V-style "buy an asset, collect a regular check" mechanic. That means late-game spending is mostly weapon upgrades, vehicle mods, and garage purchases. Family Savings money is safe, but it can <b>never be withdrawn</b> — so there's no reason to dump all your vault proceeds into it unless you're purely chasing the story's "save for the future" goal.</p>
+    <p><b>The one moment savings actually matter:</b> in Chapter 5, before Jason and Lucia sign their Presidential pardon in the mission <b>"Honest Abe"</b>, the lawyer warns them that anything not penciled into a savings account disappears once the deal goes through. If you want the story's ending to reflect the fortune you built, move every dollar into Family Savings before signing — after that point, spending big is purely cosmetic.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Late-game deposit target:</b> no more than <span class="amount">$2,000–$3,000</span> in pocket cash; keep <span class="amount">$50,000–$100,000</span> in BuckMe checking as a revolving fund for gear and vehicle spending; distribute the rest after washing based on current spending needs — don't sacrifice usable capital just to watch a number go up. The vault loop removes any "short on cash" problem in the late game. What you're actually managing is the <b>form your cash takes</b> — don't let one unlucky death during a four-star escape expose a six-figure unbanked score.</div>
+    </div>
+  </section>
+
+  <!-- ======== QUICK REFERENCE ======== -->
+  <h2 class="sec-title">Quick <span style="color:var(--cyan)">reference</span> <span class="n">/ all phases</span></h2>
+  <table class="qtable">
+    <thead><tr><th>Phase</th><th>Main engine</th><th>Carry / deposit rhythm</th></tr></thead>
+    <tbody>
+      <tr><td>Chapter 1</td><td>Store registers, gang spots, races, odd jobs — then <b>spend it all</b> before the fire</td><td>Savings target <b>$0</b> — convert cash into gear</td></tr>
+      <tr><td>Chapter 2</td><td><a href="category.html?cat=gang-operation">Gang hideouts</a> · <a href="category.html?cat=payday-loan">Stick Ups</a> · <a href="category.html?cat=vehicle-request-moses">sell cars to Moses</a></td><td>$2,000–$3,000 pocket · rest → BuckMe checking</td></tr>
+      <tr><td>Chapter 3</td><td><a href="category.html?cat=smash-n-grab">Jewelry stores</a> · <a href="category.html?cat=bank">14 small banks</a> + big-bank drawers/safes · story pays $120K</td><td>$3,000–$5,000 pocket · 20–30% of bank jobs → Family Savings</td></tr>
+      <tr><td>Chapter 4+</td><td><a href="category.html?cat=big-bank">The 8 big bank vaults</a> — $205K per ~5-minute cycle</td><td>$2,000–$3,000 pocket · $50K–$100K checking · rest distributed</td></tr>
+      <tr><td>Anytime</td><td>Deposit at an <a href="category.html?cat=atm">ATM</a> the second you're paid</td><td>Protects everything above</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ======== MAP INTEGRATION ======== -->
+  <h2 class="sec-title">Take it to the <span style="color:var(--cyan)">map</span> <span class="n" id="mapCount"></span></h2>
+  <p style="font-size:.85rem;color:var(--muted);line-height:1.6;margin:.4rem 0 0">Every earning method above has its spots marked on the interactive map — live counts below, pulled from the same database the map uses.</p>
+  <div class="mapgrid" id="mapgrid"></div>
+
+  <section class="source">
+    <h2>About this guide</h2>
+    <p>Written after the game's 19 November 2026 launch on PS5 and Xbox Series X|S, cross-checked against multiple day-one money guides and community findings — including the Chapter 1 house-fire sequence (<b>Home Sweet Home</b>, the fixed $5,000 emergency fund and the Chapter 3 return trip via Brian's Marina), the Chapter 2 hideout economy, the dye-pack jammer's role in the 14 small banks, and the vault loop behind "That's Where the Money Is…". Payout figures are the ranges consistently reported by more than one source, not official numbers — Rockstar can and does rebalance the economy in patches, so treat them as current as of <strong>5 December 2026</strong>.</p>
+    <p>The Chapter 1 fire is a story moment, not a bug: the floorboard stash is lost by design, and the game uses that one-way event to teach you that in Leonida, <b>where your cash sits matters as much as how fast you earn it</b>. Unofficial fan guide — not affiliated with Rockstar Games.</p>
+  </section>
+</div>
+
+<div id="siteFooter"></div>
+
+<script src="data/places.js"></script>
+<script src="assets/page-shell.js"></script>
+<script>
+PageShell.mount('Guides');
+
+/* map-linked earning spots — counts come straight from the map database */
+const MONEY_CATS = [
+  ['gang-operation',  "Chapter 2's main engine — respawnable hideout clears with five-figure takes"],
+  ['big-bank',        'Vault heists live here after Chapter 4 — the $205K scores'],
+  ['bank',            "Chapter 3's 14 small banks — the jammer turns them into ATMs"],
+  ['atm',             '300+ machines — bank it the second you get paid'],
+  ['smash-n-grab',    "Chapter 3's jewelry-class scores, $10K–$25K a store"],
+  ['safe',            'Back-room safes — Sunrise RV Camp code 6769 and friends'],
+  ['payday-loan',     'Stick Ups — the register-and-lockbox chaining loop'],
+  ['fence',           'Sell to the right buyer — jewelry and marked bills go to Yasmani'],
+  ['kitty-litter-lab','The labs — exotic loot for the right fence'],
+  ['garage',          'The only purchasable property — eight of them, no passive income'],
+  ['vehicle-request-moses', "Chapter 2's hassle-free supplement — Moses' untracked-car buy list"],
+  ['vehicle-request-randy',  "Randy's high-end tickets — keep the bodywork pretty"]
+];
+const grid = document.getElementById('mapgrid');
+grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
+  const m = MAP_CATS[id] || {};
+  const g = (MAP_GROUPS.find(g => g.id === m.group) || {}).name || '';
+  return `<a class="mapcard" href="category.html?cat=${encodeURIComponent(id)}">
+    <img src="${m.icon || 'assets/icons/car_icon.png'}" alt="" loading="lazy">
+    <b>${m.name || id}</b>
+    <small>${g} · ${(m.n || 0).toLocaleString()} spots</small>
+    <span style="font-size:.72rem;color:var(--muted);line-height:1.5">${blurb}</span>
+    <span class="go">View on map →</span>
+  </a>`;
+}).join('');
+document.getElementById('mapCount').textContent = '/ ' + MONEY_CATS.reduce((a, [id]) => a + ((MAP_CATS[id] || {}).n || 0), 0).toLocaleString() + ' spots';
+</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>

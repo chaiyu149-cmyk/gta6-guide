@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Every unique weapon variant in GTA 6 — pistols, SMGs, rifles, shotguns, sniper rifles and melee weapons, with damage, accuracy, handling and range stats plus how to get each one.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Unique Weapons — Stats &amp; Locations | GTA VI Guide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
+<style>
+/* weapon cards — light studio backdrop like the garage pages */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.1rem;padding-bottom:2rem}
+.wcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s;display:flex;flex-direction:column;text-align:left;padding:0;font-family:inherit;color:var(--text)}
+.wcard:hover{transform:translateY(-5px);border-color:rgba(255,77,166,.5);box-shadow:0 18px 40px -18px rgba(255,77,166,.35)}
+.wcard .thumb{position:relative;height:130px;background:#d8d2e1;padding:.4rem;overflow:hidden}
+.wcard .thumb img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));transition:transform .35s var(--ease)}
+.wcard:hover .thumb img{transform:scale(1.07)}
+.wcard .cls{position:absolute;left:.55rem;top:.55rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);border:1px solid var(--line-2);border-radius:5px;padding:.2rem .45rem;font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.wcard .body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.wcard .sub{font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.wcard h3{font-size:.92rem;font-weight:700;line-height:1.25;margin:0}
+.wcard .meta{margin-top:auto;padding-top:.55rem;display:flex;align-items:center;justify-content:space-between;font-size:.66rem;color:var(--muted-2);border-top:1px solid var(--line)}
+.wcard .meta .dmg{color:var(--gold);font-weight:700}
+.wcard .meta .dmg.none{color:var(--muted-2);font-weight:600}
+
+/* side detail panel */
+.wpanel-backdrop{position:fixed;inset:0;background:rgba(5,5,10,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .22s;z-index:140}
+.wpanel-backdrop.open{opacity:1;pointer-events:auto}
+.wpanel{position:fixed;left:50%;top:50%;width:min(520px,92vw);max-height:min(86vh,780px);background:rgba(12,12,20,.985);border:1px solid var(--line-2);border-radius:16px;box-shadow:0 30px 90px -20px rgba(0,0,0,.9);transform:translate(-50%,calc(-50% + 38px));opacity:0;visibility:hidden;transition:transform .28s var(--ease),opacity .22s,visibility .22s;z-index:150;overflow-y:auto;display:flex;flex-direction:column}
+.wpanel.open{transform:translate(-50%,-50%);opacity:1;visibility:visible}
+.wpanel .close{position:absolute;top:.8rem;right:.9rem;background:var(--panel);border:1px solid var(--line-2);border-radius:8px;width:32px;height:32px;font-size:1rem;line-height:1;cursor:pointer;color:var(--muted);transition:.15s;z-index:2}
+.wpanel .close:hover{color:var(--text);border-color:var(--pink)}
+.wpanel .photo{background:#d8d2e1;padding:1.2rem 1.4rem;position:relative}
+.wpanel .photo img{width:100%;height:200px;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.3))}
+.wpanel .inner{padding:1.2rem 1.3rem 1.6rem;display:flex;flex-direction:column;gap:.9rem}
+.wpanel .wsub{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.wpanel h2{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.5rem;line-height:1.08;margin:0}
+.wpanel .wstats{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem}
+.wpanel .wstats .row{display:grid;grid-template-columns:74px 1fr 34px;align-items:center;gap:.6rem;font-size:.66rem}
+.wpanel .wstats .row small{letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.wpanel .wstats .bar{height:6px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.wpanel .wstats .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--orange),var(--pink));transition:width .4s var(--ease)}
+.wpanel .wstats .row b{text-align:right;color:var(--gold);font-size:.72rem}
+.wpanel .nomelee{font-size:.72rem;color:var(--muted);font-style:italic}
+.wpanel .howto{font-size:.8rem;color:var(--muted);line-height:1.6}
+.wpanel .howto h3{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin:0 0 .45rem}
+.wpanel .maplink{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(100deg,rgba(255,77,166,.2),rgba(160,107,255,.16));border:1px solid var(--pink);border-radius:10px;padding:.7rem .95rem;font-size:.76rem;font-weight:700;color:#fff;text-decoration:none;transition:.15s}
+.wpanel .maplink:hover{background:linear-gradient(100deg,rgba(255,77,166,.32),rgba(160,107,255,.26))}
+.wpanel .maplink small{display:block;font-weight:400;color:var(--muted);font-size:.62rem;margin-top:.15rem}
+.wpanel .srcnote{font-size:.62rem;color:var(--muted-2);line-height:1.5}
+@media (max-width:640px){
+  .wpanel{width:calc(100vw - 24px);max-height:90vh}
+}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Unique Weapons — Stats &amp; Locations | GTA VI Guide">
+<meta property="og:description" content="Every unique weapon variant in GTA 6 — pistols, SMGs, rifles, shotguns, sniper rifles and melee weapons, with damage, accuracy, handling and range stats plus how to get each one.">
+<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Unique Weapons — Stats &amp; Locations | GTA VI Guide">
+<meta name="twitter:description" content="Every unique weapon variant in GTA 6 — pistols, SMGs, rifles, shotguns, sniper rifles and melee weapons, with damage, accuracy, handling and range stats plus how to get each one.">
+<meta name="twitter:image" content="assets/home-map-preview.jpg">
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<div class="page-hero">
+  <img class="hero-art" src="assets/weapons-cover.webp" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>Weapons</span></div>
+    <div class="kicker">Database · Leonida</div>
+    <h1>GTA 6 <span class="grad">Unique Weapons</span></h1>
+    <p class="lead">129 unique weapon variants hidden across Leonida — pistols, SMGs, rifles, shotguns, sniper rifles and melee. In-game stat scores come straight from the gun store menu; every card shows how to get the weapon and where it sits on the interactive map.</p>
+    <div class="stat-row">
+      <div class="st"><b>129</b><small>UNIQUE WEAPONS</small></div>
+      <div class="st"><b>6</b><small>CATEGORIES</small></div>
+      <div class="st"><b>120</b><small>WITH STATS</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="sec-title">Weapon <span style="color:var(--cyan)">collection</span> <span class="n" id="secCount"></span></h2>
+  <div class="filters" id="filters"></div>
+  <div class="searchbar"><input type="search" id="q" placeholder="Search weapons…" aria-label="Search weapons"></div>
+  <div class="wgrid" id="grid"></div>
+</div>
+
+<div id="siteFooter"></div>
+
+<div class="wpanel-backdrop" id="wpBack"></div>
+<aside class="wpanel" id="wpPanel" role="dialog" aria-label="Weapon details">
+  <button class="close" id="wpClose" aria-label="Close">✕</button>
+  <div class="photo"><img id="wpPhoto" src="" alt=""></div>
+  <div class="inner">
+    <div>
+      <div class="wsub" id="wpSub"></div>
+      <h2 id="wpName"></h2>
+    </div>
+    <div class="wstats" id="wpStats"></div>
+    <div class="howto"><h3>How to get it</h3><p id="wpDesc" style="margin:0"></p></div>
+    <a class="maplink" id="wpMap" href="#">📍 View on the interactive map<small>See the exact pickup location in Leonida</small></a>
+    <p class="srcnote">Stat scores (out of 10) are the in-game ratings shown on the gun store menu. Descriptions cover spawn conditions — some weapons are missable, so check the map before moving on.</p>
+  </div>
+</aside>
+
+<script src="data/weapons.js"></script>
+<script src="assets/page-shell.js"></script>
+<script>
+PageShell.mount('Weapons');
+
+const CATS = [
+  {id:'all',    label:'All',           en:'All'},
+  {id:'pistol', label:'Pistols',       en:'Pistols'},
+  {id:'smg',    label:'SMGs',          en:'SMGs'},
+  {id:'rifle',  label:'Rifles',        en:'Rifles'},
+  {id:'shotgun',label:'Shotguns',      en:'Shotguns'},
+  {id:'sniper', label:'Sniper Rifles', en:'Sniper Rifles'},
+  {id:'melee',  label:'Melee',         en:'Melee Weapons'}
+];
+const params = new URLSearchParams(location.search);
+let cat = params.get('cat') || 'all';
+if(!CATS.some(c=>c.id===cat)) cat='all';
+let query = new URLSearchParams(location.search).get('q') || '';
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+const filters = document.getElementById('filters');
+filters.innerHTML = CATS.map(c=>{
+  const n = c.id==='all' ? WEAPONS.length : WEAPONS.filter(w=>w.cat===c.id).length;
+  return `<button data-cat="${c.id}" class="${c.id===cat?'on':''}">${c.label} <b>${n}</b></button>`;
+}).join('');
+/* hard-cut the grid's first row under the sticky filter bar on tab switch */
+function alignGridTop(){
+  const g=document.getElementById('grid');if(!g)return;
+  const stickyTop=parseFloat(getComputedStyle(filters).top)||62;
+  const top=g.getBoundingClientRect().top+window.scrollY-(stickyTop+filters.offsetHeight+12);
+  if(window.scrollY>top)window.scrollTo({top:Math.max(0,top),behavior:'instant'});
+}
+filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  cat=b.dataset.cat;
+  filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat===cat));
+  const u=new URL(location.href);
+  if(cat==='all')u.searchParams.delete('cat');else u.searchParams.set('cat',cat);
+  history.replaceState(null,'',u.pathname+u.search);
+  render();
+  alignGridTop();
+}));
+
+const grid = document.getElementById('grid');
+const qEl = document.getElementById('q');
+if (query) qEl.value = query;
+
+function render(){
+  const q=query.trim().toLowerCase();
+  let list=WEAPONS.filter(w=>cat==='all'||w.cat===cat);
+  if(q) list=list.filter(w=>(w.n+' '+w.sub+' '+w.desc).toLowerCase().includes(q));
+  document.getElementById('secCount').textContent='/ '+list.length;
+  if(!list.length){grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>';return;}
+  grid.innerHTML=list.map(w=>{
+    const catLabel=(CATS.find(c=>c.id===w.cat)||{}).en||'Weapon';
+    return `<button class="wcard" data-i="${esc(w.i)}">
+      <div class="thumb"><img src="${w.img}" alt="${esc(w.n)}" loading="lazy"><span class="cls">${esc(catLabel)}</span></div>
+      <div class="body"><span class="sub">${esc(w.sub||catLabel)}</span>
+        <h3>${esc(w.n)}</h3>
+        <div class="meta"><span class="dmg ${w.stats?'':'none'}">${w.stats?'DMG '+w.stats.dmg:'MELEE'}</span><span>Details →</span></div>
+      </div></button>`;
+  }).join('');
+  grid.querySelectorAll('.wcard').forEach(b=>b.addEventListener('click',()=>openPanel(b.dataset.i)));
+}
+
+/* ---- side detail panel ---- */
+const back=document.getElementById('wpBack'),panel=document.getElementById('wpPanel');
+function openPanel(id){
+  const w=WEAPONS.find(x=>x.i===id);if(!w)return;
+  const catLabel=(CATS.find(c=>c.id===w.cat)||{}).en||'Weapon';
+  document.getElementById('wpPhoto').src=w.img||'';
+  document.getElementById('wpPhoto').alt=w.n;
+  document.getElementById('wpSub').textContent=(w.sub||catLabel)+' · '+catLabel;
+  document.getElementById('wpName').textContent=w.n;
+  const st=document.getElementById('wpStats');
+  if(w.stats){
+    const rows=[['Damage',w.stats.dmg],['Accuracy',w.stats.acc],['Handling',w.stats.han],['Range',w.stats.rng]];
+    st.innerHTML=rows.map(([l,v])=>`<div class="row"><small>${l}</small><span class="bar"><i style="width:${Math.min(100,v*10)}%"></i></span><b>${v}</b></div>`).join('');
+  } else {
+    st.innerHTML='<p class="nomelee" style="margin:0">Melee weapon — no stat scores. The style is the whole point.</p>';
+  }
+  document.getElementById('wpDesc').textContent=w.desc||'Check the interactive map for its exact location.';
+  document.getElementById('wpMap').href='map.html?focus='+encodeURIComponent(w.i);
+  back.classList.add('open');panel.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closePanel(){back.classList.remove('open');panel.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('wpClose').addEventListener('click',closePanel);
+back.addEventListener('click',closePanel);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePanel();});
+
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+
+/* deep-link: ?w=<weapon id> — coming from a map card: switch to its
+   category tab and open that weapon's side panel */
+const wid=params.get('w');
+if(wid){
+  const w=WEAPONS.find(x=>x.i===wid);
+  if(w){
+    cat=w.cat;
+    filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat===cat));
+    render();
+    const u=new URL(location.href);
+    u.searchParams.delete('w');u.searchParams.set('cat',cat);
+    history.replaceState(null,'',u.pathname+u.search);
+    setTimeout(()=>openPanel(wid),150);
+  }
+}
+</script>
+<script src="assets/search.js" defer></script>
+</body>
+</html>
