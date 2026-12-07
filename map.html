@@ -493,7 +493,7 @@ const GameCRS = L.extend({}, L.CRS.Simple, {
 const map = L.map('map', {
   crs: GameCRS,
   minZoom: 0,
-  maxZoom: 8,
+  maxZoom: 7,   /* native detail tops out at URL z4 (source has no z7) — 7 keeps worst upscale at 2x */
   zoomSnap: 1,
   zoomDelta: 1,
   maxBounds: L.latLngBounds([-11400, -13000], [13000, 6200]).pad(0.2),
@@ -509,12 +509,14 @@ map.zoomControl.setPosition('topright');
 L.tileLayer('assets/map1024/{z}/{x}/{y}.jpg', {
   minNativeZoom: 2,
   maxNativeZoom: 6,
-  maxZoom: 8,
+  /* native detail tops out at URL z4 (= source's native z6, server has no z7).
+     Capping maxZoom at 7 limits the worst upscale to 2x instead of 4x — much less blur. */
+  maxZoom: 7,
   minZoom: 0,
   tileSize: 1024,
   zoomOffset: -2,
   noWrap: true,
-  keepBuffer: 3,
+  keepBuffer: 5,
   bounds: L.latLngBounds([-11000, -12600], [12600, 5900]),
   errorTileUrl: 'assets/map1024/blank.jpg',
   attribution: 'Map tiles &copy; <a href="https://gtadb.org" target="_blank" rel="noopener noreferrer">gtadb.org</a> &amp; contributors (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>) &middot; <a href="credits.html">Credits</a>'
