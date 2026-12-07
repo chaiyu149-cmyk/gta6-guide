@@ -168,7 +168,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .leaflet-control-attribution{background:rgba(10,10,18,.7)!important;color:var(--muted-2)!important;font-size:.6rem!important}
 .leaflet-control-attribution a{color:var(--muted)!important}
 
-.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:620;display:flex;flex-direction:column;align-items:center;gap:.3rem;min-width:34px;padding:.6rem .22rem;border-radius:0 12px 12px 0;background:rgba(14,14,24,.94);border:1px solid var(--line-2);border-left:0;backdrop-filter:blur(10px);font-size:.5rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
+.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:620;display:flex;flex-direction:column;align-items:center;gap:.3rem;min-width:34px;padding:.6rem .22rem;border-radius:0 12px 12px 0;background:var(--panel);border:1px solid var(--line-2);border-left:0;font-size:.5rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
 .map-open span{writing-mode:vertical-rl;text-orientation:mixed}
 .map-open svg{color:var(--gold)}
 .map-open:hover{border-color:var(--gold);background:rgba(255,210,74,.14)}
@@ -281,13 +281,13 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   .burger{display:flex;order:3}
   .map-shell{display:block;height:calc(100vh - 64px);height:calc(100dvh - 64px);min-height:480px}
   .map-area{position:absolute;inset:0}
-  .sidebar{position:absolute;inset:0 auto 0 0;width:min(78vw,320px);margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);border-right:1px solid var(--line-2)}
+  .sidebar{position:absolute;inset:0 auto 0 0;width:min(82vw,340px);margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);border-right:1px solid var(--line-2)}
   .map-shell.side-open .sidebar{transform:none}
   .map-shell.side-open .scrim{opacity:1;pointer-events:auto}
-  .side-inner{width:min(78vw,320px)}
+  .side-inner{width:min(82vw,340px)}
   .map-open{transition:left .34s var(--ease),background .2s,border-color .2s}
   /* sit flush against the sidebar's right border, just outside it */
-  .map-shell.side-open .map-open{left:min(78vw,320px)}
+  .map-shell.side-open .map-open{left:min(82vw,340px)}
   .map-legend{display:none}
   .map-hint{display:none}
   .heat-card-host{top:12px;right:12px}
