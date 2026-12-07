@@ -84,7 +84,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .browse,.listview{display:flex;flex-direction:column;flex:1;min-height:0}
 .browse[hidden]{display:none}
 .listview[hidden]{display:none}
-.cat-tree{flex:1;overflow-y:auto;padding:.15rem .1rem .5rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
+.cat-tree{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:.15rem .1rem .5rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
 .cat-tree::-webkit-scrollbar{width:6px}
 .cat-tree::-webkit-scrollbar-thumb{background:#3a3a50;border-radius:6px}
 .grp{border-bottom:1px solid var(--line)}
@@ -144,7 +144,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .list-title b{display:block;font-size:.86rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .list-title small{color:var(--muted-2);font-size:.66rem}
 
-.side-list{flex:1;overflow-y:auto;padding:.55rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
+.side-list{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:.55rem;scrollbar-width:thin;scrollbar-color:#3a3a50 transparent}
 .side-list::-webkit-scrollbar{width:6px}.side-list::-webkit-scrollbar-thumb{background:#3a3a50;border-radius:6px}
 .poi-item{display:flex;align-items:center;gap:.65rem;padding:.62rem .55rem;border-radius:9px;border:1px solid transparent;transition:.16s;cursor:pointer}
 .poi-item:hover{background:rgba(255,255,255,.04);border-color:var(--line)}
