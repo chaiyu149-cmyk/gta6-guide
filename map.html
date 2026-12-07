@@ -116,6 +116,8 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .cat-row.focus .cat-main span{color:#fff}
 
 /* ---- heat tree: section -> class group -> individual item ---- */
+.heat-hide{display:flex;align-items:center;justify-content:center;gap:.4rem;margin:.15rem 0 .55rem;padding:.55rem .7rem;border:1px solid rgba(255,210,74,.32);border-radius:9px;background:rgba(255,210,74,.07);color:var(--gold);font-weight:700;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;width:100%;transition:background .16s,border-color .16s}
+.heat-hide:hover{background:rgba(255,210,74,.14);border-color:var(--gold)}
 .heat-sec{border-bottom:1px solid var(--line)}
 .heat-sec>.grp-head{padding:.5rem .2rem .5rem .1rem}
 .heat-sec .grp-toggle{color:var(--gold);letter-spacing:.15em}
@@ -166,7 +168,8 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .leaflet-control-attribution{background:rgba(10,10,18,.7)!important;color:var(--muted-2)!important;font-size:.6rem!important}
 .leaflet-control-attribution a{color:var(--muted)!important}
 
-.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:520;display:flex;flex-direction:column;align-items:center;gap:.32rem;padding:.72rem .52rem;border-radius:0 12px 12px 0;background:rgba(14,14,24,.94);border:1px solid var(--line-2);border-left:0;backdrop-filter:blur(10px);font-size:.58rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
+.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:520;display:flex;flex-direction:column;align-items:center;gap:.34rem;min-width:46px;padding:.7rem .3rem;border-radius:0 12px 12px 0;background:rgba(14,14,24,.94);border:1px solid var(--line-2);border-left:0;backdrop-filter:blur(10px);font-size:.55rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
+.map-open span{writing-mode:vertical-rl;text-orientation:mixed}
 .map-open svg{color:var(--gold)}
 .map-open:hover{border-color:var(--gold);background:rgba(255,210,74,.14)}
 
@@ -273,7 +276,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   .burger{display:flex;order:3}
   .map-shell{display:block;height:calc(100vh - 64px);height:calc(100dvh - 64px);min-height:480px}
   .map-area{position:absolute;inset:0}
-  .sidebar{position:absolute;inset:0 auto 0 0;margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);box-shadow:26px 0 60px -20px rgba(0,0,0,.9);border-right:1px solid var(--line-2)}
+  .sidebar{position:absolute;inset:0 auto 0 0;margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);border-right:1px solid var(--line-2)}
   .map-shell.side-open .sidebar{transform:none}
   .map-shell.side-open .scrim{opacity:1;pointer-events:auto}
   .side-inner{width:min(86vw,var(--side-w))}
@@ -367,7 +370,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 
     <button class="map-open" id="mapOpen" aria-label="Browse categories">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-      Browse
+      <span>Browse</span>
     </button>
 
     <div class="heat-card-host" id="heatCardHost">
@@ -1050,10 +1053,12 @@ function hitTest(clientX, clientY){
 }
 canvas.addEventListener('click', e => {
   if (suppressClick) return;
+  tip.style.display = 'none';
   const hit = hitTest(e.clientX, e.clientY);
   if (hit){ L.DomEvent.stop(e); select(hit.id, false); }
 });
 canvas.addEventListener('mousemove', e => {
+  if (window.matchMedia('(hover:none)').matches) return;   /* touch: never show hover tooltips */
   const hit = hitTest(e.clientX, e.clientY);
   canvas.style.cursor = hit ? 'pointer' : '';
   if (hit){
@@ -1252,14 +1257,24 @@ function buildTree(){
    Section (Vehicle/Animal Heatmap) -> class group (Supercars, Mammals, ...)
    -> individual item row (click name = show that item's heat + card). */
 function buildHeatTree(){
+  const hideBar = document.createElement('button');
+  hideBar.type = 'button';
+  hideBar.className = 'heat-hide';
+  hideBar.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 18 18M10.6 10.7a2 2 0 0 0 2.7 2.7M9.9 5.2A10.8 10.8 0 0 1 12 5c6 0 10 7 10 7a18 18 0 0 1-3.1 3.7M6.6 6.6A18.5 18.5 0 0 0 2 12s4 7 10 7a10.7 10.7 0 0 0 5.4-1.4"/></svg>Hide Heatmaps';
+  hideBar.addEventListener('click', () => {
+    HEAT_ALL_IDS.forEach(id => onCats.delete(id));
+    saveCats(); syncMarkers(); paintTree(); closeDetail();
+  });
+  let first = true;
   MAP_GROUPS.filter(g => g.isHeatSec).forEach((sec0, si) => {
+    if (first){ treeEl.appendChild(hideBar); first = false; }
     const sec = document.createElement('section');
-    sec.className = 'grp heat-sec' + (si === 0 ? ' open' : '');
+    sec.className = 'grp heat-sec';
     sec.dataset.grp = sec0.id;
     const total = sec0.cats.reduce((a, c) => a + MAP_CATS[c].n, 0);
     sec.innerHTML =
       '<div class="grp-head">' +
-        '<button class="grp-toggle" type="button" aria-expanded="' + (si === 0) + '">' +
+        '<button class="grp-toggle" type="button" aria-expanded="false">' +
           '<svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>' +
           '<span>' + escapeHtml(sec0.name) + '</span><em>' + total.toLocaleString('en-US') + '</em>' +
         '</button>' +
@@ -1374,10 +1389,8 @@ function toggleCat(cat){
 function selectHeatItem(iid, persist){
   const it = HEAT_ITEMS[iid];
   if (!it) return;
-  /* toggling off is only valid while the card actually shows THIS item;
-     if the card was closed by a map click (heat still on), the next click
-     just shows it again instead of silently eating the click */
-  if (onCats.has(iid) && heatCardId === iid){
+  /* an already-on heat item always toggles off, whether its card is open or not */
+  if (onCats.has(iid)){
     HEAT_ALL_IDS.forEach(id => onCats.delete(id));
     if (persist !== false) saveCats();
     syncMarkers(); paintTree();
@@ -1897,11 +1910,10 @@ try {
     syncMarkers();
     paintTree();
     expandGroupOf(focusIt.cat);   /* unfold its group + scroll the row into view */
-    /* wait for tiles + fitShell's load handler so the flyTo animation isn't interrupted;
-       first give the visitor a beat of the full-map overview, THEN track to the spot */
-    const go = () => setTimeout(() => select(focusId, true), 1100);
+    /* fly as soon as tiles/layout are ready — no deliberate pause on the overview */
+    const go = () => setTimeout(() => select(focusId, true), 80);
     if (document.readyState === 'complete') go();
-    else window.addEventListener('load', () => setTimeout(go, 400));
+    else window.addEventListener('load', () => setTimeout(go, 120));
   }
   /* ?cats=<key1,key2,…> / ?group=<MAP_GROUP id> — deep-link from homepage category
      chips: show ONLY those categories (heat layers excluded) */
