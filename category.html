@@ -100,6 +100,30 @@ body{overflow-anchor:none}
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://gta6lore.com/category#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many categories are on the GTA 6 map?",
+      "acceptedAnswer": { "@type": "Answer", "text": "There are 103 categories covering 3,756 locations, from single-landmark layers to the 299-card collectible set. New categories are added when Rockstar updates the game." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which categories should I turn on first?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Start with Important (safehouses and random events), then layer on whatever you are collecting that day. Turning everything on at once buries the map in markers; two or three focused layers read much faster." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I share a GTA 6 map category?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Every category view has its own shareable link. Click a category to light it up on the interactive map, then copy the URL from the address bar to send the exact same layer to a friend." }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="siteHeader"></div>
@@ -111,7 +135,7 @@ body{overflow-anchor:none}
   <div class="container">
     <div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="garage.html">The Leonida Garage</a><span>›</span><span id="crumbNow">Vehicles</span></div>
     <div class="kicker" id="catKicker">Database</div>
-    <h1 id="pageTitle">Vehicles</h1>
+    <h1 id="pageTitle">GTA 6 Map Categories</h1>
     <p class="lead" id="pageLead">Browse every entry in this category.</p>
     <section class="cat-guide" id="catGuide" hidden></section>
     <div class="stat-row" id="heroStats"></div>
@@ -136,6 +160,13 @@ body{overflow-anchor:none}
 .sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
 .sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
 .sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
 .sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
 .sx-note a{color:var(--muted,#9aa0b8)}
 </style>
@@ -159,10 +190,21 @@ body{overflow-anchor:none}
 </ul>
 <h2>How to use this page</h2>
 <p>Search by category name to jump straight to a layer, then click a category to light it up on the interactive map. Every category view has its own shareable link, so you can bookmark the ones you farm often — collectible card runs, random event hunting, or the fastest Pay 'n' Spray loops in Vice City.</p>
+<p>The categories below follow the in-game Progress menu, so the list reads the same way whether you are hunting collectibles, planning a heist route or simply looking for the nearest Ammu-Nation. Each group opens its own slice of the map: selecting <b>Weapons</b> shows all 129 unique gun pickups, while <b>Collectible Cards</b> isolates the 299-card challenge across its 18 series. Because the map remembers your selection between visits, you can build a small set of bookmarked layers and swap between them without re-filtering every time you open the site.</p>
+<table>
+<thead><tr><th>Layer type</th><th>Example</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Single category</td><td>Safehouses, banks, gyms</td><td>Quick lookups while playing</td></tr>
+<tr><td>Grouped collection</td><td>299 collectible cards in 18 series</td><td>Long collection runs</td></tr>
+<tr><td>Vehicle catalog</td><td>280 standout and 294 regular vehicles</td><td>Choosing a ride before a job</td></tr>
+<tr><td>Activity layer</td><td>Races, stunt jumps, fishing spots</td><td>Working through the 100% checklist</td></tr>
+</tbody>
+</table>
 <h2>How many categories are on the GTA 6 map?</h2>
 <p>There are 103 categories covering 3,756 locations, from single-landmark layers to the 299-card collectible set. New categories are added when Rockstar updates the game.</p>
 <h2>Which categories should I turn on first?</h2>
 <p>Start with <b>Important</b> (safehouses and random events), then layer on whatever you are collecting that day. Turning everything on at once buries the map in markers; two or three focused layers read much faster.</p>
+<p>These categories are drawn from the same database that powers the interactive map, so the counts on this page always match the markers you see. When Rockstar adds a location in an update, it lands in its category here as well — which means a bookmark to a group like Robberies or Collectible Cards keeps working even as the underlying list grows. For the full set of markers in one view, open the map and use Show all; for day-to-day play, two or three focused layers are almost always faster than the complete picture.</p>
 <p class="sx-note">GTA VI Guide is an unofficial fan project — see our <a href="about.html">About page</a> and <a href="contact.html">Contact page</a> for who we are.</p>
 </div>
 </div>
