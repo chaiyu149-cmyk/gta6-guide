@@ -32,6 +32,8 @@
 /* 3 columns on desktop, 2 on tablet/mobile — place listings only */
 .grid.pl{grid-template-columns:repeat(3,1fr)}
 @media (max-width:1020px){.grid.pl{grid-template-columns:repeat(2,1fr)}}
+/* random-event descriptions are long — one full-width card per row on phones */
+@media (max-width:760px){.grid.pl.single-mobile{grid-template-columns:1fr}}
 .card .body p{color:var(--muted)}
 .filters .fbreak{flex-basis:100%;height:0;margin:0;padding:0;border:0;background:none}
 /* ---- in-page category guide ---- */
@@ -538,6 +540,7 @@ function render(){
   document.getElementById('secCount').textContent = '/ ' + list.length;
   /* place listings get their own 3-column layout */
   grid.classList.toggle('pl', !isStandout && !isGarage && !vehicleMode);
+  grid.classList.toggle('single-mobile', cat === 'random-event');
   if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>'; return; }
 
   if (isStandout){
