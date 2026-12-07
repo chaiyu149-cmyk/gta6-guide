@@ -244,6 +244,9 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 
 /* ============ BROWSE-BY-TYPE SECTION ============ */
 .browse-section{padding:3.6rem 0 1rem}
+.about-map{padding-top:2.6rem;padding-bottom:2.4rem}
+.about-map .am-h3{font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem;margin:1.6rem 0 .2rem;letter-spacing:.01em}
+.about-map .browse-lead b{color:var(--text)}
 .browse-lead{max-width:760px;color:var(--muted);font-size:.95rem;margin:.7rem 0 2rem;line-height:1.75}
 .browse-section .sec-eyebrow{font-weight:700;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--pink);display:flex;align-items:center;gap:.55rem}
 .browse-section .sec-eyebrow::before{content:"";width:20px;height:2px;background:linear-gradient(90deg,var(--pink),transparent);flex:none}
@@ -312,6 +315,32 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 <meta name="twitter:title" content="GTA 6 Interactive Map — Leonida Locations | GTA VI Guide">
 <meta name="twitter:description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
 <meta name="twitter:image" content="assets/home-map-preview.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://gta6lore.com/map#webpage",
+      "url": "https://gta6lore.com/map",
+      "name": "GTA 6 Interactive Map — All Locations | GTA VI Guide",
+      "description": "Free GTA 6 interactive map of Leonida — 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.",
+      "isPartOf": { "@id": "https://gta6lore.com/#website" },
+      "about": { "@id": "https://gta6lore.com/#videogame" },
+      "primaryImageOfPage": "https://gta6lore.com/assets/home-map-preview.jpg",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/map#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6lore.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Interactive Map", "item": "https://gta6lore.com/map" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -337,6 +366,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   </div>
 </header>
 
+<main id="mainContent">
 <div class="map-shell" id="mapShell">
   <aside class="sidebar" id="sidebar">
     <div class="side-inner">
@@ -424,6 +454,27 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     <div class="browse-groups" id="browseGroups"></div>
   </div>
 </section>
+
+<!-- ============ ABOUT THE MAP (SEO content) ============ -->
+<section class="browse-section about-map" id="aboutMap">
+  <div class="container">
+    <p class="sec-eyebrow">About the map</p>
+    <h2>Every Leonida Location, <span class="grad">One Free Map</span></h2>
+    <p class="browse-lead">This interactive GTA 6 map covers the full state of Leonida — the entire playable world of Grand Theft Auto VI. It catalogs 3,756 marked locations across 103 categories, and every one of them is free to browse with no login and no ads in the way.</p>
+
+    <h3 class="am-h3">What you can find on the GTA 6 map</h3>
+    <p class="browse-lead">The map tracks everything Grand Theft Auto VI players need to plan a session: safehouses and hideouts in Vice City, standout vehicles at their spawn points, unique weapons, 299 collectible cards, 105 random events, fishing spots, gyms, nightclubs, stunt jumps and much more. Each marker opens a detail card with the place name, the region it sits in, a short description of where to find it, and a direct link to a full guide page when one exists.</p>
+    <p class="browse-lead">Beyond fixed locations, the map includes animal heatmaps built from 594 spawn groups — alligators in the Leonida swamps, flamingos on the beaches, and every species the tracking app records. The heatmap layer shows where each species is densest, so you can plan hunting, photo challenges or just avoid the gators.</p>
+
+    <h3 class="am-h3">How to use the interactive map</h3>
+    <p class="browse-lead">Use the left sidebar to toggle categories on and off, or hit <b>Show all</b> and <b>Hide all</b> to reset the view in one click. The search box filters every category and place by name, so typing "card" or "safehouse" narrows the map instantly. Scroll to zoom from the full state down to a single alley in Vice City, and click any marker for details. Every filtered view has its own shareable link — bookmark map.html?cats=card-jack-of-hearts and send it to your crew so everyone looks at the same layer.</p>
+    <p class="browse-lead">On phones the sidebar folds away so the map fills the screen; tap the Browse button to bring it back. Your category selection is remembered between visits, so the map reopens exactly how you left it.</p>
+
+    <h3 class="am-h3">Built for GTA 6 players, updated with the game</h3>
+    <p class="browse-lead">Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide — the vehicles database, cheat codes list and easter egg catalog all link back to the exact spot on the map where you use them.</p>
+  </div>
+</section>
+</main>
 
 <!-- ============ FOOTER ============ -->
 <footer>

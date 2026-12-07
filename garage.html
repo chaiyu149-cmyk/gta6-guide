@@ -81,6 +81,11 @@
 .v-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.55rem}
 .v-about p:last-child{margin-bottom:0}
 .v-about b{color:var(--text)}
+.v-about .v-links{margin:.2rem 0 .4rem;padding-left:1.1rem;display:flex;flex-direction:column;gap:.3rem}
+.v-about .v-links a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3);transition:.15s}
+.v-about .v-links a:hover{color:#fff;border-color:var(--pink)}
+.v-about .v-faq-q{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin:.9rem 0 .3rem;font-weight:700}
+.v-about .v-faq-a{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.4rem}
 
 /* mobile: 2 rows of tabs, first row scrolls + expand button */
 @media(max-width:760px){
@@ -106,11 +111,36 @@
 <meta name="twitter:title" content="GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide">
 <meta name="twitter:description" content="The Leonida Garage — every GTA 6 vehicle in one place. Filter 280 standout vehicles and 294 regular vehicles by body style, bikes, boats, aircraft and service vehicles.">
 <meta name="twitter:image" content="assets/home-map-preview.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://gta6lore.com/garage#webpage",
+      "url": "https://gta6lore.com/garage",
+      "name": "GTA 6 Vehicles — All 574 Cars &amp; Bikes | GTA VI Guide",
+      "description": "Every GTA 6 vehicle in one place — 280 standout and 294 regular vehicles, filterable by body style, bikes, boats and aircraft, with stats and locations.",
+      "isPartOf": { "@id": "https://gta6lore.com/#website" },
+      "about": { "@id": "https://gta6lore.com/#videogame" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/garage#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6lore.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Vehicles", "item": "https://gta6lore.com/garage" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="siteHeader"></div>
 
-<div class="container v-page">
+<main class="container v-page" id="mainContent">
   <h1 class="page-title">GTA 6 <span class="grad">Vehicles</span> <span class="n" id="secCount"></span></h1>
 
   <div class="v-filter">
@@ -130,8 +160,29 @@
     <p>Every ride in Vice City and beyond, on one page. Switch between standout builds and the full roster, then narrow it down by body style — each card opens a full stat sheet with its in-game location.</p>
     <p><b>Standout vehicles</b> are the 280 one-off builds the game lists under <b>Progress › Vehicles › Standout</b> — customized lowriders, street racers and wild builds, split into 25 themed sets. Getting in or scanning one discovers it; drive it to a Pay 'n' Spray and register it to keep it. They do not count toward the 100% scan goal, but discovering 100 vehicles unlocks the <b>Whip It Good</b> trophy, and all 16 Girlypop standouts unlock the Neon Jungle cheat.</p>
     <p><b>Regular vehicles</b> are the 294 rides mapped across Leonida — supercars, sports cars, coupes, muscle, off-road, pickups, sedans, SUVs and vans, plus motorcycles, boats, aircraft and service vehicles. Each entry shows how many spawn points it has on the interactive map and opens a detail card with its in-game speed, handling and strength figures.</p>
+
+    <h2>Popular GTA 6 vehicle guides</h2>
+    <p>Dig deeper with the rest of the site — every link below is a full guide page:</p>
+    <ul class="v-links">
+      <li><a href="vehicle.html?id=mj92fq2c&amp;src=standout">Bravado Copperheads Gauntlet</a> — standout muscle build</li>
+      <li><a href="vehicle.html?id=xkmy41j0&amp;src=standout">Pegassi Gold Rope Infernus</a> — gold-chained supercar</li>
+      <li><a href="vehicle.html?id=dkwyg1g7&amp;src=standout">Canis Gunrunner Kamacho</a> — off-road smuggler ride</li>
+      <li><a href="vehicle.html?id=b1yways9&amp;src=standout">Ocelot Bloodless Jugular</a> — vampire-style sports coupe</li>
+      <li><a href="map.html?cats=standout-vehicle">GTA 6 standout vehicles on the interactive map</a> — every spawn point, live</li>
+      <li><a href="weapons.html">GTA 6 weapons database</a> — all 129 unique weapons</li>
+      <li><a href="cheats.html">GTA 6 cheat codes</a> — all 61 inputs and how to unlock them</li>
+      <li><a href="category.html?cat=random-event">GTA 6 random events</a> — 105 world events and where they fire</li>
+    </ul>
+
+    <h2>GTA 6 vehicles FAQ</h2>
+    <h3 class="v-faq-q">How many vehicles are in GTA 6?</h3>
+    <p class="v-faq-a">The full roster we track is 574 rides: 280 standout vehicles listed under Progress › Vehicles › Standout, plus 294 regular vehicles mapped across Leonida. Rockstar may add more with post-launch updates, and this page is refreshed whenever the count changes.</p>
+    <h3 class="v-faq-q">What are standout vehicles in GTA 6?</h3>
+    <p class="v-faq-a">Standout vehicles are the 280 one-off, custom builds the game tracks separately from the regular roster — 25 themed sets like Girlypop, lowriders and street racers. Getting in or scanning one discovers it, and discovering 100 of them unlocks the Whip It Good trophy.</p>
+    <h3 class="v-faq-q">Do vehicles count toward 100% completion?</h3>
+    <p class="v-faq-a">No. Scanning standout vehicles does not count toward the 100% scan goal, but discovering 100 standouts unlocks the Whip It Good trophy, and discovering all 16 Girlypop standouts unlocks the Neon Jungle cheat.</p>
   </div>
-</div>
+</main>
 
 <div id="siteFooter"></div>
 

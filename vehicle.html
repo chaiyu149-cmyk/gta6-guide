@@ -36,11 +36,37 @@
 <meta name="twitter:title" content="GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide">
 <meta name="twitter:description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
 <meta name="twitter:image" content="assets/home-map-preview.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://gta6lore.com/vehicle#webpage",
+      "url": "https://gta6lore.com/vehicle",
+      "name": "GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide",
+      "description": "In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.",
+      "isPartOf": { "@id": "https://gta6lore.com/#website" },
+      "about": { "@id": "https://gta6lore.com/#videogame" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/vehicle#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6lore.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Vehicles", "item": "https://gta6lore.com/garage" },
+        { "@type": "ListItem", "position": 3, "name": "Vehicle detail" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="siteHeader"></div>
 
-<div class="container">
+<main class="container" id="mainContent">
   <div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="garage.html">The Leonida Garage</a><span>›</span><a href="#" id="crumbCat">Vehicles</a><span>›</span><span id="crumbName">Vehicle</span></div>
 
   <div class="detail-wrap" id="detail"></div>
@@ -94,6 +120,25 @@ document.title = v.name + ' — GTA 6 ' + (v.cls || v.grp || 'Vehicle') + ' Stat
 document.querySelector('meta[name="description"]').content =
   'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.';
 document.getElementById('relTitle').textContent = (isGarage ? (v.grp||v.sub||'vehicles') : (v.cls||v.grp||'vehicles')).toLowerCase();
+
+// Per-vehicle JSON-LD (schema.org Car) — injected at render time
+(function(){
+  const ld = {
+    "@context": "https://schema.org",
+    "@type": "Car",
+    "name": v.name,
+    "brand": { "@type": "Brand", "name": v.maker || 'Unknown maker' },
+    "model": v.name,
+    "vehicleType": String(v.cls || v.grp || 'Vehicle'),
+    "url": location.origin + '/vehicle.html?id=' + encodeURIComponent(id) + (isGarage ? '&src=garage' : '&src=standout'),
+    "image": v.img ? new URL(v.img, location.origin).href : undefined,
+    "description": 'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.'
+  };
+  const s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+})();
 
 // Parameter bar
 const STAT_LABELS = [
