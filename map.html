@@ -168,7 +168,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .leaflet-control-attribution{background:rgba(10,10,18,.7)!important;color:var(--muted-2)!important;font-size:.6rem!important}
 .leaflet-control-attribution a{color:var(--muted)!important}
 
-.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:520;display:flex;flex-direction:column;align-items:center;gap:.34rem;min-width:46px;padding:.7rem .3rem;border-radius:0 12px 12px 0;background:rgba(14,14,24,.94);border:1px solid var(--line-2);border-left:0;backdrop-filter:blur(10px);font-size:.55rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
+.map-open{position:absolute;top:50%;left:0;transform:translateY(-50%);z-index:620;display:flex;flex-direction:column;align-items:center;gap:.3rem;min-width:34px;padding:.6rem .22rem;border-radius:0 12px 12px 0;background:rgba(14,14,24,.94);border:1px solid var(--line-2);border-left:0;backdrop-filter:blur(10px);font-size:.5rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;line-height:1;color:var(--text);box-shadow:6px 0 24px -8px rgba(0,0,0,.7);transition:background .2s,border-color .2s}
 .map-open span{writing-mode:vertical-rl;text-orientation:mixed}
 .map-open svg{color:var(--gold)}
 .map-open:hover{border-color:var(--gold);background:rgba(255,210,74,.14)}
@@ -179,13 +179,13 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .car-marker.sel img{transform:scale(1.6);filter:drop-shadow(0 0 9px rgba(255,210,74,.95)) drop-shadow(0 3px 4px rgba(0,0,0,.85))}
 
 /* anchored popup card — lives inside a Leaflet popup pinned to the selected marker */
-.detail-card{position:static;width:min(306px,calc(100vw - 48px));max-height:min(560px,calc(100vh - 140px));overflow-y:auto;background:rgba(14,14,24,.97);backdrop-filter:blur(12px);border:1px solid var(--line-2);border-radius:14px;box-shadow:0 26px 70px -18px rgba(0,0,0,.92);padding:.9rem .95rem}
+.detail-card{position:static;width:min(280px,calc(100vw - 48px));max-height:min(560px,calc(100vh - 140px));overflow-y:auto;background:rgba(14,14,24,.97);backdrop-filter:blur(12px);border:1px solid var(--line-2);border-radius:14px;box-shadow:0 26px 70px -18px rgba(0,0,0,.92);padding:.9rem .95rem}
 .detail-pop .leaflet-popup-content-wrapper{background:transparent;box-shadow:none;border-radius:0;padding:0;color:var(--text)}
 .detail-pop .leaflet-popup-content{margin:0;width:auto!important;line-height:inherit}
 .detail-pop .leaflet-popup-tip{display:none}
 /* fixed host for the heat card — heat items have no map anchor, so the card
    is a panel pinned inside the map area, immune to fly/zoom animations */
-.heat-card-host{position:absolute;top:56px;right:14px;z-index:640;display:none}
+.heat-card-host{position:absolute;top:56px;right:14px;z-index:560;display:none}
 .heat-card-host.show{display:block}
 .detail-card.no-photo .detail-photo{display:none}
 .detail-card.no-photo{padding-top:1rem}
@@ -200,6 +200,10 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .detail-card h2 a.detail-name-link[href]:not([href="#"]){cursor:pointer;text-decoration:underline;text-decoration-style:dashed;text-decoration-color:rgba(255,210,74,.55);text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
 .detail-card h2 a.detail-name-link[href]:not([href="#"]):hover{color:var(--gold);text-decoration-color:var(--gold)}
 .detail-area{font-size:.72rem;color:var(--cyan);font-weight:600;margin-bottom:.55rem}
+.detail-area[hidden]{display:none}
+.detail-share{position:absolute;top:.62rem;right:2.5rem;width:26px;height:26px;border-radius:6px;display:grid;place-items:center;color:var(--muted-2);border:1px solid var(--line);background:rgba(255,255,255,.04);transition:color .15s,border-color .15s,background .15s}
+.detail-share:hover{color:var(--gold);border-color:rgba(255,210,74,.55);background:rgba(255,210,74,.08)}
+.detail-share.ok{color:var(--green);border-color:rgba(70,224,138,.55)}
 .detail-row{display:flex;justify-content:space-between;gap:1rem;font-size:.72rem;padding:.28rem 0;border-top:1px dashed var(--line)}
 .detail-row span{color:var(--muted-2);flex:none}
 .detail-row b{font-weight:600;color:var(--text);text-align:right}
@@ -230,7 +234,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .legend-row span{display:flex;align-items:center;gap:.35rem;font-size:.66rem;color:var(--muted)}
 .legend-row i{width:11px;height:11px;border-radius:2px;background:var(--gold);display:inline-block}
 .map-hint{position:absolute;top:14px;right:70px;z-index:520;background:rgba(14,14,24,.86);border:1px solid var(--line);border-radius:9px;padding:.46rem .76rem;font-size:.66rem;color:var(--muted-2)}
-.scrim{position:absolute;inset:0;z-index:590;background:rgba(4,4,10,.55);opacity:0;pointer-events:none;transition:opacity .28s}
+.scrim{position:absolute;inset:0;z-index:590;background:transparent;opacity:0;pointer-events:none;transition:opacity .28s}
 
 /* ============ BROWSE-BY-TYPE SECTION ============ */
 .browse-section{padding:3.6rem 0 1rem}
@@ -279,9 +283,9 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   .sidebar{position:absolute;inset:0 auto 0 0;margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);border-right:1px solid var(--line-2)}
   .map-shell.side-open .sidebar{transform:none}
   .map-shell.side-open .scrim{opacity:1;pointer-events:auto}
-  .side-inner{width:min(86vw,var(--side-w))}
+  .side-inner{width:min(78vw,310px)}
   .map-open{transition:left .34s var(--ease),background .2s,border-color .2s}
-  .map-shell.side-open .map-open{left:min(86vw,var(--side-w))}
+  .map-shell.side-open .map-open{left:min(78vw,310px)}
   .map-legend{display:none}
   .map-hint{display:none}
   .heat-card-host{top:12px;right:12px}
@@ -376,6 +380,9 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     <div class="heat-card-host" id="heatCardHost">
       <div class="detail-card" id="detailCard" role="dialog" aria-label="Place details">
         <button class="detail-close" id="detailClose" aria-label="Close">×</button>
+        <button class="detail-share" id="dShare" aria-label="Copy link" title="Copy link to this place">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        </button>
         <img class="detail-photo" id="dPhoto" alt="">
         <span class="detail-tag" id="dTag">Class</span>
         <h2 id="dName"><a id="dNameLink" class="detail-name-link" href="#">Vehicle</a></h2>
@@ -386,11 +393,6 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
         <a class="detail-wlink" id="dHeatLink" href="#" hidden><span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span></a>
         <a class="detail-wlink" id="dEggLink" href="secrets.html" hidden><span>🥚 View all 68 easter eggs<small>Full list: triggers, rewards &amp; how to find them</small></span><span>→</span></a>
         <a class="detail-wlink" id="dCatLink" href="#" hidden><span>📍 View all<small>Full list with every location</small></span><span>→</span></a>
-        <div class="detail-row" id="rowEntry"><span>Entry</span><b id="dNum">—</b></div>
-        <div class="detail-row" id="rowCls"><span>Class</span><b id="dCls">—</b></div>
-        <div class="detail-row" id="rowEra"><span>Era</span><b id="dEra">—</b></div>
-        <div class="detail-row" id="rowCond"><span>Body</span><b id="dCond">—</b></div>
-        <div class="detail-row" id="rowState"><span>Status</span><b id="dState">—</b></div>
       </div>
     </div>
 
@@ -1541,19 +1543,10 @@ function fillVehicle(v){
   const nameLink = document.getElementById('dNameLink');
   nameLink.textContent = v.name;
   nameLink.href = 'vehicle.html?id=' + encodeURIComponent(v.id) + '&src=standout';
-  document.getElementById('dArea').textContent = v.region + (v.set ? ' · ' + v.set + ' set' : '');
+  const areaEl = document.getElementById('dArea');
+  areaEl.hidden = false;
+  areaEl.textContent = v.region + (v.set ? ' · ' + v.set + ' set' : '');
   document.getElementById('dWhere').textContent = v.where || ('Located in ' + v.region + '.');
-  document.getElementById('rowEntry').style.display = '';
-  document.getElementById('dNum').textContent = '#' + pad3(v.n) + ' / ' + VEHICLES.length;
-  const fill = (rowId, valId, val) => {
-    const row = document.getElementById(rowId);
-    row.style.display = val ? '' : 'none';
-    if (val) document.getElementById(valId).textContent = val;
-  };
-  fill('rowCls', 'dCls', v.cls);
-  fill('rowEra', 'dEra', v.era);
-  fill('rowCond', 'dCond', v.cond);
-  fill('rowState', 'dState', v.state);
 }
 
 /* Key-valuables chips for gang-operation cards. Matches each item in the
@@ -1606,7 +1599,11 @@ function fillPlace(it){
   const nameLink = document.getElementById('dNameLink');
   nameLink.textContent = it.name;
   nameLink.removeAttribute('href');
-  document.getElementById('dArea').textContent = GROUP_NAME[GROUP_OF[it.cat]] || 'Leonida';
+  /* weapon cards skip the group line — "Important" says nothing about a weapon */
+  const isWeaponCat = it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons';
+  const areaEl = document.getElementById('dArea');
+  areaEl.hidden = isWeaponCat;
+  if (!isWeaponCat) areaEl.textContent = GROUP_NAME[GROUP_OF[it.cat]] || 'Leonida';
   const kvRow = document.getElementById('dKv');
   const whereEl = document.getElementById('dWhere');
   /* gang operations split their card: story text above, key valuables as
@@ -1621,8 +1618,6 @@ function fillPlace(it){
     kvRow.hidden = true;
     kvRow.innerHTML = '';
   }
-  document.getElementById('rowEntry').style.display = 'none';
-  ['rowCls', 'rowEra', 'rowCond', 'rowState'].forEach(id => { document.getElementById(id).style.display = 'none'; });
   /* weapon spots get a shortcut to the full weapons list — unique weapons
      deep-link straight to that weapon's card on weapons.html */
   const wlink = document.getElementById('dWlink');
@@ -1675,6 +1670,7 @@ function showHeatCard(iid, latlng){
      detailCard from the document and getElementById inside it would fail */
   heatCardHost.appendChild(detailCard);
   heatCardId = iid;
+  setShare('?heatitem=' + encodeURIComponent(iid));
   document.getElementById('dWlink').hidden = true;
   document.getElementById('dEggLink').hidden = true;
   document.getElementById('dCatLink').hidden = true;
@@ -1691,10 +1687,9 @@ function showHeatCard(iid, latlng){
   const nameLink = document.getElementById('dNameLink');
   nameLink.textContent = it.name;
   nameLink.removeAttribute('href');
+  document.getElementById('dArea').hidden = false;
   document.getElementById('dArea').textContent = (sec ? sec.name + ' · ' : '') + it.n.toLocaleString('en-US') + ' spawn points';
   document.getElementById('dWhere').textContent = it.desc || ('Spawn heat layer for ' + it.name + ' across Leonida.');
-  document.getElementById('rowEntry').style.display = 'none';
-  ['rowCls', 'rowEra', 'rowCond', 'rowState'].forEach(id => { document.getElementById(id).style.display = 'none'; });
   /* heat cards link back to their source page: garage vehicles -> the vehicle
      detail page, animals -> the full animal list (pre-filtered to its class) */
   const hlink = document.getElementById('dHeatLink');
@@ -1746,6 +1741,7 @@ function select(id, fly){
 
   document.querySelectorAll('.poi-item').forEach(el => el.classList.toggle('active', el.dataset.id === id));
   scheduleRedraw();   /* selected pin gets a gold glow, drawn on the canvas */
+  setShare(isHeat ? '?heatitem=' + encodeURIComponent(it.cat) : '?focus=' + encodeURIComponent(id));
 
   if (fly){
     map.flyTo([it.y, it.x], Math.max(map.getZoom(), it.kind === 'vehicle' ? 6.5 : 5.6), { duration: .6 });
@@ -1802,6 +1798,37 @@ function closeDetail(){
 document.getElementById('detailClose').addEventListener('click', closeDetail);
 /* clicking anywhere on the map surface dismisses the card */
 map.on('click', closeDetail);
+
+/* ---------- Copy-link button ----------
+   Shares the exact spot: ?focus=<place id> (or ?heatitem=<heat id>), so a
+   pasted link lands any player straight on the same card. */
+let shareUrl = null;
+function setShare(query){
+  shareUrl = query ? location.origin + location.pathname + query : null;
+}
+const SHARE_LINK_SVG = document.getElementById('dShare').innerHTML;
+const SHARE_CHECK_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>';
+function fallbackCopy(text, done){
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); done(); } catch(e){}
+  document.body.removeChild(ta);
+}
+document.getElementById('dShare').addEventListener('click', () => {
+  if (!shareUrl) return;
+  const done = () => {
+    const btn = document.getElementById('dShare');
+    btn.classList.add('ok');
+    btn.innerHTML = SHARE_CHECK_SVG;
+    setTimeout(() => { btn.classList.remove('ok'); btn.innerHTML = SHARE_LINK_SVG; }, 1300);
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(shareUrl).then(done).catch(() => fallbackCopy(shareUrl, done));
+  } else fallbackCopy(shareUrl, done);
+});
 
 /* ---------- Sidebar collapse ---------- */
 const shell = document.getElementById('mapShell');
