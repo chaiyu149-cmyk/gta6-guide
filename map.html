@@ -1708,7 +1708,7 @@ function showHeatCard(iid, latlng){
     hlink.innerHTML = '<span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span>';
   } else if (iid.indexOf('animal-heatmap/') === 0) {
     hlink.hidden = false;
-    hlink.href = 'animals.html?cat=' + encodeURIComponent(it.group || 'animal-heatmap/其他');
+    hlink.href = 'animals.html?cat=' + encodeURIComponent(it.group || 'animal-heatmap/other');
     const grpName = (HEAT_GROUPS[it.group] || {}).name || '';
     hlink.innerHTML = '<span>🐾 Browse all animals<small>Full species list · ' + escapeHtml(grpName) + '</small></span><span>→</span>';
   } else {

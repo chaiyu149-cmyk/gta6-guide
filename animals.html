@@ -63,14 +63,14 @@ PageShell.mount('Guides');
 /* same eight animal heat-map classes as the interactive map, in the order
    requested: Hunting first, then Fish and Mammals, then the rest */
 const ORDER = [
-  'animal-heatmap/狩猎',
-  'animal-heatmap/钓鱼',
-  'animal-heatmap/哺乳类',
-  'animal-heatmap/鸟类',
-  'animal-heatmap/爬行动物与两栖动物',
-  'animal-heatmap/水生',
-  'animal-heatmap/猫狗',
-  'animal-heatmap/其他'
+  'animal-heatmap/hunting',
+  'animal-heatmap/fishing',
+  'animal-heatmap/mammals',
+  'animal-heatmap/birds',
+  'animal-heatmap/reptiles-amphibians',
+  'animal-heatmap/aquatic',
+  'animal-heatmap/cats-dogs',
+  'animal-heatmap/other'
 ];
 const BY_ID = {};
 ANIMAL_GROUPS.forEach(g => { BY_ID[g.id] = g; });
