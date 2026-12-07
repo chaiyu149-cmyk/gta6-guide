@@ -1975,7 +1975,11 @@ try {
   }
   /* arriving from a vehicle / animal page (?heat= / ?heatitem=): show ONLY the
      spawn heat layer — every place icon stays off */
-  const heatParam = params.get('heat');
+  /* legacy links used Chinese group ids — normalize to the English slugs */
+  const LEGACY_HEAT = {'哺乳类':'mammals','鸟类':'birds','爬行动物与两栖动物':'reptiles-amphibians','水生':'aquatic','钓鱼':'fishing','狩猎':'hunting','猫狗':'cats-dogs','其他':'other','超级跑车':'supercars','极限跑车':'hypercars','跑车':'sports-cars','经典跑车':'classic-sports','肌肉车':'muscle-cars','轿跑车':'coupes','轿车':'sedans','紧凑型车':'compacts','越野车':'off-road','皮卡':'pickups','敞篷车':'convertibles','豪华车':'luxury-cars','改装车':'custom-cars','经典车':'classics','电动车':'electric','摩托车':'motorcycles','四轮摩托车':'atvs','自行车':'bicycles','巴士':'buses','卡车':'trucks','厢型车':'vans','拖车':'trailers','工业载具':'industrial','公共事业用车':'utility','执法载具':'law-enforcement','直升机':'helicopters','飞机':'planes','无人机':'drones','船只':'boats'};
+  const fixHeatId = id => id.replace(/^((?:vehicle|animal)-heatmap\/)([\s\S]+)$/, (m, p, tail) => p + (LEGACY_HEAT[tail] || tail));
+  const heatParamRaw = params.get('heat');
+  const heatParam = heatParamRaw ? heatParamRaw.split(',').map(fixHeatId).join(',') : null;
   const heatItemParam = params.get('heatitem');
   if ((heatParam || heatItemParam) &&
       (heatParam || (typeof HEAT_ITEMS !== 'undefined' && HEAT_ITEMS[heatItemParam]))) {

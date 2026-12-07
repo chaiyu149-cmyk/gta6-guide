@@ -78,7 +78,10 @@ const GROUPS = ORDER.map(id => BY_ID[id]).filter(Boolean);
 const DEFAULT_ID = GROUPS[0].id;
 
 const params = new URLSearchParams(location.search);
-let current = GROUPS.some(g => g.id === params.get('cat')) ? params.get('cat') : DEFAULT_ID;
+/* legacy links used Chinese group ids (e.g. ?cat=animal-heatmap/鸟类) — map them to the new slugs */
+const LEGACY_CAT = {'哺乳类':'mammals','鸟类':'birds','爬行动物与两栖动物':'reptiles-amphibians','水生':'aquatic','钓鱼':'fishing','狩猎':'hunting','猫狗':'cats-dogs','其他':'other'};
+const rawCat = (params.get('cat') || '').replace(/^(animal-heatmap\/)([\s\S]+)$/, (m, p, tail) => p + (LEGACY_CAT[tail] || tail));
+let current = GROUPS.some(g => g.id === rawCat) ? rawCat : DEFAULT_ID;
 let query = '';
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
