@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta name="description" content="The Leonida Garage — every GTA 6 vehicle in one place. Filter 280 standout vehicles and 294 regular vehicles by body style, bikes, boats, aircraft and service vehicles.">
 <meta name="theme-color" content="#0a0a12">
 <title>GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd24a' d='M12 1l2.8 5.9 6.5.8-4.8 4.5 1.2 6.4L12 15.6l-5.7 3 1.2-6.4L2.7 7.7l6.5-.8z'/%3E%3C/svg%3E">
@@ -11,33 +11,122 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/pages.css">
+<style>
+/* ---- unified vehicle browser (garage.html only) ---- */
+.v-page.container{width:min(1200px,96vw)}
+@media(max-width:560px){.v-page.container{width:97vw}}
+.page-title{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.1rem);font-weight:400;
+  line-height:1.02;letter-spacing:.01em;text-transform:uppercase;
+  margin:1.6rem 0 1.3rem;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.page-title .n{font-family:var(--font-display);color:var(--muted-2);font-size:.42em;letter-spacing:0}
+
+/* filter block: NOT sticky — mobile screens are tight */
+.v-filter{margin:.2rem 0 1.2rem}
+.vtab-row{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.6rem}
+.vtab-scroll{display:flex;flex-wrap:wrap;gap:.42rem;flex:1;min-width:0}
+.vtab-scroll button{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:100px;
+  padding:.48rem .85rem;font-family:inherit;font-size:.75rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.vtab-scroll button:hover{border-color:var(--pink);color:var(--text)}
+.vtab-scroll button.on{background:linear-gradient(100deg,rgba(255,77,166,.22),rgba(160,107,255,.18));border-color:var(--pink);color:#fff}
+.vtab-scroll button b{font-size:.6rem;color:var(--muted-2);font-weight:700}
+.vtab-scroll button.on b{color:var(--gold)}
+.vtab-expand{flex:0 0 auto;min-width:6.4rem;justify-content:center;background:rgba(42,216,255,.1);
+  border:1px solid rgba(42,216,255,.42);border-radius:100px;
+  padding:.48rem .8rem;font-family:inherit;font-size:.74rem;font-weight:700;color:var(--cyan);
+  cursor:pointer;white-space:nowrap;display:none;-webkit-tap-highlight-color:transparent;outline:none}
+.vtab-expand:hover,.vtab-expand:active{background:rgba(42,216,255,.2)}
+
+/* source row (2 tabs) */
+.vtab-src{display:flex;gap:.45rem}
+.vtab-src button{flex:0 1 auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:.55rem 1rem;font-family:inherit;font-size:.8rem;font-weight:700;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.5rem}
+.vtab-src button:hover{border-color:var(--cyan);color:var(--text)}
+.vtab-src button.on{background:linear-gradient(110deg,rgba(42,216,255,.2),rgba(160,107,255,.16));border-color:var(--cyan);color:#fff}
+.vtab-src button b{font-size:.64rem;color:var(--muted-2);font-weight:700}
+.vtab-src button.on b{color:var(--gold)}
+
+.searchbar{margin:0 0 1.1rem}
+
+/* vehicle grid — wider cards, tighter gaps */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:.8rem;padding-bottom:1.6rem;overflow-anchor:none}
+.vcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
+.vcard:hover{transform:translateY(-4px);border-color:rgba(255,77,166,.5);box-shadow:0 16px 36px -18px rgba(255,77,166,.35)}
+.vcard.compare-on{border-color:var(--pink);box-shadow:0 0 0 2px rgba(255,77,166,.45),0 14px 34px -18px rgba(255,77,166,.5)}
+.vthumb{position:relative;aspect-ratio:16/9;background:#0d0d16;overflow:hidden}
+.vthumb img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform .35s var(--ease)}
+.vcard:hover .vthumb img{transform:scale(1.27)}
+.vcls{position:absolute;left:.3rem;bottom:.3rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);
+  border:1px solid var(--line-2);border-radius:4px;padding:.16rem .34rem;font-size:.54rem;
+  letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.vbody{padding:.72rem .85rem .85rem;display:flex;flex-direction:column;gap:.3rem}
+.vmaker{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.vbody h3{font-size:.95rem;font-weight:700;line-height:1.28}
+.vcard .cmp-btn{position:static;align-self:flex-end;margin-top:.18rem;background:rgba(255,255,255,.04);
+  border:1px solid var(--line-2);border-radius:999px;padding:.3rem .58rem;font-family:inherit;
+  font-size:.62rem;font-weight:700;letter-spacing:.03em;color:var(--muted);cursor:pointer;transition:.18s;backdrop-filter:none}
+.vcard .cmp-btn:hover{border-color:var(--pink);color:#fff}
+.vcard .cmp-btn.on{background:var(--pink);border-color:var(--pink);color:#180a12}
+
+/* integrated intro at the bottom */
+.v-about{margin:.4rem 0 1rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.1rem 1.25rem}
+.v-about h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .7rem;font-weight:700}
+.v-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.55rem}
+.v-about p:last-child{margin-bottom:0}
+.v-about b{color:var(--text)}
+
+/* mobile: 2 rows of tabs, first row scrolls + expand button */
+@media(max-width:760px){
+  .vtab-row{flex-wrap:nowrap;align-items:flex-start}
+  .vtab-scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .vtab-scroll::-webkit-scrollbar{display:none}
+  .vtab-scroll.open{flex-wrap:wrap;overflow:visible}
+  .vtab-expand{display:inline-flex}
+  .vgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem}
+  .vbody{padding:.6rem .68rem .72rem}
+  .vbody h3{font-size:.86rem}
+}
+@media(max-width:400px){
+  .vgrid{grid-template-columns:repeat(2,1fr);gap:.5rem}
+}
+</style>
 <meta property="og:site_name" content="GTA VI Guide">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide">
-<meta property="og:description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta property="og:description" content="The Leonida Garage — every GTA 6 vehicle in one place. Filter 280 standout vehicles and 294 regular vehicles by body style, bikes, boats, aircraft and service vehicles.">
 <meta property="og:image" content="assets/home-map-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GTA 6 Vehicles — All 574 Cars, Bikes, Boats &amp; Aircraft | GTA VI Guide">
-<meta name="twitter:description" content="The Leonida Garage — every GTA 6 vehicle by type. Browse the game's 280 standout vehicles plus cars, motorcycles, boats, aircraft and service vehicles with official in-game stats.">
+<meta name="twitter:description" content="The Leonida Garage — every GTA 6 vehicle in one place. Filter 280 standout vehicles and 294 regular vehicles by body style, bikes, boats, aircraft and service vehicles.">
 <meta name="twitter:image" content="assets/home-map-preview.jpg">
 </head>
 <body>
 <div id="siteHeader"></div>
 
-<div class="page-hero">
-  <img class="hero-art" src="assets/vehicles.jpg" alt="" aria-hidden="true">
-  <div class="container">
-    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>The Leonida Garage</span></div>
-    <div class="kicker">Progress / Vehicles</div>
-    <h1>GTA 6 <span class="grad">Vehicles</span> — The Leonida Garage</h1>
-    <p class="lead">Every ride in Vice City and beyond, sorted the way the game does it. Start with the exceptional cars, then dig into the full roster — each entry comes with its in-game speed, handling and strength figures.</p>
-    <div class="stat-row" id="heroStats"></div>
-  </div>
-</div>
+<div class="container v-page">
+  <h1 class="page-title">GTA 6 <span class="grad">Vehicles</span> <span class="n" id="secCount"></span></h1>
 
-<div class="container">
-  <h2 class="sec-title">Browse by <span style="color:var(--pink)">class</span> <span class="n">/ 6</span></h2>
-  <div class="garage-grid" id="garageGrid"></div>
+  <div class="v-filter">
+    <div class="vtab-row">
+      <div class="vtab-scroll" id="styleTabs"></div>
+      <button class="vtab-expand" id="styleExpand" type="button" aria-expanded="false">Expand ▾</button>
+    </div>
+    <div class="vtab-src" id="srcTabs"></div>
+  </div>
+
+  <div class="searchbar"><input id="q" type="search" placeholder="Search vehicles by name, maker or class…" autocomplete="off"></div>
+
+  <div class="vgrid" id="vehGrid"></div>
+
+  <div class="v-about">
+    <h2>About the Leonida Garage</h2>
+    <p>Every ride in Vice City and beyond, on one page. Switch between standout builds and the full roster, then narrow it down by body style — each card opens a full stat sheet with its in-game location.</p>
+    <p><b>Standout vehicles</b> are the 280 one-off builds the game lists under <b>Progress › Vehicles › Standout</b> — customized lowriders, street racers and wild builds, split into 25 themed sets. Getting in or scanning one discovers it; drive it to a Pay 'n' Spray and register it to keep it. They do not count toward the 100% scan goal, but discovering 100 vehicles unlocks the <b>Whip It Good</b> trophy, and all 16 Girlypop standouts unlock the Neon Jungle cheat.</p>
+    <p><b>Regular vehicles</b> are the 294 rides mapped across Leonida — supercars, sports cars, coupes, muscle, off-road, pickups, sedans, SUVs and vans, plus motorcycles, boats, aircraft and service vehicles. Each entry shows how many spawn points it has on the interactive map and opens a detail card with its in-game speed, handling and strength figures.</p>
+  </div>
 </div>
 
 <div id="siteFooter"></div>
@@ -45,60 +134,187 @@
 <script src="data/all-vehicles.js"></script>
 <script src="data/standout.js"></script>
 <script src="data/garage-vehicles.js"></script>
+<script src="assets/compare.js"></script>
 <script src="assets/page-shell.js"></script>
 <script>
 PageShell.mount('Vehicles');
 
-// Representative image + description for each class (original copy)
-const CLASS_INFO = {
-  'standout-vehicle': {title:'Standout Vehicles', tag:'gold', tagText:'280 STANDOUTS',
-    desc:'The 280 one-off machines the game lists under Progress › Vehicles › Standout — customized lowriders, street racers and wild builds, each with its own in-game performance figures. Filter by cars, bikes, boats or aircraft.',
-    img:'assets/garage-covers/standout-rides.webp'},
-  'cars': {title:'Cars', tag:'cyan', tagText:'145 MODELS',
-    desc:'Supercars, sports cars, coupes, muscle, off-road, pickups, sedans, SUVs and vans — every car on the map, split by body style so you can find the one you want.',
-    img:'assets/garage-covers/cars.webp'},
-  'moto': {title:'Motorcycles & Other', tag:'pink', tagText:'30 RIDES',
-    desc:'Sport bikes, dirt bikes, scooters, ATVs and even bicycles. When the traffic jams, these are the way through.',
-    img:'assets/garage-covers/moto.webp'},
-  'water': {title:'Watercraft', tag:'cyan', tagText:'32 BOATS',
-    desc:'From speedboats to jet skis — Leonida\'s coastline and Keys are made to be crossed at speed.',
-    img:'assets/garage-covers/water.webp'},
-  'air': {title:'Aircraft', tag:'gold', tagText:'22 CRAFT',
-    desc:'Planes, helicopters and drones for the views you can\'t get from the ground — and the quickest way out of a hot situation.',
-    img:'assets/garage-covers/air.webp'},
-  'service': {title:'Service Vehicles', tag:'pink', tagText:'65 RIDES',
-    desc:'Buses, trucks, trailers, emergency responders and industrial hardware. Built for a job, not for a joyride.',
-    img:'assets/garage-covers/service.webp'}
-};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
-// Feature card: Standout first, spanning the full row
-const ORDER = ['standout-vehicle','cars','moto','water','air','service'];
-const grid = document.getElementById('garageGrid');
-const nOf = key => key==='standout-vehicle' ? 280 : (GARAGE_CATS.find(c=>c.id===key)||{}).n;
+/* one shared style taxonomy across both data sources */
+const STYLE_TABS = [
+  {id:'all',      label:'All'},
+  {id:'super',    label:'Super'},
+  {id:'sport',    label:'Sports'},
+  {id:'coupe',    label:'Coupes'},
+  {id:'muscle',   label:'Muscle'},
+  {id:'offroad',  label:'Off-Road'},
+  {id:'pickup',   label:'Pickups'},
+  {id:'sedan',    label:'Sedans'},
+  {id:'suv',      label:'SUVs'},
+  {id:'van',      label:'Vans'},
+  {id:'moto',     label:'Bikes & Moto'},
+  {id:'water',    label:'Watercraft'},
+  {id:'air',      label:'Aircraft'},
+  {id:'service',  label:'Service'}
+];
+const SRC_TABS = [
+  {id:'standout', label:'Standout Vehicles'},
+  {id:'garage',   label:'Regular Vehicles'}
+];
 
-document.getElementById('heroStats').innerHTML = [
-  [GARAGE_VEHICLES.length + 280,'VEHICLES'],
-  [GARAGE_CATS.length,'CLASSES'],
-  [STANDOUTS.length,'STANDOUTS']
-].map(([n,l])=>`<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
+function dataOf(src){ return src==='standout' ? STANDOUTS : GARAGE_VEHICLES; }
+function catKey(v, src){
+  const group = String(src==='standout' ? v.group : v.cat).toLowerCase();
+  if (/motor|bike|moto/.test(group)) return 'moto';
+  if (/water|boat|watercraft/.test(group)) return 'water';
+  if (/air|plane|helic/.test(group)) return 'air';
+  if (/service/.test(group)) return 'service';
+  const sty = carStyleId(v);
+  if (sty==='other') return 'service';   /* standout Military / Utility / Truck */
+  return sty;
+}
+function countsOf(src){
+  const c={}; dataOf(src).forEach(v=>{const k=catKey(v,src); c[k]=(c[k]||0)+1;}); return c;
+}
 
-ORDER.forEach((key,i)=>{
-  const info = CLASS_INFO[key];
-  const href = 'category.html?cat=' + encodeURIComponent(key);
-  const card = document.createElement('a');
-  card.className = 'gcard' + (i===0?' feature':'');
-  card.href = href;
-  const img = info.img || ((GARAGE_VEHICLES.find(v=>v.cat===key && v.img) || {}).img || '');
-  card.innerHTML = `
-    <div class="bg" style="background-image:url('${img}')"></div>
-    <div class="inner">
-      <span class="tag ${info.tag}">${info.tagText}</span>
-      <h3>${info.title}</h3>
-      <p>${info.desc}</p>
-      <span class="go">Explore ${key==='standout-vehicle'?'standout vehicles':'this class'} →</span>
-    </div>`;
-  grid.appendChild(card);
-});</script>
+/* state from URL (deep-link friendly) */
+const params = new URLSearchParams(location.search);
+let src = params.get('src')==='garage' ? 'garage' : 'standout';
+let style = params.get('style') || 'all';
+if (!STYLE_TABS.some(t=>t.id===style)) style='all';
+let query='';
+
+const styleWrap = document.getElementById('styleTabs');
+const srcWrap   = document.getElementById('srcTabs');
+const grid      = document.getElementById('vehGrid');
+const qEl       = document.getElementById('q');
+const expandBtn = document.getElementById('styleExpand');
+
+function syncUrl(push){
+  const u=new URL(location.href);
+  u.searchParams.set('src',src);
+  if(style!=='all') u.searchParams.set('style',style); else u.searchParams.delete('style');
+  try{(push?history.pushState:history.replaceState).call(history,null,'',u.pathname+u.search);}catch(e){}
+}
+
+function buildStyleTabs(){
+  const c=countsOf(src);
+  styleWrap.innerHTML = STYLE_TABS.map(t=>
+    `<button type="button" data-st="${t.id}" class="${t.id===style?'on':''}">${t.label} <b>${t.id==='all'?dataOf(src).length:(c[t.id]||0)}</b></button>`
+  ).join('');
+  styleWrap.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    style=b.dataset.st; buildStyleTabs(); render(); syncUrl(true);
+  }));
+}
+function buildSrcTabs(){
+  srcWrap.innerHTML = SRC_TABS.map(t=>
+    `<button type="button" data-src="${t.id}" class="${t.id===src?'on':''}">${t.label} <b>${dataOf(t.id).length}</b></button>`
+  ).join('');
+  srcWrap.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    const next=b.dataset.src;
+    if(next===src) return;
+    src=next;
+    if(style!=='all' && !countsOf(src)[style]) style='all';
+    buildStyleTabs(); buildSrcTabs(); render(); syncUrl(true);
+  }));
+}
+
+/* expand / collapse all class tabs on mobile */
+expandBtn.addEventListener('click',()=>{
+  const open=styleWrap.classList.toggle('open');
+  expandBtn.setAttribute('aria-expanded',open?'true':'false');
+  expandBtn.textContent = open ? 'Collapse ▴' : 'Expand ▾';
+});
+
+function filteredList(){
+  let list=dataOf(src);
+  if(style!=='all') list=list.filter(v=>catKey(v,src)===style);
+  if(query){
+    list=list.filter(v=>[v.name,v.maker,v.cls,v.grp,v.group,v.set,v.where].join(' ').toLowerCase().includes(query));
+  }
+  return list;
+}
+
+function render(){
+  const list=filteredList();
+  document.getElementById('secCount').textContent='/ '+list.length;
+  if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different class or search term.</div>'; return; }
+  grid.innerHTML = list.map(it=>{
+    const maker = src==='standout'
+      ? `<span class="vmaker">${esc(it.maker)}${it.set?' · '+esc(it.set):''}</span>` : '';
+    const cls = it.cls || it.grp || (src==='standout'?it.group:'Vehicle') || 'Vehicle';
+    return `<a class="vcard" href="vehicle.html?id=${encodeURIComponent(it.id)}&src=${src}"
+      data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(it.img||'')}"
+      data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(cls)}">
+      <div class="vthumb">${it.img?`<img src="${it.img}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="vcls">${esc(cls)}</span></div>
+      <div class="vbody">${maker}<h3>${esc(it.name)}</h3><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+    </a>`;
+  }).join('');
+}
+
+/* ---- comparison (up to 4) ---- */
+const CMP_KEY='cmpSel';
+let cmpSel=[];
+try{ cmpSel=JSON.parse(sessionStorage.getItem(CMP_KEY)||'[]').slice(0,4); }catch(e){ cmpSel=[]; }
+const cmpBar=document.createElement('div');
+cmpBar.className='cmp-bar';
+cmpBar.innerHTML='<span class="cnt">Compare <b>0/4</b></span><button class="clr" type="button">Clear</button><button class="go" type="button" aria-disabled="true">Start comparison</button>';
+document.body.appendChild(cmpBar);
+function cmpSave(){ try{ sessionStorage.setItem(CMP_KEY,JSON.stringify(cmpSel)); }catch(e){} }
+function cmpUpdate(){
+  cmpBar.classList.toggle('show',cmpSel.length>0);
+  document.body.classList.toggle('cmp-has-bar',cmpSel.length>0);
+  cmpBar.querySelector('.cnt b').textContent=cmpSel.length+'/4';
+  cmpBar.querySelector('.go').setAttribute('aria-disabled',cmpSel.length<2?'true':'false');
+  grid.querySelectorAll('.vcard[data-vid]').forEach(card=>{
+    const on=cmpSel.some(v=>v.id===card.dataset.vid);
+    card.classList.toggle('compare-on',on);
+    const b=card.querySelector('.cmp-btn');
+    if(b){ b.classList.toggle('on',on); b.textContent=on?'✓ Added':'+ Compare'; }
+  });
+}
+cmpBar.querySelector('.clr').addEventListener('click',()=>{ cmpSel=[]; cmpSave(); cmpUpdate(); });
+cmpBar.querySelector('.go').addEventListener('click',()=>{
+  if(cmpSel.length<2) return;
+  CompareUI.open(cmpSel.map(v=>v.id),{
+    onChange(cars){
+      cmpSel=cars.map(v=>({id:v.id,name:v.name,img:v.img||'',maker:v.maker||'',cls:v.cls||v.grp||''}));
+      cmpSave(); cmpUpdate();
+    }
+  });
+});
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('.cmp-btn');
+  if(!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card=b.closest('.vcard'), id=card.dataset.vid;
+  const i=cmpSel.findIndex(v=>v.id===id);
+  if(i>=0) cmpSel.splice(i,1);
+  else if(cmpSel.length>=4){
+    if(b.animate) b.animate([{transform:'translateX(0)'},{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'translateX(0)'}],{duration:220});
+    return;
+  } else {
+    cmpSel.push({id,name:card.dataset.vname,img:card.dataset.vimg,maker:card.dataset.vmaker,cls:card.dataset.vcls});
+  }
+  cmpSave(); cmpUpdate();
+});
+new MutationObserver(cmpUpdate).observe(grid,{childList:true});
+
+qEl.addEventListener('input',()=>{ query=qEl.value.trim().toLowerCase(); render(); });
+
+buildStyleTabs();
+buildSrcTabs();
+render();
+
+window.addEventListener('popstate',()=>{
+  const p=new URLSearchParams(location.search);
+  src=p.get('src')==='garage'?'garage':'standout';
+  style=p.get('style')||'all';
+  if(!STYLE_TABS.some(t=>t.id===style)) style='all';
+  buildStyleTabs(); buildSrcTabs(); render();
+});
+</script>
 <script src="assets/search.js" defer></script>
 </body>
 </html>

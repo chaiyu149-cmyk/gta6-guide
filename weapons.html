@@ -12,20 +12,49 @@
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/pages.css">
 <style>
-/* weapon cards — light studio backdrop like the garage pages */
-.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.1rem;padding-bottom:2rem}
-.wcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s;display:flex;flex-direction:column;text-align:left;padding:0;font-family:inherit;color:var(--text)}
-.wcard:hover{transform:translateY(-5px);border-color:rgba(255,77,166,.5);box-shadow:0 18px 40px -18px rgba(255,77,166,.35)}
-.wcard .thumb{position:relative;height:130px;background:#d8d2e1;padding:.4rem;overflow:hidden}
+/* category tabs — same two-row, expandable, swipeable system as the garage */
+.v-page.container{width:min(1200px,96vw)}
+.page-title{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.1rem);font-weight:400;
+  line-height:1.02;letter-spacing:.01em;text-transform:uppercase;
+  margin:1.6rem 0 1.3rem;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.page-title .n{font-family:var(--font-display);color:var(--muted-2);font-size:.42em;letter-spacing:0}
+.w-filter{margin:.2rem 0 1.2rem}
+.vtab-row{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.6rem}
+.vtab-scroll{display:flex;flex-wrap:wrap;gap:.42rem;flex:1;min-width:0}
+.vtab-scroll button{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:100px;
+  padding:.48rem .85rem;font-family:inherit;font-size:.75rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.vtab-scroll button:hover{border-color:var(--pink);color:var(--text)}
+.vtab-scroll button.on{background:linear-gradient(100deg,rgba(255,77,166,.22),rgba(160,107,255,.18));border-color:var(--pink);color:#fff}
+.vtab-scroll button b{font-size:.6rem;color:var(--muted-2);font-weight:700}
+.vtab-scroll button.on b{color:var(--gold)}
+.vtab-expand{flex:0 0 auto;min-width:6.4rem;justify-content:center;background:rgba(42,216,255,.1);
+  border:1px solid rgba(42,216,255,.42);border-radius:100px;
+  padding:.48rem .8rem;font-family:inherit;font-size:.74rem;font-weight:700;color:var(--cyan);
+  cursor:pointer;white-space:nowrap;display:none;-webkit-tap-highlight-color:transparent;outline:none}
+.vtab-expand:hover,.vtab-expand:active{background:rgba(42,216,255,.2)}
+
+/* weapon cards — same tighter spacing and padding as the garage */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:.8rem;padding-bottom:1.6rem;overflow-anchor:none}
+.wcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;cursor:pointer;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s;
+  display:flex;flex-direction:column;text-align:left;padding:0;font-family:inherit;color:var(--text)}
+.wcard:hover{transform:translateY(-4px);border-color:rgba(255,77,166,.5);box-shadow:0 16px 36px -18px rgba(255,77,166,.35)}
+.wcard .thumb{position:relative;aspect-ratio:16/9;background:#d8d2e1;padding:.4rem;overflow:hidden}
 .wcard .thumb img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));transition:transform .35s var(--ease)}
-.wcard:hover .thumb img{transform:scale(1.07)}
-.wcard .cls{position:absolute;left:.55rem;top:.55rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);border:1px solid var(--line-2);border-radius:5px;padding:.2rem .45rem;font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
-.wcard .body{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
-.wcard .sub{font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--pink);font-weight:700}
-.wcard h3{font-size:.92rem;font-weight:700;line-height:1.25;margin:0}
-.wcard .meta{margin-top:auto;padding-top:.55rem;display:flex;align-items:center;justify-content:space-between;font-size:.66rem;color:var(--muted-2);border-top:1px solid var(--line)}
-.wcard .meta .dmg{color:var(--gold);font-weight:700}
-.wcard .meta .dmg.none{color:var(--muted-2);font-weight:600}
+.wcard:hover .thumb img{transform:scale(1.1)}
+.wcard .cls{position:absolute;left:.3rem;bottom:.3rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);
+  border:1px solid var(--line-2);border-radius:4px;padding:.16rem .34rem;font-size:.54rem;
+  letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.wcard .body{padding:.72rem .85rem .85rem;display:flex;flex-direction:column;gap:.3rem}
+.wcard .sub{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.wcard h3{font-size:.95rem;font-weight:700;line-height:1.28;margin:0}
+
+/* integrated intro at the bottom */
+.w-about{margin:.4rem 0 1rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.1rem 1.25rem}
+.w-about h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .7rem;font-weight:700}
+.w-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:0}
 
 /* side detail panel */
 .wpanel-backdrop{position:fixed;inset:0;background:rgba(5,5,10,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .22s;z-index:140}
@@ -52,6 +81,18 @@
 .wpanel .maplink:hover{background:linear-gradient(100deg,rgba(255,77,166,.32),rgba(160,107,255,.26))}
 .wpanel .maplink small{display:block;font-weight:400;color:var(--muted);font-size:.62rem;margin-top:.15rem}
 .wpanel .srcnote{font-size:.62rem;color:var(--muted-2);line-height:1.5}
+/* mobile: swipeable tabs + expand button, 2-per-row cards */
+@media(max-width:760px){
+  .vtab-row{flex-wrap:nowrap;align-items:flex-start}
+  .vtab-scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .vtab-scroll::-webkit-scrollbar{display:none}
+  .vtab-scroll.open{flex-wrap:wrap;overflow:visible}
+  .vtab-expand{display:inline-flex}
+  .wgrid{grid-template-columns:repeat(2,1fr);gap:.6rem}
+  .wcard .body{padding:.6rem .68rem .72rem}
+  .wcard h3{font-size:.86rem}
+}
+@media(max-width:400px){.v-page.container{width:97vw}}
 @media (max-width:640px){
   .wpanel{width:calc(100vw - 24px);max-height:90vh}
 }
@@ -69,26 +110,20 @@
 <body>
 <div id="siteHeader"></div>
 
-<div class="page-hero">
-  <img class="hero-art" src="assets/weapons-cover.webp" alt="" aria-hidden="true">
-  <div class="container">
-    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>Weapons</span></div>
-    <div class="kicker">Database · Leonida</div>
-    <h1>GTA 6 <span class="grad">Unique Weapons</span></h1>
-    <p class="lead">129 unique weapon variants hidden across Leonida — pistols, SMGs, rifles, shotguns, sniper rifles and melee. In-game stat scores come straight from the gun store menu; every card shows how to get the weapon and where it sits on the interactive map.</p>
-    <div class="stat-row">
-      <div class="st"><b>129</b><small>UNIQUE WEAPONS</small></div>
-      <div class="st"><b>6</b><small>CATEGORIES</small></div>
-      <div class="st"><b>120</b><small>WITH STATS</small></div>
+<div class="container v-page">
+  <h1 class="page-title">GTA 6 <span class="grad">Unique Weapons</span> <span class="n" id="secCount"></span></h1>
+  <div class="w-filter">
+    <div class="vtab-row">
+      <div class="vtab-scroll" id="filters"></div>
+      <button class="vtab-expand" id="catExpand" type="button" aria-expanded="false">Expand ▾</button>
     </div>
   </div>
-</div>
-
-<div class="container">
-  <h2 class="sec-title">Weapon <span style="color:var(--cyan)">collection</span> <span class="n" id="secCount"></span></h2>
-  <div class="filters" id="filters"></div>
   <div class="searchbar"><input type="search" id="q" placeholder="Search weapons…" aria-label="Search weapons"></div>
   <div class="wgrid" id="grid"></div>
+  <div class="w-about">
+    <h2>About GTA 6 Weapons</h2>
+    <p>129 unique weapon variants hidden across Leonida — pistols, SMGs, rifles, shotguns, sniper rifles and melee. In-game stat scores come straight from the gun store menu; every card shows how to get the weapon and where it sits on the interactive map.</p>
+  </div>
 </div>
 
 <div id="siteFooter"></div>
@@ -135,13 +170,13 @@ filters.innerHTML = CATS.map(c=>{
   const n = c.id==='all' ? WEAPONS.length : WEAPONS.filter(w=>w.cat===c.id).length;
   return `<button data-cat="${c.id}" class="${c.id===cat?'on':''}">${c.label} <b>${n}</b></button>`;
 }).join('');
-/* hard-cut the grid's first row under the sticky filter bar on tab switch */
-function alignGridTop(){
-  const g=document.getElementById('grid');if(!g)return;
-  const stickyTop=parseFloat(getComputedStyle(filters).top)||62;
-  const top=g.getBoundingClientRect().top+window.scrollY-(stickyTop+filters.offsetHeight+12);
-  if(window.scrollY>top)window.scrollTo({top:Math.max(0,top),behavior:'instant'});
-}
+/* expand / collapse all category tabs on mobile */
+const catExpand=document.getElementById('catExpand');
+catExpand.addEventListener('click',()=>{
+  const open=filters.classList.toggle('open');
+  catExpand.setAttribute('aria-expanded',open?'true':'false');
+  catExpand.textContent=open?'Collapse ▴':'Expand ▾';
+});
 filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
   cat=b.dataset.cat;
   filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat===cat));
@@ -149,7 +184,6 @@ filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
   if(cat==='all')u.searchParams.delete('cat');else u.searchParams.set('cat',cat);
   history.replaceState(null,'',u.pathname+u.search);
   render();
-  alignGridTop();
 }));
 
 const grid = document.getElementById('grid');
@@ -168,7 +202,6 @@ function render(){
       <div class="thumb"><img src="${w.img}" alt="${esc(w.n)}" loading="lazy"><span class="cls">${esc(catLabel)}</span></div>
       <div class="body"><span class="sub">${esc(w.sub||catLabel)}</span>
         <h3>${esc(w.n)}</h3>
-        <div class="meta"><span class="dmg ${w.stats?'':'none'}">${w.stats?'DMG '+w.stats.dmg:'MELEE'}</span><span>Details →</span></div>
       </div></button>`;
   }).join('');
   grid.querySelectorAll('.wcard').forEach(b=>b.addEventListener('click',()=>openPanel(b.dataset.i)));

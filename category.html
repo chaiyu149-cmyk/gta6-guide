@@ -423,15 +423,7 @@ function rerender(fn){
 }
 /* after a tab switch: hard-cut so the new list's first row sits right under the
    sticky filter bar; the bar itself never moves. No-op if we're above the grid. */
-function alignGridTop(){
-  const grid = document.getElementById('grid');
-  if (!grid) return;
-  /* fixed reference: sticky offset (62px) + bar height + breathing room */
-  const stickyTop = parseFloat(getComputedStyle(filters).top) || 62;
-  const bar = stickyTop + filters.offsetHeight + 12;
-  const top = grid.getBoundingClientRect().top + window.scrollY - bar;
-  if (window.scrollY > top) window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
-}
+function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
 
 /* hero stat chips */
 function buildStats(){
@@ -689,6 +681,7 @@ window.addEventListener('popstate', ()=>{
   render();
 });
 </script>
+<script src="assets/filter-tabs.js" defer></script>
 <script src="assets/search.js" defer></script>
 </body>
 </html>

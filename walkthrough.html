@@ -13,8 +13,8 @@
 <link rel="stylesheet" href="assets/pages.css">
 <style>
   body{overflow-anchor:none}
-  .ch-nav{position:sticky;top:62px;z-index:40;display:flex;gap:.5rem;flex-wrap:wrap;background:rgba(10,10,18,.94);backdrop-filter:blur(12px);padding:.7rem 0;margin:0;border-bottom:1px solid var(--line)}
-  .ch-nav a{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:100px;padding:.4rem .85rem;transition:.15s;white-space:nowrap}
+  .ch-nav{display:flex;gap:.42rem;flex-wrap:wrap;margin:.2rem 0 1.05rem}
+  .ch-nav a{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:100px;padding:.4rem .85rem;transition:.15s;white-space:nowrap;flex:0 0 auto}
   .ch-nav a:hover{color:#fff;border-color:var(--pink)}
   .ch-nav a b{color:var(--pink);font-weight:700;margin-right:.3rem}
 
@@ -59,7 +59,6 @@
     .mcard .body small{font-size:.66rem}
     .mcard .thumb .num{font-size:.7rem;left:.4rem;top:.4rem}
     .ch-head{flex-wrap:wrap}.ch-head .cnt{margin-left:0;text-align:left}
-    .ch-nav{top:56px}
     .chapter{scroll-margin-top:112px}
   }
 </style>
@@ -152,6 +151,7 @@ wrap.innerHTML = CHAPTERS.map(c=>{
 }).join('');
 
 </script>
+<script src="assets/filter-tabs.js" defer></script>
 <script src="assets/search.js" defer></script>
 </body>
 </html>

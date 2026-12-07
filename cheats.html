@@ -169,12 +169,7 @@ function paintFilters(){
     .concat(CHEAT_CATS.map(c=>({id:c.id,label:c.label,n:CHEATS.filter(x=>x.cat===c.id).length,color:c.color})));
   filters.innerHTML = tabs.map(t=>`<button type="button" data-cat="${t.id}" class="${t.id===activeCat?'on':''}">${esc(t.label)} <b>${t.n}</b></button>`).join('');
 /* hard-cut the list's first row under the sticky filter bar on tab switch */
-function alignGridTop(){
-  const g=document.getElementById('grid');if(!g)return;
-  const stickyTop=parseFloat(getComputedStyle(filters).top)||62;
-  const top=g.getBoundingClientRect().top+window.scrollY-(stickyTop+filters.offsetHeight+12);
-  if(window.scrollY>top)window.scrollTo({top:Math.max(0,top),behavior:'instant'});
-}
+function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
   filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
     activeCat = b.dataset.cat; paintFilters(); render(); syncUrl(); alignGridTop();
   }));
@@ -229,6 +224,7 @@ toggle.addEventListener('click',()=>{ confirmedOnly=!confirmedOnly; toggle.class
 
 paintFilters(); render();
 </script>
+<script src="assets/filter-tabs.js" defer></script>
 <script src="assets/search.js" defer></script>
 </body>
 </html>
