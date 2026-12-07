@@ -246,7 +246,15 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .browse-section{padding:3.6rem 0 1rem}
 .about-map{padding-top:2.6rem;padding-bottom:2.4rem}
 .about-map .am-h3{font-family:var(--font-display);font-style:italic;text-transform:uppercase;font-size:1.15rem;margin:1.6rem 0 .2rem;letter-spacing:.01em}
+.about-map .am-q{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin:1rem 0 .25rem;font-weight:700}
 .about-map .browse-lead b{color:var(--text)}
+.am-table{width:100%;max-width:560px;border-collapse:collapse;margin:.5rem 0 1rem;font-size:.8rem}
+.am-table th,.am-table td{border:1px solid var(--line);padding:.42rem .65rem;text-align:left;color:var(--muted)}
+.am-table th{background:rgba(255,77,166,.08);color:var(--pink);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.am-table td:nth-child(2){color:var(--gold);font-weight:700}
+.am-list{margin:.2rem 0 .8rem;padding-left:1.2rem;display:flex;flex-direction:column;gap:.32rem;max-width:640px}
+.am-list a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3);transition:.15s}
+.am-list a:hover{color:#fff;border-color:var(--pink)}
 .browse-lead{max-width:760px;color:var(--muted);font-size:.95rem;margin:.7rem 0 2rem;line-height:1.75}
 .browse-section .sec-eyebrow{font-weight:700;font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:var(--pink);display:flex;align-items:center;gap:.55rem}
 .browse-section .sec-eyebrow::before{content:"";width:20px;height:2px;background:linear-gradient(90deg,var(--pink),transparent);flex:none}
@@ -329,6 +337,27 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
       "about": { "@id": "https://gta6lore.com/#videogame" },
       "primaryImageOfPage": "https://gta6lore.com/assets/home-map-preview.jpg",
       "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gta6lore.com/map#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the GTA 6 interactive map free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The full map — all 3,756 markers, 103 categories and the animal heatmaps — is free to browse with no login and no paywall." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the biggest city on the GTA 6 map?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Vice City is the largest urban area on the Leonida map, and it holds most of the game's safehouses, shops and nightclubs. The rest of the state — the Keys, Port Gellhorn and the swamps — is dotted with collectibles, events and standout vehicle spawns." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the map coordinates come from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide." }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -463,15 +492,44 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     <p class="browse-lead">This interactive GTA 6 map covers the full state of Leonida — the entire playable world of Grand Theft Auto VI. It catalogs 3,756 marked locations across 103 categories, and every one of them is free to browse with no login and no ads in the way.</p>
 
     <h3 class="am-h3">What you can find on the GTA 6 map</h3>
-    <p class="browse-lead">The map tracks everything Grand Theft Auto VI players need to plan a session: safehouses and hideouts in Vice City, standout vehicles at their spawn points, unique weapons, 299 collectible cards, 105 random events, fishing spots, gyms, nightclubs, stunt jumps and much more. Each marker opens a detail card with the place name, the region it sits in, a short description of where to find it, and a direct link to a full guide page when one exists.</p>
-    <p class="browse-lead">Beyond fixed locations, the map includes animal heatmaps built from 594 spawn groups — alligators in the Leonida swamps, flamingos on the beaches, and every species the tracking app records. The heatmap layer shows where each species is densest, so you can plan hunting, photo challenges or just avoid the gators.</p>
+    <p class="browse-lead">The map tracks every point of interest in Grand Theft Auto VI — 3,756 markers across 103 categories. That includes safehouses and hideouts in Vice City, standout vehicles at their spawn points, unique weapons, 299 collectible cards, 105 random events, fishing spots, gyms, nightclubs, stunt jumps and much more. Each marker opens a detail card with the place name, the region it sits in, a short description of where to find it, and a direct link to a full guide page when one exists.</p>
+    <p class="browse-lead">The map also includes animal heatmaps built from 594 spawn groups. Alligators in the Leonida swamps, flamingos on the beaches, and every species the tracking app records are rendered as density layers, so you can plan hunting, photo challenges or just avoid the gators.</p>
 
-    <h3 class="am-h3">How to use the interactive map</h3>
-    <p class="browse-lead">Use the left sidebar to toggle categories on and off, or hit <b>Show all</b> and <b>Hide all</b> to reset the view in one click. The search box filters every category and place by name, so typing "card" or "safehouse" narrows the map instantly. Scroll to zoom from the full state down to a single alley in Vice City, and click any marker for details. Every filtered view has its own shareable link — bookmark map.html?cats=card-jack-of-hearts and send it to your crew so everyone looks at the same layer.</p>
+    <h3 class="am-h3">The map at a glance</h3>
+    <table class="am-table">
+      <thead><tr><th>What's on it</th><th>Count</th></tr></thead>
+      <tbody>
+        <tr><td>Marked locations</td><td>3,756</td></tr>
+        <tr><td>Categories</td><td>103</td></tr>
+        <tr><td>Collectible cards</td><td>299</td></tr>
+        <tr><td>Random events</td><td>105</td></tr>
+        <tr><td>Standout vehicle spawns</td><td>280</td></tr>
+        <tr><td>Unique weapons</td><td>129</td></tr>
+        <tr><td>Easter eggs</td><td>68</td></tr>
+        <tr><td>Animal heatmaps</td><td>594 spawn groups</td></tr>
+      </tbody>
+    </table>
+    <p class="browse-lead">Popular layers to start with:</p>
+    <ul class="am-list">
+      <li><a href="map.html?cats=standout-vehicle">Standout vehicles</a> — all 280 one-off builds</li>
+      <li><a href="map.html?cats=unique-weapon">Unique weapons</a> — all 129 pickups</li>
+      <li><a href="map.html?cats=easter-egg">Easter eggs</a> — all 68 secrets</li>
+      <li><a href="map.html?group=cards">Collectible cards</a> — 299 cards in 18 series</li>
+      <li><a href="map.html?cats=random-event">Random events</a> — 105 world events</li>
+      <li><a href="map.html?cats=meditation">Meditation spots</a> — all 10 locations</li>
+    </ul>
+
+    <h3 class="am-h3">How do you use the interactive map?</h3>
+    <p class="browse-lead">Toggle categories in the left sidebar, or hit <b>Show all</b> and <b>Hide all</b> to reset the view in one click. The search box filters every category and place by name, so typing "card" or "safehouse" narrows the map instantly. Scroll to zoom from the full state down to a single alley in Vice City, and click any marker for details. Every filtered view has its own shareable link — bookmark map.html?cats=card-jack-of-hearts and send it to your crew so everyone looks at the same layer.</p>
     <p class="browse-lead">On phones the sidebar folds away so the map fills the screen; tap the Browse button to bring it back. Your category selection is remembered between visits, so the map reopens exactly how you left it.</p>
 
-    <h3 class="am-h3">Built for GTA 6 players, updated with the game</h3>
-    <p class="browse-lead">Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide — the vehicles database, cheat codes list and easter egg catalog all link back to the exact spot on the map where you use them.</p>
+    <h3 class="am-h3">GTA 6 map FAQ</h3>
+    <h4 class="am-q">Is the GTA 6 interactive map free?</h4>
+    <p class="browse-lead">Yes. The full map — all 3,756 markers, 103 categories and the animal heatmaps — is free to browse with no login and no paywall.</p>
+    <h4 class="am-q">What is the biggest city on the GTA 6 map?</h4>
+    <p class="browse-lead">Vice City is the largest urban area on the Leonida map, and it holds most of the game's safehouses, shops and nightclubs. The rest of the state — the Keys, Port Gellhorn and the swamps — is dotted with collectibles, events and standout vehicle spawns.</p>
+    <h4 class="am-q">Where do the map coordinates come from?</h4>
+    <p class="browse-lead">Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide.</p>
   </div>
 </section>
 </main>

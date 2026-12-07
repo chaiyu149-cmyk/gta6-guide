@@ -86,6 +86,12 @@
 .v-about .v-links a:hover{color:#fff;border-color:var(--pink)}
 .v-about .v-faq-q{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin:.9rem 0 .3rem;font-weight:700}
 .v-about .v-faq-a{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.4rem}
+.v-table{width:100%;max-width:560px;border-collapse:collapse;margin:.3rem 0 .6rem;font-size:.8rem}
+.v-table th,.v-table td{border:1px solid var(--line);padding:.42rem .65rem;text-align:left;color:var(--muted)}
+.v-table th{background:rgba(42,216,255,.08);color:var(--cyan);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.v-table td:nth-child(2){color:var(--gold);font-weight:700}
+.v-srcnote{font-size:.72rem;color:var(--muted-2);margin-top:.6rem}
+.v-srcnote a{color:var(--muted)}
 
 /* mobile: 2 rows of tabs, first row scrolls + expand button */
 @media(max-width:760px){
@@ -124,6 +130,27 @@
       "isPartOf": { "@id": "https://gta6lore.com/#website" },
       "about": { "@id": "https://gta6lore.com/#videogame" },
       "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gta6lore.com/garage#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many vehicles are in GTA 6?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The full roster we track is 574 rides: 280 standout vehicles listed under Progress › Vehicles › Standout, plus 294 regular vehicles mapped across Leonida. Rockstar may add more with post-launch updates, and this page is refreshed whenever the count changes." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are standout vehicles in GTA 6?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Standout vehicles are the 280 one-off, custom builds the game tracks separately from the regular roster — 25 themed sets like Girlypop, lowriders and street racers. Getting in or scanning one discovers it, and discovering 100 of them unlocks the Whip It Good trophy." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do vehicles count toward 100% completion?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Scanning standout vehicles does not count toward the 100% scan goal, but discovering 100 standouts unlocks the Whip It Good trophy, and discovering all 16 Girlypop standouts unlocks the Neon Jungle cheat." }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -181,6 +208,20 @@
     <p class="v-faq-a">Standout vehicles are the 280 one-off, custom builds the game tracks separately from the regular roster — 25 themed sets like Girlypop, lowriders and street racers. Getting in or scanning one discovers it, and discovering 100 of them unlocks the Whip It Good trophy.</p>
     <h3 class="v-faq-q">Do vehicles count toward 100% completion?</h3>
     <p class="v-faq-a">No. Scanning standout vehicles does not count toward the 100% scan goal, but discovering 100 standouts unlocks the Whip It Good trophy, and discovering all 16 Girlypop standouts unlocks the Neon Jungle cheat.</p>
+
+    <h2>The Leonida garage at a glance</h2>
+    <table class="v-table">
+      <thead><tr><th>What you get</th><th>Count</th></tr></thead>
+      <tbody>
+        <tr><td>Standout vehicles (25 themed sets)</td><td>280</td></tr>
+        <tr><td>Regular vehicles mapped across Leonida</td><td>294</td></tr>
+        <tr><td>Total roster tracked on this page</td><td>574</td></tr>
+        <tr><td>Body-style filters (Super, Sports, Muscle…)</td><td>13</td></tr>
+        <tr><td>Standouts needed for the Whip It Good trophy</td><td>100</td></tr>
+        <tr><td>Girlypop standouts for the Neon Jungle cheat</td><td>16</td></tr>
+      </tbody>
+    </table>
+    <p class="v-srcnote">GTA VI Guide is an unofficial fan project — see our <a href="about.html">About page</a> and <a href="contact.html">Contact page</a> for who we are.</p>
   </div>
 </main>
 
