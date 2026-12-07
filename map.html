@@ -193,6 +193,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .detail-photo[data-hidden]{display:none}
 .detail-close{position:absolute;top:.62rem;right:.68rem;width:26px;height:26px;border-radius:6px;display:grid;place-items:center;color:var(--muted-2);font-size:1.1rem;line-height:1}
 .detail-close:hover{color:#fff;background:rgba(255,255,255,.08)}
+.detail-tag-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-right:1.3rem}
 .detail-tag{display:inline-block;font-size:.58rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.32em .72em;border-radius:999px;line-height:1;background:rgba(255,210,74,.16);color:var(--gold)}
 .detail-card h3{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.1rem;line-height:1.08;margin:.5rem 0 .15rem;padding-right:1.3rem}
 .detail-card h2#dName{font-size:1.17rem;font-weight:700;margin:.2rem 0 .55rem}
@@ -201,7 +202,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .detail-card h2 a.detail-name-link[href]:not([href="#"]):hover{color:var(--gold);text-decoration-color:var(--gold)}
 .detail-area{font-size:.72rem;color:var(--cyan);font-weight:600;margin-bottom:.55rem}
 .detail-area[hidden]{display:none}
-.detail-share{position:absolute;top:.62rem;right:2.5rem;width:26px;height:26px;border-radius:6px;display:grid;place-items:center;color:var(--muted-2);border:1px solid var(--line);background:rgba(255,255,255,.04);transition:color .15s,border-color .15s,background .15s}
+.detail-share{position:static;flex:none;width:26px;height:26px;border-radius:7px;display:grid;place-items:center;color:var(--muted-2);border:1px solid var(--line);background:rgba(255,255,255,.04);transition:color .15s,border-color .15s,background .15s}
 .detail-share:hover{color:var(--gold);border-color:rgba(255,210,74,.55);background:rgba(255,210,74,.08)}
 .detail-share.ok{color:var(--green);border-color:rgba(70,224,138,.55)}
 .detail-row{display:flex;justify-content:space-between;gap:1rem;font-size:.72rem;padding:.28rem 0;border-top:1px dashed var(--line)}
@@ -283,9 +284,10 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   .sidebar{position:absolute;inset:0 auto 0 0;margin-left:0!important;transform:translateX(-101%);transition:transform .34s var(--ease);border-right:1px solid var(--line-2)}
   .map-shell.side-open .sidebar{transform:none}
   .map-shell.side-open .scrim{opacity:1;pointer-events:auto}
-  .side-inner{width:min(78vw,310px)}
+  .side-inner{width:min(75vw,300px)}
   .map-open{transition:left .34s var(--ease),background .2s,border-color .2s}
-  .map-shell.side-open .map-open{left:min(78vw,310px)}
+  /* float just OUTSIDE the sidebar's right border, like the reference tab */
+  .map-shell.side-open .map-open{left:calc(min(75vw,300px) + 5px)}
   .map-legend{display:none}
   .map-hint{display:none}
   .heat-card-host{top:12px;right:12px}
@@ -380,11 +382,13 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     <div class="heat-card-host" id="heatCardHost">
       <div class="detail-card" id="detailCard" role="dialog" aria-label="Place details">
         <button class="detail-close" id="detailClose" aria-label="Close">×</button>
-        <button class="detail-share" id="dShare" aria-label="Copy link" title="Copy link to this place">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        </button>
         <img class="detail-photo" id="dPhoto" alt="">
-        <span class="detail-tag" id="dTag">Class</span>
+        <div class="detail-tag-row">
+          <span class="detail-tag" id="dTag">Class</span>
+          <button class="detail-share" id="dShare" aria-label="Copy link" title="Copy link to this place">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </button>
+        </div>
         <h2 id="dName"><a id="dNameLink" class="detail-name-link" href="#">Vehicle</a></h2>
         <div class="detail-area" id="dArea">—</div>
         <p class="detail-note" id="dWhere">—</p>
