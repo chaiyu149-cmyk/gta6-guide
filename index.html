@@ -211,19 +211,6 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
   margin-bottom:1.2rem;
 }
 .hero-sub b{color:var(--text)}
-.hero-stats{display:flex;flex-wrap:wrap;gap:2.4rem;border-top:1px solid var(--line);padding-top:1.6rem;margin-top:1.8rem}
-.stat b{display:block;font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:400;line-height:1;color:#fff}
-.stat b em{font-style:italic;color:var(--pink);font-family:var(--font-body);font-weight:700;font-size:.62em;vertical-align:top}
-.stat span{font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);font-weight:600}
-.stat-note{margin-top:.9rem;font-size:.7rem;color:var(--muted-2);letter-spacing:.04em}
-.scroll-cue{
-  position:absolute;left:50%;bottom:26px;transform:translateX(-50%);
-  display:flex;flex-direction:column;align-items:center;gap:.5rem;
-  color:var(--muted-2);font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;
-}
-.scroll-cue i{width:1px;height:46px;background:linear-gradient(var(--muted-2),transparent);position:relative;overflow:hidden}
-.scroll-cue i::after{content:"";position:absolute;top:-50%;left:0;width:100%;height:50%;background:#fff;animation:cue 1.8s var(--ease) infinite}
-@keyframes cue{to{top:120%}}
 .palm{position:absolute;z-index:-1;opacity:.85;pointer-events:none}
 .palm-l{left:-26px;bottom:0}
 .palm-r{right:-20px;bottom:0;transform:scaleX(-1)}
@@ -478,7 +465,6 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 @media (max-width:620px){
   .gcard-grid{grid-template-columns:1fr}
   .cat-grid{grid-template-columns:repeat(2,1fr)}
-  .hero-stats{gap:1.4rem 1.8rem}
   section{padding:3.8rem 0}
 }
 @media (prefers-reduced-motion:reduce){
@@ -589,13 +575,6 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
         </a>
       </div>
 
-      <div class="hero-stats" data-page-node-id="GDADnDLCLHjhaEGsqoSq3G">
-        <div class="stat" data-page-node-id="ApoJKFoodCtC9v6DqEK6CB"><b data-page-node-id="P1RGE5vzZsyjA7GnlMrDB5">3,756</b><span data-page-node-id="pTekeB3CWgnJg3AyWS3PcW">Map spots</span></div>
-        <div class="stat" data-page-node-id="WHoxnmwWBCbZ7xRmzPwCX5"><b data-page-node-id="IhkT2Wup80uorHWjmGKE0Y">280</b><span data-page-node-id="7seBqy4fYW5mFRF24CpKuU">Standout vehicles</span></div>
-        <div class="stat" data-page-node-id="gpsd3iYqmts7q1YXpPyQn6"><b data-page-node-id="RPAO60KWojoZyZKH6mlB5J">61</b><span data-page-node-id="yPxvmKSfNd20WDUtB1Aw50">Cheat codes</span></div>
-        <div class="stat" data-page-node-id="BrYfobDKrIVtkQ8byyxOPu"><b data-page-node-id="mMM186zTdk4U3XxxijhsYu">129</b><span data-page-node-id="XDWLiRkGQgpBRh2fsEj1f7">Unique weapons</span></div>
-      </div>
-      <p class="stat-note" data-page-node-id="z68TnaWA0BH5A8eaDVuITh">* Live counts from our own database — verified in-game and updated as Rockstar patches the game.</p>
     </div>
   </div>
 
@@ -612,7 +591,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     </svg>
   </div>
 
-  <div class="scroll-cue" aria-hidden="true" data-page-node-id="nJhmzHJgSkRTGXpAmzvOnL"><i data-page-node-id="oObeDh66zW6eBI2SczM9Jc"></i>Scroll</div>
+  <div class="scroll-cue" aria-hidden="true" hidden><i></i></div>
 </div>
 
 <!-- ======== NEWS TICKER ======== -->
