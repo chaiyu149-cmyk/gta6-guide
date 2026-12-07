@@ -17,6 +17,14 @@
 <link rel="stylesheet" href="assets/pages.css">
 <style>
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;padding-bottom:2rem}
+.v-about{border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.1rem 1.25rem;margin-bottom:1.4rem}
+.v-about h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .7rem;font-weight:700}
+.v-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin:0 0 .55rem}
+.v-about .v-links{margin:.2rem 0 .4rem;padding-left:1.1rem;display:flex;flex-direction:column;gap:.3rem}
+.v-about .v-links a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.v-about .v-links a:hover{color:#fff;border-color:var(--pink)}
+.v-srcnote{font-size:.72rem;color:var(--muted-2);margin-top:.6rem}
+.v-srcnote a{color:var(--muted)}
 .rel-grid .card .thumb{aspect-ratio:16/9}
 .fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem;margin:1rem 0}
 .fact{border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;background:rgba(255,255,255,.015)}
@@ -73,7 +81,18 @@
 
   <h2 class="sec-title">More <span style="color:var(--pink)" id="relTitle">vehicles</span> <span class="n">/ similar</span></h2>
   <div class="rel-grid" id="related"></div>
-</div>
+
+  <div class="v-about" style="margin-top:1.4rem">
+    <h2>About the GTA 6 vehicles database</h2>
+    <p>Every vehicle page shows the in-game stat scores from the Progress menu — speed, acceleration, road handling, off-road handling and strength — plus its class, maker and every recorded spawn location on the interactive map. Standout builds also list their themed set and how to discover them.</p>
+    <ul class="v-links">
+      <li><a href="garage.html">Back to the full vehicles database — 574 rides</a></li>
+      <li><a href="map.html?cats=standout-vehicle">Standout vehicle spawns on the interactive map</a></li>
+      <li><a href="cheats.html">Cheat codes — all 61 inputs</a></li>
+    </ul>
+    <p class="v-srcnote">GTA VI Guide is an unofficial fan project — see our <a href="about.html">About page</a> and <a href="contact.html">Contact page</a> for who we are.</p>
+  </div>
+</main>
 
 <div id="siteFooter"></div>
 

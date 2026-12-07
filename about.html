@@ -29,9 +29,49 @@
   .stat-row b{display:block;font-family:var(--font-display);font-size:1.7rem;color:#fff;line-height:1.1}
   .stat-row span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://gta6lore.com/about#webpage",
+      "url": "https://gta6lore.com/about",
+      "name": "About Us",
+      "description": "Who is behind GTA VI Guide — an independent, fan-made Grand Theft Auto VI reference. What we cover, how the data is verified and how to reach us.",
+      "isPartOf": {
+        "@id": "https://gta6lore.com/#website"
+      },
+      "about": {
+        "@id": "https://gta6lore.com/#videogame"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/about#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://gta6lore.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div id="siteHeader"></div>
+
+<main id="mainContent">
 
 <div class="page-hero">
   <div class="container">
@@ -67,6 +107,8 @@
     <p>Found a wrong location, a missing vehicle or a bug? We genuinely want to hear it — use the <a href="contact.html">Submit a Tip</a> page and we'll verify and fix it.</p>
   </div>
 </div>
+
+</main>
 
 <div id="siteFooter"></div>
 <script src="assets/page-shell.js"></script>
