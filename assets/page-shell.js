@@ -36,6 +36,7 @@
           <li><a href="map.html">Interactive Map</a></li></ul></div>
         <div class="foot"><h4>Community</h4><ul>
           <li><a href="news.html">News</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="index.html#top">Most Wanted</a></li>
           <li><a href="contact.html">Submit a Tip</a></li></ul></div>
         <div class="foot"><h4>Vehicles</h4><ul>
