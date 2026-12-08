@@ -28,6 +28,11 @@
 .rel-grid .card .thumb{aspect-ratio:16/9}
 .fact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem;margin:1rem 0}
 .fact{border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;background:rgba(255,255,255,.015)}
+.money-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem;margin:.9rem 0}
+.money-grid .fact{background:rgba(255,255,255,.03)}
+.money-grid .fact b{color:var(--gold,#ffd36a);font-size:.95rem}
+.money-grid .fact small{display:block;margin-bottom:.15rem}
+@media(max-width:560px){.money-grid{grid-template-columns:1fr}}
 .fact small{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2)}
 .fact b{font-size:.82rem;color:var(--text);font-weight:600}
 .map-link{display:inline-flex;align-items:center;gap:.4rem;margin-top:.7rem;font-size:.8rem;font-weight:700;color:var(--cyan);text-decoration:none}
@@ -234,7 +239,16 @@ function whereText(v){
   if(!w) return 'This vehicle appears across Leonida — check the interactive map for known spawn points.';
   return w;
 }
-const priceHTML = v.price ? `<div class="price-box"><span>Register / sell value:</span> <b>${esc(v.price)}</b></div>` : '';
+const money = n => n != null ? '$' + Number(n).toLocaleString('en-US') : null;
+const storageLabel = n => n == null ? null : `${n} slot${n===1?'':'s'}`;
+const moneyFacts = [
+  ['Stash storage', storageLabel(v.storage)],
+  ['Cost to register', money(v.regFee)],
+  ['Sell value', money(v.sellPrice)]
+].filter(([k,val])=>val);
+const priceHTML = moneyFacts.length
+  ? `<div class="money-grid">${moneyFacts.map(([k,val])=>`<div class="fact"><small>${esc(k)}</small><b>${esc(val)}</b></div>`).join('')}</div>`
+  : (v.price ? `<div class="price-box"><span>Price note:</span> <b>${esc(v.price)}</b></div>` : '');
 
 // Dedicated fact cards
 let factsHTML = '';
