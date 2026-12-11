@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<base href="/ja/">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="299 collectible cards across 18 series so far, marked on the Leonida interactive map. マップを開いて、それぞれがどこにあるかを確認してください。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 コレクションカード — 299 コレクション · 18 series | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/category/cards/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* place cards: title-first layout, small inline icon, full description, map link only */
+.card.place{cursor:default}
+.card.place .body{gap:.45rem}
+.card.place .body h3{display:flex;align-items:center;gap:.5rem;font-size:1rem;line-height:1.3}
+.card.place .body h3 .pico{width:22px;height:22px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.card.place .body .maker{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.card.place .body p{display:block;-webkit-line-clamp:unset;-webkit-box-orient:unset;overflow:visible;font-size:.78rem;line-height:1.55}
+.card.place.weapon .thumb{height:150px;background:#d8d2e1;padding:.45rem}
+.card.place.weapon .thumb img{width:100%;height:100%;object-fit:contain;filter:none}
+.maplink{margin-left:auto;flex:0 0 auto;font-size:.72rem;font-weight:600;letter-spacing:.03em;color:var(--cyan);text-decoration:none;border:1px solid rgba(90,200,255,.32);background:rgba(90,200,255,.08);padding:.38rem .7rem;border-radius:8px;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.maplink:hover{background:rgba(90,200,255,.18);color:#fff;border-color:rgba(90,200,255,.55)}
+/* series headings inside a grouped listing (e.g. the 18 collectible-card sets) */
+.series-head{grid-column:1/-1;display:flex;align-items:center;gap:.55rem;margin:1.7rem 0 .15rem;padding:0 0 .5rem;border-bottom:1px solid var(--line)}
+.series-head:first-child{margin-top:.2rem}
+.series-head img{width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.series-head b{font-family:var(--font-display);font-weight:400;font-size:1.02rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.series-head small{margin-left:auto;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);white-space:nowrap}
+/* 3 columns on desktop, 2 on tablet/mobile — place listings only */
+.grid.pl{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1020px){.grid.pl{grid-template-columns:repeat(2,1fr)}}
+/* random-event descriptions are long — one full-width card per row on phones */
+@media (max-width:760px){.grid.pl.single-mobile{grid-template-columns:1fr}}
+.card .body p{color:var(--muted)}
+.filters .fbreak{flex-basis:100%;height:0;margin:0;padding:0;border:0;background:none}
+/* ---- in-page category guide ---- */
+.cat-guide{margin:0 0 1.6rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.05rem 1.2rem 1.1rem}
+.cat-guide h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .65rem;font-weight:700}
+.cat-guide ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.cat-guide li > b{display:block;font-size:.78rem;color:var(--text);margin-bottom:.15rem;letter-spacing:.02em}
+.cat-guide li p{margin:0;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.cat-guide li a{color:var(--cyan)}
+.subcat-note{font-size:.8rem;color:var(--muted);margin:-.6rem 0 1.4rem}
+/* stop the browser from nudging scroll position when the grid is re-rendered */
+body{overflow-anchor:none}
+#grid{overflow-anchor:none}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 コレクションカード — 299 コレクション · 18 series | GTA VI Guide">
+<meta property="og:description" content="299 collectible cards across 18 series so far, marked on the Leonida interactive map. マップを開いて、それぞれがどこにあるかを確認してください。">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 コレクションカード — 299 コレクション · 18 series | GTA VI Guide">
+<meta name="twitter:description" content="299 collectible cards across 18 series so far, marked on the Leonida interactive map. マップを開いて、それぞれがどこにあるかを確認してください。">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/ja/category/cards/#webpage","url":"https://gta6lore.com/ja/category/","name":"GTA 6 マップ カテゴリ — すべての場所","description":"GTA VI Guide Leonida ガレージで、自動車、オートバイ、ボート、航空機、サービス車両など、GTA 6 車両をクラス別に参照します。 これまでのところ、","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/category/cards/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"地図のカテゴリ"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/ja/category/cards/#faq","mainEntity":[{"@type":"Question","name":"GTA 6 マップにはカテゴリがいくつありますか?","acceptedAnswer":{"@type":"Answer","text":"単一のランドマーク レイヤーから 299 枚のカードのコレクション セットに至るまで、3,756 の場所をカバーする 103 のカテゴリがあります。 Rockstar がゲームを更新すると、新しいカテゴリが追加されます。"}},{"@type":"Question","name":"どのカテゴリを最初にオンにすべきでしょうか?","acceptedAnswer":{"@type":"Answer","text":"重要なもの（セーフハウスやランダムイベント）から始めて、その日に収集したものを重ねていきます。すべてを一度にオンにすると、地図がマーカーで埋もれてしまいます。 2 つまたは 3 つのフォーカスされたレイヤーは、はるかに高速に読み取られます。"}},{"@type":"Question","name":"GTA 6 マップ カテゴリを共有するにはどうすればよいですか?","acceptedAnswer":{"@type":"Answer","text":"すべてのカテゴリ ビューには、独自の共有可能なリンクがあります。カテゴリをクリックしてインタラクティブ マップ上でライトアップし、アドレス バーから URL をコピーして、まったく同じレイヤーを友人に送信します。"}}]}</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/category/cards/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/category/cards/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/category/cards/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/category/cards/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/category/cards/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/category/cards/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/category/cards/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/category/cards/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/category/cards/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/category/cards/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/ja/" class="brand" aria-label="GTA VI Guide ホーム"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="メインナビゲーション"><ul><li><a href="/ja/#guides">ガイド</a></li><li><a href="/ja/map/" class="active">インタラクティブマップ</a></li><li><a href="/ja/garage/">車両</a></li><li><a href="/ja/weapons/">武器</a></li><li><a href="/ja/cheats/">チート</a></li><li><a href="/ja/news/">ニュース</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="検索…" aria-label="検索" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1920" height="2628" src="/assets/leonida-map-poster.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/map/">インタラクティブマップ</a><span>›</span><span id="crumbNow">コレクションカード</span></div>
+    <div class="kicker" id="catKicker">コレクション · 18 series</div>
+    <h1 id="pageTitle">コレクションカード</h1>
+    <p class="lead" id="pageLead">299 collectible cards across 18 series so far, marked on the Leonida interactive map. マップを開いて、それぞれがどこにあるかを確認してください。</p>
+    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>仕組み</b><p>18 シリーズにわたる 299 枚の収集可能なカードが州中に隠されています。 3 つのフルセットを完了すると、 <b>私のデッキに触れないでください</b> trophy.</p></li></ul></section>
+    <div class="stat-row" id="heroStats"><div class="st"><b>299</b><small>場所</small></div><div class="st"><b>18</b><small>シリーズ</small></div></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="sec-title">すべて <span style="color:var(--cyan)" id="secName">collectible cards</span> <span class="n" id="secCount">/ 299</span></h2>
+  <div class="vtab-row"><div class="filters vtab-scroll" id="filters" style="display: none;" data-tab-ready="1"></div><button type="button" class="vtab-expand" aria-expanded="false">展開する ▾</button></div>
+  <div class="searchbar"><input type="search" id="q" placeholder="このカテゴリ内を検索…" aria-label="検索エントリ"></div>
+  <p class="subcat-note" id="subcatNote"></p>
+  <div class="grid pl" id="grid"><div class="series-head" id="series-card-nine1nine"><img src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><b>ナインワンナイン</b><small>36 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：セリーナ（シルバー）</span></h3><p>このカードは、Grayson、ルモックス郡、La-Z-Boy のリクライニングチェアにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=d71p16js">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：レノーラ（ディープレッド）</span></h3><p>このカードはTequesta リトリート、Vice City にあります。 Bayside Dr近くのサン・マロIコンドミニアムの麓にある黄色いソファの上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ye1xvsda">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クリッシー（ディープレッド）</span></h3><p>このカードはルモックス郡マカリスター金鉱にあります。マカリスター金鉱の山中にある洞窟の、ゴミに囲まれた赤い毛布の上に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f4qnxjzs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ラヴィニア（紫）</span></h3><p>このカードはルモックス郡マカリスター金鉱にあります。それはモロー南部の線路近くの川に墜落した赤い電車の車内の棚の上に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=k8vdgvxx">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ブレイリン（紫）</span></h3><p>このカードはMillport、ルモックス郡にあります。それはベア・ホロー・ドクターの沖合にある破壊された教会の最上階にあるマットレスの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=s36xtqcz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：セリーナ（ブロンズ）</span></h3><p>このカードはルモックス郡のカラガ国立公園にあります。それは、Mount Kalaga National Park東部のフォレストミルロードの外れにある大きな荒廃した納屋の外にある、青いソファの隣の地面に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vcd0re92">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ラヴィニア（ピンク）</span></h3><p>このカードはMillport、ルモックス郡にあります。それはチェスナット・ドクターとフォレスト・ミル・ロードの角にある放棄されたロット、ビール、食料品のガソリンスタンドの奥の部屋にある樽の上に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=t95by60r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジョージア（ディープレッド）</span></h3><p>このカードはMillport、ルモックス郡にあります。フォレスト・ミル・ロードのそばにある白いトレーラーハウスのドアの隣、正面パティオの芝生椅子の下に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kb0bbk3q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ラヴィニア（ディープレッド）</span></h3><p>このカードはDraper Island、Kelly Countyにあります。それは、Draper Island 北部にある Xero Draper Refinery Engineering Maintenance 倉庫のオフィスの机の上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nwpqbn1n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ブレイリン（ディープレッド）</span></h3><p>このカードは北 Kelly County にあります。それは、未舗装の道路のそばにある放棄された天文台の最上階にある雑誌の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=skxmwk5p">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クリッシー（紫）</span></h3><p>このカードはマニフェスト キャニオン、Kelly Countyにあります。それは、線路の近くの山を貫く洞窟内の小さなキャンプの木箱の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=haras4er">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ルイーズ（シルバー）</span></h3><p>このカードはベルヴィル、Leonard Countyにあります。ベルビル北部、Lake Leonidaの南東側にある波止場近くの小さな休憩所の男子トイレにあるノームと一緒にトイレに座っています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=an8386nh">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クリッシー（ピンク）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。ベイウッド・ロードにある赤いトレーラーハウスの隅にある椅子のクッションに押し込まれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e31rfx2g">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジュリア（ブロンズ）</span></h3><p>このカードはワイルド ホッグ ポイント、Kelly Countyにあります。それは、ワイルド ホッグ ポイント空港の航空交通管制塔の横にある小さな小屋内の雑誌の隣の床に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vxq18eh0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：メーガン（シルバー）</span></h3><p>このカードはVinewood Beach、Leonard Countyにあります。それは、Waning Sandsの南東の隅にある南の防波堤の横のビーチで、ノームの下のマットレスの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bapjp6j4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ブレイリン（ピンク）</span></h3><p>このカードはGellhorn International Raceway、Kelly Countyにあります。それはゲルホルン南西部のゲルホルン・レースウェイの線路沿いにあるゼロ・ガスの標識の後ろの棚にあるボンボンの下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j4dx3mw9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジェセニア（ブロンズ）</span></h3><p>このカードはバルセロのVice Cityにあります。それはバルセロ北東部の SR-120 にあるバイス デール郡水質分析試験場にあるタンク AC-2C の上にある芝生椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vrg2a0nd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジェセニア（ゴールド）</span></h3><p>このカードはヴェスプッチ島Vice Beachにあります。ヴェスプッチ島の北西海岸にあるモダンな邸宅の 2 階にある受信機の隣のテレビ台に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=q3mzgvyj">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジョージア（ピンク）</span></h3><p>このカードはラ・パール、Vice Cityにあります。ラ・パール南部の北西11番街と北西11番街の角にある荒廃した家の真ん中で、マットレスの上で寝袋に押し込まれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=y7wecnw3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：エイミー（ディープレッド）</span></h3><p>このカードはバックスキン沼地Kelly Countyにあります。バックスキン湿地の真ん中にある小さなピクニックエリアのベンチシートに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=a8xf0q4r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：メーガン（ゴールド）</span></h3><p>このカードは南 Kelly County にあります。 US-183 の中央分離帯にある塔の頂上、「1」の標識の後ろにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tf14jp07">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：メーガン（ブロンズ）</span></h3><p>このカードはCrosstown、Vice Cityにあります。これは、NE 3rd Ave の外れにある Vice City Pawn 店の側にある上部保管室の棚ユニットの 2 番目の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qg4x0m3q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：レノーラ（ピンク）</span></h3><p>このカードはロックリッジ、Vice Cityにあります。それは、ロックリッジ北東のリアルト・ツウィーにあるカラフルな集合住宅の最上階にあるアパートメント21内で、引っ越しボックスの隣のテーブルの上に置かれ、壁に文字が書かれていた。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z1y9s776">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クラリッサ（シルバー）</span></h3><p>このカードはCapri、Mariana Countyにあります。それは、Capriの北西半島にある黄色い別荘のガレージのカウンターにある雑誌の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=a9awbdjb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：エイミー（紫）</span></h3><p>このカードはCapri、Mariana Countyにあります。北西部Capriのヴェラ・ロタ・ドライブにあるカラフルな家の裏のバルコニーにある屋外ベッドの上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wzbtpes0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジュリア（ゴールド）</span></h3><p>このカードはOcean Beach、Vice Beachにあります。ウェボ通りのOcean Beachアパートメントの建物の中央の屋上中庭にあるベッドの横にある2冊の雑誌の間にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sdrvrn1q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ルイーズ（ゴールド）</span></h3><p>このカードはバルセロのVice Cityにあります。バルセロ南部の北西 15 番街にあるマーリンズ パレス カジノの上にある北側の塔の欄干にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=w651zw6q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クラリッサ（ブロンズ）</span></h3><p>このカードはリトル キューバ、Vice Cityにあります。それは、リトルキューバ南部の北西3番街にある黄色いアパートの屋上の2つの芝生椅子の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mycmn10f">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ルイーズ（ブロンズ）</span></h3><p>このカードはソルトン、Vice Cityにあります。それはソルトン東部のウェストブルック・ドライブの中庭の上にある放棄された建物の屋上の端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=g37pfkr9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：レノーラ（紫）</span></h3><p>このカードはTequesta、Vice Cityにあります。これは、北 Tequesta の SW 4 番街にある Basix Food &amp; Pharmacy ビルの裏のサイドドアに続く階段の最上部の手すりの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=r0qjceps">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：クラリッサ（ゴールド）</span></h3><p>このカードは防波堤採石場Mariana Countyにあります。それは、防波堤採石場の西側にある Leonida 産業サービス工場の上部屋根の端にある芝生椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qpcyh9w0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジュリア（シルバー）</span></h3><p>このカードはPeacock Bay、Vice Cityにあります。これは、北 Peacock Bay の SW 5 番街にあるバウンティ プラザの屋上展望台の手すりの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ek1wsbfq">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：セリーナ（ゴールド）</span></h3><p>このカードはPeacock不動産、Vice Cityにあります。それは、Peacock エステートの南部、パラディア ラインにある邸宅に属する、マネキンでいっぱいの戸建ガレージの横のカウンターに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pcgp3ngz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：エイミー（ピンク）</span></h3><p>このカードはKey Lento、Mariana Countyにあります。 Key Lento北部のRusty Anchorバー内の男子トイレの便器に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=da56fy46">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジェセニア（シルバー）</span></h3><p>このカードは許可キー Mariana County にあります。それは、パーミットキーズの北海岸沖のボートで囲まれた砂州の傘の下のテーブルの上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hpwkx7y8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-nine1nine.webp" alt="" loading="lazy"><span>NINE1NINEのダンサー：ジョージア（紫）</span></h3><p>このカードはKey Lento、Mariana Countyにあります。それは中央Key Lentoのサンベルト・ハイウェイ沿いにあるスティーブン・ストラカン建設の建物の裏にある保管室の箱の山の上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=s8jag4f1">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-jack-of-hearts"><img src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><b>ジャックオブハーツ</b><small>36 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ブリアンナ（ピンク）</span></h3><p>このカードはルモックス郡マカリスター金鉱にあります。それはモロー北部のロックリッジ・ロードの外れにある破壊された小屋の隅にある椅子の下の雑誌の中にありました。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zg1eyxtj">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：MonaLi$a（シルバー）</span></h3><p>このカードはルモックス郡フェザーストーン諸島にあります。それは、フェザーストーン諸島南東の島の北海岸に停泊した錆びた貨物船の最上階にあるバックパックの隣に横たわっていた。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xevn1h1q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：プリシラ・ペース（ブロンズ）</span></h3><p>このカードはルモックス郡のカラガ国立公園にあります。それは、Mount Kalaga National Park北東部のサッサフラス通りの外れにある、ボロボロのピンク色の家のポーチの手すりの端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pjkpr5sk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：マレーナ（ピンク）</span></h3><p>このカードはルモックス郡のドーソンダムにあります。それは、Mount Kalaga National Park北東部の山中にある火の見櫓の壁の棚の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nr11wah6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：レクシー・キャンベル（ブロンズ）</span></h3><p>このカードはルモックス郡のカラガ国立公園にあります。それは北 Leonard County と Mount Kalaga National Park の境界の森にある地下壕の隅にある汚れたマットレスの上に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zfmrshfj">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ヴァネッサ（ブロンズ）</span></h3><p>このカードは北 Leonard County にあります。それは、North Leonard County の北部にある農場の角にある屋外小屋の内側の壁の棚の上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vqkqhqvn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ザリア・“リリ”・ラケット（ゴールド）</span></h3><p>このカードはリトル ハーディン島Leonard Countyにあります。リトル・ハーディン島の南端にある小さな半島の海岸にある、ポツンと椅子の横にある砂の中に半分埋まっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qv1phtxs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ケリー（ディープレッド）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。それは、Port Gellhorn北部のGellhorn Aveの脇道にある赤と白のトレーラーハウスのタンスの一番下の引き出しの中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mme15z6j">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：レクシー・キャンベル（ゴールド）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。それは中央Port Gellhornのゲルホルンアベニューにある放棄されたゲルホルンドライブインシアターの横の建物の保管室にある金庫の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zhmy3d6b">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェイダ・ワッツ（ブロンズ）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。それは西Port Gellhornのペンウォート通りにある茶色の家の寝室のベッドの横のエンドテーブルに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ej8y41en">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ザリア・“リリ”・ラケット（シルバー）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。それは南Port Gellhornの放棄された黄色い電車の車両の隅にあるバックパックの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p2ctz1s7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：カディシャ（紫）</span></h3><p>このカードはゲルホルン、Kelly Countyにあります。ゲルホルン北部のバターナット通りの外れにある放棄されたガレージ内の窓辺に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ys3j34xb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェイダ・ワッツ（ゴールド）</span></h3><p>このカードはゲルホルン、Kelly Countyにあります。ゲルホルン東部の CR 62 の横にある電波塔の頂上にあるプラットフォームの角にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=acety5dr">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：マレーナ（ディープレッド）</span></h3><p>このカードはベルヴィル、Leonard Countyにあります。それは、ベルビル西部のプロスペリティ・ストリートとグレース・アベニューの角にある黄色い家の寝室の作業台にあるマネキンの手の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bpd4vmhb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ケリー（ピンク）</span></h3><p>このカードはベルヴィル、Leonard Countyにあります。それはベルビル南部のカレドニア大通りにあるゼロ・ガソリンスタンドの裏側にある従業員用トイレの床に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gh8zhhyp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：マレーナ（紫）</span></h3><p>このカードはエメラルドスプリングスKelly Countyにあります。この施設は、エメラルド スプリングス南東部のヒッコリー ロードに隣接する携帯電話塔の下にある建物の側面を上る螺旋階段の頂上にあるドアの前にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sd17fdhe">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：クリステル（ディープレッド）</span></h3><p>このカードはラ・パール、Vice Cityにあります。北西 9 番街にあるインペリアル プラザ アパートメントの屋上の手すりの上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mht2rq7m">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ヴァネッサ（ゴールド）</span></h3><p>このカードはベイサイド、Vice Cityにあります。それは、Velo Fino DrとCatalan Blvdの角にあるUncle Jack's酒屋の奥の部屋にある金庫の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=yms96gk0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェミラ（ディープレッド）</span></h3><p>このカードはロックリッジ、Vice Cityにあります。 NW 10th Ave にある Lisette's Food Store の看板の真上の上部バルコニーの手すりに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wby5kvsf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェミラ（紫）</span></h3><p>このカードはOcean Beach、Vice Beachにあります。フェアバンクス薬局の裏手にある階段を上った部屋の配電ボックスの下の床に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tq2pcta9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：レクシー・キャンベル（シルバー）</span></h3><p>このカードはバックスキン沼地Kelly Countyにあります。カーゴロードにあるアダルトショップ「クーガーズ・ケイブ」内の個室の机の隅に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=c0ax7mf9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ザリア・“リリ”・ラケット（ブロンズ）</span></h3><p>このカードはバルセロ、Vice Cityにあります。 1 ウィズ ミー ジェントルマンズ クラブと SR-25 の上の看板を囲むキャットウォークの角にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p8yqxnj0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：プリシラ・ペース（ゴールド）</span></h3><p>このカードはCapri、Mariana Countyにあります。それは、Sweetbay Rd と線路の間、Leonida Brewing Company の倉庫の裏側からそびえ立つ塔の頂上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pcxk6a89">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：クリステル（紫）</span></h3><p>このカードはOcean Beach、Vice Beachにあります。それは、Shorefront Ave と Seaview Blvd の角にある Sixth &amp; Harper ビルの屋上のエレベーターの上の椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j19s4kmr">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：MonaLi$a（ブロンズ）</span></h3><p>このカードは南 Kelly Countyにあります。南Kelly Countyの南部を通る遊歩道脇の男子トイレ内にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p6v0vg6t">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：クリステル（ピンク）</span></h3><p>このカードはソルトン、Vice Cityにあります。それはソルトン北部の北西15番街にあるRONガソリンスタンドの裏側にある従業員用トイレの便座に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=m6bscds8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ブリアンナ（紫）</span></h3><p>このカードはCapri、Mariana Countyにあります。これは、南東 Capri の US-183 と South Cunningham Dr の角にある Xero ガソリン スタンドの裏にある従業員休憩室のコルクボードの側面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=aeayvrh2">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：カディシャ（ピンク）</span></h3><p>このカードは副デイル郡の VCIA にあります。それは、VCIA 東の US-35 へのランプの下、SW 19 番街にある赤いトレーラーハウスの寝室の汚れたマットレスの上に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j56vcgaz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ケリー（紫）</span></h3><p>このカードはソルトン、Vice Cityにあります。それは、I-97 橋の隣、Tequesta とソルトンの境界にある赤い輸送コンテナの積み重ねの上にある椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dt09mje3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ヴァネッサ（シルバー）</span></h3><p>このカードはソルトン、Vice Cityにあります。この建物は、ソルトン南部の南西 8 番街にあるジュリエット テラス アパートメンツの一番高い屋根の周りの小さな棚の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hf17c66j">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：カディシャ（ディープレッド）</span></h3><p>このカードは防波堤採石場Mariana Countyにあります。それは、防波堤採石場の南部の線路脇にある放棄された車両内のバックパックの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ckrn3ejn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェミラ（ピンク）</span></h3><p>このカードはPeacock Bay、Vice Cityにあります。それは西西 Peacock Bay の SW 5 番街にある黄色の L 字型アパートの屋上の手すりの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pjsbtyj7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ジェイダ・ワッツ（シルバー）</span></h3><p>このカードはボブキャット キー、Mariana Countyにあります。それは、ボブキャットキーの南海岸にあるビーチチェアのトイレに座っている釣りノームの前の砂の中に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xa8qpe9g">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：ブリアンナ（ディープレッド）</span></h3><p>このカードはGrassrivers、Mariana Countyにあります。ペリカンバレー北西部の島にある敷地の一番奥にある小屋の奥の棚に置かれている。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e5ssfper">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：プリシラ・ペース（シルバー）</span></h3><p>このカードは許可キー Mariana County にあります。それは、パーミットキーズの中央の島の北のビーチにある小さな図書箱の棚の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f49ny612">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-jack-of-hearts.webp" alt="" loading="lazy"><span>ジャックオブハーツのダンサー：MonaLi$a（ゴールド）</span></h3><p>このカードはアビズモ・キー、Mariana Countyにあります。それはアビスモ・キーの南東にある小さな島にある、浜辺のボートの近くにある一人の椅子の下に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vx96grqv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-delights"><img src="/assets/icons/card-delights.webp" alt="" loading="lazy"><b>楽しみ</b><small>18 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：クレオ（通常）</span></h3><p>このカードは、ランモックス郡ドーソンダム、田舎Leonidaの川のそばの小さな倉庫内にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gkdc29h4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ネヴェア（通常）</span></h3><p>このカードはルモックス郡ボナンザにあります。それはボナンザの上の丘にある、地滑りによって半分に裂かれた納屋の作業台の上に横たわっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=awa8h0jn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ジェイソン（通常）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。第 2 章でディライツのストリッパーを助けることを選択し、第 3 章でクラブが再開するというメッセージを受け取った場合、クラブ Delights Cabaret のバスルームのカウンターに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vp7qq40s">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ハーレイ（通常）</span></h3><p>このカードはPort Gellhorn、Kelly Countyにあります。 Delights Cabaret クラブ内の壁際の席に座っています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kj0d8edr">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：デイジー（通常）</span></h3><p>このカードはラ・パール、Vice Cityにあります。それは、ラ・パール北部のゼロ・ガソリンスタンドの裏側にある簡易キッチンの壁のコルクボードの側面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=c14rgs96">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ラッキー（通常）</span></h3><p>このカードはラ・パール、Vice Cityにあります。 Caldonia Blvd と NW 9th Ave の角にあるトレーラーハウスの寝室のベッドの横のドレッサーの上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pnsbxgrx">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：アンバー（通常）</span></h3><p>このカードは南 Leonard Countyにあります。それは、アグリコア採掘タワーの側面にある入り口ドアの横の棚、椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qf34wphp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ペルラ（通常）</span></h3><p>このカードはバルセロのVice Cityにあります。それはバルセロ北部の操車場の上にある制御ビルの電気ボックスの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fzhxjx7r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：カンディ（通常）</span></h3><p>このカードはリトル キューバ、Vice Cityにあります。それは、ノースブルック ドライブと北西 4 番街の角にあるファルマシア トゥ サルードの上の 2 階にある最初のアパートのバスルームのトイレに置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rjfkcsqg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：クリスタル（通常）</span></h3><p>このカードはDowntown、Vice Cityにあります。 East Royale Stから外れた路地にある石造りのバルコニーの椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ypd24bba">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：トレイシー（通常）</span></h3><p>このカードはソルトン、Vice Cityにあります。それはソルトン東部の川沿い、副デール水道局の建物の 2 階の保管室の床にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e9gctqg8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ランス（通常）</span></h3><p>このカードはOcean Beach、Vice Beachにあります。 Vice Beachの南海岸にあるライフガードスタンド内の机の上に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=c66f8yxs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：サイラス（通常）</span></h3><p>このカードは副デイル郡の VCIA にあります。これは、VCIA 東にあるパーク アパートメンツの建物の最上階の右側にある最後から 2 番目のアパートのキッチンの冷蔵庫の横にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qpck0r5t">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：マリオ（通常）</span></h3><p>このカードはサウスサイド、Vice Cityにあります。それは、VCIA とサウスサイドの境界にあるバイス デール郡上下水道施設の屋上の端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=b7abgsfz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ヴィッキー（通常）</span></h3><p>このカードはサウスサイド、Vice Cityにあります。それはSW 10th AveとSW 11th Stにあるアパートの一番高い屋根にある椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rs98jxx2">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：チップ（通常）</span></h3><p>このカードはWatson Bay、Mariana Countyにあります。それは、北の島Watson Bayのキングストンロード沖にある川沿いの家のバスルームの便座に座っています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p2b0cd5s">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：ニコール（通常）</span></h3><p>このカードはHamlet、副デール郡にあります。それは中央Hamletのフォルモサ通り沿いのアパートの中央ブロックにある、右端から2番目のアパートのベッドの横のエンドテーブルの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p02kxpn7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-delights.webp" alt="" loading="lazy"><span>ディライツのダンサー：セルマ（通常）</span></h3><p>このカードはKey Lento、Mariana Countyにあります。それは中央 Key Lento にある Badger 倉庫の隣にあるタワーの最上部にある制御室の机の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xw20zkeh">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-vice-city-flamingos"><img src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><b>Vice City フラミンゴ</b><small>23 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：アンヘル・シエンフエゴス（ピンク）</span></h3><p>このカードは、アビスモ キー Mariana County にあり、ビーチ自体ではなく、アビスモ キーの南海岸にあるビーチ トイレのデッキの周りの後ろのフェンスの柱にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cpgsg9t1">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ジュード・フローレス（通常）</span></h3><p>このカードは Key Lento、Mariana County にあり、サンセット ドライブのバグナーズ ゲッタウェイズにあるガラスドアのそば、駐車場の右奥にある、アパートの 1 階の小さなパティオの地面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qtdjcqk9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ジュリアン・クルス（ブロンズ）</span></h3><p>このカードは、Port Gellhorn西のGellhorn Ave近くにある赤と白のトレーラーハウスの本棚の一番上の棚、Port Gellhorn、Kelly Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cyt4p2n3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：エリアス・デルガド（シルバー）</span></h3><p>このカードは、Beaumont Ave にある JDs Fabrication 倉庫の独立したガレージにある作業台の下段の Watson Bay、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e45my2zf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：サミー・ウッズワース（通常）</span></h3><p>このカードは、グレンウッド通りにある白い家の戸建ガレージの隅にある保管キャビネットの一番下の棚にあるPort Gellhorn、Kelly Countyにあります。ガレージは侵入可能です。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nvmjzepd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ハロルド・トーイ（シルバー）</span></h3><p>このカードは、ルモックス郡Grayson、SR-45近くの木造住宅の前の地面、ロッキングチェアとラジオの隣、家の側面にぶら下がっている旗の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qq0w68qt">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ユリシーズ・ウィットロック（ブロンズ）</span></h3><p>このカードは、中央 Capri のビーコン シールにある Nola ストアと Oscar's Seafood の間の小さな保管室のコルクボードの側面にある Capri、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=q8rg8nr8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：マテオ・カバジェロ（ブロンズ）</span></h3><p>このカードは、Kelly County のフロッグスウォーターにあり、Dino Golf Challenge ミニゴルフ コースの端にあるバッティング ケージ #2​​ の隅、野球バットのすぐ隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=swcwsthp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ジュリアン・クルス（ゴールド）</span></h3><p>このカードは、リトル キューバ、Vice City、ノースブルック ドクターのスパイア シアターのバック オフィスにあるコルクボードの隅にあります。駐車場から入ってください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=w4gxem02">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：マテオ・カバジェロ（シルバー）</span></h3><p>このカードは、Vice Cityのラ・パールにあり、北西11番地にある緑と白の家の寝室の窓辺にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cy6xcpjy">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ジュリアン・ホール（通常）</span></h3><p>このカードはバルセロ、Vice City にあり、バルセロ西部Omega Pkwyの RON ガソリン スタンドの裏側、レジの壁の反対側にある従業員休憩室の電子レンジにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=x0axwnqb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ハロルド・トーイ（ピンク）</span></h3><p>このカードは、フラミンゴ パークウェイにある大きなピンクの邸宅の離れのガレージの奥の壁にある棚の Vinewood Beach、Leonard County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=a25bwt07">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：アンヘル・シエンフエゴス（シルバー）</span></h3><p>このカードは、Leonard County のベルビルにあり、ベルビル中心部のグレース アベニューにあるチェレリカの旗が正面に掲げられたホワイトハウスのガレージにある小さな書類棚の上にあります。家自体にはインテリアがありません。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mp4bxb6p">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：エリアス・デルガド（ライトブルー）</span></h3><p>このカードは、エメラルド スプリングス、Kelly County、エメラルド川にかかる橋のたもとにある小さな小屋の欄干にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gnc4ms5n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：チャーリー・スピアーズ（通常）</span></h3><p>このカードは、リトル キューバ、Vice City、ノースブルック ドクターの青い家のキッチンの冷蔵庫の前にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tqzfnxhe">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：サンダー・リー（通常）</span></h3><p>このカードは、Leonard County のベルビルにあり、ベルビル南部のグレース アベニューとハーモニー ドクターの角にある野球場のダッグアウト ベンチの端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kt4wqnka">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：アンヘル・シエンフエゴス（ライトブルー）</span></h3><p>このカードは、Kelly County のバックスキン沼地にあり、Omega Pkwy のゼロ ガソリン スタンドの裏にある従業員休憩室の電子レンジの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hne77tkz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：エリアス・デルガド（ピンク）</span></h3><p>このカードは、Ocean Beach、Vice Beachにあり、Spirea Lnのコンドミニアムの裏側にある黄色のコンドミニアムの建物の側面の日よけの下のソファの隣の地面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=m54he0dv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ビル・ノートン（通常）</span></h3><p>このカードは南側、Vice City、SW 3rd Ave の E-Z Kwik にかかる 2 階のバルコニーの遠端にあるアーチ型の開口部の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=db3sr165">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ハロルド・トーイ（ライトブルー）</span></h3><p>このカードは、Peacock Bay、Vice City、SW 8th Stのオープンドア入国管理サービスの建物の後ろの地面にある折りたたみ椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vkznwjfa">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ジュリアン・クルス（シルバー）</span></h3><p>このカードは、Watson Bay、Mariana County、Watson Bay南部のSweetbay Rdにある大きなショッピングビルの裏側にあるアパートの左上のバルコニーにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z0ztcy8w">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：マテオ・カバジェロ（ゴールド）</span></h3><p>このカードは、Watson Bay、Mariana County、町の中心にあるWatson Bay給水塔の上にある大きな鳥の巣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=y6xvvgc0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-flamingos.webp" alt="" loading="lazy"><span>バイスシティ・フラミンゴス：ユリシーズ・ウィットロック（シルバー）</span></h3><p>このカードは、ペニーハウス屋上の螺旋階段の頂上にある棚の椅子の下、Tequesta、Vice Cityにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kkgtrv6b">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-los-santos-corkers"><img src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><b>ロスサントス・コーカーズ</b><small>15 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：アンソニー・ハーンドン（ブロンズ）</span></h3><p>このカードはフロッグスウォーター、Kelly County にあり、フロッグスウォーター西部の US-70 沿いにある大きな農家の隣にある納屋の形をした一戸建てガレージ内の作業台にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z3ynfqq3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：ヘスス・デ・フエンテ（通常）</span></h3><p>このカードは、バイス デール郡 Hamlet、中央 Hamlet のガレリーナ ストリートにある大きな黄色の集合住宅の 2 階のバルコニー手すりの端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hxqszfmk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：ザビエル・ゴメス（通常）</span></h3><p>このカードは、副デイル郡Hamlet、西HamletのVine StにあるHamlet洗車場のスタッフルームの冷蔵庫の横にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rtardva7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：ヴィクター・マラヴィーヤ（通常）</span></h3><p>このカードは、Ambrosia、Kelly County、Ambrosiaの西側の野球場のダッグアウトベンチの端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sb1fhd3n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：アンソニー・ハーンドン（ゴールド）</span></h3><p>このカードは、Tequesta、Vice City、Bayside Drのサンライズ モーテルの南ガレージ裏の金庫内にあります。まずはガレージのドアを開けてください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vc0ba84g">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：フランクリン・ターナー（ゴールド）</span></h3><p>このカードは、Capri、Mariana County、西Capriのココナッツコーブ地区にある邸宅の2階の階段の隣のタンスの上、花の絵の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rzw5k0e7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：アオイ・ワタナベ（通常）</span></h3><p>このカードは、オーロラ シアターの最上階の手すり、ショッピング プラザを見下ろすカバナの Peacock Bay、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ygrenc10">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：フランクリン・ターナー（シルバー）</span></h3><p>このカードは、Waning Sands 南部の Catalan Blvd にある邸宅のガレージの隅にあるカウンターの Waning Sands、Leonard County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qda5sj3n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：フランクリン・ターナー（ブロンズ）</span></h3><p>このカードは、ベルビル、Leonard County にあり、ベルビル西部のグレイブ アベニューにあるホワイトハウスのガレージの側壁沿いのカウンター、コウモリの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bz6t831f">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：サミュエル・ブオノ（シルバー）</span></h3><p>このカードは、US-82 の Mariana County 保安官事務所の外にある電波塔の最上部にある電気ボックスの Grassrivers、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=djamegsx">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：カルロス・ラリオス（シルバー）</span></h3><p>このカードはバルセロ、Vice City にあり、バルセロ南部の北西 17 番街にある米国国立郵便倉庫の入り口の机の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=chq0wxe3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：テレンス・ジャクソン（ネイビーブルー）</span></h3><p>このカードは、防波堤採石場、Mariana County、Grassriversと北Mariana Countyの間の駅の赤いジムバッグとベンチの間の地面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wyg7smx9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：サミュエル・ブオノ（ネイビーブルー）</span></h3><p>このカードは、Watson Bay、Mariana County、シーベル通りの木造住宅の中庭にあるノームの隣のベンチにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mjdgmjkb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：ジョナ・クレモンズ（シルバー）</span></h3><p>このカードは Watson Bay、Mariana County にあり、北島の川沿いの家の寝室の壁際のテーブルの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=te2ecjhm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-corkers.webp" alt="" loading="lazy"><span>ロスサントス・コーカーズ：ジョナ・クレモンズ（ネイビーブルー）</span></h3><p>このカードは、サウスサイド、Vice City、SW 10th Ave の外れにある Sloppy Joe's Steakhouse の屋上の、屋上アクセス ドアと折りたたみ椅子の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vdpctcqs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-liberty-city-swingers"><img src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><b>リバティーシティのスインガー</b><small>13 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ソジュン・キム（通常）</span></h3><p>このカードは、ハミングバード パークの北西の角にあるハミングバード パーク野球場の観覧席の上のキャットウォークにある椅子の下の雑誌の中に、Ocean Beach、Vice Beachにあります。観覧席後ろの階段を上がってください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=znpe6a3r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：クリスチャン・デルガド（通常）</span></h3><p>このカードは、海岸の波止場に隣接する小さなレクリエーションエリアにある緑色のロッカーの山の上にある、シューレスキー Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=avc4x3by">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ガース・バクストン（通常）</span></h3><p>このカードは、シーベルアベニューの外れにある赤と白の水辺のトレーラーハウスのポーチにある椅子の下、Watson Bay、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=r0hf1sbe">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：イチロー・ヤマダ（ゴールド）</span></h3><p>このカードは、Waning Sands、Leonard County、Waning Sands南部のマメイ・シールの角にある大きな家のガレージのソファにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qkd9wr32">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：リカルド・ザムディオ（通常）</span></h3><p>このカードはバルセロ、Vice City にあり、バルセロ南西部のティシャ・ウォッカ フリー マーケットの東端の壁際の木製テーブル、ラジオの横にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pfec5vev">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ブレイク・ボールズ（ゴールド）</span></h3><p>このカードはAmbrosia、Kelly Countyにあり、西部Ambrosiaのメープルラインにあるバディ・クレバーの広告で覆われた白と青の家の寝室のスーツケースの隣のドレッサーの隅にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gx9rwh6r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：イチロー・ヤマダ（ブロンズ）</span></h3><p>このカードは、ヴェスプッチ島、Vice Beach にあり、ネプチューン シールの南のウォーターフロントにある大きなクリーム色の別荘の乱雑なガレージにあるプラスチック製の引き出しユニットにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fft2krqm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ブレイク・ボールズ（シルバー）</span></h3><p>このカードは、北西部 Capri の Clovis Way にあるピンク色の家のガレージの壁にある保管キャビネットの 2 番目の棚の Capri、Mariana County にあります。ガレージには警報機がありません。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=t8y48476">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ラロ・ベラスコ（ゴールド）</span></h3><p>このカードは、Capri 南部のラヴェッラ ドライブにある大きなウォーターフロントのヴィラのガレージの後壁にある保管キャビネットの 2 番目の棚の Capri、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j7q1pyyk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：ラロ・ベラスコ（ブロンズ）</span></h3><p>このカードは、Ambrosia、Kelly Countyの西部Ambrosiaにあるスプルース・リンにある赤と白のトレーラーハウスのリビングルームにある、テレビを支えているドレッサー上のフォルダーの中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=k057hx4m">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：マリオ・ルガマ（シルバー）</span></h3><p>このカードは、ルモックス郡 Millport、US-628 の Xero ガソリン スタンドの北側のベンチにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=a5a1q4th">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：デューク・キング（ネイビーブルー）</span></h3><p>このカードは、バイスデール郡Hamlet、東Hamletのパルメットアベニューの外れにあるポロディアブロビルの屋上の椅子の横の電気ボックスにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tc8hsbpc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-swingers.webp" alt="" loading="lazy"><span>リバティーシティ・スウィンガーズ：デューク・キング（シルバー）</span></h3><p>このカードは、防波堤採石場 Mariana County にあり、採石場の中央にあるモジュラー建物のファイルキャビネットにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pretrvct">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-vice-city-narcos"><img src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><b>Vice City ナルコス</b><small>9 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：カール・ケイシー（通常）</span></h3><p>このカードは Key Lento、Mariana County にあり、東海岸にある Key Lento 公立公園の公園のベンチとバスケットボール コートの間の地面、いくつかの靴とバッグの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=x4g2xmn2">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：リロイ・ルーク（シルバー）</span></h3><p>このカードは、バイス デール郡サウス バイス デール郡にあり、ワン アベニューの外れにあるアポロ アグリゲーツ倉庫のメイン ガレージ エリアに最も近いオフィスの隅にあるファイリング キャビネットの金庫内にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cgbrb4wz">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：カイル・レウィッキ（シルバー）</span></h3><p>このカードは、Port Gellhorn、Kelly County、ウォッシュバーン アベニューの外れ、バスケットボール コートの隣のフェンスのそばにある最南端の木製観覧席の上の席にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=jhak9ekf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：ベック・R・ヘファー（シルバー）</span></h3><p>このカードは、バイス デール郡 Hamlet にある、パルメット アベニューとシカダ アベニューの角、テ インヴィトの入り口の上にある塔のアーチの棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=yxtgvc6h">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：ニッキー・マクヴィー（ゴールド）</span></h3><p>このカードは、ハーバーサイド アベニューにあるビーチ ローズ アパートメンツの建物の屋上バスケットボール コートの中央フープの下にある赤いジム バッグの隣の Ocean Beach、Vice Beach にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=v4qgbw1r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：カイル・レウィッキ（ティール）</span></h3><p>このカードは、ベイサイド、Vice City、ベイサイドのウォーターフロントにあるDynamix Fitnessジムのシャワー入り口の​​そばにある紫色のクッション付きベンチにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hhs161xa">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：ニッキー・マクヴィー（シルバー）</span></h3><p>このカードは、ダウンタウン Watson Bay のすぐ外にある Seabell Ave にある青い家のキッチンの冷蔵庫にある Watson Bay、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xcq5k8b4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：リロイ・ルーク（ブロンズ）</span></h3><p>このカードは、川沿いのロイヤル ベイ マリーナの 2 階オフィスにある金庫の中に、Watson Bay、Mariana County の中にあります。金庫には0135という組み合わせが必要で、さもなければ粘着爆弾で吹き飛ばされる可能性がある。現場は立ち入り禁止になっているので警察に通報される。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cyfa69sr">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-narcos.webp" alt="" loading="lazy"><span>バイスシティ・ナルコス：ニッキー・マクヴィー（ブロンズ）</span></h3><p>このカードは、SW 9th St にある Ortega Rooms ホテルの後部屋根にある折りたたみ椅子の下、Peacock Bay、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=g9hzjjkf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-vice-city-manatees"><img src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><b>Vice City マナティー</b><small>11 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：ジョージー・マックルラス（シルバー）</span></h3><p>このカードは、Key Lento東部のサーフサイド ドライブにある黄色いウォーターフロントの家のキッチンの冷蔵庫の横にあるKey Lento、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=v0hmrcfw">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：アンソニー・ロス（緑）</span></h3><p>このカードは Grassrivers、Mariana County にあり、ペリカン バレー西部の小さな湿地帯の前哨基地、テントの近くにあるトイレの隣の雑誌の中にあります。そこに一人で住んでいる男は敵対的で、近づくと殺そうとします。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=yvade7p6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：ジョージー・マックルラス（ブロンズ）</span></h3><p>このカードは、コルセア キー、Mariana County、北東コルセア キーの湾の真ん中にある波止場にある大きな家の上部パティオにある 2 つの芝生椅子の間にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zvg5g1jk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：デロード・ネイサン・アルフォード（通常）</span></h3><p>このカードは、ベルビル、Leonard County、北西ベルビルの SR-27 にあるウォッシュ ハウスの保管室の棚の隅にあります。屋根の穴から侵入します。近くに吠える犬がいます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gmcqnd5c">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：トゥシ・タウフア（シルバー）</span></h3><p>このカードは東ラモックス郡にあり、東ラモックス郡の東海岸にあるオーバーキールボートヤードの入り口にあるコルクボードの側面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pzsekfvc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：マリーク・リバーズ（ゴールド）</span></h3><p>このカードは、Ocean Beach、Vice Beach、南Ocean Beachのビーチ近くの最南端の保管ユニットのファイルキャビネットの金庫内にあります。パレットジャッキで木箱を移動してガレージに入れます。安全なコードは 02605 であると報告されています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gc7c4r58">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：ジョン・モーガン（緑）</span></h3><p>このカードは、Vice Beach のカサノバ島にあり、リアルト ツウィにある大きなクリーム色のヴィラのガレージの後ろの床に立てかけられたポスターの隅にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xnw1b1va">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：マリーク・リバーズ（シルバー）</span></h3><p>このカードは、Ambrosia、Kelly County の北 Ambrosia にある Reservoir St の外れにある Vital Lines Telecommunications ビルの上の無線塔の最上部にある配電ボックスにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fn8y6ez3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：トゥシ・タウフア（緑）</span></h3><p>このカードは、ルモックス郡 Grayson にある、SR-45 の隣の古い家に取り付けられた開いた張り出しの下にある棚ユニットの下から 2 番目の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tzyebw1h">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：マニケン・スティルズ（通常）</span></h3><p>このカードはウェスト・バイス・デイル郡にあり、ウェスト・バイス・デイル郡南部のリバーベンド・ロード沖のペイ・アンド・スプレーにつながる建設現場のモジュール式建物のコルクボードの側面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fh6dzrh3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-manatees.webp" alt="" loading="lazy"><span>バイスシティ・マナティーズ：ドミニク・ブリッツォラート（ゴールド）</span></h3><p>このカードはカタルーニャ語キー、Vice City で、Vice City Oceanarium の大きなドーム展示室のサメの口の中のカメのサインの下の壁にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=n6mv2cey">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-vice-city-club-de-futbol"><img src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><b>Vice City クラブ デ フットボール</b><small>14 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：エンブレム（シルバー）</span></h3><p>このカードはルモックス郡のカラガ国立公園にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=t3n72x67">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：ルピン・フアレス（通常）</span></h3><p>このカードは Key Lento、Mariana County にあり、Key Lento 北部の Rusty Anchor の向かいにある赤と灰色のトレーラーハウスのリビング ルームにあるテレビ台にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hqah0b8x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：エマ・クロイドン（ダスティーピンク）</span></h3><p>このカードは、インディゴ通りのVenus Fitnessの後ろのベンチにあるOcean Beach、Vice Beachにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=b6m6d1jf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：アヨクヌミ・カシム（通常）</span></h3><p>このカードは、Port Gellhorn、Kelly County、西部Port Gellhornの汚い球技場の東端の観客席の最上列、バックパックの隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zepd9y0y">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：エリー・バーク（ティール）</span></h3><p>このカードは、リトル キューバ、Vice City にあり、リトル キューバ南部の北西 4 番街にある赤い集合住宅の、鍵がかかっていない 2 階のアパートのキッチンの冷蔵庫にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j9mjbcfh">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：スー・プリティマン（通常）</span></h3><p>このカードは、サウスサイド、Vice City、サウスサイド北部の南西 13 番街にある青い家の正面玄関の右側の低い青い壁、雑誌の山の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=px54rqs5">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：アン・フローレンス（ティール）</span></h3><p>このカードは、Downtownの南側にあるZenith体育館の女子更衣室のベンチの隅にあるDowntown、Vice Cityにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dh9pk0e5">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：レオン・コレオ（ゴールド）</span></h3><p>このカードは Capri、Mariana County にあり、Capri 南部のラヴェッラ ドライブにある邸宅の 2 階、メイン階段を上がった右側の部屋にある大理石のテレビ台の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dmmsjd0m">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：アン・フローレンス（シルバー）</span></h3><p>このカードは、Gloriana Key東部のビーチにあるライフガードステーションの後壁の一番上の棚にあるGloriana Key、Vice Cityにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=htxdjzxw">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：イアン・ハリス（シルバー）</span></h3><p>このカードは、Ocean Beach、Vice Beach、Ocean Beachの中央にあるビーチにあるオレンジ色のライフガードタワーの壁の一番上の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dqjj189s">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：レオン・コレオ（シルバー）</span></h3><p>このカードは、エモリー通りの複合施設の裏側、017 号室前のスイートの隅にあるベンチの隣のコルクボード上の Peacock Bay、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wv2qpx7d">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：レナータ・バスケス（シルバー）</span></h3><p>このカードは、バイス デール郡ブルーグラスにある、シカダ アベニューの外れにある鉢植えとサッカー ボールの隣にあるストラール ランディの墓の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=s4h15qw6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：エンブレム（ダスティーピンク）</span></h3><p>このカードは、Vice City のバルセロにあり、バルセロ南部の北西 25 番通りと北西 26 番通りの角にある青い家の寝室のベッドの隣のナイトスタンドにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dsgvv9z4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-vice-city-club-de-futbol.webp" alt="" loading="lazy"><span>バイスシティ・サッカークラブ：レナータ・バスケス（ティール）</span></h3><p>このカードは北 Mariana County、西北 Mariana County のピジョン プラム ロードの外れにある農場の折りたたみ椅子の隣にある荒廃した小屋の隅にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=h5y8j0x1">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-liberty-city-penetrators"><img src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><b>リバティーシティ ペネトレーターズ</b><small>12 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：レミー・ハーバート（ブライトオレンジ）</span></h3><p>このカードは、Key Lento、Mariana Countyにあり、Key Lento南部の海岸にあるクラステンブルクKey Lentoリゾートの裏にある小さなバスケットボールコートの白いバックパックの隣の地面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ndx1f3kq">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：ノア・マーカス（ゴールド）</span></h3><p>このカードは、リケサス キーズ、Mariana County にあり、リケサス キーズ最南端の島の西海岸近くにある孤独な塔の頂上にある青い椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f2eh3852">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：アレクサンダー・アヴェイン（ネイビーブルー）</span></h3><p>このカードは、Vice Dale County Hamlet にある、Cicada Ave にある LTD ガソリン スタンドの裏にある従業員休憩室の電子レンジにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gn8kxzxc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：デマリオ・リチャードソン（ゴールド）</span></h3><p>このカードは、Port Gellhorn 南部の Orchard Ave にある Buck's Pawn Shop の奥の保管室にある保管キャビネットの中央の棚の Port Gellhorn、Kelly County にあります。質屋を強盗することで入ることができます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=n2a206rw">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：テイラー・ブラン（通常）</span></h3><p>このカードは、サウスサイド、Vice City、SW 3rd Ave にある Xero ガソリン スタンドのバック オフィスにある、紫色のスクリーンのコンピューターの前の机の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fg5w1bqm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：ノア・マーカス（ブロンズ）</span></h3><p>このカードは、ヴェスプッチ島 Vice Beach にあり、ヴェスプッチ島の東海岸にある黄色い邸宅のガレージにあるビリヤード台のフォルダーにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qj2qs7hn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：レミー・ハーバート（ネイビーブルー）</span></h3><p>このカードは、Capri、Mariana County、北西部CapriのClovis Wayにある黄褐色のヴィラのホームジムガレージの右奥隅にあるカウンターにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=yq90kpqx">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：レフ・ヴォルコフ（シルバー）</span></h3><p>このカードは、Capri、Mariana County、Capriの北西の半島にある大きな別荘の前にある戸建ホームジムガレージのカウンターの隅にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=n1gq69gb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：ノア・マーカス（シルバー）</span></h3><p>このカードは、Vice City の Tequesta リトリートにあり、Tequesta リトリートの北の隅にある、Bayside Dr のロータス ツー ビルに通じるロータリーのそばの部屋のパティオにあるガゼボの下の屋外テーブルの隅にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zd7n3xhp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：アレクサンダー・アヴェイン（シルバー）</span></h3><p>このカードは、Crosstown 北部のミリマー ドライブにあるオレンジと白の集合住宅の最上階、アパート 204 のバスルームと寝室の間の小さなクローゼットの床にある Crosstown、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ycnsq5pd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：ディミトリ・ペトロフ（通常）</span></h3><p>このカードは、Leonard County のベルビルにあり、ベルビル北部の公園にある 2 つのバスケットボール コートのそばにある最南端の観覧席の一番下の席にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=n0w5strm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-penetrators.webp" alt="" loading="lazy"><span>リバティーシティ・ペネトレーターズ：ウェニェン・デング（通常）</span></h3><p>このカードは、Watson Bay、Mariana Countyの、イエロージャックスポーツBarと南西部Watson BayのロングシップドライブのATMの後ろにある小さな小屋の間の水上にあるプラットフォームの隅にある電気ボックスにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dchnrd64">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-liberty-city-wrath"><img src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><b>リバティーシティの怒り</b><small>11 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ダータニョン・ピアソン（通常）</span></h3><p>このカードは、南西部 Key Lento のサンセット ドクターにある白い水辺の家の 2 階のテレビの下の棚にある Key Lento、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gj86zr3b">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ロビー・スタイン（ゴールド）</span></h3><p>このカードは、Crosstown、Vice Cityの中にあり、Crosstownとラ・パールの境界にあるI-97橋の下にある、茶色と黄褐色のキャンピングカーの寝室の隅にあるドレッサーの金庫の中にあります。中には犬がいて、安全なコードはゲームごとに変わります。キッチンのドアの近くにある付箋でそれを探してください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z32rgh54">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：アルマンド・イバラJr.（通常）</span></h3><p>このカードは、Gloriana Key、Vice City、Gloriana Keyの南のビーチにあるライフガードタワーのラップトップの隣の机にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=y64393bg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ティエン・チン（シルバー）</span></h3><p>このカードは、ゲルホルン、Kelly County にあり、ゲルホルン東部の US-183 近くにある大きな青い農家の正面ポーチの周りの手すりにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nwed0fd3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：アンソニー・ポーク2世（ディープレッド）</span></h3><p>このカードは、オールドビー島、Vice Beach、ヴィッカリー ドクターのAjax Gymにあるスタッフ廊下の最初の 2 つのドアの間のコルクボードの側面にあります。廊下はトレッドミルの後ろのドアを通ってあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cbjx22zd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：アルヴィン・オルロウスキー（通常）</span></h3><p>このカードは、Vice Cityのラ・パールにあり、ミリマー・ドクターの近くにある黄色の集合住宅の3階、アパート16の入り口にある本棚の下から3番目の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=w2mra0t0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ロビー・スタイン（ブロンズ）</span></h3><p>このカードは、カタルーニャ キー、Vice City にあり、カタルーニャ キーの南半島、オーシャン サウンド ロードの外れにある白いモダンな邸宅のガレージにある作業台にあります。ガレージのドアから侵入します。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z9sbjk7p">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ティエン・チン（ゴールド）</span></h3><p>このカードは、Watson Bay、Mariana Countyの西Watson Bayにあるロングシップ ドクターの水上にあるバイトハウス レストランの一番高い塔の頂上、屋根の北端にあるガラスの棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hxr0bdb6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：ブライアン・バーネット（ゴールド）</span></h3><p>このカードは、Vice City のロックリッジにあり、ロックリッジ中心部の北西 9 番街と北西 5 番街の角にあるアルファ スポーツの看板を囲むキャットウォークの角にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rsqryey6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：アンソニー・ポーク2世（ネイビーブルー）</span></h3><p>このカードは、Peacock Bay、Vice City、南西 Peacock Bay のエモリー アベニューの外れの U 字型私道のヴィラに上がる階段にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=jzqhvmd5">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-liberty-city-wrath.webp" alt="" loading="lazy"><span>リバティーシティ・ラス：テイソン・ブリッグス（通常）</span></h3><p>このカードは、Vice City のソルトンにあり、ソルトン南部の南西 17 番街と南西 7 番街の角にあるパーティータウン USA 酒店の後ろの 2 階パティオの石の手すりにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xvjmvnsv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-los-santos-panic"><img src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><b>ロスサントスパニック</b><small>15 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：マルキーズ・バーナード（通常）</span></h3><p>このカードはKey Lento、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=h8z21edd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：サンティアゴ・ロペス（通常）</span></h3><p>このカードは、Key Lento 北部のピーチ パーム ドライブにある黄色と白のトレーラーハウスの寝室のナイトスタンドにある Key Lento、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hksfj7yd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：ニカンダー・オルロフ（シルバー）</span></h3><p>このカードは、Watson Bay東のSeabell Aveの外れにある温室に取り付けられた張り出しの下にある保管キャビネットの下から2番目の棚のWatson Bay、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=jv2vp9j3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：クイントン・アレン（ゴールド）</span></h3><p>このカードは、エメラルド スプリングス、Kelly County にあり、エメラルド スプリングス南部のエメラルド スプリングス ドライブの近くにある沼地の家の隅にある木箱の金庫の中にあります。屋根から廃屋に入ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=swed70j1">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：オルワ・モハメド（通常）</span></h3><p>このカードは、Vice City のロックリッジにあり、北西 5 番街にある黄色の集合住宅の中央 1 階の小さな部屋の机の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=t1v2a63m">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：テランス・エリックス（シルバー）</span></h3><p>このカードは、Vice Cityの装飾地区にあり、NE 19th StとCrockett Terの角にあるブロックス・アンティークのスタッフ専用の部屋の壁にクリップボードからぶら下がっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=q8mtzcze">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：チブイケ・ベッロ（ブロンズ）</span></h3><p>このカードは、Ambrosia、Kelly County、西部Ambrosiaのメドウラークロードにある青いトレーラーハウス、中央トレーラーのキッチンの冷蔵庫にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xp0z0zbx">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：テランス・エリックス（ブロンズ）</span></h3><p>このカードは、Vice Cityのラ パールにあり、デル リオ ブールバードのトロピカル リサイクル ショップの後ろの鍵穴の後ろの棚にあります。ロックアップはこじ開けることができます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vqvzqm8x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：クイントン・アレン（ブロンズ）</span></h3><p>このカードは東ラモックス郡にあり、東ラモックス郡北西部の州間高速道路 297 号線沖の川岸にある赤とベージュのキャンピングカーの小型冷蔵庫の上にある金庫の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tdejpdkq">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：チブイケ・ベッロ（ゴールド）</span></h3><p>このカードは、フラミンゴ パークウェイにある大きなベージュ色のウォーターフロント ヴィラの独立したガレージのカウンターにある Vinewood Beach、Leonard County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kd80jvxs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：クイントン・アレン（シルバー）</span></h3><p>このカードは、Ambrosia、Kelly County の北 Ambrosia にある US-35 沿いの Big Day Motel の 115 号室の奥にあるキャビネットの金庫内にあります。 L3 と R3 を押して信号を受信し、トイレに入って男性から渡されたコード (4242) を入力します。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sb3yzgjk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：ニカンダー・オルロフ（黄色）</span></h3><p>このカードは、サウスサイド、Vice City、SW 12 番街にあるピンクの家の裏庭の周囲の木製手すりにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=drk7kt09">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：ヤコブ・マルキッチ（黄色）</span></h3><p>このカードは東ルモックス郡にあり、タラロコ湖の東側にある灰色の家の前庭にあるバスケットボールのフープの底に置かれています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mvczvg4n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：チブイケ・ベッロ（シルバー）</span></h3><p>このカードはリトル キューバ、Vice City にあり、リトル キューバ北部の北西 4 番街にあるリトル キューバ ペイデイ ローン ストアの上のはしごの隣の屋根の端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mz61b3fg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-panic.webp" alt="" loading="lazy"><span>ロスサントス・パニック：ダマリオン・カーター（黄色）</span></h3><p>このカードは、ガソリン スタンドの裏、州間高速道路 97 号線沿いの看板の周りのキャットウォークの角、Waning Sands、Leonard County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bhsdswv5">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-los-santos-pounders"><img src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><b>ロスサントス・パウンダーズ</b><small>14 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ドレイヴィー・ミース（黄色）</span></h3><p>このカードはコンテナ内のOcean Beach、Vice Beachにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=hs4hefsd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：グラニアン・ビーチ（通常）</span></h3><p>このカードは、Watson Bay北部のキングストンロードにあるホワイトホーダーの家の寝室の床にあるWatson Bay、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bp8zh9md">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ラキ・マイヴィア（ブロンズ）</span></h3><p>このカードは、コットンマウス湖の南西にある大きな島の西海岸、オールド・フォート・ロードの沖合にある赤、白、黄色のキャンピングカーの中央にあるミニ冷蔵庫の金庫内にあるGrassrivers、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=yc5jccbk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ドレイヴィー・ミース（ディープレッド）</span></h3><p>このカードは、副デイル郡Hamlet、Hamlet南部のアミニータ通りにあるSkeeter'sバーの正面パティオ沿いのテーブルの隣の手すりにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=h16qd1yf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ランドルフ・トポルスキ（シルバー）</span></h3><p>このカードはマニフェスト キャニオン、Kelly County にあり、マニフェスト キャニオン西部の SR-73 近くにあるファーマー スランピーのレッド アップル オーチャードの小さな奥の部屋にある古いテレビの隣の木箱にあります。部屋は納屋の最上階にあります。トラクターに登って乗り込みます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=amve62hs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ビンゴ・ジョンソン（通常）</span></h3><p>このカードは、Port Gellhorn、Kelly Countyの西Port GellhornのGellhorn Aveの外の未舗装の道路にある緑と白のトレーラーハウスのキッチンの冷蔵庫にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sppk8gtb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ライオネル・テイバー（通常）</span></h3><p>このカードは、Key Lento、Mariana County、北 Key Lento のドルフィン ドライブにあるパーティー ハウスのバスルームのトイレの上にあります。外階段を使って上の階の家に入ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ckx93d13">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：シオネ・アパ（シルバー）</span></h3><p>このカードは、ロックリッジ、Vice City にあり、ロックリッジ北東のリアルト クスウィにあるカラフルな集合住宅の最上階にあるアパートの奥の部屋のテーブルの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ryzrt99h">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：マキシマス・ゴールドバート（シルバー）</span></h3><p>このカードは、サウスウィンド、Mariana County、水上のカングレホ通りの端にある、造り付けの小屋の隣の家の下、オープングラウンドレベルにあるテレビ台の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gn1973z2">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：マキシマス・ゴールドバート（黄色）</span></h3><p>このカードは、フラミンゴ パークウェイのウォーターフロントにある大きな邸宅の前にある北東のガレージの後ろの壁にある棚の隅にある Vinewood Beach、Leonard County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ayvyme2b">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ラキ・マイヴィア（ゴールド）</span></h3><p>このカードは、カサノバ島 Vice Beach にあり、カサノバ島の北海岸、リアルト ツウィにある白いモダンな邸宅の 2 階のジムの壁に面したテレビ台にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f22556x6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：ランドルフ・トポルスキ（ブロンズ）</span></h3><p>このカードは、バイス・デール郡ブルーグラスにある、ブルーグラス南部のファーマーズ・ウォークにある農場の隣の管理小屋の隅にある折りたたみ椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xts2nmrq">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：シオネ・アパ（ディープレッド）</span></h3><p>このカードは、屋上バー近くの Vice Seven Condominiums Gym のロッカー ルームのロッカーの隣のベンチの隅にある Tequesta、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fxnb0y9t">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-los-santos-pounders.webp" alt="" loading="lazy"><span>ロスサントス・パウンダース：マキシマス・ゴールドバート（ディープレッド）</span></h3><p>このカードは、Vice City のソルトンにあり、ソルトン南部の SW 7 番街の外れにある駐車場 Vice City 駐車場前のチェス テーブル上のカード ホルダーの中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cnphfjc7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-backyard-wrestling"><img src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><b>バックヤード レスリング</b><small>8 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：J.D.ワイルド（通常）</span></h3><p>このカードはGrassrivers、Mariana Countyにあり、ペリカンバレー東部のアミニータ通りの外れにある荒廃した木造小屋の中にある、首のないワニの口の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ezchr8xs">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：チコ・ボーンズ（通常）</span></h3><p>このカードは、バイスデール郡Hamlet、グリゼット通りの白と緑の家の裏にあるバックヤード・アメリカン・マニア・レスリング・リングの木製観覧席にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nye60be4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：シャベル（通常）</span></h3><p>このカードは、ワイルド ホッグ ポイント、Kelly County にあり、ワイルド ホッグ ポイントの先端のビーチにあるトレーラーハウスのリビング ルームの 2 つの椅子の間にあるサイド テーブルの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zer1m1yg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：ジューダス・スターリング（通常）</span></h3><p>このカードはGloriana Key、Vice Cityにあり、湾を見下ろす観覧席の上の石の日よけの上の棚の上、ローンノームとハンマーの隣にあります。スタジアムの頂上にある錆びた歩道から、浮浪者の横のはしごを登ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ms1bak6x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：ダニー・マクリーン（通常）</span></h3><p>このカードは、北の島の東側にある赤い家の下にある小さなトレーニングエリアの雑誌の隣のサンドバッグの下にある Watson Bay、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nd41m15h">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：ルーク・X（通常）</span></h3><p>このカードは南西ルモックス郡にあり、SR-73 近くの赤と灰色のトレーラーハウスのベッドの隣のドレッサーの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zjnj08rm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：チェリー・オグレイド（通常）</span></h3><p>このカードは、防波堤採石場 Mariana County にあり、採石場の南隅にある線路にある放棄された車両の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tr96zw7z">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-backyard-wrestling.webp" alt="" loading="lazy"><span>バックヤード・レスリング：L.ヘビー（通常）</span></h3><p>このカードは、Watson Bay、Mariana Countyの北西Watson Bayの水上のはしごの近く、クレーンの下の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=t4dddkbv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-americas-next-top-hooker"><img src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><b>アメリカの次なるトップフッカー</b><small>11 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ドレーク（シルバー）</span></h3><p>このカードはKey Lento、Mariana Countyにあり、Key Lentoの南東にある島のテントの近く、キャンプファイヤーのそばの椅子の横の砂に半分埋まっています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e2yw1vvw">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：サファイア（ブロンズ）</span></h3><p>このカードは、Ambrosia、Kelly Countyの西Ambrosiaにあるシカモア・アベニューにある大きな赤い農家の地下室のベッドの横のエンドテーブルにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f96s2gqa">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ドレーク（ブロンズ）</span></h3><p>このカードはマニフェスト キャニオン Kelly County にあり、マニフェスト キャニオン東部のムーンストーン ハイウェイ近くのスリー ニードルズ レクリエーション エリアの男子トイレ内にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=z7gpzpt7">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ドレーク（ゴールド）</span></h3><p>このカードは、ルモックス郡マカリスター金鉱山にある、金鉱山の荒廃した家の中の木製の作業台にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=j6kfk0sp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：エンジェル（ブロンズ）</span></h3><p>このカードは、最北の島にあるブルー シェル オイスター ファームのオイスター バー キオスク前の棚にあるサンドバーズ Kelly County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fs9dafdm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：スカイラ（通常）</span></h3><p>このカードは、SW 4th Ave にあるベルベット パーム エグゼクティブ モーテルの受付エリアの入り口にあるピンクの椅子の下、Tequesta、Vice City にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dnpp05d4">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ビバリー（ゴールド）</span></h3><p>このカードはリケサス キーズ、Mariana County にあり、リケサス キーズ北部の小さな島にある孤独な椅子の隣の砂の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mfp0jhbr">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：サファイア（ゴールド）</span></h3><p>このカードは、Grassrivers、Mariana County、中央Grassriversの道路の西側にある石塔の頂上にある小さな棚にあります。車の上に立って、壊れたはしごに到達します。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=n7hw6pnw">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ボリス（シルバー）</span></h3><p>このカードは、Millport、ルモックス郡、Millport南部のチェストナット博士にある大きな空のタンク内の金属製ラッチにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gyhkbwwy">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ボリス（ゴールド）</span></h3><p>このカードは、防波堤採石場、Mariana County にあり、北西 3 番街の外れの放棄された敷地にある小さな建物の入り口の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tbvwxvcb">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-americas-next-top-hooker.webp" alt="" loading="lazy"><span>アメリカズ・ネクスト・トップフッカー：ビバリー（シルバー）</span></h3><p>このカードは、バイス・デール郡ブルーグラスにあり、ブルーグラス北西部のファーマーズ・ウォークにある廃屋の裏にある納屋の形をした一戸建てガレージの壁際にある収納キャビネットの2番目の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gaa3y9t0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-legends-of-ratface"><img src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><b>ラットフェイスの伝説</b><small>18 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ウォークスター（青）</span></h3><p>このカードは、Key Lento、Mariana County、南部Key LentoのサンベルトハイウェイにあるWonder Whale土産物店の横のパティオにある白いベンチの端にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mjm25e6z">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ラットフェイス（青）</span></h3><p>このカードは、ガレットマーシュ北部のマーシュランド動物公園の中心にあるビルマニシキヘビの展示の横にある動物飼料コインマシンの後ろの棚にあるGrassrivers、Mariana Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rz5d8gc9">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：クルークス警部（マルーン）</span></h3><p>このカードは、コルセア キー、Mariana County にあり、コルセア キー中央のボート乗り場とオーシャン サウンド ロードの間の海岸にある女子トイレの石鹸ディスペンサーにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=k93jaqw8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：イルミノーティ（青）</span></h3><p>このカードは、Vice Dale County Hamlet にあり、中央 Hamlet の Formosa Ave にある赤いアパートの西端のブロックの 2 階、左から 2 番目のアパートのキッチンの冷蔵庫の横にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=r7aad4sn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：スワロー（紫）</span></h3><p>このカードは、Port Gellhorn西のGellhorn Aveの川沿いにある赤いトレーラーハウスのリビングルームにあるカセットテープ陳列棚のPort Gellhorn、Kelly Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wfbr25vd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ラットスター（紫）</span></h3><p>このカードは、バックスキン湿地 Kelly County にあり、湿地の上にある展望塔の頂上にある西の手すりの上、バックスキン湿地北部のワニの像の横、缶と岩の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=mvt9evr5">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ラットスター（マルーン）</span></h3><p>このカードは東ラモックス郡にあり、東ラモックス郡南部の下水道アクセスドアの上にあるメンテナンスビルの隣の青い椅子の下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gb9mmks3">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：イルミノーティ（紫）</span></h3><p>このカードは、Leonard County ベルビルにある、グレース アベニューで売りに出されているクリーム色の家の陰謀論者のガレージにあるコンピューターの近くのコルクボードの側面にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=xqm17tpg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：シルバーエイジの裏切り（紫）</span></h3><p>このカードは、Watson Bay、Mariana County、Buckeye Rd の外れの青い家の下にあるガレージのチェスト冷凍庫にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zxyhwgzy">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：アイフレッド（マルーン）</span></h3><p>このカードは、Watson Bay、Mariana County、北Watson BayのキングストンロードにあるUnidentified Animal Pen (UAP)のあるホワイトハウスの裏庭にある小さなウサギの城の窓辺にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=f2d2nw3f">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：トッド（青）</span></h3><p>このカードは、Tequesta、Vice Cityの北西部TequestaのBayside DrにあるXeroガソリンスタンドの裏にあるメンテナンスクローゼットのスツールの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=krfmzyny">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：災厄のデュオ（青）</span></h3><p>このカードは、Ambrosia、Kelly Countyの西側AmbrosiaにあるCedar StのSpaceship Houseの一番上にある着陸船のオーブの隣の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rz78nd69">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：シルバーエイジの裏切り（マルーン）</span></h3><p>このカードは、ボブキャット キー、Mariana County にあり、ボブキャット キーの北端にあるボブキャット湾の隣、ロガーヘッド ロードから外れた側道の端にある小さな海辺の駐車場の女性用トイレのトイレにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=gxthnt7s">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：スワローの死（青）</span></h3><p>このカードは Key Lento、Mariana County にあり、南東 Key Lento のサーフサイド ドクターにある犯罪現場としてテープで貼られた海岸沿いの黄色い家のキッチンの横にある、倒れた本棚の下の床にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=dv00nhbc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：スワローの死（マルーン）</span></h3><p>このカードはサウスサイド、Vice City にあり、サウスサイド北部の SW 9 番街にある犯罪現場としてテープで貼られた温室のリビング ルームのキャビネットのフォルダーにあります。家に侵入して侵入します。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=v0hfpvd6">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ディドラー（青）</span></h3><p>このカードは、Gloriana Key、Vice Cityにあり、湾を見下ろす観覧席の下の保管ロッカーの前の地面にあります。建物の西側から入ってください。右側にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=x1detqsj">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：災厄のデュオ（紫）</span></h3><p>このカードは、川と波止場に最も近いキャビン、Terrapin Rd のそばのキャンプ場にあるキャビン #2 の裏庭の木製手すりにある Capri、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=g2w4f5qn">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-legends-of-ratface.webp" alt="" loading="lazy"><span>レジェンド・オブ・ラットフェイス：ウォークスター（マルーン）</span></h3><p>このカードは、Watson Bay 南部の Seabell Ave にある Randy's Big Gas Mart の裏側にある従業員専用エリアの廊下にあるファイル キャビネットの Watson Bay、Mariana County にあります。ガレージベイを通過し、左側のドアを出て、右側のオフィスを通り過ぎてください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ec97tr57">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-right-wing"><img src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><b>右翼：アメリカの英雄</b><small>14 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ライトウイングvsレフトウイング（青）</span></h3><p>このカードは、放棄されたビーチーズ・バーの裏庭にある樽の上に、Watson Bay、Mariana Countyの位置にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qfmtqnjf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：イミグランタズマ（赤）</span></h3><p>このカードは、アビスモ キー、Mariana County、アビスモ キー西部にあるアビスモ キー州立公園のトイレ ブロックのトイレの上にあります。男性側と女性側の両方から報告されています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=c2gdcped">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：インテリウーマン（白）</span></h3><p>このカードは、Key Lento 北部の Scuttlebutt Dr にある赤と白のトレーラーハウスの正面階段にある Key Lento、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=s7wfzn5n">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ライトウイング（赤）</span></h3><p>このカードは、US-82 の Xero ガソリン スタンドのストック ルームにあるウォール ラックの一番下の棚にある Grassrivers、Mariana County にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=avr5jf2q">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ライトウイングvsレフトウイング（赤）</span></h3><p>このカードは Port Gellhorn、Kelly County にあり、南部 Port Gellhorn の放棄されたテーマパーク内のノームの隣の錆びたバンパーカーの座席にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tn6yavsc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：クイン大統領（赤）</span></h3><p>このカードは、副デイル郡Hamlet、西部HamletのVine Stにある廃屋の屋根の煙突の上、ノームの下にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zh9eq1za">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ライトウイング（白）</span></h3><p>このカードは、ルモックス郡ドーソン・ダムにある、フォレスト・ミル・ロードの隣にあるレッドショー・ガス・アンド・ジェネラル・ストアの正面パティオの上の掲示板の横にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vxm5ddse">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：フレイマー（白）</span></h3><p>このカードは Watson Bay、Mariana County にあり、東 Watson Bay にあるパラダイス RV パークのトイレの日よけの下のコルクボードの横にピンで留められています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=bhjcc8y0">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ブラント大統領（青）</span></h3><p>このカードは、Port Gellhorn、Kelly County、Port Gellhornのすぐ北にある小さな戦場再現場のソファの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qfxw6m9y">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：クイン大統領（白）</span></h3><p>このカードは、ルモックス郡カラガ国立公園にあり、公園の南西にある狩猟者の倉庫のオフィスにあるコンピューターの前の机の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=e2zq6s6r">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：グレート・アンクル・サム＆ブラント大統領（青）</span></h3><p>このカードは、バルセロ、Vice City にあり、バルセロ南東部のDomestic Timbers倉庫の屋根にあるプラスチック製の椅子の下、Pay 'N' Spray の向かいにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tj2w93tv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ブラント大統領（赤）</span></h3><p>このカードは、Port Gellhorn、Kelly County、Port Gellhornの南東にある I-404 を超えた 3 つの看板の中央、キック ガスの看板のキャットウォークの角にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pg7722ej">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ゼイ（白）</span></h3><p>このカードは、西Peacock Bayにあるアラリアコートアパートメントの1階アパート006のキッチンの冷蔵庫の横にあるPeacock Bay、Vice Cityにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=a8snh7p2">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-right-wing.webp" alt="" loading="lazy"><span>ライトウイング：アメリカンヒーロー：ライトウイングのトラック（白）</span></h3><p>このカードは、バイス デール郡ブルーグラスにある、ブルーグラス北部のファーマーズ ウォークにある赤い家のサイド パティオの前にある青いソファの上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rznt99kc">地図で見る <span aria-hidden="true">→</span></a></div></div></article><div class="series-head" id="series-card-ed-comics"><img src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><b>EDコミックスユニバース</b><small>21 cards</small></div><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：フォーニケーター（オレンジ）</span></h3><p>このカードは、南 Kelly County の北南 Kelly County にあるゼロ ガソリン スタンドの通用口の横の壁にある灰色のゴミ箱の上、ガムボール マシンの左側にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=fzks2hat">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：フェミ・ネメシス（ブロンズ）</span></h3><p>このカードはマルーン キー、Mariana County、マルーン キーの真ん中にある飛行船への道、エアロスタット ロードの横にある錆びた展望塔の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ntrhdbw8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ジェネラル・サージョン（ピンク）</span></h3><p>このカードは、オーチャード・アベニューから離れた敷地の左端にある緑色のトレーラーハウスの冷蔵庫の横、Port Gellhorn、Kelly Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=tqxnjn2x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ヴァクセリン（ライトブルー）</span></h3><p>このカードは、副デイル郡 Hamlet の東部 Hamlet の州間高速道路 97 号線沿いにあるアミュ ネイションの看板を囲むキャットウォークの角にあります。アミュネーションの裏側に回り込み、看板タワーに登ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zwz3yc0x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ファニーボーンズ（オレンジ）</span></h3><p>このカードは、町の北側、オールド・ポスト・ロードの外れにあるPort Gellhorn給水塔の上の椅子の下、Port Gellhorn、Kelly Countyにあります。ラジオの音に従ってください。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ft8z4sng">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ジェネラル・サージョン（オレンジ）</span></h3><p>このカードは、バイスデール郡Hamlet、西部HamletのパルメットアベニューLeonida Truck Stopにあるガソリンスタンドの裏にあるオフィスの木製棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=qywvcbck">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ラットフェイス（シルバー）</span></h3><p>このカードは、バイスデール郡Hamletにあり、Sara's Unisex SalonとLayin' Inkの間のCicada AveにあるHamlet市庁舎の入り口の上の半壁の後ろの屋根上の椅子の隣にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=zm4rfczd">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：サイドエフェクト（ライトブルー）</span></h3><p>このカードは、Port Gellhorn、Kelly Countyの中央Port GellhornにあるクレセントCtの外にある赤いトレーラー内の寝室の壁にあるドレッサー上にあります。通り過ぎなければならない犬がいます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rq6t46nv">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ライトウイング（ブロンズ）</span></h3><p>このカードは、Key Lento 北部のサンベルト ハイウェイの 247 ガソリン スタンドの上にある大きなカップの彫刻の下の木の板の Key Lento、Mariana County にあります。ガソリンスタンドの屋上に乗り、巨大なカップを持って飛び越えます。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=ey1mwdsp">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ドクター・プラシーボ（ライトブルー）</span></h3><p>このカードは、ラ パール、Vice City にあり、ラ パール南部、北西 8 番街にあるラ パール コインランドリーの奥の保管室にある棚ユニットの下から 2 番目の棚にあります。裏口から入ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=sqe3tvrg">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：カプセル（ピンク）</span></h3><p>このカードは、Ambrosia西部のBirch Stにある緑色のトレーラーハウスのバスルームのトイレタンクにあるAmbrosia、Kelly Countyにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=wsj970by">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ラットフェイス（ブロンズ）</span></h3><p>このカードは、ラ パール、Vice City にあり、ラ パール南部、北西 8 番街にあるジェフ ディスカウント センターの倉庫内、左側の壁に沿った青いソファにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=nyvzsj94">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：サイドエフェクト（オレンジ）</span></h3><p>このカードは、Vice City のロックリッジにある、ノースブルック ドクターのゼロ ガソリン スタンドの裏にある従業員用トイレにあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vqf8fgxk">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ジェネラル・サージョン（ライトブルー）</span></h3><p>このカードはウェスト・バイス・デール郡にあり、247 ガソリンスタンドの保管ガレージの壁のコルクボードにピンで留められています。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=r6bpbfcm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：カプセル（ライトブルー）</span></h3><p>このカードは Tequesta、Vice City にあり、西 Tequesta の SW 4 番街にあるアパートの建物の間にある小さな中庭にある、チェス盤の隣のホルダーに立てかけてあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vz7zphys">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：フォーニケーター（ピンク）</span></h3><p>このカードは、Kelly County のゲルホルンにある、ゲルホルン西部のピッチポール ロードから離れたソファとノームの隣の水辺の砂の上にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=p4wmantm">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ドクター・プラシーボ（ピンク）</span></h3><p>このカードは、ベイサイド、Vice City、ベイサイド北部の RON ガソリン スタンドの奥の保管室の出口の一番下の棚にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=cf52e2nf">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ファニーボーンズ（ピンク）</span></h3><p>このカードは、副デイル郡ブーン スピードウェイ、グローブ オイル ガソリン スタンドの裏にある従業員用トイレの床にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=kj1f3g4x">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ダイアグノシス（ピンク）</span></h3><p>このカードは、バイス デール郡サウス バイス デール郡、州間高速道路 97 号線を越える看板のキャットウォークの角にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=vp553kzq">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ダイアグノシス（オレンジ）</span></h3><p>このカードは、Grassrivers ビジター センターの上部屋根の角にある大きな鳥の巣の中にある靴のない鍵 Mariana County にあります。ヘリコプターを使用するか、3 つの樽を登って屋根に上ります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=rafayns8">地図で見る <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/card-ed-comics.webp" alt="" loading="lazy"><span>EDコミックス・ユニバース：ライトウイング（シルバー）</span></h3><p>このカードは、SW 5 番街の Totemica の裏にあるモールの路地の端にある小さな隅にある木箱の中に、Peacock Bay、Vice City の中にあります。</p><div class="meta"><a class="maplink" href="/ja/map/?focus=pngnc65d">地図で見る <span aria-hidden="true">→</span></a></div></div></article></div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>すべての GTA 6 マップ カテゴリを参照</h2>
+<p>GTA 6 インタラクティブマップは次のように構成されています <b>3,756 のマークされた場所を 103 のカテゴリーに分類</b>このページにはそれらがすべて 1 か所にまとめてリストされています。カテゴリは、プレイヤーが実際に使用する方法、つまり最初に必要な場所 (セーフハウスやランダム イベント)、収集するもの (カード、パッケージ、隠しお菓子)、そしてランニングを続けるためのサービス (Pay 'n' Spray、Ammu-Nation、ガソリン スタンド) に基づいてグループ化されています。</p>
+<h2>地図上のカテゴリグループ</h2>
+<ul>
+<li><a href="/ja/map/?cats=safehouse">重要</a> — Leonida 旅行の根幹となる隠れ家と隠れ家</li>
+<li><a href="/ja/map/?cats=standout-vehicle">車両</a> — 傑出したビルド、改造ショップ、ガソリンスタンド、交通ハブなど</li>
+<li><a href="/ja/map/?cats=unique-weapon">武器</a> — 129 のユニークな武器とすべての Ammu-Nation ティア</li>
+<li><a href="/ja/map/?group=cards">収集可能なカード</a> — 18 のテーマ シリーズにわたる 299 枚のカード</li>
+<li><a href="/ja/map/?cats=nightclub">活動内容</a> — ナイトクラブ、レース、ジム、ゴルフ、釣り、スタントジャンプ</li>
+<li><a href="/ja/map/?cats=bank">強盗</a> — 銀行、スマッシュアンドグラブ、ATM、フェンス</li>
+<li><a href="/ja/map/?cats=cocaine-flamingo">収集品</a> — フラミンゴ、ストリート アート、隕石、宝探し</li>
+<li><a href="/ja/map/?cats=tattoo">スタイル</a> — タトゥー、ヘアカット、ワードローブスポット</li>
+<li><a href="/ja/map/?cats=bar">食べ物と飲み物</a> — バー、屋台の食べ物、コンビニエンスストア</li>
+<li><a href="/ja/map/?cats=city-town">地元の場所</a> — 町、ランドマーク、病院、警察署</li>
+</ul>
+<h2>このページの使い方</h2>
+<p>カテゴリ名で検索してレイヤーに直接ジャンプし、カテゴリをクリックしてインタラクティブ マップ上でライトアップします。すべてのカテゴリ ビューには独自の共有可能なリンクがあるため、収集可能なカードの実行、ランダム イベントのハンティング、または Vice City での最速の Pay 'n' Spray ループなど、頻繁にファームするものをブックマークできます。</p>
+<p>以下のカテゴリはゲーム内の「進行状況」メニューに従っているため、収集品を探している場合でも、強盗ルートを計画している場合でも、単に最寄りの弾薬国家を探している場合でも、リストは同じように表示されます。各グループは、マップの独自のスライスを開きます。 <b>武器</b> は 129 個のユニークなガン ピックアップをすべて示しています。 <b>収集可能なカード</b> 18 シリーズ全体で 299 枚のカード チャレンジを分離します。マップは次の訪問の間に選択内容を記憶するため、ブックマークされたレイヤーの小さなセットを作成し、サイトを開くたびに再フィルタリングすることなくそれらを切り替えることができます。</p>
+<table>
+<thead><tr><th>レイヤーの種類</th><th>例</th><th>こんな方に最適</th></tr></thead>
+<tbody>
+<tr><td>単一カテゴリ</td><td>セーフハウス、銀行、ジム</td><td>プレイ中のクイックルックアップ</td></tr>
+<tr><td>グループ化されたコレクション</td><td>18 シリーズのコレクションカード 299 枚</td><td>長いコレクション実行</td></tr>
+<tr><td>車両カタログ</td><td>スタンド車両280台、普通車両294台</td><td>出勤前の乗り物選び</td></tr>
+<tr><td>アクティビティ層</td><td>レース、スタントジャンプ、釣り場</td><td>100% チェックリストに取り組む</td></tr>
+</tbody>
+</table>
+<h2>GTA 6 マップにはカテゴリがいくつありますか?</h2>
+<p>単一のランドマーク レイヤーから 299 枚のカードのコレクション セットに至るまで、3,756 の場所をカバーする 103 のカテゴリがあります。 Rockstar がゲームを更新すると、新しいカテゴリが追加されます。</p>
+<h2>どのカテゴリを最初にオンにすべきでしょうか?</h2>
+<p>から始める <b>重要</b> （セーフハウスやランダムイベント）、その日に収集したものを重ねていきます。すべてを一度にオンにすると、地図がマーカーで埋もれてしまいます。 2 つまたは 3 つのフォーカスされたレイヤーは、はるかに高速に読み取られます。</p>
+<p>これらのカテゴリは、インタラクティブ マップを強化するのと同じデータベースから抽出されるため、このページ上のカウントは、表示されるマーカーと常に一致します。 Rockstar がアップデートで場所を追加すると、そのカテゴリもここに追加されます。つまり、Robberies や Collectible Cards などのグループへのブックマークは、基礎となるリストが大きくなっても機能し続けることになります。 1 つのビューでマーカーの完全なセットを表示するには、マップを開いて [すべて表示] を使用します。日常のプレイでは、ほとんどの場合、2 つまたは 3 つの焦点を当てたレイヤーのほうが全体像よりも高速です。</p>
+<p class="sx-note">GTA VI Guideは非公式のファン プロジェクトです — 詳細をご覧ください。 <a href="/ja/about/">概要ページ</a> そして <a href="/ja/contact/">お問い合わせページ</a> 私たちが誰であるかのために。</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/ja/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>Grand Theft Auto VI の非公式ファンガイド。プレイヤーによって、プレイヤーのために——ネオンと街の熱気、そして微妙な判断とともに。</p></div><div class="foot"><h4>ガイド</h4><ul><li><a href="/ja/walkthrough/">ストーリー攻略</a></li><li><a href="/ja/cheats/">チートコード</a></li><li><a href="/ja/money/">稼ぎ方ガイド</a></li><li><a href="/ja/garage/">車両データベース</a></li><li><a href="/ja/animals/">GTA 6 の動物</a></li><li><a href="/ja/weapons/">GTA 6 の武器</a></li><li><a href="/ja/map/">インタラクティブマップ</a></li></ul></div><div class="foot"><h4>コミュニティ</h4><ul><li><a href="/ja/news/">ニュース</a></li><li><a href="/ja/about/">運営について</a></li><li><a href="/ja/#top">最重要手配</a></li><li><a href="/ja/contact/">情報を送る</a></li></ul></div><div class="foot"><h4>車両</h4><ul><li><a href="/ja/category/standout-vehicle/">特別車両</a></li><li><a href="/ja/category/cars/">車</a></li><li><a href="/ja/category/moto/">バイク</a></li><li><a href="/ja/category/water/">船舶</a></li></ul></div><div class="foot"><h4>法的情報</h4><ul><li><a href="/ja/privacy/">プライバシーポリシー</a></li><li><a href="/ja/terms/">利用規約</a></li><li><a href="/ja/credits/">クレジットと出典</a></li><li><a href="/ja/contact/">お問い合わせ</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE はファンによる非公式プロジェクトです。Rockstar Games および Take-Two Interactive とは提携・承認・関係ありません。GTA、Grand Theft Auto および関連する商標は各所有者に帰属します。車両データはゲーム内の Progress メニューとコミュニティのカタログに基づき、説明文は独自に作成しています。</p><p>© 2026 GTA VI Guide. 無断転載を禁じます。Vice Beach で ♥ を込めて制作。</p></div></div></footer>
+
+<script src="/data/places.js"></script> <script src="/data/vehicles.js"></script> <script src="/data/standout.js"></script> <script src="/data/garage-vehicles.js"></script> <script src="/data/weapon-images.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script src="/assets/compare.js?v=20261211c"></script> <script>
+PageShell.mount('Map');
+
+/* Vehicle detail pages are real paths now (/vehicle/<slug>/). */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const vslug = vid => String(vid).replace(/\//g, '-');
+const VURL = vid => (LP ? '/' + LP : '') + '/vehicle/' + encodeURIComponent(vslug(vid)) + '/';
+/* Data image paths are site-relative; make them root-absolute so <base href="/lang/"> works. */
+const IMG = p => (!p ? '' : (/^https?:|^\//.test(p) ? p : '/' + p));
+
+const params = new URLSearchParams(location.search);
+/* Static category pages live at /category/<slug>/ (and /<lang>/category/<slug>/);
+   read the slug from the path so the template renders the right category. */
+const pathCat = (location.pathname.match(/\/category\/([^\/]+)\/?$/) || [])[1];
+let cat = params.get('cat') || (pathCat ? decodeURIComponent(pathCat) : 'standout-vehicle');
+/* heat layers are map-only — send them straight to the interactive map */
+if (/^h[va]-/.test(cat) || /^(vehicle|animal)-heatmap\//.test(cat)) { location.replace('/ja/map/?heat=' + encodeURIComponent(cat)); throw new Error('heat redirect'); }
+let isStandout = cat === 'standout-vehicle';
+const isGarage = GARAGE_CATS.some(c=>c.id===cat);
+const LEGACY_VCAT = {'Cars':'cars','Motorcycles & Other':'moto','Watercraft':'water','Aircraft':'air','Service Vehicles':'service','Standout':'standout-vehicle'};
+const mappedCat = LEGACY_VCAT[cat];
+if (mappedCat){ cat = mappedCat; }
+const isVehicle0 = false;  /* legacy all-vehicles class pages retired with the 345-model catalog */
+/* one filter row on Standout Vehicles: All, the car body styles (Super / Sports /
+   Coupes …) and the remaining vehicle groups. The old "Cars & Muscle" tab is gone —
+   its cars are covered by the body-style tags and by All. */
+const STD_OTHER_GROUPS = STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>g.id);
+let stdSel = params.get('sel') || params.get('group') || 'All';
+if (stdSel==='Cars') stdSel = 'All';   /* legacy links */
+if (!(stdSel==='All' || STD_OTHER_GROUPS.includes(stdSel) || CAR_SUBS.some(s=>s.id===stdSel))) stdSel = 'All';
+let activeSub = params.get('sub') || 'all';
+if (!CAR_SUBS.some(s=>s.id===activeSub)) activeSub = 'all';
+
+let items = [], title = '', lead = '', kicker = '';
+let vehicleMode = isVehicle0 && !isGarage;
+
+/* Practical per-category tips shown in the hero lead (English audience).
+   Keys are MAP_CATS ids; anything not listed keeps the generic lead. */
+const PLACE_TIPS = {
+  'race': "Each card lists the buy-in, rental cost, rating bracket, racer count and max payout — most races pay $2,500–$5,000, so enter with a car inside the rating bracket or the field will walk away from you.",
+  'nightclub': "Every venue doubles as a safe pit stop — each club has an ATM and a bar inside, so you can bank cash without leaving the party.",
+  'fishing': "Bring a rod — shallows hold the common species while deep water and swamp channels hide the rare ones, and a few hotspots are only reachable by boat.",
+  'shooting-range': "Beginner and Intermediate tiers are free and use the Pistol and Revolver — a zero-cost way to test a new weapon before you spend a dollar on ammo.",
+  'golf': "Each card lists hole count and total par (Leaf Links runs 9 holes, par 35) — a full round is one of the longer side activities in Leonida, so don't start one on a timer.",
+  'basketball': "Hoops hide in courtyards, marinas and loading docks — sweep one neighborhood with the category lit on the map instead of driving across the state for a single rim.",
+  'pool': "Pool tables live inside bars, usually at the far end of the room — walk the whole floor before you leave, or you'll miss the one tucked behind the overhang.",
+  'arcade': "Cabinets are tucked into bars, diners and boardwalk corners — easy to miss, so check a district's interiors while you're already there.",
+  'stunt-jump': "Each card lists the run-up and the landing challenge — build speed on the approach and aim for the marked zone; a hard landing fails the attempt.",
+  'under-the-bridge': "You'll need a plane or helicopter — come in low and slow, and thread the center span so you have clearance on both sides.",
+  'knife-flight': "Roll the wings vertical and glide between the two markers — altitude control matters more than speed here.",
+  'base-jump': "Every card lists a par time — jump between the cones, deploy late and steer to the target to beat it.",
+  'drone-race': "Each race has a par time and a fixed payout (around $750 at the entry tiers) — learn the gate order on one run, then chase the par on the next.",
+  'gym': "Each gym has food for sale and a changing room inside — handy pit stops while you're already downtown.",
+  'meditation': "Each spot counts once as Jason and once as Lucia — 2 of the 18 meditations per site, so revisit every location with both characters.",
+  'random-event': "Events trigger as you explore — the 105 marked here are the scripted ones worth stopping for, from roadside stick-ups to the stranger sightings.",
+  'bank': "Teller jobs net $10,000–$30,000 per branch at high security — have an escape vehicle idling out front before you draw a weapon.",
+  'big-bank': "These 8 branches hold the full set — teller drawer, safe and vault. Vault runs pay the most; the money guide has the per-cycle breakdown.",
+  'smash-n-grab': "$1,000–$10,000 per store with low security — quick hits you can chain in a single driving loop, then cool off before the stars climb.",
+  'gang-operation': "High security across the board — bring armor, and remember each operation holds a key valuable (unique weapons, rare gear) that only drops when you clear the spot.",
+  'payday-loan': "$5,000–$15,000 per store at medium security — most branches also have an ATM inside for a bonus hit on the way out.",
+  'atm': "Deposit the second you're paid — banked cash is the only cash you keep, and there's almost always a machine at the gas station you're already stopping at.",
+  'kitty-litter-lab': "Look for buildings venting pink smoke — each lab is a raid, and the product inside is the payout.",
+  'safe': "Most safes are key valuables inside illegal operations — check each card for the exact room and entrance before you breach.",
+  'fence': "Fences buy stolen goods, but rates are at their worst in Chapter 1 — hoard high-value items and sell once better channels open up.",
+};
+
+/* ---- per-category guide blurbs (facts cross-checked against in-game menus,
+   public progress data and our trophy guide) ---- */
+const CAT_GUIDES = {
+  /* vehicles */
+  'standout-vehicle': [
+    ['How it works','The game calls these Standout vehicles: 280 one-off builds under <b>Progress › Vehicles › Standout</b>, split into 25 themed sets from Ultra-Luxe to Lowriders. Getting in or scanning one discovers it; drive it to a Pay \'n\' Spray and register it to keep it.'],
+    ['Trophies &amp; 100%','Standouts do not count toward the 100% scan goal (any 200 of 277 base models). Discovering 100 vehicles unlocks the <b>Whip It Good</b> trophy, and finding all 16 Girlypop standouts unlocks the Neon Jungle cheat. Swapping a unique part at a mod shop removes it for good.'],
+  ],
+  'cars': [
+    ['Body styles','The garage sorts cars as the game does: Super, Sports, Coupes, Muscle, Off-Road, Pickups, Sedans, SUVs and Vans — 145 base models in total.'],
+    ['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist — cars, boats and aircraft all count, and every scan also feeds the <b>Whip It Good</b> trophy (discover 100 vehicles).'],
+  ],
+  'moto': [['How it works','29 base-model bikes plus standout builds. Bikes are fragile but weave through Vice City traffic faster than anything on four wheels.']],
+  'water': [['How it works','28 base watercraft — jet skis, speedboats and airboats for the Keys. Most standout boats cannot be registered, so treat them as rides, not keepers.']],
+  'air': [['How it works','16 base aircraft: helicopters for city hops, planes and a seaplane for cross-state travel. Helipads around the map spawn more.']],
+  'service': [['How it works','47 service vehicles — trucks, emergency responders, military and industrial hardware. Most are parked at fire stations, hospitals and docks.']],
+  /* robberies & money */
+  'bank': [
+    ['How it works','14 branch banks with vaults you can hit — case the door, start the job and escape with the take.'],
+    ['Trophies &amp; 100%','Robbing <b>5 vaults</b> unlocks the <b>Maximum Withdrawal</b> trophy, and fully completing every bank job is one of the seven categories the 100% checklist requires.'],
+  ],
+  'bank': [
+    ['How it works','14 street banks you can rob once the Chapter 3 mission <b>Credit Check</b> is done — it also grants the <b>Dye Pack Jammer</b>, without which dye packs in the cash ruin your take. Hit the register and the back safe; takes run $5,000–$45,000.'],
+    ['Trophies','Street banks and the 8 big vaults together make up the 22 bank jobs on the checklist — robbing 5 vaults earns <b>Maximum Withdrawal</b>.'],
+  ],
+  'big-bank': [
+    ['How it works','The 8 major vaults unlock after the optional end-of-Chapter-4 mission <b>That\'s Where the Money Is</b>. The vault door only opens while the armored truck delivers cash — tail the van, slip in behind the guard and load the marked bills. Pays $65,000–$205,000 a vault.'],
+    ['Trophies &amp; tips','Robbing 5 vaults earns <b>Maximum Withdrawal</b>; vaults count toward the 100% checklist. Sell marked bills to Yasmani — the best buyer — or stash them at your garage.'],
+  ],
+  'smash-n-grab': [
+    ['How it works','35 smash-and-grab stores: 15 pawn shops and 20 jewelry stores. Pawn shops unlock after the Chapter 2 mission <b>Coffee Break</b>; jewelry stores after <b>Yasmani\'s Jewelry Jobs</b> in Chapter 3, which also grants the Snap Gun for quiet back-door entries. Takes run $1,000–$25,000 per store.'],
+    ['Trophies &amp; 100%','A store only counts when you also loot the <b>back-room safe</b> — smashing display cases alone isn\'t enough. 34 of 35 feed the 100% checklist. <b>Sneakthief</b> wants an undetected jewelry heist; <b>Retail Therapy</b> wants 3 shops in a row without losing your wanted level. Sell the goods to a fence — Yasmani pays top rate for jewelry.'],
+  ],
+  'safe': [
+    ['How it works','59 standalone safes in homes, offices and back rooms. Enter the code — usually written on a note somewhere at the location — or plant a sticky bomb through the interaction prompt (throwing one at the safe doesn\'t work). Contents scale with the property.'],
+  ],
+  'atm': [
+    ['How it works','334 ATMs double as BuckMe banking points — deposit cash anywhere in the state — and as robbery targets from Chapter 3: blow them open with a sticky bomb for the cash inside. Yasmani keeps free sticky bombs in his back room.'],
+  ],
+  'gang-operation': [
+    ['How it works','40 illegal operations run by the state\'s gangs — clear the guards and take the stash.'],
+    ['Trophies &amp; 100%','Robbing an operation of every gang completes the <b>Pest Control</b> trophy, and clearing the line is one of the seven 100% categories. Missed operations respawn after a long cooldown, so nothing is lockable.'],
+  ],
+  'kitty-litter-lab': [['How it works','20 hits on the Kitty Litter Lab chain — quirky cash registers that count toward the robbery economy alongside banks and stores.']],
+  /* activities */
+  'race': [
+    ['How it works','53 race start markers: street circuits, sprints and off-road runs. Winning pays cash and counts toward the racing challenges.'],
+    ['Related challenges','<b>Winning Streak</b> — win 3 races, one each in a muscle car, a sports car and a supercar. <b>Rally Winner</b> — win at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway back to back in one day, no quits or restarts.'],
+  ],
+  'shooting-range': [
+    ['How it works','15 ranges with escalating weapons challenges.'],
+    ['Stats &amp; 100%','Range challenges are the best way to raise your <b>Focus</b> bar — permanent once earned — and fully completing them is one of the seven categories the 100% checklist requires.'],
+    ['Related challenges','<b>Marksman</b> — earn a medal at both shooting ranges in one day. <b>Pro Marksman</b> — take gold in the Master challenge for 3 different range events in a row, no fails or quits.'],
+  ],
+  'drone-race': [['Trophies &amp; 100%','42 drone race circuits. Fully completing every one is one of the seven categories the 100% checklist requires — check Progress › Stats for your counter.']],
+  'stunt-jump': [['Trophies','One of four stunt types that make up the 397 total challenges. The <b>Cunning Stunts</b> trophy needs 250 of them; the 100% checklist asks for 300.']],
+  'under-the-bridge': [['Trophies','Under-the-bridge flights are the fastest stunts per hour — pair a helicopter with our map route. 250 of 397 earns Cunning Stunts; 100% asks 300.']],
+  'knife-flight': [['Trophies','40 wing-mounted challenges over the state\'s skylines. They count toward Cunning Stunts (250 of 397) and the 100% target of 300.']],
+  'base-jump': [['Trophies','25 jump spots. Combine with a parachute and a helicopter lift for the quickest cleanups.']],
+  'gym': [
+    ['How it works','Buy a membership, then lift to build <b>Strength</b> (raises maximum health) or hit the treadmill and bike for <b>Cardio</b> (maximum stamina). Free weights also sit on Jason\'s terrace.'],
+    ['Trophies &amp; tips','When Jason and Lucia train together the partner auto-trains — max Strength on both for the <b>Personal Best</b> trophy. A protein shake after a session halves recovery time.'],
+    ['Related challenges','<b>Gym Member</b> — join any gym. <b>Balanced Workout</b> — use every type of gym equipment in one day. <b>Strength Regime</b> and <b>Cardio Regime</b> — keep both Jason and Lucia at Level 4 in that stat for 5 days running; they are the slow burners of the 80-challenge list.'],
+  ],
+  'meditation': [['Trophies','Each spot gives a temporary Focus buff. Meditate at every spot once as Jason and once as Lucia for the <b>Positive Mental Attitude</b> trophy — and both sessions count separately on the 100% checklist.']],
+  'fishing': [
+    ['How it works','35 spots for a calm minigame between missions. Slow pastimes like fishing help your <b>Focus</b> recover, and catches can be sold or cooked.'],
+    ['Related challenges','<b>Big Fish</b> — land a fish of 20 lbs or more. <b>Catch of the Day</b> — catch 3 fish with each lure type in one day. <b>Angler</b> — catch 4 different species within 6 minutes. <b>Pro Angler</b> — catch every species in the game.'],
+  ],
+  'pool': [
+    ['How it works','17 tables across the state\'s bars. A calm pastime that helps Focus recover — and cheap entertainment while you plan a job.'],
+    ['Related challenges','<b>Pool Streak</b> — win a game of pool at 3 different places in one day without losing or quitting. <b>Triple Bank</b> — bounce the cue ball off 3 cushions before potting a ball. <b>8-Ball Break</b> — win by sinking the 8-ball straight off the break.'],
+  ],
+  'golf': [
+    ['How it works','6 courses and driving ranges. The full 18-hole loop is one of Leonida\'s best time sinks — swing meter, wind and all.'],
+    ['Related challenges','<b>Golf Rookie</b> — play 18 holes at King Gator or Frontier Adventure Golf inside 30 minutes, finishing 3-under or better. <b>Golf Pro</b> — 18 holes at both courses in one day, at par or better. <b>Double Hole In One</b> — two aces in a row in a single round at either course.'],
+  ],
+  'basketball': [
+    ['How it works','100 public hoops for a quick pickup game — shoot from the mark and the ball does the rest.'],
+    ['Related challenges','<b>Basketball Rookie</b> — score at 3 different hoops in one day. <b>Basketball Streak</b> — sink 10 shots in a row within 2 minutes. <b>Basketball Tour</b> — score a basket in every county. <b>Basketball Pro</b> — score at all 100 hoops in Leonida.'],
+  ],
+  'arcade': [['How it works','31 cabinets hidden in bars, arcades and boardwalks. Each plays a real minigame; high scores are tracked per machine.']],
+  'nightclub': [['How it works','6 clubs cover the nightly map: cover charge at the door, drinks at the bar and dance floors that keep the Focus buffs rolling after a long night.']],
+  /* collectibles */
+  'underwater-discovery': [['Trophies &amp; 100%','33 sunken finds off the coast. Diving every one is one of the seven categories the 100% checklist requires fully complete.']],
+  'card-nine1nine': [['Sets &amp; trophies','36 cards in the NINE1NINE set. Completing <b>any 3 of the 18 series</b> unlocks the <b>Don\'t Touch My Deck</b> trophy, and the three biggest sets are the natural picks.']],
+  'easter-egg': [['How it works','68 secrets with their triggers, rewards and step-by-step routes — the full write-ups live on our <a href="/ja/secrets/">easter eggs guide</a>.']],
+  'kenton-treasure': [['How it works','41 treasure spots in Kenton\'s treasure line — dig sites that pay out and tick the checklist as you go.']],
+  'wyman-car': [['How it works','The 15 classic cars Wyman asks you to find for his restoration line — each request names the model, and the map pins the spawn.']],
+  'luxury-watch': [['How it works','24 high-end watches tucked into penthouses, yachts and jewelry counters — grab them when the coast is clear.']],
+  'meteorite': [['How it works','35 meteorite fragments scattered across the state — a fan-favorite collectible line with a payoff at the end.']],
+  'magazine': [['How it works','49 collectible magazines on racks and coffee tables across Leonida.']],
+  'mural': [['How it works','5 street murals — photograph all of them to close the line.']],
+  'hidden-package': [['How it works','The classic GTA return: one well-hidden package with a serious payout.']],
+  'playlist': [['How it works','7 unique radio playlists tied to places and story beats — tune in when the game prompts you.']],
+  /* shopping & style */
+  'vehicle-mod-shop': [['How it works','14 mod shops for paid customization — performance parts, resprays and wheels. Swapping a part that makes a <b>Standout</b> unique removes it permanently, so leave rare builds stock.']],
+  'pay-n-spray': [['How it works','19 sprays: a respray clears your wanted level, and it\'s also how you <b>register a Standout</b> you want to keep — registration turns it into Jason\'s or Lucia\'s car.']],
+  'gas-station': [['How it works','57 stations across the state — pull up to a pump to <b>refuel</b> (the same Services menu also offers quick repairs) and stock up on snacks at the store before a long drive. Electric cars charge at separate EV chargers.'],['Tips','Cars burn fuel as you drive and stolen rides often come with a low tank — top up before a long getaway. Running dry? Push the car to the next pump, call Joey or use the Scooter Bros app.']],
+  'car-wash': [['How it works','6 washes. Cosmetic only — a clean car photographs better for the Snapmatic crowd.']],
+  'ev-charger': [['How it works','100 charging points for the state\'s electric vehicles — plug in and let the meter run while you grab a coffee.']],
+  'helipad': [
+    ['How it works','56 helipads around Leonida: helicopter spawn points for quick cross-state hops and stunt cleanups.'],
+    ['Related challenges','<b>Helipad Flyovers</b> — fly 100 feet or lower over all 41 Vice City and Vice Beach helipads inside 10 minutes. Only the city\'s 41 count, so plan a tight loop — the other markers on our map sit elsewhere in the state.'],
+  ],
+  'bus-stop': [['How it works','278 stops on the city bus network — cheap travel when your ride is boxed in.']],
+  'train-station': [['How it works','31 rail stations linking Vice City to the heartland — the fastest way to cross the state without driving.']],
+  'ferry-terminal': [['How it works','2 ferry terminals connect the mainland to the Keys — bring a vehicle aboard.']],
+  'public-transport': [['How it works','10 airports and airfields across Leonida — from Vice City International Airport (VCIA) to the county strips and Watson Bay Airport. Grab a plane to cross the state fast and clear the map fog.']],
+  'vehicle-rental': [['How it works','3 rental offices. Rent instead of steal when you need clean plates for a quiet drive.']],
+  'unique-weapon': [['How it works','129 one-off weapons with fixed spawn points and their own stats — the full breakdown lives on our <a href="/ja/weapons/">unique weapons page</a>.']],
+  'ammu-nation-standard': [['How it works','12 standard Ammu-Nation outlets: pistols, SMGs, ammo and body armor at street prices.']],
+  'ammu-nation-high-end': [['How it works','5 high-end stores stock the heavier kit — rifles, launchers and the best armor in the state.']],
+  'ammu-nation-pawn': [['How it works','5 pawn counters sell the cheap end: used pistols, knives and throwables for early-game cash.']],
+  'ammu-nation-hunting': [['How it works','2 hunting outfitters — rifles, callers and supplies for the backcountry hunts.']],
+  'tattoo': [['How it works','11 parlors. Cosmetic only — ink changes nothing but the look.']],
+  'haircut': [['How it works','18 salons and barbershops. Cosmetic only — cuts and colors for both characters.']],
+  'casual-street': [['How it works','17 streetwear stores. Clothes are cosmetic — no stat or armor effect.']],
+  'sportswear': [['How it works','11 sportswear stores. Fit for the gym run; stats come from training, not the outfit.']],
+  'formal': [['How it works','10 formalwear shops for heist nights and high-society scores. Cosmetic only.']],
+  'souvenir-swimwear': [['How it works','24 souvenir and swimwear stands along the coast — beachwear for the Keys leg of the story.']],
+  'thrift': [['How it works','5 thrift stores — cheap fits for the early chapters when every dollar goes to ammo.']],
+  'footwear': [['How it works','17 sneaker and shoe stores. Cosmetic only.']],
+  'electronics': [['How it works','17 electronics stores: phones, drones and gadgets for the tech side of the story.']],
+  /* food & drink */
+  'street-food': [['What the food does','Counter meals restore <b>health</b> — pink heart icon. Orange-heart meals temporarily stretch the health bar past its normal limit. Eating too much junk adds weight; the Fitness app tracks the calorie balance.']],
+  'cafe-takeout': [['What the food does','87 counters serving meals that restore health. <b>Coffee and tea speed up Focus recovery</b> — drink before a gunfight you plan to win in slow motion.']],
+  'food-and-drink': [['What the food does','21 fast-food spots. Meals restore health (pink heart); some stretch the bar past its cap (orange heart); soda restores stamina. Going hungry stops health regeneration entirely.']],
+  'bar': [['How it works','122 bars — drinks give short stamina and Focus buffs, pool tables keep the night going, and a few hide story beats.']],
+  'liquor-store': [['How it works','14 liquor stores. Bottles give short buffs; spending more than $250 here or at convenience stores in one in-game day completes the <b>Grocery Shopper</b> challenge.']],
+  'convenience-store': [['What it does','72 stores: snacks restore health on the go, groceries restock the fridge at home, and the clerk sells <b>Zombix</b> — the mid-combat painkiller, up to five in your loadout. The same $250-a-day rule applies for the Grocery Shopper challenge.']],
+  /* places */
+  'gang-operation': [
+    ['How it works','40 gang hideouts — fishing camps, motels, warehouses, a bowling alley — run by nine gangs. Most open once you reach the area, and many are marked automatically as the story introduces each gang. Clear out guards, loot the safe, drugs and cash, then leave before reinforcements stack up.'],
+    ['Trophies &amp; 100%','A site only counts when you take every <b>key valuable</b> — usually a safe, a unique weapon or a luxury watch (hover over the pin to see the count). Fully clearing them is one of the seven categories the 100% checklist requires; <b>Pest Control</b> wants one operation hit for each of the nine gangs. Completed sites reset after a long cooldown, so nothing is permanently missable.'],
+  ],
+  'payday-loan': [
+    ['How it works','7 payday-loan stores, unlocked by the Chapter 3 mission <b>Credit Check</b> along with the Dye Pack Jammer — the marked-bill cash these hold is worthless without it. Most pay $5,000–$15,000. Doing two of these for Yasmani is also how his armored-truck intel line opens.'],
+  ],
+  'fence': [
+    ['How it works','13 fences buy what you steal — narcotics, jewelry, marked bills and cars — each with their own rates: Brian and Donnie in Chapter 1, Moses (untracked cars) and Dunk in Chapter 2, then Tyrone (best for drugs) and Yasmani (best for jewelry and marked bills) from Chapter 3. Get busted or wasted and the loot you\'re carrying is gone.'],
+    ['100% goal','Fencing targets: <b>$100,000</b> of narcotics, <b>$100,000</b> of jewelry and <b>$250,000</b> of marked bills — the running totals live in the Progress menu.'],
+  ],
+  'vehicle-request-randy': [
+    ['How it works','Randy\'s Wish List: 7 high-end sports cars he wants delivered. Opens in Chapter 3 when <b>Clonin\' Keys, Makin\' Gs</b> grants the <b>Key Cloner</b>. He pays the car\'s value plus a condition bonus of up to $10,000 — full bonus only if it arrives without a scratch — and his final job pays $50,000.'],
+    ['Trophies &amp; tips','Finishing the list unlocks <b>Supply &amp; Demand</b>. The list is finite — a one-time pot, not a farm. Many cars carry advanced trackers, so expect heat, and text Randy from Reminders for spawn tips.'],
+  ],
+  'safehouse': [['How it works','5 story safehouses — save, sleep (recovery buff) and raid the fridge for free snacks before a job.']],
+  'garage': [
+    ['How it works','Vehicle storage for your registered rides. 8 garages are bought through the <b>Vice City Real Estate</b> phone app — unlocked after the Chapter 2 mission Daily Driver — priced from $4,000 to $40,000, about $160,000 for the lot.'],
+    ['Trophies &amp; tips','Buying all 8 purchasable garages earns the <b>Little Boxes</b> trophy; 4 more come free with the story (Pegassi Residences holds 3 cars — park your best there). Register a stolen ride at a Pay \'n\' Spray first, then garage it. Both characters share every garage, and Scooter Bros will deliver a car across the map for a fee.'],
+  ],
+  'random-event': [['How it works','105 dynamic events: street performers, robberies in progress, crashed convoys. Rewards range from pocket cash to rare vehicles — scan anything you keep.']],
+  'city-town': [['How it works','The 10 settlements of Leonida, from Vice City\'s towers to Port Gellhorn\'s docks — every district has its own economy and attitude.']],
+  'landmark': [['How it works','41 sights worth the detour — the postcard side of Leonida that also hides collectibles.']],
+  'marina': [['How it works','11 marinas store your watercraft and spawn rentals for the Keys.']],
+  'police-station': [['How it works','5 stations. Heat follows you here — clean record, or clean getaway.']],
+  'fire-station': [['How it works','4 stations with rescue vehicles on standby — the Pumper spawns here.']],
+  'hospital': [['How it works','6 hospitals. Get wasted and you wake up here minus a fee — keep the nearest one in mind before a big score.']],
+  /* group-level fallbacks */
+  'cards': [['How it works','299 collectible cards across 18 series hidden around the state. Completing any 3 full sets unlocks the <b>Don\'t Touch My Deck</b> trophy.']],
+  'robberies': [
+    ['How it works','The state\'s cash economy: banks, vaults, smash-and-grabs, safes, ATMs, payday loans and gang operations. Robbing 5 vaults earns <b>Maximum Withdrawal</b>; fully clearing gang operations, banks, underwater finds and the like feeds the 100% checklist.'],
+    ['Tips','The <b>Dye Pack Jammer</b> from the Chapter 3 mission Credit Check is required kit — without it, dye packs ruin marked bills from banks and payday loans. Wear a mask before you walk in, and change clothes after every job.'],
+  ],
+  'activities': [
+    ['How it works','Races, sports, pastimes and stunts. Range and drone-race completion feed the 100% checklist; 250 of 397 stunts earns <b>Cunning Stunts</b>.'],
+    ['Related challenges','Many activities feed the 80-challenge list under Progress › Challenges — basketball, golf, pool, fishing, the gym, shooting ranges and race venues all carry their own feats. 50 of the 80 earns the <b>One Last Thing</b> trophy, 70 count toward 100%, and all 80 unlock a vehicle spawn cheat.'],
+  ],
+  'collectibles': [['How it works','Treasure lines, sunken finds and one-off finds across Leonida — most feed the 100% checklist directly.']],
+  'style': [['How it works','Shops for looks: tattoos, hair, clothing and footwear. All cosmetic — no stat changes.']],
+  'food-drink': [['What the food does','Meals restore health (pink heart); orange-heart meals overfill the bar; coffee and tea speed Focus recovery; soda restores stamina. Hunger stops health regen, and overeating adds weight tracked in the Fitness app.']],
+  'local-places': [['How it works','The settlements, landmarks and services of Leonida — hospitals respawn you, marinas store boats, landmarks hide collectibles.']],
+  'important': [['How it works','The spots the game itself tracks: 68 easter eggs, 280 standout vehicles, safehouses and 105 random events.']],
+  'vehicles': [['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist; standouts are tracked separately under Progress › Vehicles › Standout.']],
+};
+
+function renderGuide(key){
+  const host = document.getElementById('catGuide');
+  if (!host) return;
+  const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
+  const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
+  if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
+  host.innerHTML = '<h2>Guide</h2><ul>' +
+    rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
+  host.hidden = false;
+}
+
+/* Build the listing for a category in place (used on load and when the
+   Progress-class tabs are clicked — no page reload, scroll stays put). */
+function buildCat(c){
+  cat = c;
+  isStandout = cat === 'standout-vehicle';
+  isStandout = cat === 'standout-vehicle';
+  vehicleMode = false;
+  if (isStandout){
+    // 280 standout vehicles, community cross-checked against in-game screenshots, with full in-game stats
+    items = STANDOUTS;
+    title = 'Standout Vehicles';
+    kicker = 'Standout / 280 in Leonida';
+    lead = 'The 280 one-off machines the game calls Standout vehicles — custom builds with their own paint, parts and performance figures. Filter by class, then open one for the full stat card and its exact spawn point.';
+  } else if (isGarage){
+    const meta = GARAGE_CATS.find(x=>x.id===cat);
+    items = GARAGE_VEHICLES.filter(v=>v.cat===cat);
+    title = meta.label;
+    kicker = 'The Leonida Garage';
+    lead = cat==='cars'
+      ? 'Every car on the Leonida interactive map, split by body style. Pick a tag above to narrow the list — each card opens the full stat card and its spawn heatmap.'
+      : 'Every ' + title.toLowerCase() + ' on the Leonida interactive map. Tap a card for its in-game figures and recorded spawn points.';
+  } else if (vehicleMode){
+    items = [];
+    title = cat;
+    kicker = 'Vehicles';
+    lead = 'See the vehicle database for the full roster.';
+  } else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);   /* group id as cat: aggregate all its series */
+    if (grp) {
+      items = grp.cats.flatMap(c=>PLACES.filter(p=>p.c===c));
+      title = grp.name;
+      kicker = 'Collection · ' + grp.cats.length + ' series';
+      lead = `${items.length} ${title.toLowerCase()} across ${grp.cats.length} series so far, marked on the Leonida interactive map. Open the map to see where each one sits.`;
+    } else {
+    const meta = MAP_CATS[cat] || {name:cat, group:'', icon:'', n:0};
+    items = PLACES.filter(p=>p.c===cat);
+    title = meta.name || cat;
+    kicker = (MAP_GROUPS.find(g=>g.id===meta.group)||{}).name || 'Locations';
+    lead = `${items.length} ${title.toLowerCase()} marked on the Leonida interactive map so far. ${PLACE_TIPS[cat] || 'Open the map to see where each one sits.'}`;
+    }
+  }
+  const seoKind = (isStandout || isGarage || vehicleMode) ? 'Models & Stats' : 'Locations & Map';
+  document.title = `GTA 6 ${title} — All ${items.length} ${seoKind} | GTA VI Guide`;
+  document.querySelector('meta[name="description"]').content =
+    `All ${items.length} GTA 6 ${title.toLowerCase()} — ${kicker}. Exact locations, stats and tips for every entry, cross-checked against the Leonida interactive map.`;
+  document.getElementById('crumbNow').textContent = title;
+  document.getElementById('pageTitle').textContent = title;
+  document.getElementById('catKicker').textContent = kicker;
+  document.getElementById('pageLead').textContent = lead;
+  document.getElementById('secName').textContent = title.toLowerCase();
+  renderGuide(cat);
+}
+
+buildCat(cat);
+
+// ---- filters ----
+const filters = document.getElementById('filters');
+const note = document.getElementById('subcatNote');
+
+function syncUrl(push){
+  const u = new URL(location.href);
+  u.searchParams.set('cat', cat);
+  if (isStandout){
+    if (stdSel!=='All') u.searchParams.set('sel', stdSel); else u.searchParams.delete('sel');
+  } else {
+    u.searchParams.delete('sel');
+  }
+  u.searchParams.delete('group');
+  u.searchParams.delete('style');
+  if (isGarage && cat==='cars'){
+    if (activeSub!=='all') u.searchParams.set('sub', activeSub); else u.searchParams.delete('sub');
+  } else u.searchParams.delete('sub');
+  try {
+    (push ? history.pushState : history.replaceState).call(history, null, '', u.pathname + u.search);
+  } catch(e) {
+    /* file:// may block history API — page still works, URL just isn't synced */
+    try { history.replaceState(null, '', u.pathname + u.search); } catch(_){}
+  }
+}
+function paintSubs(){
+  filters.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.sub===activeSub));
+}
+function paintStd(){
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.classList.toggle('on', b.dataset.sel===stdSel));
+}
+/* re-render without losing the scroll position (instant — no smooth animation) */
+function rerender(fn){
+  const y = window.scrollY;
+  fn();
+  window.scrollTo({ top: y, behavior: 'instant' });
+}
+/* after a tab switch: hard-cut so the new list's first row sits right under the
+   sticky filter bar; the bar itself never moves. No-op if we're above the grid. */
+function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
+
+/* hero stat chips */
+function buildStats(){
+  let statCount = 0;
+  if (isStandout) statCount = STANDOUTS.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  else if (vehicleMode) statCount = items.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  let hs;
+  if (isStandout) hs = [[STANDOUTS.length,'STANDOUTS'],[statCount,'WITH STATS'],[new Set(STANDOUTS.map(v=>v.set).filter(Boolean)).size,'COLLECTIONS']];
+  else if (isGarage){
+    const spawns = items.reduce((a,v)=>a+(v.n||0),0);
+    hs = cat==='cars'
+      ? [[items.length,'CARS'],[spawns.toLocaleString(),'SPAWN POINTS'],[CAR_SUBS.length-1,'BODY STYLES']]
+      : [[items.length,title.toUpperCase()],[spawns.toLocaleString(),'SPAWN POINTS']];
+  }
+  else if (vehicleMode) hs = [[items.length,'VEHICLES'],[statCount?statCount:new Set(items.map(v=>v.maker)).size, statCount?'WITH STATS':'MAKERS']];
+  else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);
+    const parentGrp = MAP_GROUPS.find(g=>g.id===(MAP_CATS[cat]||{}).group);
+    hs = grp
+      ? [[items.length,'LOCATIONS'],[grp.cats.length,'SERIES']]
+      : [[items.length,'LOCATIONS'],[parentGrp ? parentGrp.cats.length : '—','SERIES IN GROUP']];
+  }
+  document.getElementById('heroStats').innerHTML = hs.map(([n,l])=>`<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
+}
+
+function buildFilters(){
+if (isStandout){
+  // single row: All ▸ car body styles ▸ bikes / watercraft / aircraft
+  const gc = {}; STANDOUTS.forEach(v=>gc[v.group]=(gc[v.group]||0)+1);
+  const cars = STANDOUTS.filter(v=>v.group==='Cars');
+  const sc = {}; cars.forEach(v=>{ const k=carStyleId(v); sc[k]=(sc[k]||0)+1; });
+  const chips = [{key:'All', label:'All standouts', n:STANDOUTS.length}]
+    .concat(CAR_SUBS.filter(s=>s.id!=='all' && sc[s.id]).map(s=>({key:s.id, label:s.label, n:sc[s.id]})))
+    .concat(STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>({key:g.id, label:g.label, n:gc[g.id]||0})));
+  filters.innerHTML = chips.map(c=>`<button data-sel="${esc(c.key)}" class="${c.key===stdSel?'on':''}">${c.label} <b>${c.n}</b></button>`).join('');
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.addEventListener('click',()=>{
+    stdSel = b.dataset.sel;
+    paintStd(); render(); alignGridTop(); syncUrl(true);
+  }));
+  note.textContent = 'Tip: Super, Sports and Coupes each have their own tag — pick one to see only that class, or All standouts for the full 280.';
+} else if (isGarage){
+  if (cat==='cars'){
+    // body-style sub-tabs; clicking filters in place
+    const counts = {}; items.forEach(v=>{ const k=carStyleId(v); counts[k]=(counts[k]||0)+1; });
+    filters.innerHTML = CAR_SUBS.map(s=>{
+      const n = s.id==='all' ? items.length : (counts[s.id]||0);
+      return `<button data-sub="${s.id}" class="${s.id===activeSub?'on':''}">${s.label} <b>${n}</b></button>`;
+    }).join('');
+    filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      activeSub = b.dataset.sub; paintSubs(); render(); alignGridTop(); syncUrl();
+    }));
+    note.textContent = 'Tip: pick a body style above to narrow the list. Each card opens a full stat card with a map link.';
+  } else {
+    // no tabs for the smaller classes
+    filters.style.display = 'none';
+    note.textContent = '';
+  }
+} else if (vehicleMode){
+  const tabs = [{id:'standout-vehicle',name:'Exceptional',n:STANDOUTS.length}]
+    .concat(GARAGE_CATS.map(c=>({id:c.id,name:c.label,n:c.n})));
+  filters.innerHTML = tabs.map(t=>`<button data-cat="${t.id}" class="${t.id===cat?'on':''}">${t.name} <b>${t.n}</b></button>`).join('');
+  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    // switch class in place — no reload, tabs stay sticky under the thumb
+    rerender(()=>{
+      buildCat(b.dataset.cat);
+      buildStats();
+      buildFilters();
+      render();
+    });
+    alignGridTop();
+    syncUrl(true);
+  }));
+  note.textContent = 'Pick a class above to narrow the list. Sub-types show as badges on each card.';
+} else {
+  filters.style.display='none'; note.textContent='';
+}
+}
+buildFilters();
+buildStats();
+
+// ---- render ----
+const grid = document.getElementById('grid');
+const qEl = document.getElementById('q');
+let query = '';
+
+function statDots(v){
+  const s = v.stats && v.stats.Speed;
+  if(s==null) return '';
+  const n = Math.round(Math.max(0,Math.min(10,s))/2);
+  return Array.from({length:5},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('');
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function render(){
+  const q = query.trim().toLowerCase();
+  let list = items;
+  if (isStandout && stdSel!=='All'){
+    list = STD_OTHER_GROUPS.includes(stdSel)
+      ? list.filter(v=>v.group===stdSel)
+      : list.filter(v=>v.group==='Cars' && carStyleId(v)===stdSel);
+  }
+  if (isGarage && cat==='cars' && activeSub!=='all') list = list.filter(v=>carStyleId(v)===activeSub);
+  list = list.filter(it=>{
+    if(!q) return true;
+    const hay = isStandout
+      ? [it.name,it.maker,it.cls,it.set,it.region,it.area].join(' ').toLowerCase()
+      : isGarage ? [it.name,it.grp].join(' ').toLowerCase()
+      : vehicleMode ? [it.name,it.maker,it.cls,it.grp,it.where].join(' ').toLowerCase()
+      : [it.n,it.d].join(' ').toLowerCase();
+    return hay.includes(q);
+  });
+  document.getElementById('secCount').textContent = '/ ' + list.length;
+  /* place listings get their own 3-column layout */
+  grid.classList.toggle('pl', !isStandout && !isGarage && !vehicleMode);
+  grid.classList.toggle('single-mobile', cat === 'random-event');
+  if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>'; return; }
+
+  if (isStandout){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb"><img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy"><span class="cls">${esc(it.cls)}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker)}${it.set?' · '+esc(it.set):''}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(it.area||it.region)}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (isGarage){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${it.img?`<img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">GTA VI · LEONIDA · ${it.n} SPAWNS</span>
+          <h3>${esc(it.name)}</h3>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'VIEW DETAILS →'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (vehicleMode){
+    grid.innerHTML = list.map(it=>{
+      const img = it.img || '';
+      const where = (it.where||'').replace(/<[^>]+>/g,'');
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${img?`<img src="${img}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.cls||it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker||'GTA VI')}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(where||'An unusual ride waiting to be found in Leonida.')}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${it.stats&&it.stats.Speed!=null?'SPD '+it.stats.Speed:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else {
+    const grpMode = MAP_GROUPS.some(g=>g.id===cat);
+    const grpMeta = grpMode ? MAP_GROUPS.find(g=>g.id===cat) : null;
+    const grouped = !!(grpMode && grpMeta && grpMeta.cats.length > 1);
+    const iconOf = it => (grpMode ? (MAP_CATS[it.c]||{}).icon : null) || (MAP_CATS[cat]||{}).icon || '';
+    const weaponImg = n => (typeof WEAPON_IMAGES !== 'undefined' && WEAPON_IMAGES[n]) || '';
+    const cardHtml = it => {
+      const wimg = weaponImg(it.n);
+      /* series name is only repeated per card when there is no series heading above it */
+      const maker = grpMode && !grouped ? `<span class="maker">${esc((MAP_CATS[it.c]||{}).name||'')}</span>` : '';
+      const ico = iconOf(it);
+      const title = wimg ? esc(it.n)
+        : (ico ? `<img class="pico" src="${IMG(ico)}" alt="" loading="lazy" onerror="this.remove()">` : '')
+          + `<span>${esc(it.n)}</span>`;
+      const body = `${maker}<h3>${title}</h3><p>${esc(it.d||'Marked on the Leonida interactive map.')}</p><div class="meta"><a class="maplink" href="/ja/map/?focus=${encodeURIComponent(it.i)}">View on map <span aria-hidden="true">→</span></a></div>`;
+      if (wimg) {
+        return `<article class="card place weapon"><div class="thumb"><img src="${IMG(wimg)}" alt="${esc(it.n)}" loading="lazy"></div><div class="body">${body}</div></article>`;
+      }
+      return `<article class="card place"><div class="body">${body}</div></article>`;
+    };
+    /* group pages (cards, robberies, collectibles…) list several series at once —
+       a heading per series keeps 300-item pages readable */
+    if (grouped){
+      const known = new Set(grpMeta.cats);
+      let html = '';
+      grpMeta.cats.forEach(cid=>{
+        const sub = list.filter(it=>it.c===cid);
+        if (!sub.length) return;
+        const m = MAP_CATS[cid] || {};
+        const unit = cat === 'cards' ? (sub.length===1?'card':'cards') : (sub.length===1?'spot':'spots');
+        html += `<div class="series-head" id="series-${esc(cid)}">${m.icon ? `<img src="${IMG(m.icon)}" alt="" loading="lazy">` : ''}<b>${esc(m.name||cid)}</b><small>${sub.length} ${unit}</small></div>`
+              + sub.map(cardHtml).join('');
+      });
+      /* anything mapped to a series outside the group still gets listed */
+      const rest = list.filter(it=>!known.has(it.c));
+      if (rest.length) html += `<div class="series-head"><b>More</b><small>${rest.length} ${rest.length===1?'spot':'spots'}</small></div>` + rest.map(cardHtml).join('');
+      grid.innerHTML = html;
+    } else {
+      grid.innerHTML = list.map(cardHtml).join('');
+    }
+  }
+}
+/* Scroll a group page to the series named in the URL hash. The heading carries
+   id="series-<catId>"; hash links arrive as #series-card-xxx. Retries briefly
+   because the grid is rendered from data after DOMContentLoaded. */
+function scrollToHashSeries(){
+  if (!location.hash || location.hash.indexOf('#series-') !== 0) return;
+  const id = location.hash.slice(1);
+  let tries = 0;
+  const attempt = () => {
+    const el = document.getElementById(id);
+    if (el) {
+      const head = document.querySelector('.site-head');
+      const off = head ? head.getBoundingClientRect().height + 12 : 12;
+      const top = el.getBoundingClientRect().top + window.scrollY - off;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
+      el.classList.add('hash-target');
+      /* Images above the target finish loading after the first paint and push
+         it down; re-align once window.load fires (and on a short timer) so the
+         heading lands just under the sticky header. */
+      const realign = () => {
+        const r = el.getBoundingClientRect();
+        if (Math.abs(r.top - off) > 4) {
+          window.scrollTo({ top: Math.max(0, r.top + window.scrollY - off), behavior: 'instant' });
+        }
+      };
+      if (document.readyState === 'complete') setTimeout(realign, 60);
+      else window.addEventListener('load', () => setTimeout(realign, 60), { once: true });
+      setTimeout(realign, 400);
+      return;
+    }
+    if (++tries < 12) setTimeout(attempt, 60);
+  };
+  attempt();
+}
+window.addEventListener('hashchange', scrollToHashSeries);
+/* ---- vehicle compare (up to 4) ---- */
+const CMP_KEY = 'cmpSel';
+let cmpSel = [];
+try { cmpSel = JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').slice(0,4); } catch(e){ cmpSel = []; }
+const cmpBar = document.createElement('div');
+cmpBar.className = 'cmp-bar';
+cmpBar.innerHTML = '<span class="cnt">Compare <b>0/4</b></span><button class="clr" type="button">Clear</button><button class="go" type="button" aria-disabled="true">Start comparison</button>';
+document.body.appendChild(cmpBar);
+function cmpSave(){ try { sessionStorage.setItem(CMP_KEY, JSON.stringify(cmpSel)); } catch(e){} }
+function cmpUpdate(){
+  cmpBar.classList.toggle('show', cmpSel.length > 0);
+  document.body.classList.toggle('cmp-has-bar', cmpSel.length > 0);
+  cmpBar.querySelector('.cnt b').textContent = cmpSel.length + '/4';
+  const go = cmpBar.querySelector('.go');
+  go.setAttribute('aria-disabled', cmpSel.length < 2 ? 'true' : 'false');
+  document.querySelectorAll('.card[data-vid]').forEach(card => {
+    const on = cmpSel.some(v => v.id === card.dataset.vid);
+    card.classList.toggle('compare-on', on);
+    const b = card.querySelector('.cmp-btn');
+    if (b) { b.classList.toggle('on', on); b.textContent = on ? '✓ Added' : '+ Compare'; }
+  });
+}
+cmpBar.querySelector('.clr').addEventListener('click', () => { cmpSel = []; cmpSave(); cmpUpdate(); });
+/* Start comparison opens an in-page modal — no navigation, the selection stays put */
+cmpBar.querySelector('.go').addEventListener('click', () => {
+  if (cmpSel.length < 2) return;
+  CompareUI.open(cmpSel.map(v => v.id), {
+    onChange(cars){
+      cmpSel = cars.map(v => ({ id: v.id, name: v.name, img: v.img || '', maker: v.maker || '', cls: v.cls || v.grp || '' }));
+      cmpSave(); cmpUpdate();
+    }
+  });
+});
+grid.addEventListener('click', e => {
+  const b = e.target.closest('.cmp-btn');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card = b.closest('.card');
+  const id = card.dataset.vid;
+  const i = cmpSel.findIndex(v => v.id === id);
+  if (i >= 0) cmpSel.splice(i, 1);
+  else if (cmpSel.length >= 4) {
+    if (b.animate) b.animate([{transform:'translateX(0)'},{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'translateX(0)'}], {duration:220});
+    return;
+  } else {
+    cmpSel.push({ id, name: card.dataset.vname, img: card.dataset.vimg, maker: card.dataset.vmaker, cls: card.dataset.vcls });
+  }
+  cmpSave(); cmpUpdate();
+});
+new MutationObserver(cmpUpdate).observe(grid, { childList: true });
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+
+/* browser Back/Forward after in-place tab switches: re-apply the state from the URL */
+window.addEventListener('popstate', ()=>{
+  const p = new URLSearchParams(location.search);
+  const c = p.get('cat') || 'standout-vehicle';
+  if (/^h[va]-/.test(c) || /^(vehicle|animal)-heatmap\//.test(c)) return;
+  if (isGarage){
+    const s = p.get('sub') || 'all';
+    if (CAR_SUBS.some(x=>x.id===s) && s!==activeSub){ activeSub = s; paintSubs(); render(); }
+    return;
+  }
+  const s = p.get('sel') || 'All';
+  stdSel = (s==='All' || STD_OTHER_GROUPS.includes(s) || CAR_SUBS.some(x=>x.id===s)) ? s : 'All';
+  buildCat(c); buildStats(); buildFilters();
+  render();
+});
+</script><div class="cmp-bar"><span class="cnt">比較する <b>0/4</b></span><button class="clr" type="button">クリア</button><button class="go" type="button" aria-disabled="true">比較を開始する</button></div> <script src="/assets/filter-tabs.js" defer=""></script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict-map.js" defer=""></script>
+<script src="/ja/dict-garage.js" defer=""></script>
+<script src="/ja/dict.js" defer=""></script>
+<!-- /i18n:dicts -->
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ 移動 · ↵ 開く · esc 閉じる</span><span class="srch-brand">GTA VI Guide 検索</span></div></div>
+<script>
+(function(){
+  function off(){var h=document.querySelector('.site-head');return h?h.getBoundingClientRect().height+12:12;}
+  function go(id){
+    var el=document.getElementById(id); if(!el) return false;
+    var realign=function(){var r=el.getBoundingClientRect();if(Math.abs(r.top-off())>4)window.scrollTo({top:Math.max(0,r.top+window.scrollY-off()),behavior:'instant'});el.classList.add('hash-target');};
+    window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+window.scrollY-off()),behavior:'instant'});
+    setTimeout(realign,80); setTimeout(realign,400);
+    if(document.readyState!=='complete')window.addEventListener('load',function(){setTimeout(realign,60);},{once:true});
+    return true;
+  }
+  function fromHash(){if(location.hash.indexOf('#series-')===0)go(location.hash.slice(1));}
+  var tries=0; var t=setInterval(function(){if(fromHash()||++tries>15)clearInterval(t);},60);
+  window.addEventListener('hashchange',fromHash);
+  document.querySelectorAll('.filters button[data-cat]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id='series-'+b.dataset.cat;
+      if(go(id)){history.replaceState(null,'','#'+id);}
+    },true);
+  });
+})();
+</script></body></html>

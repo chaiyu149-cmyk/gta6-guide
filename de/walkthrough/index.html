@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Die komplette GTA 6-Story-Komplettlösung – alle 94 Missionen in fünf Kapiteln, mit klaren Zusammenfassungen und Schritt-für-Schritt-Zielen für jede Mission.">
+<meta name="theme-color" content="#0a0a12">
+<title>Komplettlösung für GTA 6 – Alle Missionen nach Kapitel | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/de/walkthrough/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  body{overflow-anchor:none}
+  .ch-nav{display:flex;gap:.42rem;flex-wrap:wrap;margin:.2rem 0 1.05rem}
+  .ch-nav a{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:100px;padding:.4rem .85rem;transition:.15s;white-space:nowrap;flex:0 0 auto}
+  .ch-nav a:hover{color:#fff;border-color:var(--pink)}
+  .ch-nav a b{color:var(--pink);font-weight:700;margin-right:.3rem}
+
+  .chapter{margin:2.6rem 0;scroll-margin-top:118px}
+  .ch-head{display:flex;gap:1.2rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,77,166,.1),rgba(42,216,255,.05));border:1px solid rgba(255,77,166,.3);border-left:3px solid var(--pink);border-radius:16px;padding:1.3rem 1.5rem}
+  .ch-head .n{font-family:var(--font-display);font-size:3.2rem;line-height:.9;color:var(--pink);letter-spacing:-.02em;flex:none}
+  .ch-head h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:0;color:var(--text);text-transform:uppercase}
+  .ch-head p{font-size:.83rem;color:var(--muted);line-height:1.65;margin:.45rem 0 0;max-width:640px}
+  .ch-head .cnt{flex:none;margin-left:auto;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);text-align:right;white-space:nowrap}
+  .ch-head .cnt b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--gold);letter-spacing:0}
+
+  .m-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.2rem 0 0}
+  .mcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s;display:flex;flex-direction:column}
+  .mcard:hover{border-color:var(--pink);transform:translateY(-3px);box-shadow:0 18px 34px -20px rgba(255,77,166,.5)}
+  .mcard .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0d0d16}
+  .mcard .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+  .mcard:hover .thumb img{transform:scale(1.04)}
+  .mcard .thumb .num{position:absolute;left:.6rem;top:.6rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);border:1px solid var(--line-2);border-radius:6px;padding:.25rem .5rem;font-family:var(--font-display);font-size:.8rem;color:var(--gold)}
+  .mcard .body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .mcard .body b{font-size:.96rem;color:var(--text);line-height:1.35;font-weight:600}
+  .mcard:hover .body b{color:var(--pink)}
+  .mcard .body small{font-size:.74rem;color:var(--muted-2);line-height:1.45}
+  .mcard .body .foot{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+  .mcard .body .foot .who{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mcard .body .foot .go{font-size:.72rem;font-weight:700;color:var(--pink);white-space:nowrap}
+  .mopt{font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:.2rem .5rem;border-radius:100px;background:rgba(160,107,255,.12);color:#c9b3ff;border:1px solid rgba(160,107,255,.4);flex:none;align-self:flex-start}
+
+  .spoiler{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.1),rgba(255,159,46,.06));border:1px solid rgba(255,59,92,.32);border-left:3px solid var(--red);border-radius:12px;padding:.9rem 1.1rem;margin:1.4rem 0 0;font-size:.8rem;color:#ffd8dd;line-height:1.65}
+  .spoiler b{color:#fff}
+  .spoiler svg{flex:none;margin-top:3px;color:var(--red)}
+
+  .note{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.08),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.3);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1.6rem 0;font-size:.8rem;color:#cfe9f5;line-height:1.7}
+  .note b{color:#fff}
+  .source{margin:1rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+
+  @media(max-width:1080px){.m-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:720px){
+    .m-grid{grid-template-columns:1fr 1fr;gap:.6rem}
+    .mcard .body{padding:.6rem .65rem .75rem}
+    .mcard .body b{font-size:.82rem}
+    .mcard .body small{font-size:.66rem}
+    .mcard .thumb .num{font-size:.7rem;left:.4rem;top:.4rem}
+    .ch-head{flex-wrap:wrap}.ch-head .cnt{margin-left:0;text-align:left}
+    .chapter{scroll-margin-top:112px}
+  }
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Story Walkthrough – Alle Missionen nach Kapitel | GTA VI Guide">
+<meta property="og:description" content="Der komplette Story-Komplettdurchgang von GTA 6: alle 94 Story-Recap-Missionen (91 erforderlich, 3 optional) in fünf Kapiteln – Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby und Top of the World Ma – plus die optionalen Story-Jobs, die die meisten Listen überspringen, mit klaren Handlungsrückblicken und Schritt-für-Schritt-Zielen für jede Mission.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Story Walkthrough – Alle Missionen nach Kapitel | GTA VI Guide">
+<meta name="twitter:description" content="Der komplette Story-Komplettdurchgang von GTA 6: alle 94 Story-Recap-Missionen (91 erforderlich, 3 optional) in fünf Kapiteln – Just Like Paradise, Paradise Lost, Tits Ass Drug Money, Vice City Baby und Top of the World Ma – plus die optionalen Story-Jobs, die die meisten Listen überspringen, mit klaren Handlungsrückblicken und Schritt-für-Schritt-Zielen für jede Mission.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/walkthrough#webpage","url":"https://gta6lore.com/de/walkthrough/","name":"Komplettlösung für GTA 6 – Alle Missionen nach Kapitel","description":"Die komplette GTA 6-Story-Komplettlösung – alle 94 Missionen in fünf Kapiteln, mit klaren Zusammenfassungen und Schritt-für-Schritt-Zielen für jede Mission.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"de"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/walkthrough#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://gta6lore.com/de/"},{"@type":"ListItem","position":2,"name":"Walkthrough zur Geschichte"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/walkthrough#faq","mainEntity":[{"@type":"Question","name":"Wie viele Missionen gibt es in der GTA 6-Story?","acceptedAnswer":{"@type":"Answer","text":"GTA 6 hat 94 Missionen in der Story-Zusammenfassung im Spiel – 91 erforderlich und 3 optional – plus 6 optionale Story-Jobs, die in der Zusammenfassung nicht aufgeführt sind, für 100 Missionsseiten in dieser Komplettlösung."}},{"@type":"Question","name":"Was sind die fünf Kapitel von GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Die Geschichte von GTA 6 erstreckt sich über fünf Kapitel in Leonida. Diese exemplarische Vorgehensweise gruppiert jede Mission in ihrem Kapitel, mit einer kurzen Zusammenfassung und den Zielen, die Sie benötigen, bevor Sie fortfahren."}},{"@type":"Question","name":"Muss ich Missionen in GTA 6 zu 100 % wiederholen?","acceptedAnswer":{"@type":"Answer","text":"Für die Hauptgeschichte sind keine optionalen Missionen erforderlich, aber mehrere 100 %-Checklistenzeilen und Trophäen sind daran gebunden. Bewahren Sie einen zweiten sauberen Speicher auf, damit Sie kapitelgesperrte Jobs erneut aufrufen können."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/walkthrough">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/walkthrough/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/walkthrough/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/walkthrough/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/walkthrough/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/walkthrough/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/walkthrough/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/walkthrough/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/walkthrough">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/de/walkthrough/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/story.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><span>Komplettlösung</span></div>
+    <div class="kicker">Hauptgeschichte · Spoiler voraus</div>
+    <h1>GTA 6 <span style="color:var(--pink)">Geschichte</span> Komplettlösung</h1>
+    <p class="lead">Jede Hauptmission in Grand Theft Auto VI ist so organisiert, wie sie im Story Recap des Spiels dargestellt wird – fünf Kapitel von den Leonida Keys bis zur Spitze von Vice City. Jede Karte öffnet eine eigene Seite mit einer Zusammenfassung der Handlung in einfacher Sprache, einem Screenshot aus dem Spiel und Schritt-für-Schritt-Zielen, geschrieben in unseren eigenen Worten aus den Spieldurchläufen. Missionstitel sind genau so, wie sie im Spiel erscheinen.</p>
+    <div class="stat-row">
+      <div class="st"><b>5</b><small>Kapitel</small></div>
+      <div class="st"><b>94</b><small>Story Recap-Missionen</small></div>
+      <div class="st"><b>50+ Std</b><small>Durchschnittlicher Hauptweg</small></div>
+      <div class="st"><b>2</b><small>Spielbare Leads</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="spoiler">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+    <div><b>Unten gibt es heftige Story-Spoiler.</b> Kapitel- und Missionstitel sind auf einen Blick sichtbar; Klicken Sie auf eine Karte, um die vollständige Zusammenfassung der Handlung und eine Schritt-für-Schritt-Anleitung zu öffnen. Wenn Sie ein Kapitel noch nicht beendet haben, halten Sie bei diesem Kapitel an und kehren Sie zurück, nachdem Sie es abgespielt haben.</div>
+  </div>
+
+  <div class="ch-nav" id="chNav"></div>
+  <div id="walk"></div>
+
+  <div class="note">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="flex:none;margin-top:3px;color:var(--cyan)"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3.5v.01"/></svg>
+    <div><b>Zum Seiteninhalt:</b> Die obigen Missionskarten decken nur die Hauptgeschichte ab. Zwischen den Kapiteln bietet das Spiel eine lange Liste optionaler Besorgungen und Charakter-Joblines – Randys Wunschliste, Moses‘ Fahrzeugjobs, Yasmanis Wäscherjobs, Kyles Erntebestäubungszweig und mehr – alle auf unserer Seite markiert <a href="/de/map/" style="color:var(--cyan)">interaktive Karte</a>. Zwei Regeln für einfaches Geld beim Spielen: Sparen Sie nicht zu viel in Kapitel 1 (unser <a href="/de/money/" style="color:var(--cyan)">Geldführer</a> erklärt warum) und überweisen Sie jede Auszahlung über BuckMe.</div>
+  </div>
+
+  <section class="source">
+    <h2>Über diese Komplettlösung</h2>
+    <p>Geschrieben nach Abschluss und Vergleich der fünf Kapitel des Spiels mit der Reihenfolge der Story Recap-Missionen im Spiel. Die Story Recap listet 94 Missionen auf; Drei davon sind im Spiel als optional markiert, weshalb Guides, die sie überspringen, 91 zählen. Wir decken jede Recap-Mission sowie die optionalen Story-Jobs ab, die in der Recap nicht aufgeführt sind – insgesamt 100 Missionsguides. Kapiteltitel, Missionstitel, spielbare Charaktere und Missionsziele folgen dem Spiel; Alle Zusammenfassungen und Schritte sind in unseren eigenen Worten verfasst – keine Screenshots oder Texte aus anderen Anleitungen. Abhängig von Ihren Entscheidungen können einige Ziele in leicht unterschiedlicher Reihenfolge ausgelöst werden. Wo das passiert, vermerken die Schritte es. Aktueller Stand <strong>Dezember 2026</strong> (Titelaktualisierung 930.087.001). Inoffizieller Fan-Guide – nicht mit Rockstar Games verbunden.</p>
+  </section>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>Wie viele Missionen gibt es in der GTA 6-Story?</h2>
+<p>GTA 6-Story-Recap-Listen <b>94 Missionen in fünf Kapiteln</b> – 91 erforderlich und 3 als optional im Spiel markiert. Diese exemplarische Vorgehensweise deckt außerdem sechs optionale Story-Jobs ab, die in der Zusammenfassung nicht aufgeführt sind, sodass insgesamt 100 Missionsseiten vorhanden sind. Arbeiten Sie die Kapitel der Reihe nach durch: Jede Zusammenfassung führt direkt zur nächsten Mission, und die Kapiteltabelle unten ist der schnellste Weg, zu einem Abschnitt zurückzukehren, den Sie wiederholen möchten.</p>
+<table>
+<thead><tr><th>Kapitel</th><th>Konzentrieren Sie sich</th><th>Worauf Sie achten sollten</th></tr></thead>
+<tbody>
+<tr><td><a href="/de/walkthrough/#ch1">Kapitel 1</a></td><td>Lernen Sie die Grundlagen in Leonida</td><td>Erstes Unterschlupf, einfache Fahr- und Schießkenntnisse, frühe Nebenjobs</td></tr>
+<tr><td><a href="/de/walkthrough/#ch2">Kapitel 2</a></td><td>Aufbau der Crew und des Einkommens</td><td>Bandenverstecke, erste Geschäftsmöglichkeiten, Fahrzeugwahl</td></tr>
+<tr><td><a href="/de/walkthrough/#ch3">Kapitel 3</a></td><td>Größere Jobs in ganz Vice City</td><td>Dye-Pack-Störsender, kleinere Banken, höherstufige Missionen</td></tr>
+<tr><td><a href="/de/walkthrough/#ch4">Kapitel 4</a></td><td>Den Einsatz erhöhen</td><td>Raubüberfall-Setup, Story-Zweige, neue Gebiete freigeschaltet</td></tr>
+<tr><td><a href="/de/walkthrough/#ch5">Kapitel 5</a></td><td>Das Finale und Free Roam</td><td>Letzte Missionen, dann der Vollzustand für 100 % Aufräumarbeiten</td></tr>
+</tbody>
+</table>
+<h2>So verwenden Sie diese exemplarische Vorgehensweise</h2>
+<ol>
+<li>Wählen Sie ein Kapitel aus der Tabelle oben oder der Kapitelnavigation oben auf der Seite aus.</li>
+<li>Lesen Sie die Missionszusammenfassung, bevor Sie beginnen, damit Sie die Ziele und alle optionalen Schritte kennen.</li>
+<li>Öffnen Sie die <a href="/de/map/">interaktive Karte</a> den genauen Anfahrts- und Fluchtweg auszukundschaften.</li>
+<li>Behalte einen zweiten fehlerfreien Save für Trophäenläufe – <a href="/de/cheats/">Cheat-Codes</a> Deaktivieren Sie den Fortschritt der Sitzung, in der sie verwendet werden. die <a href="/de/trophies/">Trophäen-Roadmap</a> Zeigt an, welche Missionen frei von Cheats bleiben sollen.</li>
+</ol>
+<h2>Muss ich Missionen zu 100 % wiederholen?</h2>
+<p>Optionale Missionsseiten sind nicht Teil des kritischen Pfads, aber mehrere Checklistenzeilen und Trophäen verweisen darauf. Einige optionale Jobs sind kapitelgesperrt, sodass eine saubere Speicherung am Anfang jedes Kapitels die günstigste Möglichkeit ist, eine spätere Wiederholung zu vermeiden. Nach dem Abspann kann jede verbleibende 100 %-Linie im Free Roam fertiggestellt werden.</p>
+<p class="sx-note">GTA VI Guide ist ein inoffizielles Fanprojekt – siehe unser <a href="/de/about/">Über die Seite</a> und <a href="/de/contact/">Kontaktseite</a> für das, was wir sind.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/walkthrough.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+/* Language pages carry <base href="/">, so mission links must be absolute. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const murl = id => `${LP ? '/' + LP : ''}/mission/${encodeURIComponent(id)}/`;
+
+const chNav = document.getElementById('chNav');
+chNav.innerHTML = CHAPTERS.map(c=>`<a href="/de/walkthrough/#ch${c.n}"><b>${'0'+c.n}</b>${c.name}</a>`).join('');
+
+const wrap = document.getElementById('walk');
+wrap.innerHTML = CHAPTERS.map(c=>{
+  const ms = WALKTHROUGH.filter(m=>m.ch===c.n);
+  const cards = ms.map((m,i)=>{
+    const opt = m.opt?'<span class="mopt">Optional</span>':'';
+    return `<a class="mcard" href="${murl(m.id)}">
+      <div class="thumb">
+        <img src="/assets/missions/${m.id}.webp" alt="${m.title}" loading="lazy" onerror="this.style.display='none'">
+        <span class="num">${String(i+1).padStart(2,'0')}</span>
+      </div>
+      <div class="body">
+        ${opt}
+        <b>${m.title}</b>
+        <small>${m.teaser||m.where||''}</small>
+        <div class="foot"><span class="who">${m.played||''}</span><span class="go">View →</span></div>
+      </div>
+    </a>`;
+  }).join('');
+  return `<section class="chapter" id="ch${c.n}">
+    <div class="ch-head">
+      <span class="n">${String(c.n).padStart(2,'0')}</span>
+      <div><h2>${c.name}</h2><p>${c.context}</p></div>
+      <span class="cnt"><b>${ms.length}</b>missions</span>
+    </div>
+    <div class="m-grid">${cards}</div>
+  </section>`;
+}).join('');
+
+</script> <script src="/assets/filter-tabs.js" defer></script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/de/dict-walkthrough.js" defer></script>
+<script src="/de/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

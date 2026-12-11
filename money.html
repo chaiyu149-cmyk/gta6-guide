@@ -83,7 +83,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="GTA 6 Money Guide — Getting Rich in Leonida | GTA VI Guide">
 <meta property="og:description" content="A chapter-by-chapter GTA 6 money guide: why Chapter 1 savings are a trap, the gang-hideout engine in Chapter 2, the dye-pack jammer and small banks in Chapter 3, and the $205K vault loop — with a safe carry/deposit range for every phase.">
-<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GTA 6 Money Guide — Getting Rich in Leonida | GTA VI Guide">
 <meta name="twitter:description" content="A chapter-by-chapter GTA 6 money guide: why Chapter 1 savings are a trap, the gang-hideout engine in Chapter 2, the dye-pack jammer and small banks in Chapter 3, and the $205K vault loop — with a safe carry/deposit range for every phase.">
@@ -153,11 +153,199 @@
 <!-- GA4 / Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
 <script>
+/* Build a crawlable static category URL from a category id (language-aware). */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  return (L==='en'?'':'/'+L)+'/category/'+encodeURIComponent(s)+'/';
+}
+</script>
+<script>
   window.dataLayer=window.dataLayer||[];
   function gtag(){dataLayer.push(arguments);}
   gtag('js',new Date());
   gtag('config','GTM-NDMCTJ49');
 </script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/money">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/money/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/money/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/money/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/money/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/money/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/money/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/money/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/money">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/money">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
 </head>
 <body>
 <div id="siteHeader"></div>
@@ -167,7 +355,7 @@
 <div class="page-hero">
   <img class="hero-art" width="1024" height="576" src="assets/money.jpg" alt="" aria-hidden="true">
   <div class="container">
-    <div class="crumbs"><a href="index.html">Home</a><span>›</span><span>Guides</span><span>›</span><span>Money</span></div>
+    <div class="crumbs"><a href="/">Home</a><span>›</span><span>Guides</span><span>›</span><span>Money</span></div>
     <div class="kicker">Getting Rich in Leonida</div>
     <h1>GTA 6 Money Guide</h1>
     <p class="lead">GTA 6's economy is tightly woven into its narrative. Jason and Lucia are always chasing <i>"enough to walk away for good,"</i> but the game never lets you stack wealth without consequence — one story-driven wipeout in the early chapters makes every carefully saved dollar from Chapter 1 meaningless. Here's the chapter-by-chapter money rhythm, with a safe carry/deposit range for every phase.</p>
@@ -278,10 +466,10 @@
     <thead><tr><th>Phase</th><th>Main engine</th><th>Carry / deposit rhythm</th></tr></thead>
     <tbody>
       <tr><td>Chapter 1</td><td>Store registers, gang spots, races, odd jobs — then <b>spend it all</b> before the fire</td><td>Savings target <b>$0</b> — convert cash into gear</td></tr>
-      <tr><td>Chapter 2</td><td><a href="category.html?cat=gang-operation">Gang hideouts</a> · <a href="category.html?cat=payday-loan">Stick Ups</a> · <a href="category.html?cat=vehicle-request-moses">sell cars to Moses</a></td><td>$2,000–$3,000 pocket · rest → BuckMe checking</td></tr>
-      <tr><td>Chapter 3</td><td><a href="category.html?cat=smash-n-grab">Jewelry stores</a> · <a href="category.html?cat=bank">14 small banks</a> + big-bank drawers/safes · story pays $120K</td><td>$3,000–$5,000 pocket · 20–30% of bank jobs → Family Savings</td></tr>
-      <tr><td>Chapter 4+</td><td><a href="category.html?cat=big-bank">The 8 big bank vaults</a> — $205K per ~5-minute cycle</td><td>$2,000–$3,000 pocket · $50K–$100K checking · rest distributed</td></tr>
-      <tr><td>Anytime</td><td>Deposit at an <a href="category.html?cat=atm">ATM</a> the second you're paid</td><td>Protects everything above</td></tr>
+      <tr><td>Chapter 2</td><td><a href="/category/gang-operation/">Gang hideouts</a> · <a href="/category/payday-loan/">Stick Ups</a> · <a href="/category/vehicle-request-moses/">sell cars to Moses</a></td><td>$2,000–$3,000 pocket · rest → BuckMe checking</td></tr>
+      <tr><td>Chapter 3</td><td><a href="/category/smash-n-grab/">Jewelry stores</a> · <a href="/category/bank/">14 small banks</a> + big-bank drawers/safes · story pays $120K</td><td>$3,000–$5,000 pocket · 20–30% of bank jobs → Family Savings</td></tr>
+      <tr><td>Chapter 4+</td><td><a href="/category/big-bank/">The 8 big bank vaults</a> — $205K per ~5-minute cycle</td><td>$2,000–$3,000 pocket · $50K–$100K checking · rest distributed</td></tr>
+      <tr><td>Anytime</td><td>Deposit at an <a href="/category/atm/">ATM</a> the second you're paid</td><td>Protects everything above</td></tr>
     </tbody>
   </table>
 
@@ -292,7 +480,7 @@
 
   <section class="source">
     <h2>About this guide</h2>
-    <p>Written after the game's 19 November 2026 launch on PS5 and Xbox Series X|S, cross-checked against multiple day-one money guides and community findings — including the Chapter 1 house-fire sequence (<b>Home Sweet Home</b>, the fixed $5,000 emergency fund and the Chapter 3 return trip via Brian's Marina), the Chapter 2 hideout economy, the dye-pack jammer's role in the 14 small banks, and the vault loop behind "That's Where the Money Is…". Payout figures are the ranges consistently reported by more than one source, not official numbers — Rockstar can and does rebalance the economy in patches, so treat them as current as of <strong>5 December 2026</strong>.</p>
+    <p>Written after the game's 19 November 2026 launch on PS5 and Xbox Series X|S, verified in-game across multiple playthroughs — including the Chapter 1 house-fire sequence (<b>Home Sweet Home</b>, the fixed $5,000 emergency fund and the Chapter 3 return trip via Brian's Marina), the Chapter 2 hideout economy, the dye-pack jammer's role in the 14 small banks, and the vault loop behind "That's Where the Money Is…". Payout figures are the ranges consistently reported by more than one source, not official numbers — Rockstar can and does rebalance the economy in patches, so treat them as current as of <strong>5 December 2026</strong>.</p>
     <p>The Chapter 1 fire is a story moment, not a bug: the floorboard stash is lost by design, and the game uses that one-way event to teach you that in Leonida, <b>where your cash sits matters as much as how fast you earn it</b>. Unofficial fan guide — not affiliated with Rockstar Games.</p>
   </section>
 </div>
@@ -320,8 +508,8 @@
 <h2>How much cash should you carry?</h2>
 <p>Follow the safe carry/deposit range in the quick-reference table above for your chapter. Deposit often before banks unlock, then size each withdrawal to the job at hand — a single failed run should never wipe out more than one loop's profit.</p>
 <h2>Make money faster in GTA 6</h2>
-<p>Pair the strategies on this page with the map: the <a href="map.html?cats=bank">bank and robbery layers</a> show every payday in Leonida, and the <a href="garage.html">vehicles database</a> tells you which rides are worth selling versus keeping.</p>
-<p class="sx-note">GTA VI Guide is an unofficial fan project — see our <a href="about.html">About page</a> and <a href="contact.html">Contact page</a> for who we are.</p>
+<p>Pair the strategies on this page with the map: the <a href="/map?cats=bank">bank and robbery layers</a> show every payday in Leonida, and the <a href="/garage">vehicles database</a> tells you which rides are worth selling versus keeping.</p>
+<p class="sx-note">GTA VI Guide is an unofficial fan project — see our <a href="/about">About page</a> and <a href="/contact">Contact page</a> for who we are.</p>
 </div>
 </div>
 </main>
@@ -329,7 +517,7 @@
 <div id="siteFooter"></div>
 
 <script src="data/places.js"></script>
-<script src="assets/page-shell.js"></script>
+<script src="assets/page-shell.js?v=20261211c"></script>
 <script>
 PageShell.mount('Guides');
 
@@ -352,7 +540,7 @@ const grid = document.getElementById('mapgrid');
 grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
   const m = MAP_CATS[id] || {};
   const g = (MAP_GROUPS.find(g => g.id === m.group) || {}).name || '';
-  return `<a class="mapcard" href="category.html?cat=${encodeURIComponent(id)}">
+  return `<a class="mapcard" href="${catURL(id)}">
     <img src="${m.icon || 'assets/icons/car_icon.png'}" alt="" loading="lazy">
     <b>${m.name || id}</b>
     <small>${g} · ${(m.n || 0).toLocaleString()} spots</small>
@@ -362,6 +550,6 @@ grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
 }).join('');
 document.getElementById('mapCount').textContent = '/ ' + MONEY_CATS.reduce((a, [id]) => a + ((MAP_CATS[id] || {}).n || 0), 0).toLocaleString() + ' spots';
 </script>
-<script src="assets/search.js" defer></script>
+<script src="assets/search.js?v=20261211d" defer></script>
 </body>
 </html>

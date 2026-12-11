@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -288,7 +288,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 .star6{color:var(--pink);font-weight:700}
 
 /* ============ RESPONSIVE ============ */
-@media(max-width:960px){
+@media(max-width:960px){.nav-right .btn-sm{display:none}
   .foot-grid{grid-template-columns:1fr 1fr;gap:2rem}
   .browse-section{padding-top:2.4rem}
   .main-nav{position:fixed;inset:64px 0 auto 0;background:rgba(10,10,18,.97);border-bottom:1px solid var(--line);padding:1rem 4%;transform:translateY(-130%);transition:transform .3s var(--ease);z-index:999}
@@ -318,7 +318,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 <meta property="og:type" content="website">
 <meta property="og:title" content="GTA 6 Interactive Map — Leonida Locations | GTA VI Guide">
 <meta property="og:description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
-<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GTA 6 Interactive Map — Leonida Locations | GTA VI Guide">
 <meta name="twitter:description" content="GTA 6 Interactive Map (GTA6互动地图) of Leonida — find 3,756 places and collectibles across 103 categories: Vice City, Port Gellhorn, safehouses, vehicles, weapons and more.">
@@ -355,7 +355,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
         {
           "@type": "Question",
           "name": "Where do the map coordinates come from?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Coordinates come from the game's own data and are verified across playthroughs and written in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide." }
         }
       ]
     },
@@ -373,31 +373,233 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 <!-- GA4 / Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
 <script>
+/* Build a crawlable static URL from a category id (language-aware).
+   Most categories get their own /category/<id>/ listing page. A handful of
+   categories instead live inside a richer "main" page so we never ship two
+   competing pages for the same subject:
+     - easter-egg        -> /secrets
+     - unique-weapon     -> /weapons
+     - ammu-nation-*     -> /category/weapons/#series-<id>  (4 shop types, one page)
+     - card-*            -> /category/cards/#series-<id>     (18 series, one page)
+   English topic pages use /secrets.html and /weapons.html; every language
+   also has /<lang>/secrets/ and /<lang>/weapons/ directory pages. */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  var pre=(L==='en'?'':'/'+L);
+  if (id==='easter-egg') return pre+(L==='en'?'/secrets':'/secrets/');
+  if (id==='unique-weapon') return pre+(L==='en'?'/weapons':'/weapons/');
+  if (id.indexOf('ammu-nation-')===0) return pre+'/category/weapons/#series-'+encodeURIComponent(id);
+  if (id.indexOf('card-')===0) return pre+'/category/cards/#series-'+encodeURIComponent(id);
+  return pre+'/category/'+encodeURIComponent(s)+'/';
+}
+</script>
+<script>
   window.dataLayer=window.dataLayer||[];
   function gtag(){dataLayer.push(arguments);}
   gtag('js',new Date());
   gtag('config','GTM-NDMCTJ49');
 </script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/map">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/map/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/map/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/map/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/map/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/map/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/map/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/map/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/map">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/map">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
 </head>
 <body>
 
 <header class="site-head">
   <div class="container nav-inner">
-    <a href="index.html" class="brand" aria-label="GTA VI Guide home">
+    <a href="/" class="brand" aria-label="GTA VI Guide home">
       <span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
       <ul>
-        <li><a href="index.html#guides">Guides</a></li>
-        <li><a href="map.html" class="active">Interactive Map</a></li>
-        <li><a href="garage.html">Vehicles</a></li>
-        <li><a href="weapons.html">Weapons</a></li>
-        <li><a href="cheats.html">Cheats</a></li>
-        <li><a href="news.html">News</a></li>
+        <li><a href="/#guides">Guides</a></li>
+        <li><a href="/map" class="active">Interactive Map</a></li>
+        <li><a href="/garage">Vehicles</a></li>
+        <li><a href="/weapons">Weapons</a></li>
+        <li><a href="/cheats">Cheats</a></li>
+        <li><a href="/news">News</a></li>
       </ul>
     </nav>
     <div class="nav-right">
-      <a class="btn-sm" href="index.html">Back to site</a>
+      <a class="btn-sm" href="/">Back to site</a>
       <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -465,9 +667,9 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
         <div class="detail-area" id="dArea">—</div>
         <p class="detail-note" id="dWhere">—</p>
         <div class="kv-row" id="dKv" hidden></div>
-        <a class="detail-wlink" id="dWlink" href="weapons.html" hidden><span>🗡️ Browse all weapons<small>Full list with stats &amp; locations</small></span><span>→</span></a>
+        <a class="detail-wlink" id="dWlink" href="/weapons" hidden><span><span id="dWlabel">🗡️ Browse all weapons</span><small id="dWsub">Full list with stats &amp; locations</small></span><span>→</span></a>
         <a class="detail-wlink" id="dHeatLink" href="#" hidden><span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span></a>
-        <a class="detail-wlink" id="dEggLink" href="secrets.html" hidden><span>🥚 View all 68 easter eggs<small>Full list: triggers, rewards &amp; how to find them</small></span><span>→</span></a>
+        <a class="detail-wlink" id="dEggLink" href="/secrets" hidden><span>🥚 View all 68 easter eggs<small>Full list: triggers, rewards &amp; how to find them</small></span><span>→</span></a>
         <a class="detail-wlink" id="dCatLink" href="#" hidden><span>📍 View all<small>Full list with every location</small></span><span>→</span></a>
       </div>
     </div>
@@ -519,12 +721,12 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     </table>
     <p class="browse-lead">Popular layers to start with:</p>
     <ul class="am-list">
-      <li><a href="map.html?cats=standout-vehicle">Standout vehicles</a> — all 280 one-off builds</li>
-      <li><a href="map.html?cats=unique-weapon">Unique weapons</a> — all 129 pickups</li>
-      <li><a href="map.html?cats=easter-egg">Easter eggs</a> — all 68 secrets</li>
-      <li><a href="map.html?group=cards">Collectible cards</a> — 299 cards in 18 series</li>
-      <li><a href="map.html?cats=random-event">Random events</a> — 105 world events</li>
-      <li><a href="map.html?cats=meditation">Meditation spots</a> — all 10 locations</li>
+      <li><a href="/map?cats=standout-vehicle">Standout vehicles</a> — all 280 one-off builds</li>
+      <li><a href="/map?cats=unique-weapon">Unique weapons</a> — all 129 pickups</li>
+      <li><a href="/map?cats=easter-egg">Easter eggs</a> — all 68 secrets</li>
+      <li><a href="/map?group=cards">Collectible cards</a> — 299 cards in 18 series</li>
+      <li><a href="/map?cats=random-event">Random events</a> — 105 world events</li>
+      <li><a href="/map?cats=meditation">Meditation spots</a> — all 10 locations</li>
     </ul>
 
     <h3 class="am-h3">How do you use the interactive map?</h3>
@@ -537,7 +739,7 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
     <h4 class="am-q">What is the biggest city on the GTA 6 map?</h4>
     <p class="browse-lead">Vice City is the largest urban area on the Leonida map, and it holds most of the game's safehouses, shops and nightclubs. The rest of the state — the Keys, Port Gellhorn and the swamps — is dotted with collectibles, events and standout vehicle spawns.</p>
     <h4 class="am-q">Where do the map coordinates come from?</h4>
-    <p class="browse-lead">Coordinates come from the game's own data and are cross-checked against the community dataset, then rewritten in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide.</p>
+    <p class="browse-lead">Coordinates come from the game's own data and are verified across playthroughs and written in our own words. When Rockstar ships an update that moves or adds locations, the map data is refreshed alongside the rest of the GTA VI Guide.</p>
   </div>
 </section>
 </main>
@@ -547,42 +749,42 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
   <div class="container">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="index.html"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a>
+        <a class="brand" href="/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a>
         <p>The unofficial fan guide to Grand Theft Auto VI. Built by players, for players — with neon, grit and questionable decisions.</p>
       </div>
       <div class="foot">
         <h3>Guides</h3>
         <ul>
-          <li><a href="index.html#guides">Story Walkthrough</a></li>
-          <li><a href="cheats.html">Cheat Codes</a></li>
-          <li><a href="garage.html">Vehicles Database</a></li>
-          <li><a href="index.html#guides">Trophy Roadmaps</a></li>
+          <li><a href="/#guides">Story Walkthrough</a></li>
+          <li><a href="/cheats">Cheat Codes</a></li>
+          <li><a href="/garage">Vehicles Database</a></li>
+          <li><a href="/#guides">Trophy Roadmaps</a></li>
         </ul>
       </div>
       <div class="foot">
         <h3>Community</h3>
         <ul>
-          <li><a href="index.html#news">News</a></li>
-          <li><a href="index.html#top">Most Wanted</a></li>
-          <li><a href="map.html">Interactive Map</a></li>
-          <li><a href="contact.html">Submit a Tip</a></li>
-          <li><a href="about.html">About Us</a></li>
+          <li><a href="/#news">News</a></li>
+          <li><a href="/#top">Most Wanted</a></li>
+          <li><a href="/map">Interactive Map</a></li>
+          <li><a href="/contact">Submit a Tip</a></li>
+          <li><a href="/about">About Us</a></li>
         </ul>
       </div>
       <div class="foot">
         <h3>Explore Leonida</h3>
         <ul>
           <li><a href="#browseByType">Locations by Type</a></li>
-          <li><a href="index.html#categories">All Categories</a></li>
-          <li><a href="index.html#guides">Vice City Guides</a></li>
-          <li><a href="index.html#guides">Port Gellhorn Guides</a></li>
+          <li><a href="/#categories">All Categories</a></li>
+          <li><a href="/#guides">Vice City Guides</a></li>
+          <li><a href="/#guides">Port Gellhorn Guides</a></li>
         </ul>
       </div>
     </div>
     <div class="foot-legal">
-      <p class="foot-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="credits.html">Credits &amp; Sources</a><a href="contact.html">Contact Us</a></p>
+      <p class="foot-links"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/credits">Credits &amp; Sources</a><a href="/contact">Contact Us</a></p>
       <p><span class="star6">★</span> GTA VI GUIDE is an unofficial, fan-made project. Not affiliated with, endorsed by, or connected to Rockstar Games or Take-Two Interactive. GTA, Grand Theft Auto, and all related marks are trademarks of their respective owners. Game facts and figures shown before launch are community estimates and rumors.</p>
-      <p>© 2026 GTA VI Guide. All rights reserved. <span style="white-space:nowrap">Made with <span style="color:var(--red)">♥</span> in Vice Beach.</span></p>
+      <p>© 2026 GTA VI Guide. All rights reserved. <span style="white-space:nowrap"><span style="color:var(--red)">♥</span> Made in Vice Beach.</span></p>
     </div>
   </div>
 </footer>
@@ -594,6 +796,18 @@ footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--
 <script src="data/kv-lookup.js"></script>
 <script src="data/weapon-images.js"></script>
 <script>
+/* Runtime translation helper: localized pages load /<lang>/dict.js, which
+   exposes the phrase table. English pages have no dictionary, so this is a
+   no-op there and the source copy is used unchanged. */
+const tr = s => (window.GTA6_DICT && window.GTA6_DICT[s]) || s;
+/* localized sentence templates: {n} / {name} / {all} placeholders */
+function viewAll(key, tpl, vars){
+  const d = window.GTA6_DICT || {};
+  let s = d[key] || tpl;
+  Object.keys(vars).forEach(k => { s = s.split('{' + k + '}').join(vars[k]); });
+  return s;
+}
+
 /* ---------- Nav ---------- */
 const burger = document.getElementById('burger');
 burger.addEventListener('click', () => {
@@ -637,7 +851,7 @@ L.tileLayer('assets/map1024/{z}/{x}/{y}.jpg', {
   keepBuffer: 5,
   bounds: L.latLngBounds([-11000, -12600], [12600, 5900]),
   errorTileUrl: 'assets/map1024/blank.jpg',
-  attribution: 'Map tiles &copy; <a href="https://gtadb.org" target="_blank" rel="noopener noreferrer">gtadb.org</a> &amp; contributors (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>) &middot; <a href="credits.html">Credits</a>'
+  attribution: 'Map tiles &copy; <a href="https://gtadb.org" target="_blank" rel="noopener noreferrer">gtadb.org</a> &amp; contributors (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>) &middot; <a href="/credits">Credits</a>'
 }).addTo(map);
 
 /* ---------- Data index ---------- */
@@ -699,6 +913,44 @@ ITEM.forEach(it => {
     hay: (it.name + ' ' + catName(it.cat) + ' ' + (it.desc || '') + ' ' + extra).toLowerCase()
   });
 });
+
+/* Animal species are heat layers, not pins in ITEM, so the map's own search
+   box used to return "0 matches" for names like "Leonida Bobcat". Add one
+   synthetic row per species; selecting it opens that species' heat layer. */
+if (typeof HEAT_ITEMS !== 'undefined'){
+  Object.keys(HEAT_ITEMS).forEach(iid => {
+    if (iid.indexOf('animal-heatmap/') !== 0) return;
+    const h = HEAT_ITEMS[iid];
+    const gn = (typeof HEAT_GROUPS !== 'undefined' && HEAT_GROUPS[h.group]) ? HEAT_GROUPS[h.group].name : '';
+    SEARCH.push({
+      it: { id: 'animal:' + iid, kind: 'animal', name: h.name, cat: iid, desc: h.desc, img: h.img },
+      name: h.name.toLowerCase(),
+      cat: ('animal ' + gn + ' ' + (h.desc || '')).toLowerCase(),
+      hay: (h.name + ' animal ' + gn + ' ' + (h.desc || '')).toLowerCase()
+    });
+  });
+}
+
+/* Regular (garage) cars live in the vehicle heat layers, not as pins in ITEM,
+   so names like "Pegassi Vitello" returned "0 matches". Add one synthetic
+   row per car (skip names already covered by a standout-vehicle pin);
+   selecting it opens that car's spawn heat layer. */
+if (typeof HEAT_ITEMS !== 'undefined'){
+  const PIN_NAMES = new Set(VEHICLES.map(v => String(v.name || '').toLowerCase().trim()));
+  Object.keys(HEAT_ITEMS).forEach(iid => {
+    if (iid.indexOf('vehicle-heatmap/') !== 0) return;
+    const h = HEAT_ITEMS[iid];
+    const nm = String(h.name || '').trim();
+    if (!nm || PIN_NAMES.has(nm.toLowerCase())) return;
+    const vg = (typeof HEAT_GROUPS !== 'undefined' && HEAT_GROUPS[h.group]) ? HEAT_GROUPS[h.group].name : 'Vehicle';
+    SEARCH.push({
+      it: { id: 'gcar:' + iid, kind: 'gcar', name: nm, cat: iid, desc: h.desc, img: h.img, raw: h },
+      name: nm.toLowerCase(),
+      cat: ('vehicle car ' + vg + ' ' + (h.desc || '')).toLowerCase(),
+      hay: (nm + ' vehicle car ' + vg + ' ' + (h.desc || '')).toLowerCase()
+    });
+  });
+}
 
 /* ---------- Marker rendering: one canvas, direct icons ----------
    Every marker is drawn as an image on a single canvas overlay instead of a
@@ -1362,9 +1614,9 @@ function buildTree(){
       row.dataset.cat = cat;
       const thumb = m.color
         ? '<span class="cat-swatch" style="background:' + m.color + '" aria-hidden="true"></span>'
-        : LABEL_CATS.has(cat)
-        ? '<span class="cat-glyph" aria-hidden="true">Aa</span>'
-        : '<img src="' + (m.icon || 'assets/car_icon.png') + '" alt="" loading="lazy">';
+        : m.icon
+        ? '<img src="' + m.icon + '" alt="" loading="lazy">'
+        : '';
       row.innerHTML =
         '<button class="cat-main" type="button" aria-pressed="false">' +
           thumb +
@@ -1471,9 +1723,9 @@ function buildBrowseByType(){
     card.className = 'browse-group';
     const cats = g.cats.map(cat => {
       const m = MAP_CATS[cat];
-      const icon = LABEL_CATS.has(cat)
-        ? '<span class="cat-glyph" aria-hidden="true">Aa</span>'
-        : '<img src="' + (m.icon || 'assets/car_icon.png') + '" alt="" loading="lazy">';
+      const icon = m.icon
+        ? '<img src="' + m.icon + '" alt="" loading="lazy">'
+        : '';
       return '<button type="button" data-cat="' + cat + '" title="Show on map">' + icon +
              '<span>' + escapeHtml(m.name) + '</span><b>' + m.n + '</b></button>';
     }).join('');
@@ -1481,7 +1733,7 @@ function buildBrowseByType(){
                      '<div class="browse-cats">' + cats + '</div>';
     card.querySelectorAll('button[data-cat]').forEach(btn => {
       btn.addEventListener('click', () => {
-        window.location.href = 'category.html?cat=' + encodeURIComponent(btn.dataset.cat);
+        window.location.href = catURL(btn.dataset.cat);
       });
     });
     host.appendChild(card);
@@ -1590,6 +1842,24 @@ function showList(title, sub, items, opts){
 document.getElementById('listBack').addEventListener('click', showBrowse);
 
 /* ---------- Search ---------- */
+/* names in the data are English; the runtime dictionary carries the localized
+   name, so a Japanese/Korean reader can type in their own language. Looked up
+   lazily because dict*.js is deferred and only exists after parsing. */
+const LOC_NAME = new Map();
+const PAGE_LANG = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+function locName(n){
+  if (PAGE_LANG === 'en') return n;
+  if (LOC_NAME.has(n)) return LOC_NAME.get(n);
+  const d = window.GTA6_DICT || {};
+  const v = d[n] || n;
+  LOC_NAME.set(n, v);
+  return v;
+}
+
+/* Vehicle detail pages are real paths now (/vehicle/<slug>/). */
+const VLP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const VURL = vid => (VLP ? '/' + VLP : '') + '/vehicle/' + encodeURIComponent(String(vid).replace(/\//g, '-')) + '/';
+
 const searchInput = document.getElementById('searchInput');
 let searchTimer = null;
 searchInput.addEventListener('input', () => {
@@ -1599,17 +1869,18 @@ searchInput.addEventListener('input', () => {
     if (!kw){ showBrowse(); return; }
     /* rank: name prefix > name hit > category hit > word in description */
     const esc = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const wordRe = new RegExp('(^|[^a-z0-9])' + esc);
+    const wordRe = new RegExp('(^|[^\\p{L}\\p{N}])' + esc, 'u');
     const hits = [];
     for (const s of SEARCH){
+      const loc = locName(s.it.name).toLowerCase();
       let rank = -1;
-      if (s.name.startsWith(kw)) rank = 0;
-      else if (s.name.includes(kw)) rank = 1;
+      if (loc.startsWith(kw) || s.name.startsWith(kw)) rank = 0;
+      else if (loc.includes(kw) || s.name.includes(kw)) rank = 1;
       else if (s.cat.includes(kw)) rank = 2;
-      else if (wordRe.test(s.hay)) rank = 3;
+      else if (wordRe.test(s.hay) || wordRe.test(loc)) rank = 3;
       if (rank >= 0) hits.push({ s, rank });
     }
-    hits.sort((a, b) => a.rank - b.rank || a.s.it.name.localeCompare(b.s.it.name));
+    hits.sort((a, b) => a.rank - b.rank || locName(a.s.it.name).localeCompare(locName(b.s.it.name)));
     const res = hits.slice(0, 400).map(h => h.s.it);
     focusCat = null;
     showList('Search results', res.length + (hits.length > 400 ? '+ matches' : ' matches'), res, { view: 'search', hideEye: true });
@@ -1633,11 +1904,21 @@ function renderList(items){
     el.dataset.id = it.id;
     const icon = it.kind === 'vehicle'
       ? 'assets/car_icon.png'
+      : it.kind === 'animal'
+      ? ((HEAT_ITEMS[it.cat] || {}).img || 'assets/icons/label.webp')
+      : it.kind === 'gcar'
+      ? ((HEAT_ITEMS[it.cat] || {}).img || 'assets/car_icon.png')
       : (MAP_CATS[it.cat].icon || 'assets/icons/label.webp');
     let sub, right = '';
     if (it.kind === 'vehicle'){
       sub = it.raw.region;
       right = '#' + pad3(it.raw.n);
+    } else if (it.kind === 'animal'){
+      const h = HEAT_ITEMS[it.cat] || {};
+      sub = tr(((HEAT_GROUPS[h.group] || {}).name || 'Animal')) + ' · ' + tr('spawn points');
+    } else if (it.kind === 'gcar'){
+      const h = HEAT_ITEMS[it.cat] || {};
+      sub = tr(((HEAT_GROUPS[h.group] || {}).name || 'Vehicle')) + ' · ' + tr('spawn points');
     } else {
       sub = view === 'search' ? catName(it.cat) : (it.desc || catName(it.cat));
     }
@@ -1671,7 +1952,7 @@ function fillVehicle(v){
   photo.src = (typeof VEHICLE_IMG2 !== 'undefined' && VEHICLE_IMG2[v.id]) || ('assets/vehicles/' + v.id + '.webp');
   const nameLink = document.getElementById('dNameLink');
   nameLink.textContent = v.name;
-  nameLink.href = 'vehicle.html?id=' + encodeURIComponent(v.id) + '&src=standout';
+  nameLink.href = VURL(v.id);
   const areaEl = document.getElementById('dArea');
   areaEl.hidden = false;
   areaEl.textContent = v.region + (v.set ? ' · ' + v.set + ' set' : '');
@@ -1704,8 +1985,8 @@ function renderKv(seg, host) {
   const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const chips = items.map(raw => {
     const m = kvMatch(raw);
-    if (m.type === 'weapon') return `<a class="kv-chip kv-link" href="weapons.html?w=${m.id}" title="Weapon details"><img src="assets/icons/unique-weapon.webp" alt="">${esc(m.name)}<span>›</span></a>`;
-    if (m.type === 'vehicle') return `<a class="kv-chip kv-link" href="vehicle.html?id=${m.id}" title="Vehicle details"><img src="assets/icons/standout-vehicle.webp" alt="">${esc(m.name)}<span>›</span></a>`;
+    if (m.type === 'weapon') return `<a class="kv-chip kv-link" href="/weapons?w=${m.id}" title="Weapon details"><img src="assets/icons/unique-weapon.webp" alt="">${esc(m.name)}<span>›</span></a>`;
+    if (m.type === 'vehicle') return `<a class="kv-chip kv-link" href="${VURL(m.id)}" title="Vehicle details"><img src="assets/icons/standout-vehicle.webp" alt="">${esc(m.name)}<span>›</span></a>`;
     if (m.type === 'safe') return `<span class="kv-chip">🛡️ ${m.label}</span>`;
     return `<span class="kv-chip">⌚ ${esc(m.label)}</span>`;
   }).join('');
@@ -1754,9 +2035,19 @@ function fillPlace(it){
   const eggLink = document.getElementById('dEggLink');
   if (it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons') {
     wlink.hidden = false;
-    wlink.href = it.cat === 'unique-weapon'
-      ? 'weapons.html?w=' + encodeURIComponent(it.id)
-      : 'weapons.html';
+    var shop = it.cat !== 'unique-weapon';
+    /* unique weapon: deep-link to its own card; ammo-nation: one page, scrolled
+       to this shop type — both URLs are language-aware via catURL(). */
+    wlink.href = shop ? catURL(it.cat) : catURL(it.cat) + '?w=' + encodeURIComponent(it.id);
+    var wLabel = document.getElementById('dWlabel');
+    var wSub = document.getElementById('dWsub');
+    if (shop) {
+      wLabel.textContent = tr('__AMMO_LABEL__') !== '__AMMO_LABEL__' ? tr('__AMMO_LABEL__') : '🏪 All Ammu-Nation shops';
+      wSub.textContent = tr('__AMMO_SUB__') !== '__AMMO_SUB__' ? tr('__AMMO_SUB__') : 'Standard, High-End, Pawn & Hunting';
+    } else {
+      wLabel.textContent = tr('__WEAPON_LABEL__') !== '__WEAPON_LABEL__' ? tr('__WEAPON_LABEL__') : '🗡️ Browse all weapons';
+      wSub.textContent = tr('__WEAPON_SUB__') !== '__WEAPON_SUB__' ? tr('__WEAPON_SUB__') : 'Full list with stats & locations';
+    }
   } else {
     wlink.hidden = true;
   }
@@ -1774,14 +2065,19 @@ function fillPlace(it){
     const name = meta.name || catName(it.cat);
     /* a single card set (NINE1NINE, Jack of Hearts…) would open a 36-item page —
        card pins send you to the full 299-card collection instead */
-    let href = 'category.html?cat=' + encodeURIComponent(it.cat);
-    let label = /s$/i.test(name) ? `View all ${n} ${escapeHtml(name)}` : `View all ${n} in ${escapeHtml(name)}`;
+    let href = catURL(it.cat);
+    /* The sentence needs a different word order in Japanese and Korean, so it
+       comes from the dictionary as a whole template rather than being glued
+       together in JS. */
+    let label = viewAll(/s$/i.test(name) ? '__VIEWALL__' : '__VIEWALL_IN__',
+                        /s$/i.test(name) ? '{all} {n} {name}' : '{all} {n} {in} {name}',
+                        { n: n, name: escapeHtml(name), all: 'View all', in: 'in' });
     let sub = 'Full list · every location, filterable';
     if (GROUP_OF[it.cat] === 'cards') {
       const cardsGrp = MAP_GROUPS.find(g => g.id === 'cards');
       const total = cardsGrp ? cardsGrp.cats.reduce((a, c) => a + ((MAP_CATS[c] || {}).n || 0), 0) : n;
-      href = 'category.html?cat=cards';
-      label = `View all ${total} collectible cards`;
+      href = '/category/cards/';
+      label = viewAll('__VIEWALL_CARDS__', '{all} {n} collectible cards', { n: total, all: 'View all' });
       sub = `${escapeHtml(name)} · every card, filterable`;
     }
     catLink.href = href;
@@ -1817,18 +2113,18 @@ function showHeatCard(iid, latlng){
   nameLink.textContent = it.name;
   nameLink.removeAttribute('href');
   document.getElementById('dArea').hidden = false;
-  document.getElementById('dArea').textContent = (sec ? sec.name + ' · ' : '') + it.n.toLocaleString('en-US') + ' spawn points';
+  document.getElementById('dArea').textContent = (sec ? sec.name + ' · ' : '') + it.n.toLocaleString('en-US') + ' ' + tr('spawn points');
   document.getElementById('dWhere').textContent = it.desc || ('Spawn heat layer for ' + it.name + ' across Leonida.');
   /* heat cards link back to their source page: garage vehicles -> the vehicle
      detail page, animals -> the full animal list (pre-filtered to its class) */
   const hlink = document.getElementById('dHeatLink');
   if (iid.indexOf('vehicle-heatmap/') === 0) {
     hlink.hidden = false;
-    hlink.href = 'vehicle.html?id=' + encodeURIComponent(iid) + '&src=garage';
+    hlink.href = VURL(iid);
     hlink.innerHTML = '<span>🚗 Full vehicle details<small>Stats, class &amp; all spawn points</small></span><span>→</span>';
   } else if (iid.indexOf('animal-heatmap/') === 0) {
     hlink.hidden = false;
-    hlink.href = 'animals.html?cat=' + encodeURIComponent(it.group || 'animal-heatmap/other');
+    hlink.href = '/animals?cat=' + encodeURIComponent(it.group || 'animal-heatmap/other');
     const grpName = (HEAT_GROUPS[it.group] || {}).name || '';
     hlink.innerHTML = '<span>🐾 Browse all animals<small>Full species list · ' + escapeHtml(grpName) + '</small></span><span>→</span>';
   } else {
@@ -1852,6 +2148,22 @@ function showHeatCard(iid, latlng){
 }
 
 function select(id, fly){
+  if (String(id).indexOf('gcar:') === 0){
+    const iid = String(id).slice(5);
+    selectedId = id;
+    if (!onCats.has(iid)) selectHeatItem(iid);
+    else showHeatCard(iid);
+    document.querySelectorAll('.poi-item').forEach(el => el.classList.toggle('active', el.dataset.id === id));
+    return;
+  }
+  if (String(id).indexOf('animal:') === 0){
+    const iid = String(id).slice(7);
+    selectedId = id;
+    if (!onCats.has(iid)) selectHeatItem(iid);
+    else showHeatCard(iid);
+    document.querySelectorAll('.poi-item').forEach(el => el.classList.toggle('active', el.dataset.id === id));
+    return;
+  }
   const isHeat = /^hh:/.test(id);
   const it = ITEM.get(id) || (isHeat ? heatItem(id) : null);
   if (!it) return;
@@ -2126,6 +2438,6 @@ try {
   }
 } catch(e){}
 </script>
-<script src="assets/search.js" defer></script>
+<script src="assets/search.js?v=20261211d" defer></script>
 </body>
 </html>

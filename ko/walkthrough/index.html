@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="전체 GTA 6 스토리 연습 — 5개의 챕터에 걸쳐 94개의 임무가 모두 포함되어 있으며 각 임무에 대한 명확한 요약과 단계별 목표가 포함되어 있습니다.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 연습 — 챕터별 모든 임무 | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ko/walkthrough/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  body{overflow-anchor:none}
+  .ch-nav{display:flex;gap:.42rem;flex-wrap:wrap;margin:.2rem 0 1.05rem}
+  .ch-nav a{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:100px;padding:.4rem .85rem;transition:.15s;white-space:nowrap;flex:0 0 auto}
+  .ch-nav a:hover{color:#fff;border-color:var(--pink)}
+  .ch-nav a b{color:var(--pink);font-weight:700;margin-right:.3rem}
+
+  .chapter{margin:2.6rem 0;scroll-margin-top:118px}
+  .ch-head{display:flex;gap:1.2rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,77,166,.1),rgba(42,216,255,.05));border:1px solid rgba(255,77,166,.3);border-left:3px solid var(--pink);border-radius:16px;padding:1.3rem 1.5rem}
+  .ch-head .n{font-family:var(--font-display);font-size:3.2rem;line-height:.9;color:var(--pink);letter-spacing:-.02em;flex:none}
+  .ch-head h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:0;color:var(--text);text-transform:uppercase}
+  .ch-head p{font-size:.83rem;color:var(--muted);line-height:1.65;margin:.45rem 0 0;max-width:640px}
+  .ch-head .cnt{flex:none;margin-left:auto;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);text-align:right;white-space:nowrap}
+  .ch-head .cnt b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--gold);letter-spacing:0}
+
+  .m-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.2rem 0 0}
+  .mcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s;display:flex;flex-direction:column}
+  .mcard:hover{border-color:var(--pink);transform:translateY(-3px);box-shadow:0 18px 34px -20px rgba(255,77,166,.5)}
+  .mcard .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0d0d16}
+  .mcard .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+  .mcard:hover .thumb img{transform:scale(1.04)}
+  .mcard .thumb .num{position:absolute;left:.6rem;top:.6rem;background:rgba(10,10,18,.82);backdrop-filter:blur(6px);border:1px solid var(--line-2);border-radius:6px;padding:.25rem .5rem;font-family:var(--font-display);font-size:.8rem;color:var(--gold)}
+  .mcard .body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+  .mcard .body b{font-size:.96rem;color:var(--text);line-height:1.35;font-weight:600}
+  .mcard:hover .body b{color:var(--pink)}
+  .mcard .body small{font-size:.74rem;color:var(--muted-2);line-height:1.45}
+  .mcard .body .foot{margin-top:auto;padding-top:.6rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+  .mcard .body .foot .who{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mcard .body .foot .go{font-size:.72rem;font-weight:700;color:var(--pink);white-space:nowrap}
+  .mopt{font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:.2rem .5rem;border-radius:100px;background:rgba(160,107,255,.12);color:#c9b3ff;border:1px solid rgba(160,107,255,.4);flex:none;align-self:flex-start}
+
+  .spoiler{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.1),rgba(255,159,46,.06));border:1px solid rgba(255,59,92,.32);border-left:3px solid var(--red);border-radius:12px;padding:.9rem 1.1rem;margin:1.4rem 0 0;font-size:.8rem;color:#ffd8dd;line-height:1.65}
+  .spoiler b{color:#fff}
+  .spoiler svg{flex:none;margin-top:3px;color:var(--red)}
+
+  .note{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.08),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.3);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1.6rem 0;font-size:.8rem;color:#cfe9f5;line-height:1.7}
+  .note b{color:#fff}
+  .source{margin:1rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+
+  @media(max-width:1080px){.m-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:720px){
+    .m-grid{grid-template-columns:1fr 1fr;gap:.6rem}
+    .mcard .body{padding:.6rem .65rem .75rem}
+    .mcard .body b{font-size:.82rem}
+    .mcard .body small{font-size:.66rem}
+    .mcard .thumb .num{font-size:.7rem;left:.4rem;top:.4rem}
+    .ch-head{flex-wrap:wrap}.ch-head .cnt{margin-left:0;text-align:left}
+    .chapter{scroll-margin-top:112px}
+  }
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 스토리 연습 — 챕터별 모든 미션 | GTA VI Guide">
+<meta property="og:description" content="완전한 GTA 6 스토리 연습: Just Like Paradise, Paradise Lost, Breasts Ass Drug Money, Vice City Baby 및 Top of the World Ma 등 5개 챕터에 걸쳐 총 94개의 스토리 요약 미션(91개 필수, 3개 선택 사항)과 모든 미션에 대한 명확한 줄거리 요약 및 단계별 목표와 함께 대부분 목록에서 건너뛰는 선택적 스토리 작업이 포함됩니다.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 스토리 연습 — 챕터별 모든 미션 | GTA VI Guide">
+<meta name="twitter:description" content="완전한 GTA 6 스토리 연습: Just Like Paradise, Paradise Lost, Breasts Ass Drug Money, Vice City Baby 및 Top of the World Ma 등 5개 챕터에 걸쳐 총 94개의 스토리 요약 미션(91개 필수, 3개 선택 사항)과 모든 미션에 대한 명확한 줄거리 요약 및 단계별 목표와 함께 대부분 목록에서 건너뛰는 선택적 스토리 작업이 포함됩니다.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/walkthrough#webpage","url":"https://gta6lore.com/ko/walkthrough/","name":"GTA 6 연습 — 챕터별 모든 임무","description":"전체 GTA 6 스토리 연습 — 5개의 챕터에 걸쳐 94개의 임무가 모두 포함되어 있으며 각 임무에 대한 명확한 요약과 단계별 목표가 포함되어 있습니다.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ko"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/walkthrough#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://gta6lore.com/ko/"},{"@type":"ListItem","position":2,"name":"스토리 연습"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/walkthrough#faq","mainEntity":[{"@type":"Question","name":"GTA 6 스토리에는 몇 개의 미션이 있나요?","acceptedAnswer":{"@type":"Answer","text":"GTA 6에는 게임 내 스토리 요약에 94개의 미션(필수 91개, 선택 3개)과 요약에 나열되지 않은 6개의 선택 스토리 작업(이 연습의 100개 미션 페이지)이 있습니다."}},{"@type":"Question","name":"GTA 6의 5개 장은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"GTA 6 스토리는 Leonida에 걸쳐 5개의 챕터로 구성됩니다. 이 연습에서는 계속 진행하기 전에 필요한 목표와 간단한 요약을 포함하여 해당 장의 모든 임무를 그룹화합니다."}},{"@type":"Question","name":"GTA 6에서 미션을 100% 다시 플레이해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"메인 스토리에는 선택적 미션이 필요하지 않지만 여러 100% 체크리스트 라인과 트로피가 연결되어 있습니다. 챕터 잠금 작업을 다시 방문할 수 있도록 두 번째 클린 저장을 유지하세요."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/walkthrough">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/walkthrough/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/walkthrough/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/walkthrough/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/walkthrough/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/walkthrough/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/walkthrough/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/walkthrough/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/walkthrough">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ko/walkthrough/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/story.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/ko/">홈</a><span>›</span><span>연습</span></div>
+    <div class="kicker">메인 스토리 · 앞으로의 스포일러</div>
+    <h1>GTA 6 <span style="color:var(--pink)">스토리</span> 연습</h1>
+    <p class="lead">Grand Theft Auto VI의 모든 주요 임무는 게임의 스토리 요약에서 제시하는 방식에 따라 구성되었습니다. 즉, Leonida Keys에서 Vice City 꼭대기까지 5개의 챕터로 구성되어 있습니다. 각 카드는 일반 언어로 된 줄거리 요약, 게임 내 스크린샷, 단계별 목표가 포함된 자체 페이지를 엽니다. 게임 내 플레이 과정에서 직접 작성한 단어입니다. 미션 제목은 게임에 나타나는 것과 똑같습니다.</p>
+    <div class="stat-row">
+      <div class="st"><b>5</b><small>장</small></div>
+      <div class="st"><b>94</b><small>스토리 요약 임무</small></div>
+      <div class="st"><b>50시간 이상</b><small>평균 기본 경로</small></div>
+      <div class="st"><b>2</b><small>재생 가능한 리드</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="spoiler">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+    <div><b>아래에는 무거운 스토리 스포일러가 있습니다.</b> 챕터와 미션 제목을 한눈에 볼 수 있습니다. 카드를 클릭하면 전체 줄거리 요약과 단계별 안내가 열립니다. 아직 챕터를 완료하지 않은 경우 해당 챕터에서 중지하고 플레이한 후 다시 돌아오세요.</div>
+  </div>
+
+  <div class="ch-nav" id="chNav"></div>
+  <div id="walk"></div>
+
+  <div class="note">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="flex:none;margin-top:3px;color:var(--cyan)"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3.5v.01"/></svg>
+    <div><b>측면 내용 정보:</b> 위의 미션 카드는 메인 스토리에만 적용됩니다. 챕터 사이에 게임은 Randy의 위시 리스트, Moses의 차량 작업, Yasmani의 세탁 작업, Kyle의 농약 뿌리기 등 다양한 선택 심부름 목록과 캐릭터 작업 라인을 제공합니다. <a href="/ko/map/" style="color:var(--cyan)">대화형 지도</a>. 플레이하는 동안 돈을 쉽게 벌 수 있는 두 가지 규칙: 챕터 1(우리의 <a href="/ko/money/" style="color:var(--cyan)">돈 안내</a> 이유를 설명합니다) BuckMe를 통해 모든 지불금을 입금합니다.</div>
+  </div>
+
+  <section class="source">
+    <h2>이 연습 정보</h2>
+    <p>게임 내 스토리 요약 미션 순서에 따라 게임의 5개 챕터를 완료하고 교차 확인한 후 작성되었습니다. 스토리 요약에는 94개의 미션이 나열되어 있습니다. 그 중 3개는 게임 내에서 선택 사항으로 표시되어 있으므로 이를 건너뛰는 가이드는 91개입니다. 모든 Recap 미션과 Recap에 나열되지 않은 선택적 스토리 작업(총 100개)을 다룹니다. 챕터 제목, 미션 제목, 플레이 가능한 캐릭터 및 미션 목표는 게임을 따릅니다. 모든 요약과 단계는 우리 자신의 말로 작성되었습니다. 다른 가이드에서 가져온 스크린샷이나 텍스트는 없습니다. 몇 가지 목표는 선택에 따라 약간 다른 순서로 실행될 수 있습니다. 그런 일이 발생하면 단계에서 이를 기록합니다. 현재 <strong>2026년 12월</strong> (타이틀 업데이트 930.087.001). 비공식 팬 가이드 - Rockstar Games와 관련이 없습니다.</p>
+  </section>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>GTA 6 스토리에는 몇 개의 미션이 있나요?</h2>
+<p>GTA 6 스토리 요약 목록 <b>5개 챕터에 걸쳐 94개 미션</b> — 91개는 필수이고 3개는 게임 내에서 선택 사항으로 표시됩니다. 이 연습에서는 총 100개의 미션 페이지에 대해 요약에서 제외된 6개의 선택적 스토리 작업도 다룹니다. 챕터를 순서대로 진행하세요. 각 요약은 바로 다음 미션으로 연결되며, 아래 챕터 표는 재생하려는 섹션으로 돌아갈 수 있는 가장 빠른 방법입니다.</p>
+<table>
+<thead><tr><th>장</th><th>초점</th><th>무엇을 주의해야 할까요?</th></tr></thead>
+<tbody>
+<tr><td><a href="/ko/walkthrough/#ch1">제1장</a></td><td>Leonida에서 요령 배우기</td><td>첫 번째 은신처, 기본 운전 및 사격, 초기 부업</td></tr>
+<tr><td><a href="/ko/walkthrough/#ch2">제2장</a></td><td>승무원 및 수입 구축</td><td>갱단의 은신처, 첫 번째 사업 기회, 차량 선택</td></tr>
+<tr><td><a href="/ko/walkthrough/#ch3">제3장</a></td><td>Vice City 전역의 더 큰 일자리</td><td>염료 팩 방해기, 소형 뱅크, 더 높은 수준의 임무</td></tr>
+<tr><td><a href="/ko/walkthrough/#ch4">제4장</a></td><td>판돈 높이기</td><td>습격 설정, 스토리 분기, 새로운 영역 잠금 해제</td></tr>
+<tr><td><a href="/ko/walkthrough/#ch5">제5장</a></td><td>피날레와 자유 로밍</td><td>최종 임무, 100% 정리를 위한 전체 상태</td></tr>
+</tbody>
+</table>
+<h2>이 연습을 사용하는 방법</h2>
+<ol>
+<li>위의 표나 페이지 상단의 챕터 탐색에서 챕터를 선택하세요.</li>
+<li>시작하기 전에 임무 요약을 읽어 목표와 선택적인 단계를 알아보세요.</li>
+<li>열기 <a href="/ko/map/">대화형 지도</a> 정확한 접근 경로와 탈출 경로를 정찰합니다.</li>
+<li>트로피 획득을 위해 두 번째 클린 세이브를 유지하세요 — <a href="/ko/cheats/">치트 코드</a> 이를 사용하는 세션의 진행을 비활성화합니다. 는 <a href="/ko/trophies/">트로피 로드맵</a> 치트 프리를 유지하는 임무를 표시합니다.</li>
+</ol>
+<h2>미션을 100% 다시 플레이해야 하나요?</h2>
+<p>선택적 임무 페이지는 주요 경로의 일부가 아니지만 여러 체크리스트 라인과 트로피가 이를 다시 가리킵니다. 몇 가지 선택 작업은 챕터로 잠겨 있으므로 각 챕터가 시작될 때 깔끔하게 저장하는 것이 나중에 다시 재생하지 않는 가장 저렴한 방법입니다. 크레딧을 받은 후에는 나머지 100% 라인을 모두 무료 로밍으로 완료할 수 있습니다.</p>
+<p class="sx-note">GTA VI Guide는 비공식 팬 프로젝트입니다. <a href="/ko/about/">페이지 소개</a> 그리고 <a href="/ko/contact/">연락처 페이지</a> 우리가 누구인지.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/walkthrough.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+/* Language pages carry <base href="/">, so mission links must be absolute. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const murl = id => `${LP ? '/' + LP : ''}/mission/${encodeURIComponent(id)}/`;
+
+const chNav = document.getElementById('chNav');
+chNav.innerHTML = CHAPTERS.map(c=>`<a href="/ko/walkthrough/#ch${c.n}"><b>${'0'+c.n}</b>${c.name}</a>`).join('');
+
+const wrap = document.getElementById('walk');
+wrap.innerHTML = CHAPTERS.map(c=>{
+  const ms = WALKTHROUGH.filter(m=>m.ch===c.n);
+  const cards = ms.map((m,i)=>{
+    const opt = m.opt?'<span class="mopt">Optional</span>':'';
+    return `<a class="mcard" href="${murl(m.id)}">
+      <div class="thumb">
+        <img src="/assets/missions/${m.id}.webp" alt="${m.title}" loading="lazy" onerror="this.style.display='none'">
+        <span class="num">${String(i+1).padStart(2,'0')}</span>
+      </div>
+      <div class="body">
+        ${opt}
+        <b>${m.title}</b>
+        <small>${m.teaser||m.where||''}</small>
+        <div class="foot"><span class="who">${m.played||''}</span><span class="go">View →</span></div>
+      </div>
+    </a>`;
+  }).join('');
+  return `<section class="chapter" id="ch${c.n}">
+    <div class="ch-head">
+      <span class="n">${String(c.n).padStart(2,'0')}</span>
+      <div><h2>${c.name}</h2><p>${c.context}</p></div>
+      <span class="cnt"><b>${ms.length}</b>missions</span>
+    </div>
+    <div class="m-grid">${cards}</div>
+  </section>`;
+}).join('');
+
+</script> <script src="/assets/filter-tabs.js" defer></script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/ko/dict-walkthrough.js" defer></script>
+<script src="/ko/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

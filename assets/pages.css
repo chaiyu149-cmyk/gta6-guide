@@ -219,6 +219,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);margin-top:3rem}
 .srch-badge.srch-m{background:rgba(255,210,74,.14);color:#ffe08f}
 .srch-badge.srch-e{background:rgba(180,92,255,.18);color:#d2a8ff}
 .srch-badge.srch-g{background:rgba(74,222,128,.14);color:#9ff0bb}
+.srch-badge.srch-a{background:rgba(255,210,74,.12);color:#ffe6a8}
 .srch-name{color:#f4f2fa;font-size:.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .srch-meta{color:#8f8aa3;font-size:.7rem;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .srch-empty{color:#8f8aa3;font-size:.82rem;padding:.9rem .8rem;line-height:1.55;list-style:none}
@@ -330,4 +331,17 @@ body.cmp-modal-open .cmp-bar{display:none}
   .cmp-modal-head{padding:.85rem 1rem}
   .cmp-modal-body{padding:1rem .9rem 1.4rem}
   .cmp-bar{bottom:.6rem;padding-left:.8rem}
+}
+
+/* i18n mobile overflow */
+@media(max-width:480px){
+  .vgrid,.grid,.fact-grid,.money-grid,.v-links,.v-table{min-width:0;max-width:100%}
+  .vgrid>*,.grid>*,.fact-grid>*,.money-grid>*,.v-links>*{min-width:0;max-width:100%}
+  .vtab-row,.vtab-scroll,.filters,.searchbar,.subcat-note{min-width:0;max-width:100%}
+  .vtab-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .vgrid b,.grid b,.fact b,.money-grid b,.v-table b,.st b{overflow-wrap:anywhere;word-break:break-word}
+  .filters button,.vtab-row button,.st,.v-links a{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .searchbar input,.search input{min-width:0;width:100%}
+  /* Long localized placeholders (de/fr/pl) still overflow a 390px field. */
+  .searchbar input,.search input{font-size:.78rem}
 }

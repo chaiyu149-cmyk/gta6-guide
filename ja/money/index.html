@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6 マネーガイド: チャプター 1 の貯蓄をスキップし、チャプター 2 の隠れ家を開拓し、チャプター 3 で銀行のロックを解除し、フェーズごとに安全な現金制限のある $205,000 の金庫ループを実行します。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 マネーガイド — Leonida | GTA VI Guide でお金持ちになる</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/money/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 1rem}
+  .flow .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;overflow:hidden}
+  .flow .step::after{content:attr(data-n);position:absolute;right:.6rem;top:-.7rem;font-family:var(--font-display);font-size:4rem;color:rgba(255,255,255,.045)}
+  .flow .step b{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:.35rem}
+  .flow .step p{font-size:.82rem;color:var(--muted);line-height:1.55}
+  .flow .step p b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--text)}
+
+  .rule{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,210,74,.10),rgba(42,216,255,.06));border:1px solid rgba(255,210,74,.35);border-left:3px solid var(--gold);border-radius:12px;padding:.9rem 1.1rem;margin:1.2rem 0 0;font-size:.84rem;color:#ffe9ad}
+  .rule svg{flex:none;margin-top:3px;color:var(--gold)}
+  .rule b{color:#fff}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0 0;font-size:.83rem;color:#ffd8dd;line-height:1.6}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .warn b{color:#fff}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.10),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#c9f2d9;line-height:1.6}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .ok b{color:#fff}
+  .target{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.35);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#cfe9f5;line-height:1.6}
+  .target svg{flex:none;margin-top:3px;color:var(--cyan)}
+  .target b{color:#fff}
+
+  .phase{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;margin:1.4rem 0;position:relative;overflow:hidden}
+  .phase::before{content:attr(data-phase);position:absolute;right:.4rem;bottom:-1.6rem;font-family:var(--font-display);font-size:7rem;color:rgba(255,255,255,.035);letter-spacing:-.02em}
+  .phase-tag{display:inline-flex;align-items:center;gap:.45rem;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bg);background:var(--gold);border-radius:100px;padding:.3rem .7rem;margin-bottom:.7rem}
+  .phase-tag.blue{background:var(--cyan)}.phase-tag.pink{background:var(--pink)}.phase-tag.green{background:var(--green)}
+  .phase h2{font-family:var(--font-display);font-weight:400;font-size:1.45rem;letter-spacing:.02em;margin:0 0 .25rem}
+  .phase .sub{font-size:.8rem;color:var(--muted-2);margin-bottom:1rem}
+  .phase p{font-size:.85rem;color:#d5d8e8;line-height:1.7;margin:.6rem 0}
+  .phase p b{color:#fff}
+  .phase .amount{color:var(--gold);font-weight:700}
+  .phase ul{margin:.5rem 0 .6rem;padding-left:1.2rem}
+  .phase li{font-size:.84rem;color:#d5d8e8;line-height:1.7;margin:.3rem 0}
+  .phase li b{color:#fff}
+  .mlink{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none;font-size:inherit}
+  .mlink:hover{color:#fff;border-color:#fff}
+
+  .qlist{counter-reset:q;display:grid;gap:.55rem;margin:1rem 0 .4rem}
+  .qlist .q{display:flex;gap:.8rem;align-items:flex-start;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.82rem;color:#d5d8e8;line-height:1.55}
+  .qlist .q::before{counter-increment:q;content:counter(q);flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,210,74,.14);border:1px solid rgba(255,210,74,.4);color:var(--gold);display:grid;place-items:center;font-size:.72rem;font-weight:700;margin-top:1px}
+
+  .qtable{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.8rem}
+  .qtable th{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line-2)}
+  .qtable td{padding:.7rem;border-bottom:1px solid var(--line);color:#d5d8e8;line-height:1.5;vertical-align:top}
+  .qtable td:first-child{color:var(--gold);font-weight:700;white-space:nowrap}
+  .qtable td:last-child{font-variant-numeric:tabular-nums}
+  .qtable a{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none}
+  .qtable a:hover{color:#fff;border-color:#fff}
+
+  .mapgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.2rem 0}
+  .mapcard{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1rem;text-decoration:none;transition:.18s}
+  .mapcard:hover{border-color:var(--cyan);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .mapcard img{width:34px;height:34px;object-fit:contain}
+  .mapcard b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+  .mapcard small{font-size:.68rem;color:var(--muted-2)}
+  .mapcard .go{font-size:.68rem;color:var(--cyan);margin-top:auto}
+
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .source a{color:var(--cyan);border-bottom:1px dotted var(--cyan)}
+  .source a:hover{color:#fff;border-color:#fff}
+
+  @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.mapgrid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:680px){.flow{grid-template-columns:1fr}.mapgrid{grid-template-columns:1fr 1fr}.phase{padding:1.15rem 1.05rem}.qtable td{padding:.6rem .5rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 マネーガイド — Leonida | GTA VI Guide でお金持ちになる">
+<meta property="og:description" content="章ごとの GTA 6 マネー ガイド: 第 1 章の貯蓄が罠である理由、第 2 章のギャングの隠れ家エンジン、第 3 章のダイパックジャマーと小規模銀行、および各フェーズで安全なキャリー/デポジット範囲を備えた $205,000 の金庫ループ。">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 マネーガイド — Leonida | GTA VI Guide でお金持ちになる">
+<meta name="twitter:description" content="章ごとの GTA 6 マネー ガイド: 第 1 章の貯蓄が罠である理由、第 2 章のギャングの隠れ家エンジン、第 3 章のダイパックジャマーと小規模銀行、および各フェーズで安全なキャリー/デポジット範囲を備えた $205,000 の金庫ループ。">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/money#webpage","url":"https://gta6lore.com/ja/money/","name":"GTA 6 マネーガイド — Leonida で金持ちになる","description":"章ごとの GTA 6 マネー ガイド: 第 1 章の貯蓄が罠である理由、第 2 章のギャングの隠れ家エンジン、第 3 章のダイパックジャマーと小規模銀行、および各フェーズで安全なキャリー/デポジット範囲を備えた $205,000 の金庫ループ。","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/money#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"お金のガイド"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/money#faq","mainEntity":[{"@type":"Question","name":"GTA 6 で素早くお金を稼ぐにはどうすればよいですか?","acceptedAnswer":{"@type":"Answer","text":"最も早い初期のお金は、チャプター 2 のギャングの隠れ家から得られます。クールダウン後にリスポーンし、5 桁の支払いが行われます。第 3 章では、ダイパックジャマーと小規模銀行のロックが解除され、エンドゲームの $205,000 の金庫室ループが再現可能な最高の給料日となります。"}},{"@type":"Question","name":"なぜ第 1 章でお金を節約してはいけないのでしょうか?","acceptedAnswer":{"@type":"Answer","text":"チャプター 1 の貯蓄は罠です。チャプター 2 の隠れ家をすぐにクリアできる武器や乗り物に早めの現金を費やした方が良いです。小さな銀行のロックが解除されるとすぐに、安全な持ち運び範囲が急激に増加します。"}},{"@type":"Question","name":"GTA 6 ではどれくらいの現金を持ち歩く必要がありますか?","acceptedAnswer":{"@type":"Answer","text":"現在のフェーズで安全にバンクできるものだけを保持してください。ダイパックジャマーの前に、頻繁に入金し、持ち歩く量を減らしてください。 20 万 5,000 ドルの金庫室が利用可能になると、銀行預金オプションもそれに合わせて拡張されるため、より大きな引き出しは問題ありません。"}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+/* Build a crawlable static category URL from a category id (language-aware). */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  return (L==='en'?'':'/'+L)+'/category/'+encodeURIComponent(s)+'/';
+}
+</script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/money">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/money/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/money/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/money/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/money/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/money/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/money/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/money/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/money">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/money/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/money.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><span>ガイド</span><span>›</span><span>お金</span></div>
+    <div class="kicker">Leonida で金持ちになる</div>
+    <h1>GTA 6 マネーガイド</h1>
+    <p class="lead">GTA 6 の経済はその物語にしっかりと織り込まれています。ジェイソンとルシアはいつも追いかけている <i>「永久に立ち去るのに十分だ」</i> しかし、このゲームでは、結果を伴わずに富を積み上げることは決してできません。初期の章でストーリー主導のワイプアウトが 1 つあると、第 1 章で慎重に貯めたお金がすべて無意味になってしまいます。ここでは章ごとのマネーリズムと、各フェーズの安全なキャリー/デポジットの範囲を示します。</p>
+    <div class="stat-row">
+      <div class="st"><b>205,000ドル</b><small>ボールトごとの実行</small></div>
+      <div class="st"><b>$0</b><small>第 1 章 貯蓄目標</small></div>
+      <div class="st"><b>$5,000</b><small>固定緊急資金</small></div>
+      <div class="st"><b>600+</b><small>マークされたスポット</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== HOW MONEY WORKS ======== -->
+  <h2 class="sec-title">どうやってお金 <span style="color:var(--gold)">作品</span></h2>
+  <section class="flow">
+    <div class="step" data-n="1"><b>ポケットに現金を</b><p><b>下に行くと消えます。</b> 殺されたり逮捕されたりすると、何を持っていたとしても歩道に落ちます。指名手配レベルの逃亡中に不運にも死亡すると、章の作業が消去される可能性があります。</p></div>
+    <div class="step" data-n="2"><b>バックミー転送</b><p><b>安全な種類。</b> あなたの当座預金口座は BuckMe バンキング アプリ内にあります。逮捕、病院の請求、住宅火災などが、あなたが銀行に預けたお金に影響を与えることはありません。</p></div>
+    <div class="step" data-n="3"><b>略奪品と盗難品</b><p><b>柵で囲まれるまでは価値がない。</b> 宝石、麻薬、マークのある紙幣は、適切なチャネルを通じて販売した場合にのみ支払われます。適切なチャネルはあらゆる段階で重要です。</p></div>
+  </section>
+  <div class="rule">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>
+    <div><b>現金をどこに置くかは、どれだけ速く稼ぐかと同じくらい重要です。</b> このゲームは、より多くの貯蓄に報酬を与えるのではなく、適切な段階で適切なチャネルを通じて盗品を保護されたお金に変換することに報酬を与えます。ゲーム序盤は、生き残るために費やしましょう。ゲームの途中で、盗まれた品物を銀行口座の数字に変えます。ゲーム後半では、Vault で得た収益を実際に購入したいものに充てましょう。</div>
+  </div>
+
+  <!-- ======== PHASE 1 ======== -->
+  <h2 class="sec-title">4人 <span style="color:var(--pink)">フェーズ</span></h2>
+
+  <section class="phase" data-phase="01">
+    <span class="phase-tag">フェーズ 1 · 第 1 章 — ゲーム初期</span>
+    <h2>節約せずに、ライトをオンのままにしてください</h2>
+    <div class="sub">Leonida Keys · 現金を積み上げるためではなく、運営を維持するために支出します。</div>
+    <p>第 1 章の終わりに、 <b>ホーム スイート ホーム</b> ミッション、ジェイソンの Key Lento の家が全焼します。床板の隠し場所に保管されているすべてのドルは、それに伴って値上がりします。返金も回収もありません。ゲームはここに意図的に機械的なトラップを設定します。 <b>上手に節約すればするほど、失うものも大きくなります。</b></p>
+    <p>第 1 章で利用できる稼ぎ方は、それ自体が限られています。店舗のレジ強盗、散在するギャングスポットの掃除、レースでの勝利、配達や水中収集が可能ないくつかの奇妙な仕事などです。アクティビティごとのペイアウトは低く、チャプター 1 のフェンスはゲーム全体の中で最も低いレートを支払います。後で評価するために商品を買いだめすることにも価値はありません。よりよく売れるチャンネルは、ストーリーが進むにつれてしか開かれません。第 1 章で現金を稼ぐのは非効率であり、章の終わりには確実に燃え尽きてしまいます。</p>
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>第 1 章の節約目標: $0。</b> 稼いだすべてのお金は、武器、弾薬、防具、または現在の乗り物のアップグレードに費やされる必要があります。現金を、生きてミッションを完了するのに役立つリソースに変換します。本当に緊急時の備えが必要な場合は、せいぜい数百ドル程度にとどめてください。 「何か大きなことのために節約する」ためだけに支出を先延ばしにしないでください。</div>
+    </div>
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4m0 4h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><b>覚えておく価値があるのは、5,000 ドルの緊急資金です。</b> 家が燃えた後、固定 <span class="amount">$5,000</span> は床板の下の金属製の箱の中に残っています。そのエリアが警察のホットスポットになるため、第 1 章の終わりにそれを取得することはできません。より安全なアプローチは戻ることです <b>第3章で</b>、周囲 <b>上位の請求</b> 熱が下がったらミッション: 水中から Key Lento に近づく <b>ブライアンズ マリーナ</b>、隣人の裏庭を突き抜け、隠し場所を開けて5,000ドルと写真を撮りました。これは「生き残った」唯一の第 1 章の現金であり、その金額は固定されており、火災前にどれだけ貯蓄していたかとは関係がありません。</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 2 ======== -->
+  <section class="phase" data-phase="02">
+    <span class="phase-tag blue">フェーズ 2 · 第 2 章 — ゲーム序盤～中盤</span>
+    <h2>ギャングのアジトが主力エンジン</h2>
+    <div class="sub">Port Gellhorn · ここから現金が「滞り」始めます。</div>
+    <p>第 2 章が始まると、今のところ現金が全額消去されるという脅威はなくなります。しかし、ジェイソンとルシアはほとんど何も持たずに Port Gellhorn に閉じ込められており、ストーリーはすぐに進行お金を要求することになります。この章の重要なタスクは、現金クッションを迅速に構築することであり、最も効果的な方法は歩行者を強盗することではありません。 <b>ギャングのアジトを襲っている。</b></p>
+    <p>ギャングの隠れ家は、チャプター 2 の中で最も天井の高いアクティビティです。少なくとも <b>10以上の強盗の機会</b> は Kelly County とマリオン郡に点在しており、一部のスポットでは 1 回の実行で 5 桁の賞金が支払われるほか、ユニークな武器改造や珍しい車両が追加されます。優先する価値のあるスポット:</p>
+    <ul>
+      <li><b>サンライズ RV キャンプ</b> — 安全なコード <span class="amount">6769</span>;キングフィッシュギャングのアクルスリボルバーも持っています。ドック経由で侵入するのが最も安全な方法です。</li>
+      <li><b>Manatee Motel</b> — 特別な特典を備えたキングフィッシュの隠れ家 <b>レアード 350</b> スナイパー、安全な現金とコカイン製品。中庭にいるトラと増援トラックに注意してください。</li>
+      <li><b>Kingpin Bowling 路地</b> — モーゼスのガレージの隣。右側の壊れたフェンスまたは後部の開いたエリアから侵入し、コルト&アソシエイツの乗組員を追い払い、現金とショットガンの変種が入っている金庫を破ります。</li>
+    </ul>
+    <p>これらの隠れ家 <b>リスポーン</b> — 第 2 章の中盤から後半にかけて、安定したキャッシュ フローとして繰り返し戻ってきて収穫することができます。</p>
+    <p><b>並行して実行: スティックアップ。</b> 後にロック解除されました <b>女子旅</b> ミッションを実行すると、マップ上の強盗タブに強盗可能なすべての店舗が表示されます。効率的なルーチン:</p>
+    <div class="qlist">
+      <div class="q">車は店の裏に駐車してください。マスク、帽子、メガネを着用してください。</div>
+      <div class="q">中に入り、店員に狙いを定め、レジを空にします。</div>
+      <div class="q">奥の部屋にある鍵ボックスを略奪し、立ち去る前に防犯映像を破壊してください。</div>
+      <div class="q">すぐに車に乗り、車両を交換し、服を着替え、顔のアクセサリーを取り外します。</div>
+      <div class="q">短い時間内に同じエリアにある次の店舗を連鎖強盗します。個々のペイアウトはそれほど大きくありませんが、チェーンの速度により価値があります。</div>
+    </div>
+    <p><b>モーゼスに車を売る</b> 第 2 章の中で最も手間のかからない収入補助金です。モーゼスは無軌道車両のみを購入します。 <b>ワトキンス自動車部品</b> Port Gellhorn: WAiNK アプリで駐車中の車をスキャンし、追跡者がいないことを確認し、バールでそれを破り、ガレージに届けます。ストリップクラブ近くの駐車場には、定期的に価値のある車が駐車されています 1店舗あたり <span class="amount">$1,300</span>販売収益はあなたの銀行口座に直接入金されます。銃撃戦のリスクは必要ありません。隠れ家のクールダウン中に隙間を埋めるのに最適です。</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>第 2 章の入金目標:</b> 保つ <span class="amount">$2,000–$3,000</span> 当面の武器、弾薬、車両の費用としてポケット現金。それを超えるすべてを ATM 経由で BuckMe 当座預金口座に入金してください。この章では、家族貯蓄にお金を強制的に入れないでください。ここでの目標は、貯蓄額ではなく、実際に使える現金サイクルです。ハイドアウトの支払いは高額です。路上でのランダムな銃撃戦や指名手配レベルの逃走によって多額の現金残高が危険にさらされないように、現金をすぐに銀行に預けてください。</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 3 ======== -->
+  <section class="phase" data-phase="03">
+    <span class="phase-tag pink">フェーズ 3 · 第 3 章 — ゲーム中盤</span>
+    <h2>ダイパックジャマーのロックが解除 — 銀行の求人が正式にオープン</h2>
+    <div class="sub">Vice City · ゲーム中盤の収益効率が 1 段階上昇</div>
+    <p>第 3 章では、GTA 6 のゲーム中盤の収益効率が 1 段階上昇します。 2 つのことが同時に起こります。宝石店強盗が発生し、 <b>ダイパックジャマー</b> 小規模銀行の仕事を解放します。</p>
+    <p><b>まずは宝石店。</b> 第 3 章の早い段階で、 <b>Yasmaniのジュエリー事業</b> ミッションは宝石店強盗、支払いを導入します <span class="amount">$10,000–$25,000</span> 。 Yasmaniはリトルキューバで宝石を高値で購入します。複数の店舗をチェーン化し、可能であればバックルームの金庫を破り、機敏であれば警察が到着する前に脱出することができます。宝石店は、チャプター 3 の序盤で最も信頼できる高配当ループです。ゲーム後半の保管庫よりも天井が低いですが、障壁は低く、実行時間は短く、特別な装備は必要ありません。</p>
+    <p><b>Dye Pack Jammer は、お金の状況を真に変えるアイテムです。</b> メインミッション終了後 <b>信用調査</b> （ラウルの乗組員に会う）、あなたはこの装置を受け取ります。これは銀行の現金に隠された染料パックを自動的に無力化します。これがなければ、マークされた紙幣を銀行から持ち出すと染料の爆発が引き起こされ、お金が完全に台無しになってしまいます。ジャマーを手に入れたら、 <b>14 の小規模銀行</b> 地図上に緑色のアイコンで表示されます。それぞれにキャッシュ ドロワーと金庫が含まれており、両方とも完全な銀行業務を行うことができます。この段階では大手銀行も打撃を受ける可能性がある。ただ金庫に入ることはできません。</p>
+    <p><b>小規模銀行の支払いは支店と、略奪の徹底度によって異なります。</b> ほとんどの枝はこの中に落ちます <span class="amount">$5,000–$20,000</span> 範囲;中程度のセキュリティのブランチが到達できる <span class="amount">$10,000–$30,000</span>;などの高価値のターゲット <b>ロムバンク</b> (ベイサイド / Ocean Beach) および <b>ドラッシャーズ州立銀行</b> 打てる <span class="amount">$45,000</span> 上端にあります。小規模銀行は、装甲トラックを尾行したり、ゲーム後半の金庫室のように 4 つ星の指名手配レベルを食べる必要はありません。流れは「入って、部屋を制御し、略奪して、立ち去る」に近いです。スナップガンは静かに窓口の門を開けることができます。バックルームの金庫には、警報を作動させる粘着爆弾が必要になる場合があります。ジャマーを介して処理されたマーク付き紙幣は現金として使用できます。 <b>Yasmani</b> 変換します。</p>
+    <p><b>第 3 章ブーストはさらに 2 つあります。</b> スプレーショップと拡張された車両チャネルは、第 2 章で Moses が行ったよりも多くの車種を移動させることができ、1 台あたりの支払額が著しく高くなります。状態の良い車両が入手できます。 <span class="amount">$4,000+</span>。それに加えて、第 3 章のストーリー進行はあなたに与えられます <span class="amount">$120,000</span> 直接 — 強盗ループから発生しないチャプターの支払い。</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>第 3 章の入金目標:</b> 保つ <span class="amount">$3,000–$5,000</span> ポケット現金。宝石店や小規模銀行の取り付けが終わるたびに、まずマークされた紙幣をきれいなお金に処理してから、当面の支出に必要な金額を超える分を BuckMe 小切手に預けます。 Family Savings への少額の試行的な送金を開始することもできます (各銀行業務の収益の 20 ～ 30% など)。ただし、多額の資金をまだ閉じ込めないでください。第 4 章の保管業務のほうがはるかに効率的なキャッシュ フローをもたらすからです。第 3 章の主な財務目標は、ジャマーを積極的に使用し、14 の小規模銀行と大手銀行の引き出しと金庫を再現可能な ATM に変えることです。</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 4 ======== -->
+  <section class="phase" data-phase="04">
+    <span class="phase-tag green">フェーズ 4 · 第 4 章 & ゲーム後 — ゲーム後半</span>
+    <h2>銀行の金庫は最終目的です - 持ち歩く現金を減らします</h2>
+    <div class="sub">現在知られている最も効率的な反復可能な収入源</div>
+    <p>第 4 章の終わりにロックが解除される大規模な銀行の金庫室の仕事は、現在 GTA 6 で知られている最も効率的な繰り返し可能な収入源です。 オプションのミッションを完了した後 <b>「お金はそこにあります… (カフェで待ってください)」</b>をクリックすると、Vault のチュートリアルが開きます。ループ: 装甲現金輸送車を尾行し、警備員が開いて金庫が一瞬開くのを待ち、急いで入って中を掃除し、すぐに食事をする <b>4つ星の手配レベル</b>。渋滞をすり抜けるには速いバイクが必要で、身分証明書を破るために車両を交換して、現金を Yasmani に渡すか、取りに来てもらう必要があります。</p>
+    <p>支払い: まで <span class="amount">$205,000</span> 大規模な銀行の金庫室稼働ごとに、おおよそ <b>1サイクルあたり5分</b> — 現在、史上最強の反復可能なマネーループ。第 4 章の終わりまでに、Vault ヒットが 1 回成功すると、理論的には次のコストがカバーされます。 <b>8つのガレージすべて</b> ゲーム内（約 <span class="amount">$160,000</span> 合計）。ゲーム後もループを実行し続けることができ、Yasmani から装甲トラックのインテルを購入できます。 <span class="amount">$10,000</span> 杭打ちの効率を向上させます。</p>
+    <p><b>ゲーム後半で見落とされがちな詳細:</b> GTA 6 で購入できる唯一の物件はガレージです。ガレージは不労所得を生み出しません。企業買収も株式市場も、GTA V スタイルの「資産を購入し、定期的に小切手を集める」仕組みもありません。つまり、ゲーム後半の支出は主に武器のアップグレード、車両の改造、ガレージの購入であるということです。 Family Savings のお金は安全ですが、危険な場合もあります <b>決して撤回しないでください</b> — したがって、純粋にストーリーの「将来に備えて保存する」という目標を追求していない限り、保管庫の収益をすべてそこに投げ込む理由はありません。</p>
+    <p><b>一瞬の節約が実は重要です:</b> 第5章、ジェイソンとルシアがミッションで大統領恩赦に署名する前 <b>「正直な安倍さん」</b>、弁護士は、取引が成立すると普通預金口座に入金されていないものはすべて消えると警告しています。あなたが築き上げた財産を物語の結末に反映させたい場合は、署名する前にすべてのドルを家族貯蓄に移しておいてください。その時点以降、大金を使うのは単なる表面的なものです。</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>ゲーム後半のデポジット目標:</b> 以上ではありません <span class="amount">$2,000–$3,000</span> ポケット現金。保つ <span class="amount">$50,000–$100,000</span> BuckMe では、装備や車両の支出のための回転資金としてチェックします。現在の支出ニーズに基づいて、洗浄後の残りを分配します。数値が上昇するのを見るためだけに使用可能な資本を犠牲にしないでください。ボールト ループは、ゲーム終盤の「資金不足」の問題を解消します。実際に管理しているのは、 <b>現金を受け取るフォーム</b> — 4 つ星の逃走中の 1 つの不運な死亡によって、6 桁のアンバンクスコアが公開されることのないようにしてください。</div>
+    </div>
+  </section>
+
+  <!-- ======== QUICK REFERENCE ======== -->
+  <h2 class="sec-title">クイック <span style="color:var(--cyan)">参照</span> <span class="n">/全フェーズ</span></h2>
+  <table class="qtable">
+    <thead><tr><th>フェーズ</th><th>主エンジン</th><th>キャリー・デポジットリズム</th></tr></thead>
+    <tbody>
+      <tr><td>第1章</td><td>店舗のレジ、ギャングスポット、レース、雑務 - そして <b>全てを費やす</b> 火事の前に</td><td>貯蓄目標 <b>$0</b> — 現金をギアに変換する</td></tr>
+      <tr><td>第2章</td><td><a href="/ja/category/gang-operation/">ギャングのアジト</a> · <a href="/ja/category/payday-loan/">スティックアップ</a> · <a href="/ja/category/vehicle-request-moses/">モーセに車を売る</a></td><td>$2,000–$3,000 ポケット・残り → BuckMe チェック</td></tr>
+      <tr><td>第3章</td><td><a href="/ja/category/smash-n-grab/">宝石店</a> · <a href="/ja/category/bank/">14 の小規模銀行</a> + 大手銀行の引き出し/金庫 · ストーリーは 12 万ドルを支払います</td><td>3,000 ～ 5,000 ドルのポケット · 銀行勤務の 20 ～ 30% → 家族の貯蓄</td></tr>
+      <tr><td>第4章以降</td><td><a href="/ja/category/big-bank/">8つの大きな銀行の金庫室</a> — 約 5 分のサイクルあたり 205,000 ドル</td><td>$2,000 – $3,000 ポケット · $50,000 – $100,000 チェック · 残りは分配</td></tr>
+      <tr><td>いつでも</td><td>に預ける <a href="/ja/category/atm/">ATM</a> 支払われた瞬間に</td><td>上記のものをすべて保護します</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ======== MAP INTEGRATION ======== -->
+  <h2 class="sec-title">に持って行きます <span style="color:var(--cyan)">地図</span> <span class="n" id="mapCount"></span></h2>
+  <p style="font-size:.85rem;color:var(--muted);line-height:1.6;margin:.4rem 0 0">上記のすべての収益方法は、インタラクティブ マップ上にそのスポットがマークされています。下のライブ カウントは、マップで使用されているのと同じデータベースから取得されます。</p>
+  <div class="mapgrid" id="mapgrid"></div>
+
+  <section class="source">
+    <h2>このガイドについて</h2>
+    <p>2026 年 11 月 19 日の PS5 および Xbox Series X|S でのゲーム発売後に書かれ、第 1 章の住宅火災シーケンスを含む、複数の初日マネーガイドやコミュニティの調査結果と照合されています (<b>ホーム スイート ホーム</b>、固定の 5,000 ドルの緊急資金と第 3 章のブライアンズ マリーナ経由の往復旅行)、第 2 章の隠れ家経済、14 の小規模銀行における染料パックジャマーの役割、そして「That's Where the Money Is…」の背後にある金庫室ループ。配当額は複数の情報源によって一貫して報告されている範囲であり、公式の数字ではありません。「0」はパッチで経済をリバランスすることができ、実際にリバランスするため、現時点での最新のものとして扱います。 <strong>2026 年 12 月 5 日</strong>.</p>
+    <p>第 1 章の火災はストーリー上の瞬間であり、バグではありません。床板の隠し場所は設計上失われており、ゲームはその一方通行のイベントを使用して、Leonida で、 <b>現金をどこに置くかは、どれだけ速く稼ぐかと同じくらい重要です</b>。非公式ファンガイド — Rockstar Games とは関係ありません。</p>
+  </section>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>GTA 6 で素早くお金を稼ぐにはどうすればよいですか?</h2>
+<p>簡単な答えは、第 1 章で貯蓄をやめ、第 2 章でギャングの隠れ家を収入源として使用し、第 3 章でダイパックジャマーのロックが解除された瞬間に銀行に移動することです。 <b>20 万 5,000 ドルのヴォールト ループ</b> は終盤の給料日です。現在のフェーズで安全に入金できるものだけを持ち歩きましょう。厚い財布を持ったまま死ぬのは、Leonida で最も高価な間違いだからです。</p>
+<h2>第 1 章でお金を節約してみませんか?</h2>
+<p>早めの現金で、ゲームの残りの部分を高速化するツールを購入します。チャプター 1 で支払った武器、信頼できる車、弾薬は、チャプター 2 の隠れ家クリアで元が取れます。同じお金をため込んでいると、最初の大きな収入のチャンスが到来したときに、十分な準備ができていない状態になります。</p>
+<h2>現金はいくら持っていけばいいのでしょうか？</h2>
+<p>上の章の早見表にある安全なキャリー/デポジットの範囲に従ってください。銀行のロックが解除される前に頻繁に入金し、目の前の仕事に合わせて引き出しを調整します。1 回の実行の失敗で複数のループの利益が消えてしまうことがあってはならないのです。</p>
+<h2>GTA 6 でより早くお金を稼ぎましょう</h2>
+<p>このページの戦略を地図と組み合わせてください。 <a href="/ja/map/?cats=bank">銀行強盗層</a> すべての給料日を Leonida で表示し、 <a href="/ja/garage/">車両データベース</a> どの乗り物を売却する価値があるのか、維持する価値があるのかを示します。</p>
+<p class="sx-note">GTA VI Guideは非公式のファン プロジェクトです — 詳細をご覧ください。 <a href="/ja/about/">概要ページ</a> そして <a href="/ja/contact/">お問い合わせページ</a> 私たちが誰であるかのために。</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/places.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+/* map-linked earning spots — counts come straight from the map database */
+const MONEY_CATS = [
+  ['gang-operation',  "Chapter 2's main engine — respawnable hideout clears with five-figure takes"],
+  ['big-bank',        'Vault heists live here after Chapter 4 — the $205K scores'],
+  ['bank',            "Chapter 3's 14 small banks — the jammer turns them into ATMs"],
+  ['atm',             '300+ machines — bank it the second you get paid'],
+  ['smash-n-grab',    "Chapter 3's jewelry-class scores, $10K–$25K a store"],
+  ['safe',            'Back-room safes — Sunrise RV Camp code 6769 and friends'],
+  ['payday-loan',     'Stick Ups — the register-and-lockbox chaining loop'],
+  ['fence',           'Sell to the right buyer — jewelry and marked bills go to Yasmani'],
+  ['kitty-litter-lab','The labs — exotic loot for the right fence'],
+  ['garage',          'The only purchasable property — eight of them, no passive income'],
+  ['vehicle-request-moses', "Chapter 2's hassle-free supplement — Moses' untracked-car buy list"],
+  ['vehicle-request-randy',  "Randy's high-end tickets — keep the bodywork pretty"]
+];
+const grid = document.getElementById('mapgrid');
+grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
+  const m = MAP_CATS[id] || {};
+  const g = (MAP_GROUPS.find(g => g.id === m.group) || {}).name || '';
+  return `<a class="mapcard" href="${catURL(id)}">
+    <img src="${m.icon || '/assets/icons/car_icon.png'}" alt="" loading="lazy">
+    <b>${m.name || id}</b>
+    <small>${g} · ${(m.n || 0).toLocaleString()} spots</small>
+    <span style="font-size:.72rem;color:var(--muted);line-height:1.5">${blurb}</span>
+    <span class="go">View on map →</span>
+  </a>`;
+}).join('');
+document.getElementById('mapCount').textContent = '/ ' + MONEY_CATS.reduce((a, [id]) => a + ((MAP_CATS[id] || {}).n || 0), 0).toLocaleString() + ' spots';
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

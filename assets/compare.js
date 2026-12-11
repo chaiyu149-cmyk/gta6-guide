@@ -1,7 +1,7 @@
 /* Vehicle comparison — shared by compare.html (full page) and the in-page
    modal opened from the compare bar on category listings.
    Data comes from the globals already loaded by the host page:
-   GARAGE_VEHICLES / STANDOUTS / ALL_VEHICLES. */
+   GARAGE_VEHICLES / STANDOUTS. */
 (function () {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
@@ -11,7 +11,6 @@
      properties of window — check with typeof before touching them */
   if (typeof GARAGE_VEHICLES !== 'undefined') add(GARAGE_VEHICLES);
   if (typeof STANDOUTS !== 'undefined') add(STANDOUTS);
-  if (typeof ALL_VEHICLES !== 'undefined') add(ALL_VEHICLES);
 
   const statOf = (v, ...keys) => { for (const k of keys) { if (v.stats && v.stats[k] != null) return v.stats[k]; } return null; };
   const ratingOf = (v, ...keys) => {
@@ -146,8 +145,8 @@
 
     function compareUrl() {
       return location.origin === 'null'
-        ? 'compare.html?ids=' + cars.map(v => encodeURIComponent(v.id)).join(',')
-        : new URL('compare.html?ids=' + cars.map(v => encodeURIComponent(v.id)).join(','), location.href).href;
+        ? '/compare?ids=' + cars.map(v => encodeURIComponent(v.id)).join(',')
+        : new URL('/compare?ids=' + cars.map(v => encodeURIComponent(v.id)).join(','), location.href).href;
     }
 
     function render() {
@@ -155,7 +154,7 @@
         root.innerHTML = `<div class="cmp-empty">
           <h2>Pick at least two vehicles</h2>
           <p>Choose up to four rides from any list — standout vehicles, cars, bikes, boats or aircraft — then hit “Start comparison”.</p>
-          ${opts.mode === 'page' ? '<a class="btn btn-primary" href="garage.html">Browse the garage</a>' : ''}
+          ${opts.mode === 'page' ? '<a class="btn btn-primary" href="/garage">Browse the garage</a>' : ''}
         </div>`;
         return;
       }

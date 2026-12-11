@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<base href="/ko/">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="105 random events는 지금까지 Leonida 대화형 지도에 표시되어 있습니다. 탐색하는 동안 이벤트가 발생합니다. 여기에 표시된 105개의 이벤트는 길가에 갇힌 사람부터 낯선 사람을 목격하는 것까지 들러볼 가치가 있는 스크립트된 이벤트입니다.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 랜덤 이벤트 — 105 중요 | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ko/category/random-event/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* place cards: title-first layout, small inline icon, full description, map link only */
+.card.place{cursor:default}
+.card.place .body{gap:.45rem}
+.card.place .body h3{display:flex;align-items:center;gap:.5rem;font-size:1rem;line-height:1.3}
+.card.place .body h3 .pico{width:22px;height:22px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.card.place .body .maker{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.card.place .body p{display:block;-webkit-line-clamp:unset;-webkit-box-orient:unset;overflow:visible;font-size:.78rem;line-height:1.55}
+.card.place.weapon .thumb{height:150px;background:#d8d2e1;padding:.45rem}
+.card.place.weapon .thumb img{width:100%;height:100%;object-fit:contain;filter:none}
+.maplink{margin-left:auto;flex:0 0 auto;font-size:.72rem;font-weight:600;letter-spacing:.03em;color:var(--cyan);text-decoration:none;border:1px solid rgba(90,200,255,.32);background:rgba(90,200,255,.08);padding:.38rem .7rem;border-radius:8px;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.maplink:hover{background:rgba(90,200,255,.18);color:#fff;border-color:rgba(90,200,255,.55)}
+/* series headings inside a grouped listing (e.g. the 18 collectible-card sets) */
+.series-head{grid-column:1/-1;display:flex;align-items:center;gap:.55rem;margin:1.7rem 0 .15rem;padding:0 0 .5rem;border-bottom:1px solid var(--line)}
+.series-head:first-child{margin-top:.2rem}
+.series-head img{width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.series-head b{font-family:var(--font-display);font-weight:400;font-size:1.02rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.series-head small{margin-left:auto;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);white-space:nowrap}
+/* 3 columns on desktop, 2 on tablet/mobile — place listings only */
+.grid.pl{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1020px){.grid.pl{grid-template-columns:repeat(2,1fr)}}
+/* random-event descriptions are long — one full-width card per row on phones */
+@media (max-width:760px){.grid.pl.single-mobile{grid-template-columns:1fr}}
+.card .body p{color:var(--muted)}
+.filters .fbreak{flex-basis:100%;height:0;margin:0;padding:0;border:0;background:none}
+/* ---- in-page category guide ---- */
+.cat-guide{margin:0 0 1.6rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.05rem 1.2rem 1.1rem}
+.cat-guide h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .65rem;font-weight:700}
+.cat-guide ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.cat-guide li > b{display:block;font-size:.78rem;color:var(--text);margin-bottom:.15rem;letter-spacing:.02em}
+.cat-guide li p{margin:0;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.cat-guide li a{color:var(--cyan)}
+.subcat-note{font-size:.8rem;color:var(--muted);margin:-.6rem 0 1.4rem}
+/* stop the browser from nudging scroll position when the grid is re-rendered */
+body{overflow-anchor:none}
+#grid{overflow-anchor:none}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 랜덤 이벤트 — 105 중요 | GTA VI Guide">
+<meta property="og:description" content="105 random events는 지금까지 Leonida 대화형 지도에 표시되어 있습니다. 탐색하는 동안 이벤트가 발생합니다. 여기에 표시된 105개의 이벤트는 길가에 갇힌 사람부터 낯선 사람을 목격하는 것까지 들러볼 가치가 있는 스크립트된 이벤트입니다.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 랜덤 이벤트 — 105 중요 | GTA VI Guide">
+<meta name="twitter:description" content="105 random events는 지금까지 Leonida 대화형 지도에 표시되어 있습니다. 탐색하는 동안 이벤트가 발생합니다. 여기에 표시된 105개의 이벤트는 길가에 갇힌 사람부터 낯선 사람을 목격하는 것까지 들러볼 가치가 있는 스크립트된 이벤트입니다.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/ko/category/random-event/#webpage","url":"https://gta6lore.com/ko/category/","name":"GTA 6 지도 카테고리 — 모든 위치","description":"GTA VI Guide Leonida 차고에서 클래스별로 GTA 6개의 차량(자동차, 오토바이, 보트, 항공기 및 서비스 차량)을 찾아보세요.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ko"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ko/category/random-event/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://gta6lore.com/ko/"},{"@type":"ListItem","position":2,"name":"지도 카테고리"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/ko/category/random-event/#faq","mainEntity":[{"@type":"Question","name":"GTA 6 지도에는 몇 개의 카테고리가 있나요?","acceptedAnswer":{"@type":"Answer","text":"단일 랜드마크 레이어부터 299개 카드 수집 세트까지 3,756개 위치를 포괄하는 103개 카테고리가 있습니다. Rockstar가 게임을 업데이트하면 새로운 카테고리가 추가됩니다."}},{"@type":"Question","name":"어떤 카테고리를 먼저 켜야 하나요?","acceptedAnswer":{"@type":"Answer","text":"중요 항목(은신처 및 무작위 이벤트)부터 시작한 다음 그날 수집하는 항목을 추가하세요. 모든 것을 동시에 켜면 지도가 마커에 묻혀집니다. 2개 또는 3개의 집중된 레이어가 훨씬 빠르게 읽혀집니다."}},{"@type":"Question","name":"GTA 6 지도 카테고리를 어떻게 공유하나요?","acceptedAnswer":{"@type":"Answer","text":"모든 카테고리 보기에는 공유 가능한 링크가 있습니다. 카테고리를 클릭하여 대화형 지도에 표시한 다음 주소 표시줄에서 URL을 복사하여 정확히 동일한 레이어를 친구에게 보냅니다."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/category/random-event/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/category/random-event/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/category/random-event/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/category/random-event/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/category/random-event/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/category/random-event/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/category/random-event/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/category/random-event/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/category/random-event/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ko/category/random-event/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/ko/" class="brand" aria-label="GTA VI Guide 홈"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="메인 내비게이션"><ul><li><a href="/ko/#guides">가이드</a></li><li><a href="/ko/map/" class="active">인터랙티브 맵</a></li><li><a href="/ko/garage/">차량</a></li><li><a href="/ko/weapons/">무기</a></li><li><a href="/ko/cheats/">치트</a></li><li><a href="/ko/news/">뉴스</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="검색…" aria-label="검색" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1920" height="2628" src="/assets/leonida-map-poster.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/ko/">홈</a><span>›</span><a href="/ko/map/">인터랙티브 맵</a><span>›</span><span id="crumbNow">랜덤 이벤트</span></div>
+    <div class="kicker" id="catKicker">중요</div>
+    <h1 id="pageTitle">랜덤 이벤트</h1>
+    <p class="lead" id="pageLead">105 random events는 지금까지 Leonida 대화형 지도에 표시되어 있습니다. 탐색하는 동안 이벤트가 발생합니다. 여기에 표시된 105개의 이벤트는 길가에 갇힌 사람부터 낯선 사람을 목격하는 것까지 들러볼 가치가 있는 스크립트된 이벤트입니다.</p>
+    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>작동 원리</b><p>105가지 역동적인 이벤트: 거리 공연, 진행 중인 강도 사건, 추락한 호송대. 보상은 주머니 현금부터 희귀 차량까지 다양합니다. 갖고 있는 모든 것을 스캔하세요.</p></li></ul></section>
+    <div class="stat-row" id="heroStats"><div class="st"><b>105</b><small>위치</small></div><div class="st"><b>6</b><small>그룹 시리즈</small></div></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="sec-title">모두 <span style="color:var(--cyan)" id="secName">random events</span> <span class="n" id="secCount">/ 105</span></h2>
+  <div class="vtab-row"><div class="filters vtab-scroll" id="filters" style="display: none;" data-tab-ready="1"></div><button type="button" class="vtab-expand" aria-expanded="false">확장 ▾</button></div>
+  <div class="searchbar"><input type="search" id="q" placeholder="이 카테고리 내에서 검색…" aria-label="항목 검색"></div>
+  <p class="subcat-note" id="subcatNote"></p>
+  <div class="grid pl single-mobile" id="grid"><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>빅풋 목격</span></h3><p>빅풋은 도로에서 사슴을 먹고 녹색 연기를 내뿜으며 가까이 다가가면 늪으로 도망가는 모습을 볼 수 있습니다. 포효하는 소리를 따라가면 정신을 잃고 습지에서 깨어납니다. Kirk가 맹그로브 씨라고 부르는 것은 스컹크 유인원입니다. 그 후 그의 전단지가 술집과 ATM에 나타나 스컹크 유인원 임무로 이어집니다. 이는 늪의 다른 지점에서도 발생할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r7jnyn50">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>늪지에 추락한 마약 비행기</span></h3><p>마약을 실은 비행기가 이곳에 추락했습니다. 화물을 수거하고, 그것을 지키고 있는 NPC들을 처리하고, 경찰이 도착하기 전에 도망친 다음, 베인의 창고에서 약품을 판매하세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=y86mspkf">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>나무 인간</span></h3><p>포자를 방출하는 꽃으로 둘러싸인 사람 모양의 나무. 근처에 너무 오래 머무르면 생물이 나오는 컷신이 재생됩니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=g5tjavg3">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>전동 휠체어 강도</span></h3><p>이동 속도가 느린 스쿠터를 탄 나이든 여성이 주요 도로 근처에서 관광객을 강탈합니다. 개입하면 그녀도 당신에게 돈을 요구한 다음 차를 몰고 갑니다. 그녀를 쫓아 무기를 뽑자 그녀는 지갑을 떨어뜨리고 도망친다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=dahrfdc6">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>강도 탈취</span></h3><p>늦은 밤 이곳의 주류 판매점에서 엄마와 딸이 물건을 털었습니다. 당신은 그들에게서 짐을 실은 밴을 가져갈 수 있습니다. 뒤쪽에 약 $1,500가 있고 밴에는 추가 저장 공간이 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=yagv33sz">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>기름 가득한 욕조</span></h3><p>주유소에서는 정부에 대해 불평하는 멍청이가 자신의 픽업트럭 침대에 있는 욕조에 휘발유를 채우고, 너무 가까이 다가가면 휘발유를 뿌린다. 그런 다음 그는 차를 몰고 가다가 일반적으로 충돌하고 폭발하며 잔해에서 약간의 현금을 약탈할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=tcmg33r2">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>스컹크 유인원학 개론</span></h3><p>여기에서 드론을 조종하는 낯선 사람과 대화하여 스컹크 원숭이 퀘스트라인을 시작하세요. 그는 밤에만 나타납니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=cb23qa81">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>진흙탕에 빠진 밴</span></h3><p>두 남자가 밴을 진흙 속에 갇혔습니다. 밀어내도록 도와주면 그들은 당신에게 200달러를 지불합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r2dc2nz4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>늪지 마녀</span></h3><p>밤이면 늪지 옆에서 제사를 지내는 여인이 자연과 하나가 된 순간이 가까워졌다며 며칠 뒤에 다시 오라고 한다. 그녀를 하루 정도 간격으로 세 번 만날 수 있습니다. 두 번째 방문에서는 그녀가 당신에게 늪지 물 한 잔을 제안합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=x2zb8pdn">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>VR 게이머의 집</span></h3><p>이 집에 침입할 수 있지만 방문할 때마다 집에 누가 있는지가 달라집니다. 강도를 당한 데이트 상대에 의해 침대에 묶인 채 남겨진 남자, VR 헤드셋을 착용하고 성인 콘텐츠를 시청하는 게이머, 벌거벗은 노부부 등이 있습니다. 차고에 있는 고유 차량은 VR 게이머가 집에 있을 때만 가져갈 수 있습니다. 한 플레이어는 금고에서 1,100달러를 발견했고, 다른 플레이어는 명품 시계(37개 중 1개)를 발견했습니다. 이 숙소에는 Smash 'n' Grab도 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=n51pt1e2">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>밤 부두의 마약 거래</span></h3><p>밤에는 여러 대의 자동차와 팬보트가 은닉물 가방과 가스통 주위에 주차되어 있고 조명탄이 흩어져 있습니다. 집어야 할 무기는 여러 가지가 있습니다. 약 1,800달러의 마약과 약간의 현금이 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=tdz50rq5">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>아서 모건 모자 야드 세일</span></h3><p>Arthur Morgan 모자를 쓴 야드 세일. 모자는 루시아로 플레이하는 동안 챕터 2에서만 등장한다고 합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ak1e1fdb">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>킹피셔스의 도로 습격</span></h3><p>Donnie의 강도 사건 이후 Kingfishers가 여기에서 매복 공격을 할 수 있습니다. 그들은 고속도로를 막고 총격을 가합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=zcnf601a">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>지구공동설 지지자의 캠프</span></h3><p>이 캠프에 있는 남자와 대화하면 그는 속이 빈 지구 이론을 설명합니다. 이곳에서는 독특한 티셔츠를 판매합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=c8w2wtwj">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>씨샤크를 탄 쿨 도그</span></h3><p>이 지역에서 보트에서 뛰어내려 짖는 소리가 들릴 때까지 잠시 수영하세요. 제트스키를 타고 있는 개를 찾기 위해 돌아보세요. 제트스키에 올라타면 개들의 섬으로 데려갑니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=nyx8nnc4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>담배 묘기</span></h3><p>이 사람에게 담배를 주면 그는 당신에게 담배에 대한 트릭을 보여줍니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=dynapyxw">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>야옹이 약 급습</span></h3><p>경찰은 마약 밀고를 받고 집을 급습하는 동안 길을 막습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=d3dkrjfh">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>다리 점프 도전</span></h3><p>한 그룹이 당신과 함께 물에 뛰어들도록 초대합니다. 참여하거나 탈퇴할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=x3wvtdtp">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>원더 웨일 위의 브로들</span></h3><p>Wonder Whale 위에 술을 마시고 있는 세 남자가 사진을 찍어달라고 부탁합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=c1atpsq6">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>ATM 강도 피해</span></h3><p>ATM에서 입금을 시작하면 꽃무늬 셔츠를 입은 남자가 총을 꺼내 현금을 모두 요구합니다. 넘겨주거나 거절하면 그는 당신을 죽이려고 합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=wez8t8eg">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>러스티 앵커의 술 취한 늙은 선원</span></h3><p>밤에 러스티 앵커(Rusty Anchor) 밖에서 술에 취한 늙은 선원이 창총을 휘두르며 현금을 요구합니다. 거절할 수 있습니다. 그에게 돈을 지불하면 그는 배회하며 당신이 주울 수 있도록 창총을 떨어뜨린 다음 비틀거리며 그의 보트로 돌아가 배를 타고 출발합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=k3rcz56n">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>이구아나 사격 연습</span></h3><p>자칭 생태학자 세 명이 호박을 쏘고 있습니다. 그들은 당신에게 $250 콘테스트에 도전합니다. 우리에서 풀려난 후 가장 많은 이구아나를 쏘는 사람이 승리합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ep4rz231">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>UFO 납치</span></h3><p>자동차 한 대가 모든 문을 열어둔 채 길 위에 앉아 있고, 헤드라이트가 깜박이고 라디오가 고장납니다. 더 나아가면 벌거벗은 중년 여성이 트랙터 빔에 의해 들어올려지고 있는 들판에 밝은 빛이 비치고 있습니다. 새벽 2시쯤 신고됨</p><div class="meta"><a class="maplink" href="/ko/map/?focus=s7hrm7ym">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>인신 공양 의식</span></h3><p>건물 내부에는 아이콘이 있습니다. 짧은 퀘스트를 시작하려면 인간의 시체를 가져오세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=bswpgj3j">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>셜리의 부탁</span></h3><p>이웃인 Shirley는 챕터 1에서 두 가지 부업을 제안합니다. 그녀에게 럼주 한 병을 가져오고 스쿠터를 훔치는 것입니다. 그 대가로 당신은 그녀의 차를 사용할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=kzsw2700">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>인어남과의 조우</span></h3><p>인어 꼬리를 한 남자가 해변에 누워 실시간 스트리밍을 하고 있습니다. 그는 적어도 두 장의 셀카를 허용합니다. 놀람을 위해 더 많이 가져 가십시오.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r3yfwzbn">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>매장 인질 구출</span></h3><p>트렁크가 열려 있고 핏자국이 묻어 있는 차량이 건물 안으로 진입하고, 그곳에서 M7 대원들이 매니저를 구타하고 고문하고 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=w4ta5dz3">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>도와달라는 농부의 아내</span></h3><p>가운을 입은 여성이 손전등을 들고 집에서 사고를 당한 남편을 도와달라고 부탁한다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=pcttvk3k">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>도망친 소 툿시</span></h3><p>경품 행사 소 투시(Tootsie)는 낙농가를 쓰러뜨리고 도망칩니다. 가까이 다가가서 그녀를 진정시킨 다음 그녀를 차량에 싣고 1,000달러를 받고 농부에게 다시 데려오거나 그녀를 자유롭게 풀어주세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=cnxzywbb">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>발이 묶인 레이서 비프슬랩</span></h3><p>머드 레이서 Beefslap은 길가에 있는 고장난 자동차 위에 서서 Thrillbilly Mud Club에서 열리는 자신의 경주에 차를 타고 가달라고 부탁합니다. 그곳에 도착하면 Apple Shot 한 라운드를 플레이하고 Beefslap과 그의 친구 Sweat Juicy의 머리 위에 있는 사과에 축구공을 던진 다음 차량 할인을 받습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ge8b9n1p">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>공중 살포</span></h3><p>Starlet Motel의 채용 공고에는 농작물 먼지 제거 일을 하는 McKittrick Farm의 Kyle에게 전화하라는 내용이 나와 있습니다. 챕터 2부터 사용 가능.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=m4gap3na">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>최후의 물 내리기</span></h3><p>WAiNK로 QR 코드를 스캔하고 Non-Flusher Movement의 메시지에 답장하세요. 이렇게 하면 Vice-Dale 카운티 Tequesta에 있는 Frank's Waffles에서 연락처를 만나는 사이드 미션이 잠금 해제됩니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=j6yjkkh4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>오버패스에서 물건을 던지는 사람들</span></h3><p>세 명의 멍청이가 고속도로 육교에서 지나가는 차량에 컴퓨터를 던졌습니다. 당신은 그들을 놀라게 할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qrfkp3tb">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>차가 고장 난 여자</span></h3><p>차가 손상된 여성은 도움을 거부하고 공격적으로 변합니다. 트렁크에 보관함이 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qt8emjdv">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>아파트 SWAT 급습</span></h3><p>경찰차 3~4대와 진압대원이 건물을 급습한다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=tyjp9brf">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>추락한 파일럿과 바이커</span></h3><p>고속도로를 따라 운전하다 보면 검은 연기를 내뿜는 작은 비행기가 보이고 근처 언덕에 추락하는 모습도 보입니다. 난파선에서 세 명의 바이커가 부상당한 조종사를 심문하고 가까워지면서 싸움이 시작됩니다. 죽어가는 조종사는 자전거 타는 사람에게서 찾을 수 있는 담배를 요구합니다. 충돌 현장에는 가방과 약 상자도 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=p4dp1ean">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>샬린 씨의 야드 세일</span></h3><p>낮에는 Sharleen 씨가 악어 Gary를 옆에 두고 길가에서 마당 세일을 합니다. 중고 선글라스, 티셔츠, 신발을 구입하려면 그녀에게 말하십시오.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=newwnzs5">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>물류창고에서 고문당하는 경찰</span></h3><p>이 창고에서 소리를 지르자 두 명의 갱단원이 의자에 묶인 잠복경찰을 심문하게 됩니다. 그들이 말하는 것을 듣든지, 아니면 그들을 죽이고 풀어 주든지.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=dvzsnmk3">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>미지의 스턴트맨</span></h3><p>여기를 지나가면 물음표가 나타나 무명 스턴트맨의 이야기가 시작됩니다. 그것은 긴 일입니다. 출시 파티에 이르기까지 그가 설정한 모든 스턴트 바이크 챌린지를 완료합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=k5c37v9t">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>킹피셔스의 밤 거래</span></h3><p>밤에만 물총새 갱단이 이곳에 모여 물건을 거래합니다. 그들을 매복하고 물건 가방을 직접 가져가세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=z682jbfj">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>프레디의 방어 시스템 재시험하기</span></h3><p>종말을 준비하는 프레디는 경보기, 지뢰, 드론으로 벙커 구역을 지키고 있습니다. 벙커 문에 도달하면 그는 당신에게 돌아오라고 말합니다. 며칠 후 그는 업그레이드가 완료되었다는 문자를 보내고 돈을 위해 새로운 방어 수단을 통과하도록 도전합니다. 결국 그는 당신에게 자신의 차와 현금을 줍니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r5bws4g4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>소파 함정</span></h3><p>손목을 다쳤다고 말하는 여성이 자신의 소파를 트럭에 싣는 것을 도와달라고 요청한 후 당신을 쓰러뜨립니다. 당신은 개를 키우는 남자에게 쫓기는 하이드 아일랜드에서 목에 목걸이를 걸고 깨어났습니다. 살아남아 섬의 서쪽 해안에 있는 보트하우스에 도착하면 상금과 함께 소지품을 되찾을 수 있습니다. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=xtx2dy5d">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>호랑이에게 습격당한 킹피셔스</span></h3><p>탈출한 애완 호랑이가 기지에 있는 물총새 갱단원들을 공격하고 있습니다. 호랑이를 쏘고, 나타난 갱단원들을 처리하세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=cy7ck2y9">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>PTT 영인$ 차량 사고</span></h3><p>PTT 영인$ 갱단원들이 경찰에게 쫓기며 이곳에서 차를 굴리고 도망가거나 경찰에게 총을 맞는다. 그들은 숨겨진 가방과 독특한 총을 남겨 둡니다. 다른 지점에서도 발생할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=dzb7m4tc">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>젠트리파이어와 백야드 레슬링</span></h3><p>이 트레일러의 문을 몇 번 두드리면 트레일러의 주인인 뒷마당 레슬링 악당 젠트리파이어(The Gentrifier)가 튀어 나와 당신을 자신의 링 안으로 끌어들입니다. 버튼 프롬프트를 눌러 경기에서 승리하세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=gm708xtt">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>바나나 강도</span></h3><p>이 가게 안에는 건장한 남자가 바나나를 등 뒤에 숨기고 점원을 털기 위해 총인 척 흉내를 낸다. 당신은 그의 허세를 부를 수도 있고, 그를 응원할 수도 있고, 그를 쓰러뜨릴 수도 있습니다. 다른 매장에서도 이런 일이 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=v36bv32n">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>곰에게 쫓기는 관광객</span></h3><p>언덕에서 도움을 청하는 소리에 산 피에로의 부유한 관광객이 흑곰을 마주하고 어떻게 해야 할지 묻습니다. 곰을 죽이거나 겁을 주라고 말하면 곰은 살아남아 나중에 당신에게 돈을 보냅니다. 죽은 척하라고 하면 곰이 그를 죽인다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ph6hqear">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>비키니 강도</span></h3><p>비키니를 입은 두 명의 여성이 이곳의 전당포를 털다가 천장을 뚫고 들어가 결국 안에 갇히게 됩니다. 문을 열어 그들을 도와준 다음, 직접 들어가서 가게를 털 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=h3wd68rd">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>베이사이드 아파트 수다</span></h3><p>3장부터는 베이사이드 아파트 1층의 이웃들이 다른 주민들에 대한 소문을 퍼뜨립니다. 가까이 다가가서 그들의 이야기를 들어보세요. 몇 분 후에 그들에게 할 새로운 말이 열립니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=c914xdx5">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>스칼렛 선</span></h3><p>자칭 심령술사인 스칼렛 선(Scarlet Sun)은 이 주차장에서 오라를 읽고 시작하기 전에 현금을 제안합니다. 그 후에도 문자로 연락을 계속해요. Jason과 Lucia 모두 그녀를 만날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=js0vb562">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>배수구 속의 목소리</span></h3><p>행인이 배수구에서 들려오는 목소리에 대해 언급합니다. 가까이 다가가면 하수구에 살고 있는 No Flusers 음모 이론가가 흘러내려간 "DNA"를 찾고 있는 것을 발견하게 됩니다. 다른 배수구에서도 그를 다시 만날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=npj5ppr0">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>술 취한 트랙터 운전사</span></h3><p>길을 가로질러 달리고 있는 트랙터는 술취한 운전자 케일럽의 소유인데, 당신에게 운전을 하라고 요구합니다. 그를 그의 전 상사였던 Stacy의 집으로 데려가서 원수를 갚기 위해 거름을 뿌리십시오. 그는 나중에 당신에게 야구 모자를 줍니다. 다른 도로에서도 이런 일이 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=za052ztm">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>M7 갱단 신고식</span></h3><p>구타 소리가 들리면 M7 갱단원이 입문식의 일환으로 신병을 땅바닥에 걷어차는 모습이 나옵니다. 신병은 당신이 개입했다고 불평합니다. 그와 대화하여 M7의 Nova Auto Junkyard 위치에 대해 알아보세요. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=s4j18kx9">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>약 빤 딜러들의 모텔방</span></h3><p>이 모텔 방의 돌팔이 상인들은 방 금고의 비밀번호인 "4242"를 계속 반복합니다. 현금과 마약을 약탈하고 금 권총과 금고의 내용물을 찾으세요.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=gw3m3jse">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>해변의 알몸 요가</span></h3><p>벌거벗은 세 남자가 해변에서 요가를 하며, 성 건강을 위해 햇볕을 쬐고 있습니다. 다른 해변에서도 이런 일이 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qzg55qe0">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>앞발 금지 조항</span></h3><p>챕터 3의 밤, 경찰은 여우 의상을 입은 남자를 이곳으로 몰아넣는다. 총격을 당하기 전에 차를 몰고 태워다 준 다음, 수배 대상 3개를 잃고 그를 안전한 곳으로 데려가세요. 감사의 표시로 현금 $15,000와 Furry DW-9 중에서 선택하실 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=vyac8ddn">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>과르디아 브라더스 은행 강도</span></h3><p>Bayside의 Lombank 밖에서 총성이 난다는 것은 Guardia Brothers가 그곳을 강탈하고 있다는 것을 의미합니다. 그들을 막거나, 경찰이 도착하기 전에 안에 남겨진 표시된 현금을 집거나, 도주 차량을 은신처까지 멀리 쫓아가서 Guardia 집에서 강도 사건을 일으킬 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=nkcskw1w">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>자기 구역에서 라임 뱉는 갱스터</span></h3><p>길모퉁이의 갱스터가 지나가는 사람들에게 운율로 자신의 블록에서 나가라고 말합니다. 계속 말하거나 떠나십시오. 어느 쪽이든 보상 없이 동일하게 끝납니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=jw7mnksk">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>발코니에서 소리치는 여자</span></h3><p>모텔 2층 발코니에서 분홍색 잠옷을 입은 여성이 지나가는 사람들에게 욕설을 퍼부었다. 그녀와 모욕을 주고 받거나 위층으로 올라가서 그녀와 맞서십시오. 그녀가 당신을 밀면 당신은 그녀를 쓰러뜨릴 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=trjc8x6t">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>코카인 보트를 습격한 상어</span></h3><p>바다에서는 코카인을 밀수하는 소형 보트가 상어의 공격을 받고 폭파되고, 상어는 운전사를 끌고 갑니다. 난파선 주변에는 코카인 패키지가 떠다니고 있습니다. 보트에 있는 작살로 낚시를 할 수 있지만 상어를 조심하세요. 물 위의 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=nh10z4w8">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>북극곰 트럭 시위</span></h3><p>도도스 라이징(Dodos Rising) 활동가들은 곰을 태운 트럭을 멈추고 곰의 석방을 요구하고 있습니다. 운전자가 뒷문을 열도록 강제할 수 있습니다. 북극곰이고 시위대를 켭니다. 그것을 죽이고 지불금을 위해 사냥꾼 Bret Vogel에게 사진을 보내십시오. 한 플레이어는 $10,000를 보고했습니다. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r4s8vn1h">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>록리지 로드의 여자 유령</span></h3><p>밤에 Rockledge Rd를 따라 운전하면 거리는 안개로 가득 차고, 자동차 칸막이가 있고, 유령 여자가 네 발로 당신에게 돌진합니다. 그런 다음 그녀는 당신의 차 안, 뒷좌석, 옆에 또는 당신이 나갈 때 나타날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=wavj5n6w">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>전 갱단원을 폭행하는 파이널 챕터</span></h3><p>두 명의 Final Chapter 바이커가 갱단을 떠나고 싶어하는 전 멤버를 때리고 그를 죽일 준비가 되어 있습니다. 그것들을 꺼내서 풀면 그는 당신이 강탈할 수 있는 최종 챕터 위치에 대해 알려줍니다. 당신이 개입하지 않으면 그들은 그를 쏜다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=t48qxfj4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>정키의 유료 조언</span></h3><p>운세도 볼 수 있다고 말하는 마약 판매원이 여기에 들러 조언을 구하는 대가로 돈을 요구합니다. 나쁜 조언은 1달러, 좋은 조언은 5달러, 좋은 조언은 10달러, 비밀은 100달러, 미래는 1,000달러입니다. 돈을 지불하고 나면 그녀를 쓰러뜨리고 돈을 돌려받을 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=e3s96paa">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>핀버스터 판매 권유</span></h3><p>당신이 보트에서 낚시를 하고 있는 동안 발명가 래리 프라이(Larry Fry)가 자신의 핀버스터 피쉬 재퍼(Finbuster fish zapper)를 $10,000에 던져서 먼저 시도해 볼 수 있도록 했습니다. 그것을 물에 던지면 많은 물고기가 기절하지만 테스트는 여기서 끝나지 않습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=f5y931wa">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>딜러를 털어 가는 부패 경찰</span></h3><p>두 명의 더러운 경찰이 이곳에서 마약상을 붙잡아 구타하고 마약 한 봉지를 압수합니다. 그를 놓아달라고 소리를 지르거나, 조롱하거나(계속하면 체포됩니다), 순찰차 트렁크에서 가방을 가져갈 수 있습니다. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ca9469pc">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>실종된 아내</span></h3><p>리버티 시티에서 온 관광객인 앨런 콜먼(Alan Coleman)은 당신을 여기로 부르고 파티에 몰래 빠져나간 그의 아내 재닛(Janet)을 찾는 데 도움을 요청합니다. La Medusa 또는 The Cheeky Mutineer에서 그녀에 대해 물어본 다음 섬 북쪽에 있는 빨간색 픽업 트럭으로 안내를 따라가세요. 주먹을 사용하여 그곳의 깡패들을 처리하면 Alan이 돈을 지불합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=rt7fy993">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>쓰레기 수거함 변호사</span></h3><p>쓰레기통에서 목소리가 들립니다. 안에 숨어 있는 변호사가 알약을 요구하거나, 들고 있는 보석을 요구합니다. 그것들을 넘겨주면 그는 당신에게 법적 조언을 해줄 것입니다. 그는 지도 주변의 다른 쓰레기 수거통에 나타나며 나중에 만나면 자동 권총으로 보상을 받을 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=w8t0y4t1">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>드러머를 괴롭히는 카프리 경찰</span></h3><p>카프리에서는 양동이를 연주하는 거리의 드러머가 카프리 경찰 두 명에게 쫓겨나고, 두 경찰도 당신을 모욕합니다. 장교를 쓰러뜨릴 수 있습니다. 체포되면 경찰이 실제로 무엇을 하는지 알 수 있는 곳으로 이동하게 되며, 탈출하면 자동차 트렁크에서 금 산탄총을 얻을 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=c5yf8gcr">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>취객의 경찰차 탈취</span></h3><p>밤에는 경찰이 음주운전 테스트를 위해 이곳에 음주운전자를 연행합니다. 그는 경찰을 조롱한 다음 경찰차에 뛰어들어 속도를 내면 추격할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=mrtqgrg1">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>투자자 대상 제품 데모</span></h3><p>사격장에서 세션을 마친 후 잭슨은 총기 상점 밖에서 당신에게 다가가 당신의 조준에 깊은 인상을 받고 대기업의 투자자를 위한 제품 데모에 대한 도움을 요청합니다. 회의 중에 그의 지시를 따르고 거래가 성사되면 그는 당신에게 돈을 지불합니다. 한 플레이어는 $6,000 이상을 받았습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=egy5tanh">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>비공식 초대</span></h3><p>자전거를 탄 카프리 경찰은 머리를 자르거나 외모를 보는 당신을 멈추고 외부인이 카프리에 오는 것을 환영하지 않는다는 것을 분명히 하고 당신을 그들의 목록에 추가합니다. 반박하면 체포될 수도 있습니다. 한 플레이어는 그들이 요청한 지원자가 그를 수배자로 인식하고 싸움이 일어났다고 보고합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=pgvryt28">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>밴 사고로 불에 탄 남자</span></h3><p>이 교차로에서 사하라 밴이 차량에 부딪혀 불이 붙었습니다. 화상을 입은 운전자를 끌어내고 대기업이 그를 덮쳤다는 것을 깨닫고 그는 화상을 악화시키기 위해 다시 올라타며 당신에게 그의 증인이 되어 달라고 부탁합니다. 동의하면 나중에 그의 변호사가 합의금 일부를 귀하에게 보냅니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=tyy5xaxx">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>펠리오 브로</span></h3><p>경사면 아래에서는 팔레오 다이어트를 하는 체육관 형제가 나무 위에 있는 표범을 조롱한 다음 소변으로 겁을 주어 쫓아냅니다. 그 후 그는 당신에게 달리기 경주를 하라고 도전하지만, 이기면 아무것도 얻을 수 없습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=r6pfnvch">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>제이콥 태번 강도</span></h3><p>Two Final Chapter bikers are cracking the upstairs safe at Jacob's Tavern and throw an employee out of a second-floor window. You can break in and take the safe for yourself.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=wbhwd967">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>안테나 마스트 위의 인플루언서</span></h3><p>안테나 꼭대기에 올라가면 인플루언서가 위에서 셀카를 찍고 있는 모습을 볼 수 있습니다. 그녀는 온라인에 게시하기 위해 사진을 찍어달라고 요청합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=w7br5nay">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>정키의 편의점 강도</span></h3><p>마약에 취한 방랑자가 이 편의점을 총으로 겨누고 점원이 그의 친구임이 밝혀졌습니다. 총에 맞은 점원을 구출하거나, 강도를 죽이거나, 그냥 지켜볼 수도 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=bw39vjxc">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>총을 든 차량 탈취범</span></h3><p>빨간 신호등에서 기다리는 동안 총을 든 남자가 당신의 차에 올라와 운전하라고 명령합니다. 그는 당신을 빨간불로 달리게 하고, 전화를 받지 못하게 하고, 당신을 Vice Beach에 있는 Harbourside Park로 보냅니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=j2wpbz9b">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>킹피셔스의 밤 비행기 거래</span></h3><p>밤에는 물총새들과 교역하기 위해 비행기가 이 외딴 활주로에 착륙합니다. 모두가 떠나기 전에 거래를 매복하여 상품 두 봉지를 가져가세요. 비행기가 다시 이륙을 시도하므로 로켓 발사기가 도움이 됩니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=pmrpj380">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>포트 겔혼의 실종 관광객</span></h3><p>이 모텔 리셉션 벽에 걸린 실종자 포스터는 Port Gellhorn에서 사라지는 관광객들에 대한 이야기를 시작합니다. 피해자들의 사진으로 뒤덮인 창고로 이어진다. 시체가 어디에 묻혀 있는지 알아내기 위해 각 사진을 찍은 장소를 알아보세요. 챕터 2부터 사용 가능.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=mz4f84gw">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>오버패스 위의 인플루언서</span></h3><p>고가도로에서 인플루언서 Caden O는 가장자리를 따라 걷는 자신의 모습을 라이브 스트리밍한 후 공중제비를 시도하다가 결국 옆에 매달려 있게 됩니다. 그를 다시 끌어올릴 수 있지만 그는 먼저 사진을 찍어달라고 요청합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qbqtq4gr">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>길가 음주 테스트</span></h3><p>경찰은 음주 측정을 위해 직선으로 걷고 코를 만지는 등의 방법으로 누군가를 길가에 세웁니다. 테스트를 받는 사람은 춤을 추고 경찰관들과 시시덕거리는 여장남자부터 술 취한 여자, 춤을 추라는 말을 듣는 독신자까지 다양하며, 구경꾼들은 야유를 합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=gnftbp1z">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>제트스키가 뒤집힌 스트리머</span></h3><p>스트리머 WizzyJ!z가 제트 스키를 뒤집어 바다에 발이 묶인 채 채팅을 통해 도움을 구하고 있습니다. 그는 다리까지 태워주는 대가로 당신에게 100달러를 지불합니다. 그런 다음 그는 라이벌 SweetpieCosmo로부터 보트를 훔치기 위해 당신을 라이브 스트림으로 끌어들입니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=c1jdg5dx">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>페이데이 론 강도 실패</span></h3><p>두 명의 서투른 강도가 급여 담보 대출 상점에서 도망쳐 포장 도로에 현금 뭉치를 떨어 뜨리고 직원이 그들을 쫓습니다. 흩어진 돈을 집거나, 빈 상점을 이용하여 직접 물건을 훔치세요. 문을 열려면 폭발물과 염료 팩 방해 장치가 필요하고, 한 플레이어는 표시된 지폐와 약간의 현금에서 약 9,000달러를 발견했습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=hj6d97na">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>ATV 점프 내기</span></h3><p>ATV 스턴트 점프 옆에 군중이 모이고, 한 남자가 매점 건물 위로 ATV를 탈 수 없다는 조건으로 500달러를 걸었습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=kd7qr4m2">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>헬스 마니아 초크 도전</span></h3><p>거리의 브라질 주짓수 체육관 형제가 아무도 그를 질식시킬 수 없다는 것에 $1,000를 걸었습니다. 돈을 가져가기 위해 그가 기절할 때까지 그를 질식시키세요. 그러면 나중에 재대결을 위해 다시 오실 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=f0v2wfjh">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>담배를 달라는 노인</span></h3><p>Tyrone의 하차 지점이 잠금 해제되면 주차장의 트레일러 옆에 있는 노인이 담배를 달라고 요청합니다. 그에게 하나를 주고 이야기를 나누면 그는 돈을 과시하지 말라고 경고하고 도둑질할 수 있는 San4San 녹음 스튜디오에 대해 알려줍니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=xj4ecf8x">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>창문 너머로 생산성을 떠드는 남자</span></h3><p>In a shack by the dock, a man who has shut himself in rants about peak productivity from behind the window. You can talk to him through the window for a long time.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=xas7ay0p">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>사하라 패키지 배달하기</span></h3><p>사하라 배송 밴이 고속도로에서 추락했고, 운전기사는 증거로 각각의 사진을 보내며 마지막 세 개의 패키지를 배달해 달라고 요청합니다. 정차지는 피콕 베이(Peacock Bay)의 대저택, 패터슨 과일 농장(Paterson Fruit Farm)의 농가, 사우스사이드(Southside)의 복층 주택이며, 모두 놀라움을 안겨줍니다. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=j14r4wq1">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>조각상 거리 공연</span></h3><p>총포 상점 건너편에는 거리 공연자가 금상처럼 포즈를 취하고 있습니다. 그녀에게 팁을 주거나 그녀의 항아리에서 훔치십시오. 그녀는 경찰이 나타나면 경고해달라고 요청하고 곧 두 명의 경찰관이 도착하여 그녀를 쫓아냅니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=cd5pzg8p">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>심령술사 리타</span></h3><p>밤에 Grayson에 보라색 조명이 켜진 이 집을 방문하면 심령술사 리타가 당신의 손바닥을 읽고 현금을 받습니다. 두 주인공 모두 올 수 있고, 그녀의 판독값은 매번 바뀌며, 돈 없이 나타나면 선불로 지불하라고 말합니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=dqv6rnx5">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>차를 훔치는 노숙자 여자</span></h3><p>주차장의 자동차 경보음으로 인해 노숙자 여성이 차에 침입하려고 시도했지만 실패했습니다. 그녀가 문을 열도록 도와주거나 그녀를 멈추게 하세요. 다른 주차장에서도 이런 일이 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=vvpw2091">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>차에 눌러앉은 숙취 브로</span></h3><p>근처에 주차하고 잠시 걸어갔다가 돌아오면 숙취로 인해 체육관 형이 차에서 자고 있습니다. 그는 타코와 같은 근처 상점에서 먹을 것을 가져올 때까지 나가기를 거부합니다. 그에게 먹이를 주면 그는 그 대가로 당신에게 작은 것을 건네줍니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=wp7v39f9">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>총을 좋아하는 캐셔 강도</span></h3><p>당신이 이 가게를 털면 계산원은 총 매니아로 판명됩니다. 그는 당신의 무기에 대해 언급하고 그것을 잡아달라고 요청합니다. 그것을 건네주면 그는 경찰에 신고하지 않고 당신에게 돈을 줍니다. 백 오피스에 더 많은 현금이 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=xm91w6gk">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>벌거벗은 남자 진 태우기</span></h3><p>진은 두 여자에 의해 설정되어 발가벗겨진 채 집에 태워달라고 부탁합니다. 가는 길에 쫓아오는 여자들과 차들을 떨쳐버리세요. 그의 집에서는 그의 아내가 기다리고 있습니다. Gene을 대신해 명품 시계를 사거나 그를 밀고하는 것입니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=ncxhs4xs">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>파트너를 쏜 신참 경찰</span></h3><p>도로 옆에는 경찰차 두 대가 스포츠카에 갇혔습니다. 체포된 여성은 순찰차 창문을 뚫고 뛰쳐나오고, 당황한 신참 경찰관은 총격을 가해 자신의 파트너를 때린다. 스포츠카 트렁크에서 필로폰 한 봉지를 꺼낼 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qzp00mg4">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>내 차를 건드리는 콜트</span></h3><p>여기에 차를 주차해 두고 돌아와서 두 명의 Kolts 회원이 차를 사용하고 있는 모습을 찾아보세요. 라이브 스트리밍 중에 차 위에서 소변을 보거나 차와 함께 포즈를 취하는 것입니다. 그들과 맞서면 그들은 말대답하고 당신을 괴롭히려고 할 수도 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=a87p20w7">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>내 차를 훔치려는 도둑</span></h3><p>주차된 차로 돌아가서 시동을 걸려고 시도했지만 실패한 도둑을 찾으세요. 그에게 질문하고, 물건을 털고, 길을 잃으라고 말하세요. 질문을 받은 그는 해외로 자동차를 배송하는 승무원을 인정하고 Chatfield Storage &amp; Logistics 위치로 안내합니다. 다른 곳에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=w8a8g368">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>지크와 핌플의 사격 연습</span></h3><p>트럭을 타고 멍청이 Zeke와 Pimple이 번갈아 가며 Pimple의 머리에 있는 물건을 쏘고 여러분도 동참하도록 초대합니다. 먼저 병을 쏜 다음 소화기를 쏜다. 마지막 목표는 수류탄인데, 이는 그들에게 좋지 않습니다. 숲이나 늪의 다른 지점에서도 발생할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=far7nx5b">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>버섯 환각</span></h3><p>건설 현장 한가운데에는 문이 열려 있는 컨테이너가 서 있다. 안쪽에는 물음표가 표시된 상자에 버섯이 들어 있습니다. 그것을 먹으면 황홀경에 빠지고 총 7분 정도의 짧은 8개 스테이지로 구성된 장애물 코스를 달리게 됩니다. 마무리하면 최대 체력이 올라가고 문신 가게에서 Mind Maze 다리 문신이 잠금 해제됩니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=q1dah7wy">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>사슴으로 오인된 사냥꾼</span></h3><p>숲 속의 총소리는 두 명의 사냥꾼을 만나게 합니다. 한 명은 사슴뿔을 달고 있던 친구를 쐈습니다. 도중에 논쟁을 벌이는 두 사람을 병원으로 데려가면 Hunter's Laird 350 소총을 받습니다. 다른 숲이나 늪에서도 일어날 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=bc7cq71j">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>차에 숨은 하퍼</span></h3><p>주유소 매장에서 차로 돌아와서 뒷좌석에 숨어 있는 Harper를 찾으세요. 누군가 그녀를 쫓고 있는데 그녀는 당신에게 자신을 쫓아내달라고 부탁합니다. 그녀를 도우면 Kolt &amp; Associates 창고로 이동하여 그녀의 개를 구출하고 현금을 위해 그곳을 습격할 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=cf57171v">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>세인트 루시아 등대의 유령</span></h3><p>자정 이후 리틀 하딘 섬(Little Hardin Island)의 St. Lucia Lighthouse 꼭대기에 올라가면 유령 등대지기 두 명이 난간 위로 던져질 때까지 싸우는 모습을 볼 수 있습니다. 끝나면 다시 내려와 계단 아래에 있는 등대지기의 사진을 찍으세요. 이는 고유한 Cursed Knife도 보상으로 제공하는 다단계 퍼즐의 첫 번째 단계입니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=qfx5pzsj">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>엘리베이터 속 살인 광대</span></h3><p>자정이 지나서야 일어나는 Vice Beach의 한 호텔 엘리베이터에서의 만남. 호텔의 엘리베이터는 왼쪽에 있습니다. 고장난 메모와 옆에 빨간 풍선이 있는 엘리베이터는 건너뛰고, 오른쪽에 있는 풍선이 가득 찬 엘리베이터를 타세요. 올라가면 불이 깜박이다가 꺼지고, 피범벅이 된 광대가 나타나 마체테를 휘두르며 사라지고 속옷 무료 쿠폰이 남습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=wd2yqv7c">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article><article class="card place"><div class="body"><h3><img class="pico" src="/assets/icons/random-event.webp" alt="" loading="lazy"><span>키 렌토의 살인 방</span></h3><p>키 렌토(Key Lento) 남부에 침입할 수 있는 차고가 있는 해안가 집, 내부에 플라스틱 시트로 덮여 있고 시체를 절단할 수 있는 도구가 구비된 킬룸이 있습니다. 위층 차고 위 집에서는 공격적인 총잡이가 당신에게 총격을 가합니다. 이곳에서는 독특한 Gun Nut SMS-01 저격총, 방탄복, 로켓 발사기를 포함한 다양한 무기와 아이템을 찾을 수 있습니다.</p><div class="meta"><a class="maplink" href="/ko/map/?focus=aehfh0w8">지도에서 보기 <span aria-hidden="true">→</span></a></div></div></article></div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>모든 GTA 6 지도 카테고리 탐색</h2>
+<p>GTA 6 대화형 지도는 다음과 같이 구성됩니다. <b>103개 카테고리로 표시된 3,756개 위치</b>, 이 페이지에는 모든 항목이 한 곳에 나열되어 있습니다. 카테고리는 플레이어가 실제로 사용하는 방식에 따라 그룹화됩니다. 먼저 필요한 장소(은신처 및 무작위 이벤트), 수집하는 항목(카드, 패키지 및 숨겨진 간식), 계속해서 달리는 서비스(Pay 'n'Spray, Ammu-Nation 및 주유소) 등이 있습니다.</p>
+<h2>지도의 카테고리 그룹</h2>
+<ul>
+<li><a href="/ko/map/?cats=safehouse">중요</a> — Leonida 여행의 중추인 은신처와 은신처</li>
+<li><a href="/ko/map/?cats=standout-vehicle">차량</a> — 눈에 띄는 건물, 개조 상점, 주유소, 교통 허브 등</li>
+<li><a href="/ko/map/?cats=unique-weapon">무기</a> — 129개의 독특한 무기와 모든 Ammu-Nation 등급</li>
+<li><a href="/ko/map/?group=cards">수집용 카드</a> — 18개 테마 시리즈에 걸쳐 299장의 카드</li>
+<li><a href="/ko/map/?cats=nightclub">활동</a> — 나이트클럽, 경주, 체육관, 골프, 낚시, 스턴트 점프</li>
+<li><a href="/ko/map/?cats=bank">강도</a> — 은행, 부수고 파는 곳, ATM 및 울타리</li>
+<li><a href="/ko/map/?cats=cocaine-flamingo">수집품</a> — 플라밍고, 거리 예술, 운석, 보물찾기</li>
+<li><a href="/ko/map/?cats=tattoo">스타일</a> — 문신, 머리 자르기, 옷장 얼룩</li>
+<li><a href="/ko/map/?cats=bar">음식 및 음료</a> — 바, 길거리 음식, 편의점</li>
+<li><a href="/ko/map/?cats=city-town">지역 장소</a> — 마을, 랜드마크, 병원, 경찰서</li>
+</ul>
+<h2>이 페이지를 사용하는 방법</h2>
+<p>카테고리 이름으로 검색하여 레이어로 바로 이동한 다음 카테고리를 클릭하면 대화형 지도에 표시됩니다. 모든 카테고리 보기에는 공유 가능한 링크가 있으므로 수집 가능한 카드 실행, 무작위 이벤트 헌팅 또는 Vice City에서 가장 빠른 Pay 'n'Spray 루프 등 자주 파밍하는 항목을 북마크에 추가할 수 있습니다.</p>
+<p>아래 카테고리는 게임 내 진행 메뉴를 따르므로 수집품을 사냥하든, 강탈 경로를 계획하든, 단순히 가장 가까운 아뮤네이션을 찾든 목록은 같은 방식으로 읽혀집니다. 각 그룹은 지도의 자체 조각을 엽니다. <b>무기</b> 129개의 독특한 총 픽업을 모두 보여줍니다. <b>수집용 카드</b> 18개 시리즈에 걸쳐 299개 카드로 구성된 챌린지를 분리합니다. 지도는 방문 사이에 선택한 항목을 기억하므로 작은 북마크 레이어 세트를 만들고 사이트를 열 때마다 다시 필터링하지 않고도 레이어 간에 교환할 수 있습니다.</p>
+<table>
+<thead><tr><th>레이어 유형</th><th>예</th><th>다음에 가장 적합</th></tr></thead>
+<tbody>
+<tr><td>단일 카테고리</td><td>은신처, 은행, 체육관</td><td>재생 중 빠른 조회</td></tr>
+<tr><td>그룹화된 컬렉션</td><td>18개 시리즈의 299개 수집용 카드</td><td>긴 컬렉션 실행</td></tr>
+<tr><td>차량 카탈로그</td><td>우수차량 280대, 일반차량 294대</td><td>출근 전 차량 선택</td></tr>
+<tr><td>활동 레이어</td><td>경주, 스턴트 점프, 낚시터</td><td>100% 체크리스트를 통해 작업</td></tr>
+</tbody>
+</table>
+<h2>GTA 6 지도에는 몇 개의 카테고리가 있나요?</h2>
+<p>단일 랜드마크 레이어부터 299개 카드 수집 세트까지 3,756개 위치를 포괄하는 103개 카테고리가 있습니다. Rockstar가 게임을 업데이트하면 새로운 카테고리가 추가됩니다.</p>
+<h2>어떤 카테고리를 먼저 켜야 하나요?</h2>
+<p>다음으로 시작 <b>중요</b> (은신처 및 무작위 이벤트), 그 날 수집한 모든 항목에 레이어를 추가하세요. 모든 것을 동시에 켜면 지도가 마커에 묻혀집니다. 2개 또는 3개의 집중된 레이어가 훨씬 빠르게 읽혀집니다.</p>
+<p>이러한 카테고리는 대화형 지도를 구동하는 동일한 데이터베이스에서 가져오므로 이 페이지의 개수는 표시되는 마커와 항상 일치합니다. Rockstar가 업데이트에 위치를 추가하면 여기에 해당 카테고리도 포함됩니다. 즉, 기본 목록이 늘어나도 강도나 수집용 카드 같은 그룹에 대한 북마크가 계속 작동한다는 의미입니다. 하나의 보기에 전체 마커 세트를 보려면 지도를 열고 모두 표시를 사용하세요. 일상적인 플레이에서는 2~3개의 집중된 레이어가 전체 그림보다 거의 항상 빠릅니다.</p>
+<p class="sx-note">GTA VI Guide는 비공식 팬 프로젝트입니다. <a href="/ko/about/">페이지 소개</a> 그리고 <a href="/ko/contact/">연락처 페이지</a> 우리가 누구인지.</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/ko/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>Grand Theft Auto VI 비공식 팬 가이드. 플레이어가 플레이어를 위해 만들었습니다 — 네온, 아스팔트, 그리고 다소 의심스러운 선택들.</p></div><div class="foot"><h4>가이드</h4><ul><li><a href="/ko/walkthrough/">스토리 공략</a></li><li><a href="/ko/cheats/">치트 코드</a></li><li><a href="/ko/money/">돈벌이 가이드</a></li><li><a href="/ko/map/">인터랙티브 맵</a></li><li><a href="/ko/animals/">GTA 6 동물</a></li><li><a href="/ko/weapons/">GTA 6 무기</a></li><li><a href="/ko/map/">인터랙티브 맵</a></li></ul></div><div class="foot"><h4>커뮤니티</h4><ul><li><a href="/ko/news/">뉴스</a></li><li><a href="/ko/about/">소개</a></li><li><a href="/ko/#top">최우선 수배</a></li><li><a href="/ko/contact/">제보하기</a></li></ul></div><div class="foot"><h4>차량</h4><ul><li><a href="/ko/category/standout-vehicle/">특별 차량</a></li><li><a href="/ko/category/cars/">자동차</a></li><li><a href="/ko/category/moto/">오토바이</a></li><li><a href="/ko/category/water/">보트</a></li></ul></div><div class="foot"><h4>법적 고지</h4><ul><li><a href="/ko/privacy/">개인정보 처리방침</a></li><li><a href="/ko/terms/">이용약관</a></li><li><a href="/ko/credits/">크레딧 및 출처</a></li><li><a href="/ko/contact/">문의하기</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE는 팬이 만든 비공식 프로젝트입니다. Rockstar Games 또는 Take-Two Interactive와 제휴·승인·연결 관계가 없습니다. GTA, Grand Theft Auto 및 관련 상표는 각 소유자에게 있습니다. 차량 데이터는 게임 내 Progress 메뉴와 커뮤니티 카탈로그를 바탕으로 하며, 설명은 직접 작성했습니다.</p><p>© 2026 GTA VI Guide. 무단 전재 및 재배포를 금합니다. Vice Beach에서 ♥을 담아 제작.</p></div></div></footer>
+
+<script src="/data/places.js"></script> <script src="/data/vehicles.js"></script> <script src="/data/standout.js"></script> <script src="/data/garage-vehicles.js"></script> <script src="/data/weapon-images.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script src="/assets/compare.js?v=20261211c"></script> <script>
+PageShell.mount('Map');
+
+/* Vehicle detail pages are real paths now (/vehicle/<slug>/). */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const vslug = vid => String(vid).replace(/\//g, '-');
+const VURL = vid => (LP ? '/' + LP : '') + '/vehicle/' + encodeURIComponent(vslug(vid)) + '/';
+/* Data image paths are site-relative; make them root-absolute so <base href="/lang/"> works. */
+const IMG = p => (!p ? '' : (/^https?:|^\//.test(p) ? p : '/' + p));
+
+const params = new URLSearchParams(location.search);
+/* Static category pages live at /category/<slug>/ (and /<lang>/category/<slug>/);
+   read the slug from the path so the template renders the right category. */
+const pathCat = (location.pathname.match(/\/category\/([^\/]+)\/?$/) || [])[1];
+let cat = params.get('cat') || (pathCat ? decodeURIComponent(pathCat) : 'standout-vehicle');
+/* heat layers are map-only — send them straight to the interactive map */
+if (/^h[va]-/.test(cat) || /^(vehicle|animal)-heatmap\//.test(cat)) { location.replace('/ko/map/?heat=' + encodeURIComponent(cat)); throw new Error('heat redirect'); }
+let isStandout = cat === 'standout-vehicle';
+const isGarage = GARAGE_CATS.some(c=>c.id===cat);
+const LEGACY_VCAT = {'Cars':'cars','Motorcycles & Other':'moto','Watercraft':'water','Aircraft':'air','Service Vehicles':'service','Standout':'standout-vehicle'};
+const mappedCat = LEGACY_VCAT[cat];
+if (mappedCat){ cat = mappedCat; }
+const isVehicle0 = false;  /* legacy all-vehicles class pages retired with the 345-model catalog */
+/* one filter row on Standout Vehicles: All, the car body styles (Super / Sports /
+   Coupes …) and the remaining vehicle groups. The old "Cars & Muscle" tab is gone —
+   its cars are covered by the body-style tags and by All. */
+const STD_OTHER_GROUPS = STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>g.id);
+let stdSel = params.get('sel') || params.get('group') || 'All';
+if (stdSel==='Cars') stdSel = 'All';   /* legacy links */
+if (!(stdSel==='All' || STD_OTHER_GROUPS.includes(stdSel) || CAR_SUBS.some(s=>s.id===stdSel))) stdSel = 'All';
+let activeSub = params.get('sub') || 'all';
+if (!CAR_SUBS.some(s=>s.id===activeSub)) activeSub = 'all';
+
+let items = [], title = '', lead = '', kicker = '';
+let vehicleMode = isVehicle0 && !isGarage;
+
+/* Practical per-category tips shown in the hero lead (English audience).
+   Keys are MAP_CATS ids; anything not listed keeps the generic lead. */
+const PLACE_TIPS = {
+  'race': "Each card lists the buy-in, rental cost, rating bracket, racer count and max payout — most races pay $2,500–$5,000, so enter with a car inside the rating bracket or the field will walk away from you.",
+  'nightclub': "Every venue doubles as a safe pit stop — each club has an ATM and a bar inside, so you can bank cash without leaving the party.",
+  'fishing': "Bring a rod — shallows hold the common species while deep water and swamp channels hide the rare ones, and a few hotspots are only reachable by boat.",
+  'shooting-range': "Beginner and Intermediate tiers are free and use the Pistol and Revolver — a zero-cost way to test a new weapon before you spend a dollar on ammo.",
+  'golf': "Each card lists hole count and total par (Leaf Links runs 9 holes, par 35) — a full round is one of the longer side activities in Leonida, so don't start one on a timer.",
+  'basketball': "Hoops hide in courtyards, marinas and loading docks — sweep one neighborhood with the category lit on the map instead of driving across the state for a single rim.",
+  'pool': "Pool tables live inside bars, usually at the far end of the room — walk the whole floor before you leave, or you'll miss the one tucked behind the overhang.",
+  'arcade': "Cabinets are tucked into bars, diners and boardwalk corners — easy to miss, so check a district's interiors while you're already there.",
+  'stunt-jump': "Each card lists the run-up and the landing challenge — build speed on the approach and aim for the marked zone; a hard landing fails the attempt.",
+  'under-the-bridge': "You'll need a plane or helicopter — come in low and slow, and thread the center span so you have clearance on both sides.",
+  'knife-flight': "Roll the wings vertical and glide between the two markers — altitude control matters more than speed here.",
+  'base-jump': "Every card lists a par time — jump between the cones, deploy late and steer to the target to beat it.",
+  'drone-race': "Each race has a par time and a fixed payout (around $750 at the entry tiers) — learn the gate order on one run, then chase the par on the next.",
+  'gym': "Each gym has food for sale and a changing room inside — handy pit stops while you're already downtown.",
+  'meditation': "Each spot counts once as Jason and once as Lucia — 2 of the 18 meditations per site, so revisit every location with both characters.",
+  'random-event': "Events trigger as you explore — the 105 marked here are the scripted ones worth stopping for, from roadside stick-ups to the stranger sightings.",
+  'bank': "Teller jobs net $10,000–$30,000 per branch at high security — have an escape vehicle idling out front before you draw a weapon.",
+  'big-bank': "These 8 branches hold the full set — teller drawer, safe and vault. Vault runs pay the most; the money guide has the per-cycle breakdown.",
+  'smash-n-grab': "$1,000–$10,000 per store with low security — quick hits you can chain in a single driving loop, then cool off before the stars climb.",
+  'gang-operation': "High security across the board — bring armor, and remember each operation holds a key valuable (unique weapons, rare gear) that only drops when you clear the spot.",
+  'payday-loan': "$5,000–$15,000 per store at medium security — most branches also have an ATM inside for a bonus hit on the way out.",
+  'atm': "Deposit the second you're paid — banked cash is the only cash you keep, and there's almost always a machine at the gas station you're already stopping at.",
+  'kitty-litter-lab': "Look for buildings venting pink smoke — each lab is a raid, and the product inside is the payout.",
+  'safe': "Most safes are key valuables inside illegal operations — check each card for the exact room and entrance before you breach.",
+  'fence': "Fences buy stolen goods, but rates are at their worst in Chapter 1 — hoard high-value items and sell once better channels open up.",
+};
+
+/* ---- per-category guide blurbs (facts cross-checked against in-game menus,
+   public progress data and our trophy guide) ---- */
+const CAT_GUIDES = {
+  /* vehicles */
+  'standout-vehicle': [
+    ['How it works','The game calls these Standout vehicles: 280 one-off builds under <b>Progress › Vehicles › Standout</b>, split into 25 themed sets from Ultra-Luxe to Lowriders. Getting in or scanning one discovers it; drive it to a Pay \'n\' Spray and register it to keep it.'],
+    ['Trophies &amp; 100%','Standouts do not count toward the 100% scan goal (any 200 of 277 base models). Discovering 100 vehicles unlocks the <b>Whip It Good</b> trophy, and finding all 16 Girlypop standouts unlocks the Neon Jungle cheat. Swapping a unique part at a mod shop removes it for good.'],
+  ],
+  'cars': [
+    ['Body styles','The garage sorts cars as the game does: Super, Sports, Coupes, Muscle, Off-Road, Pickups, Sedans, SUVs and Vans — 145 base models in total.'],
+    ['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist — cars, boats and aircraft all count, and every scan also feeds the <b>Whip It Good</b> trophy (discover 100 vehicles).'],
+  ],
+  'moto': [['How it works','29 base-model bikes plus standout builds. Bikes are fragile but weave through Vice City traffic faster than anything on four wheels.']],
+  'water': [['How it works','28 base watercraft — jet skis, speedboats and airboats for the Keys. Most standout boats cannot be registered, so treat them as rides, not keepers.']],
+  'air': [['How it works','16 base aircraft: helicopters for city hops, planes and a seaplane for cross-state travel. Helipads around the map spawn more.']],
+  'service': [['How it works','47 service vehicles — trucks, emergency responders, military and industrial hardware. Most are parked at fire stations, hospitals and docks.']],
+  /* robberies & money */
+  'bank': [
+    ['How it works','14 branch banks with vaults you can hit — case the door, start the job and escape with the take.'],
+    ['Trophies &amp; 100%','Robbing <b>5 vaults</b> unlocks the <b>Maximum Withdrawal</b> trophy, and fully completing every bank job is one of the seven categories the 100% checklist requires.'],
+  ],
+  'bank': [
+    ['How it works','14 street banks you can rob once the Chapter 3 mission <b>Credit Check</b> is done — it also grants the <b>Dye Pack Jammer</b>, without which dye packs in the cash ruin your take. Hit the register and the back safe; takes run $5,000–$45,000.'],
+    ['Trophies','Street banks and the 8 big vaults together make up the 22 bank jobs on the checklist — robbing 5 vaults earns <b>Maximum Withdrawal</b>.'],
+  ],
+  'big-bank': [
+    ['How it works','The 8 major vaults unlock after the optional end-of-Chapter-4 mission <b>That\'s Where the Money Is</b>. The vault door only opens while the armored truck delivers cash — tail the van, slip in behind the guard and load the marked bills. Pays $65,000–$205,000 a vault.'],
+    ['Trophies &amp; tips','Robbing 5 vaults earns <b>Maximum Withdrawal</b>; vaults count toward the 100% checklist. Sell marked bills to Yasmani — the best buyer — or stash them at your garage.'],
+  ],
+  'smash-n-grab': [
+    ['How it works','35 smash-and-grab stores: 15 pawn shops and 20 jewelry stores. Pawn shops unlock after the Chapter 2 mission <b>Coffee Break</b>; jewelry stores after <b>Yasmani\'s Jewelry Jobs</b> in Chapter 3, which also grants the Snap Gun for quiet back-door entries. Takes run $1,000–$25,000 per store.'],
+    ['Trophies &amp; 100%','A store only counts when you also loot the <b>back-room safe</b> — smashing display cases alone isn\'t enough. 34 of 35 feed the 100% checklist. <b>Sneakthief</b> wants an undetected jewelry heist; <b>Retail Therapy</b> wants 3 shops in a row without losing your wanted level. Sell the goods to a fence — Yasmani pays top rate for jewelry.'],
+  ],
+  'safe': [
+    ['How it works','59 standalone safes in homes, offices and back rooms. Enter the code — usually written on a note somewhere at the location — or plant a sticky bomb through the interaction prompt (throwing one at the safe doesn\'t work). Contents scale with the property.'],
+  ],
+  'atm': [
+    ['How it works','334 ATMs double as BuckMe banking points — deposit cash anywhere in the state — and as robbery targets from Chapter 3: blow them open with a sticky bomb for the cash inside. Yasmani keeps free sticky bombs in his back room.'],
+  ],
+  'gang-operation': [
+    ['How it works','40 illegal operations run by the state\'s gangs — clear the guards and take the stash.'],
+    ['Trophies &amp; 100%','Robbing an operation of every gang completes the <b>Pest Control</b> trophy, and clearing the line is one of the seven 100% categories. Missed operations respawn after a long cooldown, so nothing is lockable.'],
+  ],
+  'kitty-litter-lab': [['How it works','20 hits on the Kitty Litter Lab chain — quirky cash registers that count toward the robbery economy alongside banks and stores.']],
+  /* activities */
+  'race': [
+    ['How it works','53 race start markers: street circuits, sprints and off-road runs. Winning pays cash and counts toward the racing challenges.'],
+    ['Related challenges','<b>Winning Streak</b> — win 3 races, one each in a muscle car, a sports car and a supercar. <b>Rally Winner</b> — win at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway back to back in one day, no quits or restarts.'],
+  ],
+  'shooting-range': [
+    ['How it works','15 ranges with escalating weapons challenges.'],
+    ['Stats &amp; 100%','Range challenges are the best way to raise your <b>Focus</b> bar — permanent once earned — and fully completing them is one of the seven categories the 100% checklist requires.'],
+    ['Related challenges','<b>Marksman</b> — earn a medal at both shooting ranges in one day. <b>Pro Marksman</b> — take gold in the Master challenge for 3 different range events in a row, no fails or quits.'],
+  ],
+  'drone-race': [['Trophies &amp; 100%','42 drone race circuits. Fully completing every one is one of the seven categories the 100% checklist requires — check Progress › Stats for your counter.']],
+  'stunt-jump': [['Trophies','One of four stunt types that make up the 397 total challenges. The <b>Cunning Stunts</b> trophy needs 250 of them; the 100% checklist asks for 300.']],
+  'under-the-bridge': [['Trophies','Under-the-bridge flights are the fastest stunts per hour — pair a helicopter with our map route. 250 of 397 earns Cunning Stunts; 100% asks 300.']],
+  'knife-flight': [['Trophies','40 wing-mounted challenges over the state\'s skylines. They count toward Cunning Stunts (250 of 397) and the 100% target of 300.']],
+  'base-jump': [['Trophies','25 jump spots. Combine with a parachute and a helicopter lift for the quickest cleanups.']],
+  'gym': [
+    ['How it works','Buy a membership, then lift to build <b>Strength</b> (raises maximum health) or hit the treadmill and bike for <b>Cardio</b> (maximum stamina). Free weights also sit on Jason\'s terrace.'],
+    ['Trophies &amp; tips','When Jason and Lucia train together the partner auto-trains — max Strength on both for the <b>Personal Best</b> trophy. A protein shake after a session halves recovery time.'],
+    ['Related challenges','<b>Gym Member</b> — join any gym. <b>Balanced Workout</b> — use every type of gym equipment in one day. <b>Strength Regime</b> and <b>Cardio Regime</b> — keep both Jason and Lucia at Level 4 in that stat for 5 days running; they are the slow burners of the 80-challenge list.'],
+  ],
+  'meditation': [['Trophies','Each spot gives a temporary Focus buff. Meditate at every spot once as Jason and once as Lucia for the <b>Positive Mental Attitude</b> trophy — and both sessions count separately on the 100% checklist.']],
+  'fishing': [
+    ['How it works','35 spots for a calm minigame between missions. Slow pastimes like fishing help your <b>Focus</b> recover, and catches can be sold or cooked.'],
+    ['Related challenges','<b>Big Fish</b> — land a fish of 20 lbs or more. <b>Catch of the Day</b> — catch 3 fish with each lure type in one day. <b>Angler</b> — catch 4 different species within 6 minutes. <b>Pro Angler</b> — catch every species in the game.'],
+  ],
+  'pool': [
+    ['How it works','17 tables across the state\'s bars. A calm pastime that helps Focus recover — and cheap entertainment while you plan a job.'],
+    ['Related challenges','<b>Pool Streak</b> — win a game of pool at 3 different places in one day without losing or quitting. <b>Triple Bank</b> — bounce the cue ball off 3 cushions before potting a ball. <b>8-Ball Break</b> — win by sinking the 8-ball straight off the break.'],
+  ],
+  'golf': [
+    ['How it works','6 courses and driving ranges. The full 18-hole loop is one of Leonida\'s best time sinks — swing meter, wind and all.'],
+    ['Related challenges','<b>Golf Rookie</b> — play 18 holes at King Gator or Frontier Adventure Golf inside 30 minutes, finishing 3-under or better. <b>Golf Pro</b> — 18 holes at both courses in one day, at par or better. <b>Double Hole In One</b> — two aces in a row in a single round at either course.'],
+  ],
+  'basketball': [
+    ['How it works','100 public hoops for a quick pickup game — shoot from the mark and the ball does the rest.'],
+    ['Related challenges','<b>Basketball Rookie</b> — score at 3 different hoops in one day. <b>Basketball Streak</b> — sink 10 shots in a row within 2 minutes. <b>Basketball Tour</b> — score a basket in every county. <b>Basketball Pro</b> — score at all 100 hoops in Leonida.'],
+  ],
+  'arcade': [['How it works','31 cabinets hidden in bars, arcades and boardwalks. Each plays a real minigame; high scores are tracked per machine.']],
+  'nightclub': [['How it works','6 clubs cover the nightly map: cover charge at the door, drinks at the bar and dance floors that keep the Focus buffs rolling after a long night.']],
+  /* collectibles */
+  'underwater-discovery': [['Trophies &amp; 100%','33 sunken finds off the coast. Diving every one is one of the seven categories the 100% checklist requires fully complete.']],
+  'card-nine1nine': [['Sets &amp; trophies','36 cards in the NINE1NINE set. Completing <b>any 3 of the 18 series</b> unlocks the <b>Don\'t Touch My Deck</b> trophy, and the three biggest sets are the natural picks.']],
+  'easter-egg': [['How it works','68 secrets with their triggers, rewards and step-by-step routes — the full write-ups live on our <a href="/ko/secrets/">easter eggs guide</a>.']],
+  'kenton-treasure': [['How it works','41 treasure spots in Kenton\'s treasure line — dig sites that pay out and tick the checklist as you go.']],
+  'wyman-car': [['How it works','The 15 classic cars Wyman asks you to find for his restoration line — each request names the model, and the map pins the spawn.']],
+  'luxury-watch': [['How it works','24 high-end watches tucked into penthouses, yachts and jewelry counters — grab them when the coast is clear.']],
+  'meteorite': [['How it works','35 meteorite fragments scattered across the state — a fan-favorite collectible line with a payoff at the end.']],
+  'magazine': [['How it works','49 collectible magazines on racks and coffee tables across Leonida.']],
+  'mural': [['How it works','5 street murals — photograph all of them to close the line.']],
+  'hidden-package': [['How it works','The classic GTA return: one well-hidden package with a serious payout.']],
+  'playlist': [['How it works','7 unique radio playlists tied to places and story beats — tune in when the game prompts you.']],
+  /* shopping & style */
+  'vehicle-mod-shop': [['How it works','14 mod shops for paid customization — performance parts, resprays and wheels. Swapping a part that makes a <b>Standout</b> unique removes it permanently, so leave rare builds stock.']],
+  'pay-n-spray': [['How it works','19 sprays: a respray clears your wanted level, and it\'s also how you <b>register a Standout</b> you want to keep — registration turns it into Jason\'s or Lucia\'s car.']],
+  'gas-station': [['How it works','57 stations across the state — pull up to a pump to <b>refuel</b> (the same Services menu also offers quick repairs) and stock up on snacks at the store before a long drive. Electric cars charge at separate EV chargers.'],['Tips','Cars burn fuel as you drive and stolen rides often come with a low tank — top up before a long getaway. Running dry? Push the car to the next pump, call Joey or use the Scooter Bros app.']],
+  'car-wash': [['How it works','6 washes. Cosmetic only — a clean car photographs better for the Snapmatic crowd.']],
+  'ev-charger': [['How it works','100 charging points for the state\'s electric vehicles — plug in and let the meter run while you grab a coffee.']],
+  'helipad': [
+    ['How it works','56 helipads around Leonida: helicopter spawn points for quick cross-state hops and stunt cleanups.'],
+    ['Related challenges','<b>Helipad Flyovers</b> — fly 100 feet or lower over all 41 Vice City and Vice Beach helipads inside 10 minutes. Only the city\'s 41 count, so plan a tight loop — the other markers on our map sit elsewhere in the state.'],
+  ],
+  'bus-stop': [['How it works','278 stops on the city bus network — cheap travel when your ride is boxed in.']],
+  'train-station': [['How it works','31 rail stations linking Vice City to the heartland — the fastest way to cross the state without driving.']],
+  'ferry-terminal': [['How it works','2 ferry terminals connect the mainland to the Keys — bring a vehicle aboard.']],
+  'public-transport': [['How it works','10 airports and airfields across Leonida — from Vice City International Airport (VCIA) to the county strips and Watson Bay Airport. Grab a plane to cross the state fast and clear the map fog.']],
+  'vehicle-rental': [['How it works','3 rental offices. Rent instead of steal when you need clean plates for a quiet drive.']],
+  'unique-weapon': [['How it works','129 one-off weapons with fixed spawn points and their own stats — the full breakdown lives on our <a href="/ko/weapons/">unique weapons page</a>.']],
+  'ammu-nation-standard': [['How it works','12 standard Ammu-Nation outlets: pistols, SMGs, ammo and body armor at street prices.']],
+  'ammu-nation-high-end': [['How it works','5 high-end stores stock the heavier kit — rifles, launchers and the best armor in the state.']],
+  'ammu-nation-pawn': [['How it works','5 pawn counters sell the cheap end: used pistols, knives and throwables for early-game cash.']],
+  'ammu-nation-hunting': [['How it works','2 hunting outfitters — rifles, callers and supplies for the backcountry hunts.']],
+  'tattoo': [['How it works','11 parlors. Cosmetic only — ink changes nothing but the look.']],
+  'haircut': [['How it works','18 salons and barbershops. Cosmetic only — cuts and colors for both characters.']],
+  'casual-street': [['How it works','17 streetwear stores. Clothes are cosmetic — no stat or armor effect.']],
+  'sportswear': [['How it works','11 sportswear stores. Fit for the gym run; stats come from training, not the outfit.']],
+  'formal': [['How it works','10 formalwear shops for heist nights and high-society scores. Cosmetic only.']],
+  'souvenir-swimwear': [['How it works','24 souvenir and swimwear stands along the coast — beachwear for the Keys leg of the story.']],
+  'thrift': [['How it works','5 thrift stores — cheap fits for the early chapters when every dollar goes to ammo.']],
+  'footwear': [['How it works','17 sneaker and shoe stores. Cosmetic only.']],
+  'electronics': [['How it works','17 electronics stores: phones, drones and gadgets for the tech side of the story.']],
+  /* food & drink */
+  'street-food': [['What the food does','Counter meals restore <b>health</b> — pink heart icon. Orange-heart meals temporarily stretch the health bar past its normal limit. Eating too much junk adds weight; the Fitness app tracks the calorie balance.']],
+  'cafe-takeout': [['What the food does','87 counters serving meals that restore health. <b>Coffee and tea speed up Focus recovery</b> — drink before a gunfight you plan to win in slow motion.']],
+  'food-and-drink': [['What the food does','21 fast-food spots. Meals restore health (pink heart); some stretch the bar past its cap (orange heart); soda restores stamina. Going hungry stops health regeneration entirely.']],
+  'bar': [['How it works','122 bars — drinks give short stamina and Focus buffs, pool tables keep the night going, and a few hide story beats.']],
+  'liquor-store': [['How it works','14 liquor stores. Bottles give short buffs; spending more than $250 here or at convenience stores in one in-game day completes the <b>Grocery Shopper</b> challenge.']],
+  'convenience-store': [['What it does','72 stores: snacks restore health on the go, groceries restock the fridge at home, and the clerk sells <b>Zombix</b> — the mid-combat painkiller, up to five in your loadout. The same $250-a-day rule applies for the Grocery Shopper challenge.']],
+  /* places */
+  'gang-operation': [
+    ['How it works','40 gang hideouts — fishing camps, motels, warehouses, a bowling alley — run by nine gangs. Most open once you reach the area, and many are marked automatically as the story introduces each gang. Clear out guards, loot the safe, drugs and cash, then leave before reinforcements stack up.'],
+    ['Trophies &amp; 100%','A site only counts when you take every <b>key valuable</b> — usually a safe, a unique weapon or a luxury watch (hover over the pin to see the count). Fully clearing them is one of the seven categories the 100% checklist requires; <b>Pest Control</b> wants one operation hit for each of the nine gangs. Completed sites reset after a long cooldown, so nothing is permanently missable.'],
+  ],
+  'payday-loan': [
+    ['How it works','7 payday-loan stores, unlocked by the Chapter 3 mission <b>Credit Check</b> along with the Dye Pack Jammer — the marked-bill cash these hold is worthless without it. Most pay $5,000–$15,000. Doing two of these for Yasmani is also how his armored-truck intel line opens.'],
+  ],
+  'fence': [
+    ['How it works','13 fences buy what you steal — narcotics, jewelry, marked bills and cars — each with their own rates: Brian and Donnie in Chapter 1, Moses (untracked cars) and Dunk in Chapter 2, then Tyrone (best for drugs) and Yasmani (best for jewelry and marked bills) from Chapter 3. Get busted or wasted and the loot you\'re carrying is gone.'],
+    ['100% goal','Fencing targets: <b>$100,000</b> of narcotics, <b>$100,000</b> of jewelry and <b>$250,000</b> of marked bills — the running totals live in the Progress menu.'],
+  ],
+  'vehicle-request-randy': [
+    ['How it works','Randy\'s Wish List: 7 high-end sports cars he wants delivered. Opens in Chapter 3 when <b>Clonin\' Keys, Makin\' Gs</b> grants the <b>Key Cloner</b>. He pays the car\'s value plus a condition bonus of up to $10,000 — full bonus only if it arrives without a scratch — and his final job pays $50,000.'],
+    ['Trophies &amp; tips','Finishing the list unlocks <b>Supply &amp; Demand</b>. The list is finite — a one-time pot, not a farm. Many cars carry advanced trackers, so expect heat, and text Randy from Reminders for spawn tips.'],
+  ],
+  'safehouse': [['How it works','5 story safehouses — save, sleep (recovery buff) and raid the fridge for free snacks before a job.']],
+  'garage': [
+    ['How it works','Vehicle storage for your registered rides. 8 garages are bought through the <b>Vice City Real Estate</b> phone app — unlocked after the Chapter 2 mission Daily Driver — priced from $4,000 to $40,000, about $160,000 for the lot.'],
+    ['Trophies &amp; tips','Buying all 8 purchasable garages earns the <b>Little Boxes</b> trophy; 4 more come free with the story (Pegassi Residences holds 3 cars — park your best there). Register a stolen ride at a Pay \'n\' Spray first, then garage it. Both characters share every garage, and Scooter Bros will deliver a car across the map for a fee.'],
+  ],
+  'random-event': [['How it works','105 dynamic events: street performers, robberies in progress, crashed convoys. Rewards range from pocket cash to rare vehicles — scan anything you keep.']],
+  'city-town': [['How it works','The 10 settlements of Leonida, from Vice City\'s towers to Port Gellhorn\'s docks — every district has its own economy and attitude.']],
+  'landmark': [['How it works','41 sights worth the detour — the postcard side of Leonida that also hides collectibles.']],
+  'marina': [['How it works','11 marinas store your watercraft and spawn rentals for the Keys.']],
+  'police-station': [['How it works','5 stations. Heat follows you here — clean record, or clean getaway.']],
+  'fire-station': [['How it works','4 stations with rescue vehicles on standby — the Pumper spawns here.']],
+  'hospital': [['How it works','6 hospitals. Get wasted and you wake up here minus a fee — keep the nearest one in mind before a big score.']],
+  /* group-level fallbacks */
+  'cards': [['How it works','299 collectible cards across 18 series hidden around the state. Completing any 3 full sets unlocks the <b>Don\'t Touch My Deck</b> trophy.']],
+  'robberies': [
+    ['How it works','The state\'s cash economy: banks, vaults, smash-and-grabs, safes, ATMs, payday loans and gang operations. Robbing 5 vaults earns <b>Maximum Withdrawal</b>; fully clearing gang operations, banks, underwater finds and the like feeds the 100% checklist.'],
+    ['Tips','The <b>Dye Pack Jammer</b> from the Chapter 3 mission Credit Check is required kit — without it, dye packs ruin marked bills from banks and payday loans. Wear a mask before you walk in, and change clothes after every job.'],
+  ],
+  'activities': [
+    ['How it works','Races, sports, pastimes and stunts. Range and drone-race completion feed the 100% checklist; 250 of 397 stunts earns <b>Cunning Stunts</b>.'],
+    ['Related challenges','Many activities feed the 80-challenge list under Progress › Challenges — basketball, golf, pool, fishing, the gym, shooting ranges and race venues all carry their own feats. 50 of the 80 earns the <b>One Last Thing</b> trophy, 70 count toward 100%, and all 80 unlock a vehicle spawn cheat.'],
+  ],
+  'collectibles': [['How it works','Treasure lines, sunken finds and one-off finds across Leonida — most feed the 100% checklist directly.']],
+  'style': [['How it works','Shops for looks: tattoos, hair, clothing and footwear. All cosmetic — no stat changes.']],
+  'food-drink': [['What the food does','Meals restore health (pink heart); orange-heart meals overfill the bar; coffee and tea speed Focus recovery; soda restores stamina. Hunger stops health regen, and overeating adds weight tracked in the Fitness app.']],
+  'local-places': [['How it works','The settlements, landmarks and services of Leonida — hospitals respawn you, marinas store boats, landmarks hide collectibles.']],
+  'important': [['How it works','The spots the game itself tracks: 68 easter eggs, 280 standout vehicles, safehouses and 105 random events.']],
+  'vehicles': [['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist; standouts are tracked separately under Progress › Vehicles › Standout.']],
+};
+
+function renderGuide(key){
+  const host = document.getElementById('catGuide');
+  if (!host) return;
+  const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
+  const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
+  if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
+  host.innerHTML = '<h2>Guide</h2><ul>' +
+    rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
+  host.hidden = false;
+}
+
+/* Build the listing for a category in place (used on load and when the
+   Progress-class tabs are clicked — no page reload, scroll stays put). */
+function buildCat(c){
+  cat = c;
+  isStandout = cat === 'standout-vehicle';
+  isStandout = cat === 'standout-vehicle';
+  vehicleMode = false;
+  if (isStandout){
+    // 280 standout vehicles, community cross-checked against in-game screenshots, with full in-game stats
+    items = STANDOUTS;
+    title = 'Standout Vehicles';
+    kicker = 'Standout / 280 in Leonida';
+    lead = 'The 280 one-off machines the game calls Standout vehicles — custom builds with their own paint, parts and performance figures. Filter by class, then open one for the full stat card and its exact spawn point.';
+  } else if (isGarage){
+    const meta = GARAGE_CATS.find(x=>x.id===cat);
+    items = GARAGE_VEHICLES.filter(v=>v.cat===cat);
+    title = meta.label;
+    kicker = 'The Leonida Garage';
+    lead = cat==='cars'
+      ? 'Every car on the Leonida interactive map, split by body style. Pick a tag above to narrow the list — each card opens the full stat card and its spawn heatmap.'
+      : 'Every ' + title.toLowerCase() + ' on the Leonida interactive map. Tap a card for its in-game figures and recorded spawn points.';
+  } else if (vehicleMode){
+    items = [];
+    title = cat;
+    kicker = 'Vehicles';
+    lead = 'See the vehicle database for the full roster.';
+  } else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);   /* group id as cat: aggregate all its series */
+    if (grp) {
+      items = grp.cats.flatMap(c=>PLACES.filter(p=>p.c===c));
+      title = grp.name;
+      kicker = 'Collection · ' + grp.cats.length + ' series';
+      lead = `${items.length} ${title.toLowerCase()} across ${grp.cats.length} series so far, marked on the Leonida interactive map. Open the map to see where each one sits.`;
+    } else {
+    const meta = MAP_CATS[cat] || {name:cat, group:'', icon:'', n:0};
+    items = PLACES.filter(p=>p.c===cat);
+    title = meta.name || cat;
+    kicker = (MAP_GROUPS.find(g=>g.id===meta.group)||{}).name || 'Locations';
+    lead = `${items.length} ${title.toLowerCase()} marked on the Leonida interactive map so far. ${PLACE_TIPS[cat] || 'Open the map to see where each one sits.'}`;
+    }
+  }
+  const seoKind = (isStandout || isGarage || vehicleMode) ? 'Models & Stats' : 'Locations & Map';
+  document.title = `GTA 6 ${title} — All ${items.length} ${seoKind} | GTA VI Guide`;
+  document.querySelector('meta[name="description"]').content =
+    `All ${items.length} GTA 6 ${title.toLowerCase()} — ${kicker}. Exact locations, stats and tips for every entry, cross-checked against the Leonida interactive map.`;
+  document.getElementById('crumbNow').textContent = title;
+  document.getElementById('pageTitle').textContent = title;
+  document.getElementById('catKicker').textContent = kicker;
+  document.getElementById('pageLead').textContent = lead;
+  document.getElementById('secName').textContent = title.toLowerCase();
+  renderGuide(cat);
+}
+
+buildCat(cat);
+
+// ---- filters ----
+const filters = document.getElementById('filters');
+const note = document.getElementById('subcatNote');
+
+function syncUrl(push){
+  const u = new URL(location.href);
+  u.searchParams.set('cat', cat);
+  if (isStandout){
+    if (stdSel!=='All') u.searchParams.set('sel', stdSel); else u.searchParams.delete('sel');
+  } else {
+    u.searchParams.delete('sel');
+  }
+  u.searchParams.delete('group');
+  u.searchParams.delete('style');
+  if (isGarage && cat==='cars'){
+    if (activeSub!=='all') u.searchParams.set('sub', activeSub); else u.searchParams.delete('sub');
+  } else u.searchParams.delete('sub');
+  try {
+    (push ? history.pushState : history.replaceState).call(history, null, '', u.pathname + u.search);
+  } catch(e) {
+    /* file:// may block history API — page still works, URL just isn't synced */
+    try { history.replaceState(null, '', u.pathname + u.search); } catch(_){}
+  }
+}
+function paintSubs(){
+  filters.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.sub===activeSub));
+}
+function paintStd(){
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.classList.toggle('on', b.dataset.sel===stdSel));
+}
+/* re-render without losing the scroll position (instant — no smooth animation) */
+function rerender(fn){
+  const y = window.scrollY;
+  fn();
+  window.scrollTo({ top: y, behavior: 'instant' });
+}
+/* after a tab switch: hard-cut so the new list's first row sits right under the
+   sticky filter bar; the bar itself never moves. No-op if we're above the grid. */
+function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
+
+/* hero stat chips */
+function buildStats(){
+  let statCount = 0;
+  if (isStandout) statCount = STANDOUTS.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  else if (vehicleMode) statCount = items.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  let hs;
+  if (isStandout) hs = [[STANDOUTS.length,'STANDOUTS'],[statCount,'WITH STATS'],[new Set(STANDOUTS.map(v=>v.set).filter(Boolean)).size,'COLLECTIONS']];
+  else if (isGarage){
+    const spawns = items.reduce((a,v)=>a+(v.n||0),0);
+    hs = cat==='cars'
+      ? [[items.length,'CARS'],[spawns.toLocaleString(),'SPAWN POINTS'],[CAR_SUBS.length-1,'BODY STYLES']]
+      : [[items.length,title.toUpperCase()],[spawns.toLocaleString(),'SPAWN POINTS']];
+  }
+  else if (vehicleMode) hs = [[items.length,'VEHICLES'],[statCount?statCount:new Set(items.map(v=>v.maker)).size, statCount?'WITH STATS':'MAKERS']];
+  else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);
+    const parentGrp = MAP_GROUPS.find(g=>g.id===(MAP_CATS[cat]||{}).group);
+    hs = grp
+      ? [[items.length,'LOCATIONS'],[grp.cats.length,'SERIES']]
+      : [[items.length,'LOCATIONS'],[parentGrp ? parentGrp.cats.length : '—','SERIES IN GROUP']];
+  }
+  document.getElementById('heroStats').innerHTML = hs.map(([n,l])=>`<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
+}
+
+function buildFilters(){
+if (isStandout){
+  // single row: All ▸ car body styles ▸ bikes / watercraft / aircraft
+  const gc = {}; STANDOUTS.forEach(v=>gc[v.group]=(gc[v.group]||0)+1);
+  const cars = STANDOUTS.filter(v=>v.group==='Cars');
+  const sc = {}; cars.forEach(v=>{ const k=carStyleId(v); sc[k]=(sc[k]||0)+1; });
+  const chips = [{key:'All', label:'All standouts', n:STANDOUTS.length}]
+    .concat(CAR_SUBS.filter(s=>s.id!=='all' && sc[s.id]).map(s=>({key:s.id, label:s.label, n:sc[s.id]})))
+    .concat(STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>({key:g.id, label:g.label, n:gc[g.id]||0})));
+  filters.innerHTML = chips.map(c=>`<button data-sel="${esc(c.key)}" class="${c.key===stdSel?'on':''}">${c.label} <b>${c.n}</b></button>`).join('');
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.addEventListener('click',()=>{
+    stdSel = b.dataset.sel;
+    paintStd(); render(); alignGridTop(); syncUrl(true);
+  }));
+  note.textContent = 'Tip: Super, Sports and Coupes each have their own tag — pick one to see only that class, or All standouts for the full 280.';
+} else if (isGarage){
+  if (cat==='cars'){
+    // body-style sub-tabs; clicking filters in place
+    const counts = {}; items.forEach(v=>{ const k=carStyleId(v); counts[k]=(counts[k]||0)+1; });
+    filters.innerHTML = CAR_SUBS.map(s=>{
+      const n = s.id==='all' ? items.length : (counts[s.id]||0);
+      return `<button data-sub="${s.id}" class="${s.id===activeSub?'on':''}">${s.label} <b>${n}</b></button>`;
+    }).join('');
+    filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      activeSub = b.dataset.sub; paintSubs(); render(); alignGridTop(); syncUrl();
+    }));
+    note.textContent = 'Tip: pick a body style above to narrow the list. Each card opens a full stat card with a map link.';
+  } else {
+    // no tabs for the smaller classes
+    filters.style.display = 'none';
+    note.textContent = '';
+  }
+} else if (vehicleMode){
+  const tabs = [{id:'standout-vehicle',name:'Exceptional',n:STANDOUTS.length}]
+    .concat(GARAGE_CATS.map(c=>({id:c.id,name:c.label,n:c.n})));
+  filters.innerHTML = tabs.map(t=>`<button data-cat="${t.id}" class="${t.id===cat?'on':''}">${t.name} <b>${t.n}</b></button>`).join('');
+  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    // switch class in place — no reload, tabs stay sticky under the thumb
+    rerender(()=>{
+      buildCat(b.dataset.cat);
+      buildStats();
+      buildFilters();
+      render();
+    });
+    alignGridTop();
+    syncUrl(true);
+  }));
+  note.textContent = 'Pick a class above to narrow the list. Sub-types show as badges on each card.';
+} else {
+  filters.style.display='none'; note.textContent='';
+}
+}
+buildFilters();
+buildStats();
+
+// ---- render ----
+const grid = document.getElementById('grid');
+const qEl = document.getElementById('q');
+let query = '';
+
+function statDots(v){
+  const s = v.stats && v.stats.Speed;
+  if(s==null) return '';
+  const n = Math.round(Math.max(0,Math.min(10,s))/2);
+  return Array.from({length:5},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('');
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function render(){
+  const q = query.trim().toLowerCase();
+  let list = items;
+  if (isStandout && stdSel!=='All'){
+    list = STD_OTHER_GROUPS.includes(stdSel)
+      ? list.filter(v=>v.group===stdSel)
+      : list.filter(v=>v.group==='Cars' && carStyleId(v)===stdSel);
+  }
+  if (isGarage && cat==='cars' && activeSub!=='all') list = list.filter(v=>carStyleId(v)===activeSub);
+  list = list.filter(it=>{
+    if(!q) return true;
+    const hay = isStandout
+      ? [it.name,it.maker,it.cls,it.set,it.region,it.area].join(' ').toLowerCase()
+      : isGarage ? [it.name,it.grp].join(' ').toLowerCase()
+      : vehicleMode ? [it.name,it.maker,it.cls,it.grp,it.where].join(' ').toLowerCase()
+      : [it.n,it.d].join(' ').toLowerCase();
+    return hay.includes(q);
+  });
+  document.getElementById('secCount').textContent = '/ ' + list.length;
+  /* place listings get their own 3-column layout */
+  grid.classList.toggle('pl', !isStandout && !isGarage && !vehicleMode);
+  grid.classList.toggle('single-mobile', cat === 'random-event');
+  if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>'; return; }
+
+  if (isStandout){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb"><img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy"><span class="cls">${esc(it.cls)}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker)}${it.set?' · '+esc(it.set):''}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(it.area||it.region)}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (isGarage){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${it.img?`<img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">GTA VI · LEONIDA · ${it.n} SPAWNS</span>
+          <h3>${esc(it.name)}</h3>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'VIEW DETAILS →'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (vehicleMode){
+    grid.innerHTML = list.map(it=>{
+      const img = it.img || '';
+      const where = (it.where||'').replace(/<[^>]+>/g,'');
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${img?`<img src="${img}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.cls||it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker||'GTA VI')}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(where||'An unusual ride waiting to be found in Leonida.')}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${it.stats&&it.stats.Speed!=null?'SPD '+it.stats.Speed:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else {
+    const grpMode = MAP_GROUPS.some(g=>g.id===cat);
+    const grpMeta = grpMode ? MAP_GROUPS.find(g=>g.id===cat) : null;
+    const grouped = !!(grpMode && grpMeta && grpMeta.cats.length > 1);
+    const iconOf = it => (grpMode ? (MAP_CATS[it.c]||{}).icon : null) || (MAP_CATS[cat]||{}).icon || '';
+    const weaponImg = n => (typeof WEAPON_IMAGES !== 'undefined' && WEAPON_IMAGES[n]) || '';
+    const cardHtml = it => {
+      const wimg = weaponImg(it.n);
+      /* series name is only repeated per card when there is no series heading above it */
+      const maker = grpMode && !grouped ? `<span class="maker">${esc((MAP_CATS[it.c]||{}).name||'')}</span>` : '';
+      const ico = iconOf(it);
+      const title = wimg ? esc(it.n)
+        : (ico ? `<img class="pico" src="${IMG(ico)}" alt="" loading="lazy" onerror="this.remove()">` : '')
+          + `<span>${esc(it.n)}</span>`;
+      const body = `${maker}<h3>${title}</h3><p>${esc(it.d||'Marked on the Leonida interactive map.')}</p><div class="meta"><a class="maplink" href="/ko/map/?focus=${encodeURIComponent(it.i)}">View on map <span aria-hidden="true">→</span></a></div>`;
+      if (wimg) {
+        return `<article class="card place weapon"><div class="thumb"><img src="${IMG(wimg)}" alt="${esc(it.n)}" loading="lazy"></div><div class="body">${body}</div></article>`;
+      }
+      return `<article class="card place"><div class="body">${body}</div></article>`;
+    };
+    /* group pages (cards, robberies, collectibles…) list several series at once —
+       a heading per series keeps 300-item pages readable */
+    if (grouped){
+      const known = new Set(grpMeta.cats);
+      let html = '';
+      grpMeta.cats.forEach(cid=>{
+        const sub = list.filter(it=>it.c===cid);
+        if (!sub.length) return;
+        const m = MAP_CATS[cid] || {};
+        const unit = cat === 'cards' ? (sub.length===1?'card':'cards') : (sub.length===1?'spot':'spots');
+        html += `<div class="series-head">${m.icon ? `<img src="${IMG(m.icon)}" alt="" loading="lazy">` : ''}<b>${esc(m.name||cid)}</b><small>${sub.length} ${unit}</small></div>`
+              + sub.map(cardHtml).join('');
+      });
+      /* anything mapped to a series outside the group still gets listed */
+      const rest = list.filter(it=>!known.has(it.c));
+      if (rest.length) html += `<div class="series-head"><b>More</b><small>${rest.length} ${rest.length===1?'spot':'spots'}</small></div>` + rest.map(cardHtml).join('');
+      grid.innerHTML = html;
+    } else {
+      grid.innerHTML = list.map(cardHtml).join('');
+    }
+  }
+}
+/* ---- vehicle compare (up to 4) ---- */
+const CMP_KEY = 'cmpSel';
+let cmpSel = [];
+try { cmpSel = JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').slice(0,4); } catch(e){ cmpSel = []; }
+const cmpBar = document.createElement('div');
+cmpBar.className = 'cmp-bar';
+cmpBar.innerHTML = '<span class="cnt">Compare <b>0/4</b></span><button class="clr" type="button">Clear</button><button class="go" type="button" aria-disabled="true">Start comparison</button>';
+document.body.appendChild(cmpBar);
+function cmpSave(){ try { sessionStorage.setItem(CMP_KEY, JSON.stringify(cmpSel)); } catch(e){} }
+function cmpUpdate(){
+  cmpBar.classList.toggle('show', cmpSel.length > 0);
+  document.body.classList.toggle('cmp-has-bar', cmpSel.length > 0);
+  cmpBar.querySelector('.cnt b').textContent = cmpSel.length + '/4';
+  const go = cmpBar.querySelector('.go');
+  go.setAttribute('aria-disabled', cmpSel.length < 2 ? 'true' : 'false');
+  document.querySelectorAll('.card[data-vid]').forEach(card => {
+    const on = cmpSel.some(v => v.id === card.dataset.vid);
+    card.classList.toggle('compare-on', on);
+    const b = card.querySelector('.cmp-btn');
+    if (b) { b.classList.toggle('on', on); b.textContent = on ? '✓ Added' : '+ Compare'; }
+  });
+}
+cmpBar.querySelector('.clr').addEventListener('click', () => { cmpSel = []; cmpSave(); cmpUpdate(); });
+/* Start comparison opens an in-page modal — no navigation, the selection stays put */
+cmpBar.querySelector('.go').addEventListener('click', () => {
+  if (cmpSel.length < 2) return;
+  CompareUI.open(cmpSel.map(v => v.id), {
+    onChange(cars){
+      cmpSel = cars.map(v => ({ id: v.id, name: v.name, img: v.img || '', maker: v.maker || '', cls: v.cls || v.grp || '' }));
+      cmpSave(); cmpUpdate();
+    }
+  });
+});
+grid.addEventListener('click', e => {
+  const b = e.target.closest('.cmp-btn');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card = b.closest('.card');
+  const id = card.dataset.vid;
+  const i = cmpSel.findIndex(v => v.id === id);
+  if (i >= 0) cmpSel.splice(i, 1);
+  else if (cmpSel.length >= 4) {
+    if (b.animate) b.animate([{transform:'translateX(0)'},{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'translateX(0)'}], {duration:220});
+    return;
+  } else {
+    cmpSel.push({ id, name: card.dataset.vname, img: card.dataset.vimg, maker: card.dataset.vmaker, cls: card.dataset.vcls });
+  }
+  cmpSave(); cmpUpdate();
+});
+new MutationObserver(cmpUpdate).observe(grid, { childList: true });
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+
+/* browser Back/Forward after in-place tab switches: re-apply the state from the URL */
+window.addEventListener('popstate', ()=>{
+  const p = new URLSearchParams(location.search);
+  const c = p.get('cat') || 'standout-vehicle';
+  if (/^h[va]-/.test(c) || /^(vehicle|animal)-heatmap\//.test(c)) return;
+  if (isGarage){
+    const s = p.get('sub') || 'all';
+    if (CAR_SUBS.some(x=>x.id===s) && s!==activeSub){ activeSub = s; paintSubs(); render(); }
+    return;
+  }
+  const s = p.get('sel') || 'All';
+  stdSel = (s==='All' || STD_OTHER_GROUPS.includes(s) || CAR_SUBS.some(x=>x.id===s)) ? s : 'All';
+  buildCat(c); buildStats(); buildFilters();
+  render();
+});
+</script><div class="cmp-bar"><span class="cnt">비교 <b>0/4</b></span><button class="clr" type="button">클리어</button><button class="go" type="button" aria-disabled="true">비교 시작</button></div> <script src="/assets/filter-tabs.js" defer=""></script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+<!-- i18n:dicts -->
+<script src="/ko/dict-map.js" defer=""></script>
+<script src="/ko/dict-garage.js" defer=""></script>
+<script src="/ko/dict.js" defer=""></script>
+<!-- /i18n:dicts -->
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ 이동 · ↵ 구매 · esc 닫기 0 건너편</span><span class="srch-brand">GTA VI Guide 검색</span></div></div><script>document.querySelectorAll('.filters button[data-cat]').forEach(function(b){b.addEventListener('click',function(){location.href=("/ko")+'/category/'+encodeURIComponent(b.dataset.cat)+'/';},true);});</script></body></html>

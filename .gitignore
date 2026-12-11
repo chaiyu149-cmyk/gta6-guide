@@ -10,6 +10,7 @@ Thumbs.db
 # Matches every underscore-prefixed file/dir at any level: _ref/, _dl_tmp/,
 # _gs_*.html, _map_*.png, data/_tmp_heat.cjs, etc. (~230 MB, not for publish)
 _*
+!_redirects
 
 # Playwright CLI session state
 .playwright-cli/

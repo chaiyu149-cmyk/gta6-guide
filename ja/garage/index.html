@@ -1,0 +1,564 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6 の車リスト完全版。全574台の車両を画像・スペック・価格・場所付きで掲載。280台のスタンドアウトと294台の通常車両をボディスタイル、バイク、ボート、航空機で絞り込めます。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 車リスト — 画像付き全574台の車両とスペック | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/garage/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* ---- unified vehicle browser (garage.html only) ---- */
+.v-page.container{width:min(1200px,96vw)}
+@media(max-width:560px){.v-page.container{width:97vw}}
+.page-title{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.1rem);font-weight:400;
+  line-height:1.02;letter-spacing:.01em;text-transform:uppercase;
+  margin:1.6rem 0 1.3rem;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.page-title .n{font-family:var(--font-display);color:var(--muted-2);font-size:.42em;letter-spacing:0}
+.page-title .h1-tail{display:inline-flex;align-items:baseline;gap:.32em;white-space:nowrap}
+
+/* filter block: NOT sticky — mobile screens are tight */
+.v-filter{margin:.2rem 0 1.2rem}
+.vtab-row{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.6rem}
+.vtab-scroll{display:flex;flex-wrap:wrap;gap:.42rem;flex:1;min-width:0}
+.vtab-scroll button{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:100px;
+  padding:.48rem .85rem;font-family:inherit;font-size:.75rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.vtab-scroll button:hover{border-color:var(--pink);color:var(--text)}
+.vtab-scroll button.on{background:linear-gradient(100deg,rgba(255,77,166,.22),rgba(160,107,255,.18));border-color:var(--pink);color:#fff}
+.vtab-scroll button b{font-size:.6rem;color:var(--muted-2);font-weight:700}
+.vtab-scroll button.on b{color:var(--gold)}
+.vtab-expand{flex:0 0 auto;min-width:6.4rem;justify-content:center;background:rgba(42,216,255,.1);
+  border:1px solid rgba(42,216,255,.42);border-radius:100px;
+  padding:.48rem .8rem;font-family:inherit;font-size:.74rem;font-weight:700;color:var(--cyan);
+  cursor:pointer;white-space:nowrap;display:none;-webkit-tap-highlight-color:transparent;outline:none}
+.vtab-expand:hover,.vtab-expand:active{background:rgba(42,216,255,.2)}
+
+/* source row (2 tabs) */
+.vtab-src{display:flex;gap:.45rem}
+.vtab-src button{flex:0 1 auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;
+  padding:.55rem 1rem;font-family:inherit;font-size:.8rem;font-weight:700;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.5rem}
+.vtab-src button:hover{border-color:var(--cyan);color:var(--text)}
+.vtab-src button.on{background:linear-gradient(110deg,rgba(42,216,255,.2),rgba(160,107,255,.16));border-color:var(--cyan);color:#fff}
+.vtab-src button b{font-size:.64rem;color:var(--muted-2);font-weight:700}
+.vtab-src button.on b{color:var(--gold)}
+
+.searchbar{margin:0 0 1.1rem}
+
+/* vehicle grid — wider cards, tighter gaps */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:.8rem;padding-bottom:1.6rem;overflow-anchor:none}
+.vcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s}
+.vcard:hover{transform:translateY(-4px);border-color:rgba(255,77,166,.5);box-shadow:0 16px 36px -18px rgba(255,77,166,.35)}
+.vcard.compare-on{border-color:var(--pink);box-shadow:0 0 0 2px rgba(255,77,166,.45),0 14px 34px -18px rgba(255,77,166,.5)}
+.vthumb{position:relative;aspect-ratio:16/9;background:#0d0d16;overflow:hidden}
+.vthumb img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform .35s var(--ease)}
+.vcard:hover .vthumb img{transform:scale(1.27)}
+.vcls{position:absolute;left:.22rem;bottom:.22rem;background:rgba(10,10,18,.78);backdrop-filter:blur(5px);
+  border:0;border-radius:3px;padding:.1rem .26rem;font-size:.48rem;
+  letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.vbody{padding:.72rem .85rem .85rem;display:flex;flex-direction:column;gap:.3rem}
+.vmaker{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.vbody h3{font-size:.95rem;font-weight:700;line-height:1.28}
+.vcard .cmp-btn{position:static;align-self:flex-end;margin-top:.18rem;background:rgba(255,255,255,.04);
+  border:1px solid var(--line-2);border-radius:999px;padding:.3rem .58rem;font-family:inherit;
+  font-size:.62rem;font-weight:700;letter-spacing:.03em;color:var(--muted);cursor:pointer;transition:.18s;backdrop-filter:none}
+.vcard .cmp-btn:hover{border-color:var(--pink);color:#fff}
+.vcard .cmp-btn.on{background:var(--pink);border-color:var(--pink);color:#180a12}
+
+/* integrated intro at the bottom */
+.v-about{margin:.4rem 0 1rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.1rem 1.25rem}
+.v-about h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .7rem;font-weight:700}
+.v-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.55rem}
+.v-about p:last-child{margin-bottom:0}
+.v-about b{color:var(--text)}
+.v-about .v-links{margin:.2rem 0 .4rem;padding-left:1.1rem;display:flex;flex-direction:column;gap:.3rem}
+.v-about .v-links a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3);transition:.15s}
+.v-about .v-links a:hover{color:#fff;border-color:var(--pink)}
+.v-about .v-faq-q{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin:.9rem 0 .3rem;font-weight:700}
+.v-about .v-faq-a{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.4rem}
+.v-table{width:100%;max-width:560px;border-collapse:collapse;margin:.3rem 0 .6rem;font-size:.8rem}
+.v-table th,.v-table td{border:1px solid var(--line);padding:.42rem .65rem;text-align:left;color:var(--muted)}
+.v-table th{background:rgba(42,216,255,.08);color:var(--cyan);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.v-table td:nth-child(2){color:var(--gold);font-weight:700}
+.v-srcnote{font-size:.72rem;color:var(--muted-2);margin-top:.6rem}
+.v-srcnote a{color:var(--muted)}
+
+/* mobile: 2 rows of tabs, first row scrolls + expand button */
+@media(max-width:760px){
+  .vtab-row{flex-wrap:nowrap;align-items:flex-start}
+  .vtab-scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .vtab-scroll::-webkit-scrollbar{display:none}
+  .vtab-scroll.open{flex-wrap:wrap;overflow:visible}
+  .vtab-expand{display:inline-flex}
+  .vgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem}
+  .vbody{padding:.6rem .68rem .72rem}
+  .vbody h3{font-size:.86rem}
+}
+@media(max-width:400px){
+  .vgrid{grid-template-columns:repeat(2,1fr);gap:.5rem}
+}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 車リスト — 画像付き全574台の車両とスペック | GTA VI Guide">
+<meta property="og:description" content="GTA 6 の車リスト完全版。全574台の車両を画像・スペック・価格・場所付きで掲載。280台のスタンドアウトと294台の通常車両をボディスタイル、バイク、ボート、航空機で絞り込めます。">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 車リスト — 画像付き全574台の車両とスペック | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 の車リスト完全版。全574台の車両を画像・スペック・価格・場所付きで掲載。280台のスタンドアウトと294台の通常車両をボディスタイル、バイク、ボート、航空機で絞り込めます。">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://gta6lore.com/garage#webpage","url":"https://gta6lore.com/ja/garage/","name":"GTA 6 車リスト — 画像付き全574台の車両とスペック | GTA VI Guide","description":"GTA 6 の車リスト完全版。全574台の車両を画像・スペック・価格・場所付きで掲載。280台のスタンドアウトと294台の通常車両をボディスタイル、バイク、ボート、航空機で絞り込めます。","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"FAQPage","@id":"https://gta6lore.com/garage#faq","mainEntity":[{"@type":"Question","name":"GTA 6 には何台の乗り物がありますか?","acceptedAnswer":{"@type":"Answer","text":"私たちが追跡している完全な名簿は 574 台の乗り物です: 280 台の傑出した車両が [進行状況] › 車両 › スタンドアウトの下にリストされており、さらに 294 台の通常車両が Leonida にマッピングされています。 Rockstar は起動後の更新でさらに追加される可能性があり、このページはカウントが変わるたびに更新されます。"}},{"@type":"Question","name":"GTA 6 の傑出した乗り物は何ですか?","acceptedAnswer":{"@type":"Answer","text":"際立った車両は、通常の車両とは別にゲーム トラックを構築する 280 台の一回限りのカスタム ビルドです。ガーリーポップ、ローライダー、ストリート レーサーなどの 25 のテーマ セットです。中に入るかスキャンするとそれが発見され、100 個発見すると Whip It Good トロフィーのロックが解除されます。"}},{"@type":"Question","name":"車両は 100% 完成としてカウントされますか?","acceptedAnswer":{"@type":"Answer","text":"いいえ。目立つ車両のスキャンは 100% のスキャン目標にはカウントされませんが、100 台の目立つ車両を発見すると Whip It Good トロフィーのロックが解除され、16 台のガーリーポップの傑出した車両をすべて発見するとネオン ジャングル チートのロックが解除されます。"}}]},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/garage#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"車両","item":"https://gta6lore.com/ja/garage/"}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/garage">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/garage/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/garage/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/garage/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/garage/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/garage/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/garage/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/garage/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/garage">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/garage/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main class="container v-page" id="mainContent">
+  <h1 class="page-title">GTA 6 <span class="grad">車・車両</span> <span class="h1-tail">リスト <span class="n" id="secCount"></span></span></h1>
+
+  <div class="v-filter">
+    <div class="vtab-row">
+      <div class="vtab-scroll" id="styleTabs"></div>
+      <button class="vtab-expand" id="styleExpand" type="button" aria-expanded="false">展開する ▾</button>
+    </div>
+    <div class="vtab-src" id="srcTabs"></div>
+  </div>
+
+  <div class="searchbar"><input id="q" type="search" placeholder="名前、メーカー、クラスで車両を検索…" autocomplete="off"></div>
+
+  <div class="vgrid" id="vehGrid"></div>
+
+  <div class="v-about">
+    <h2>Leonida ガレージについて</h2>
+    <p>Vice City 以降のすべての乗り物を 1 ページに掲載。傑出したビルドと完全なロスターを切り替えてから、ボディ スタイルで絞り込みます。各カードには、ゲーム内の位置が記載された完全な統計シートが開きます。</p>
+    <p><b>目立つ車両</b> ゲームリストにある 280 の 1 回限りのビルドは次のとおりです <b>進歩 › 乗り物 › 目立つ</b> — カスタマイズされたローライダー、ストリート レーサー、ワイルドなビルドが 25 のテーマ セットに分かれています。中に入るかスキャンするとそれが見つかります。それを Pay 'n' Spray に移動し、登録して保管します。 100% のスキャン目標にはカウントされませんが、100 台の車両を発見するとロックが解除されます。 <b>ホイップ・イット・グッド</b> トロフィー、および 16 人のガーリーポップの傑物すべてがネオン ジャングル チートのロックを解除します。</p>
+    <p><b>普通車両</b> は、Leonida にマッピングされた 294 台の乗り物です。スーパーカー、スポーツカー、クーペ、マッスル、オフロード、ピックアップ、セダン、SUV、バン、さらにオートバイ、ボート、航空機、サービス車両などです。各エントリは、インタラクティブ マップ上にあるスポーン ポイントの数を示し、ゲーム内のスピード、ハンドリング、強さの数値を示す詳細カードが開きます。</p>
+
+    <h2>人気の GTA 6 乗り物ガイド</h2>
+    <p>サイトの残りの部分をさらに詳しく見てみましょう。以下のリンクはすべて完全なガイド ページです。</p>
+    <ul class="v-links">
+      <li><a href="/ja/vehicle/?id=mj92fq2c&amp;src=standout" data-vlink="mj92fq2c">Bravado Copperheads Gauntlet</a> — 際立った筋肉の構築</li>
+      <li><a href="/ja/vehicle/?id=xkmy41j0&amp;src=standout" data-vlink="xkmy41j0">Pegassi Gold Rope Infernus</a> — 金のチェーンが付いたスーパーカー</li>
+      <li><a href="/ja/vehicle/?id=dkwyg1g7&amp;src=standout" data-vlink="dkwyg1g7">Canis Gunrunner Kamacho</a> — オフロード密輸業者の乗車</li>
+      <li><a href="/ja/vehicle/?id=b1yways9&amp;src=standout" data-vlink="b1yways9">Ocelot Bloodless Jugular</a> — ヴァンパイアスタイルのスポーツクーペ</li>
+      <li><a href="/ja/map/?cats=standout-vehicle">インタラクティブマップ上の GTA 6 の傑出した乗り物</a> — すべてのスポーンポイント、ライブ</li>
+      <li><a href="/ja/weapons/">GTA 6 武器データベース</a> — 129 個のユニークな武器すべて</li>
+      <li><a href="/ja/cheats/">GTA 6 チートコード</a> — 61 個すべての入力とそのロックを解除する方法</li>
+      <li><a href="/ja/category/random-event/">GTA 6 のランダムイベント</a> — 105 の世界の出来事とその発生場所</li>
+    </ul>
+
+    <h2>GTA 6 車両に関するよくある質問</h2>
+    <h3 class="v-faq-q">GTA 6 には何台の乗り物がありますか?</h3>
+    <p class="v-faq-a">私たちが追跡している完全な名簿は 574 台の乗り物です: 280 台の傑出した車両が [進行状況] › 車両 › スタンドアウトの下にリストされており、さらに 294 台の通常車両が Leonida にマッピングされています。 Rockstar は起動後の更新でさらに追加される可能性があり、このページはカウントが変わるたびに更新されます。</p>
+    <h3 class="v-faq-q">GTA 6 の傑出した乗り物は何ですか?</h3>
+    <p class="v-faq-a">際立った車両は、通常の車両とは別にゲーム トラックを構築する 280 台の一回限りのカスタム ビルドです。ガーリーポップ、ローライダー、ストリート レーサーなどの 25 のテーマ セットです。中に入るかスキャンするとそれが発見され、100 個発見すると Whip It Good トロフィーのロックが解除されます。</p>
+    <h3 class="v-faq-q">車両は 100% 完成としてカウントされますか?</h3>
+    <p class="v-faq-a">いいえ。目立つ車両のスキャンは 100% のスキャン目標にはカウントされませんが、100 台の目立つ車両を発見すると Whip It Good トロフィーのロックが解除され、16 台のガーリーポップの傑出した車両をすべて発見するとネオン ジャングル チートのロックが解除されます。</p>
+
+    <h2>Leonida ガレージの概要</h2>
+    <table class="v-table">
+      <thead><tr><th>得られるもの</th><th>カウント</th></tr></thead>
+      <tbody>
+        <tr><td>注目の車両 (テーマ別 25 セット)</td><td>280</td></tr>
+        <tr><td>Leonida 全体にマッピングされた一般車両</td><td>294</td></tr>
+        <tr><td>このページで追跡されている名簿の合計</td><td>574</td></tr>
+        <tr><td>ボディスタイルフィルター (スーパー、スポーツ、マッスルなど)</td><td>13</td></tr>
+        <tr><td>Whip It Good トロフィーに必要な傑出した人物</td><td>100</td></tr>
+        <tr><td>ガーリーポップはネオンジャングルのチートで際立っています</td><td>16</td></tr>
+      </tbody>
+    </table>
+    <p class="v-srcnote">GTA VI Guideは非公式のファン プロジェクトです — 詳細をご覧ください。 <a href="/ja/about/">概要ページ</a> そして <a href="/ja/contact/">お問い合わせページ</a> 私たちが誰であるかのために。</p>
+  </div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/all-vehicles.js"></script> <script src="/data/standout.js"></script> <script src="/data/garage-vehicles.js"></script> <script src="/assets/compare.js?v=20261211c"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Vehicles');
+
+/* Vehicle detail pages are real paths now (/vehicle/<slug>/); build them with
+   the current language prefix so links never fall back to English. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const vslug = vid => String(vid).replace(/\//g, '-');
+const VURL = vid => (LP ? '/' + LP : '') + '/vehicle/' + encodeURIComponent(vslug(vid)) + '/';
+/* Static intro links carry data-vlink so they follow the reader's language. */
+document.querySelectorAll('[data-vlink]').forEach(a => { a.href = VURL(a.dataset.vlink); });
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+/* one shared style taxonomy across both data sources */
+const STYLE_TABS = [
+  {id:'all',      label:'All'},
+  {id:'super',    label:'Super'},
+  {id:'sport',    label:'Sports'},
+  {id:'coupe',    label:'Coupes'},
+  {id:'muscle',   label:'Muscle'},
+  {id:'offroad',  label:'Off-Road'},
+  {id:'pickup',   label:'Pickups'},
+  {id:'sedan',    label:'Sedans'},
+  {id:'suv',      label:'SUVs'},
+  {id:'van',      label:'Vans'},
+  {id:'moto',     label:'Bikes & Moto'},
+  {id:'water',    label:'Watercraft'},
+  {id:'air',      label:'Aircraft'},
+  {id:'service',  label:'Service'}
+];
+const SRC_TABS = [
+  {id:'standout', label:'Standout Vehicles'},
+  {id:'garage',   label:'Regular Vehicles'}
+];
+
+function dataOf(src){ return src==='standout' ? STANDOUTS : GARAGE_VEHICLES; }
+function catKey(v, src){
+  const group = String(src==='standout' ? v.group : v.cat).toLowerCase();
+  if (/motor|bike|moto/.test(group)) return 'moto';
+  if (/water|boat|watercraft/.test(group)) return 'water';
+  if (/air|plane|helic/.test(group)) return 'air';
+  if (/service/.test(group)) return 'service';
+  const sty = carStyleId(v);
+  if (sty==='other') return 'service';   /* standout Military / Utility / Truck */
+  return sty;
+}
+function countsOf(src){
+  const c={}; dataOf(src).forEach(v=>{const k=catKey(v,src); c[k]=(c[k]||0)+1;}); return c;
+}
+
+/* state from URL (deep-link friendly) */
+const params = new URLSearchParams(location.search);
+let src = params.get('src')==='garage' ? 'garage' : 'standout';
+let style = params.get('style') || 'all';
+if (!STYLE_TABS.some(t=>t.id===style)) style='all';
+let query='';
+
+const styleWrap = document.getElementById('styleTabs');
+const srcWrap   = document.getElementById('srcTabs');
+const grid      = document.getElementById('vehGrid');
+const qEl       = document.getElementById('q');
+const expandBtn = document.getElementById('styleExpand');
+
+function syncUrl(push){
+  const u=new URL(location.href);
+  u.searchParams.set('src',src);
+  if(style!=='all') u.searchParams.set('style',style); else u.searchParams.delete('style');
+  try{(push?history.pushState:history.replaceState).call(history,null,'',u.pathname+u.search);}catch(e){}
+}
+
+function buildStyleTabs(){
+  const c=countsOf(src);
+  styleWrap.innerHTML = STYLE_TABS.map(t=>
+    `<button type="button" data-st="${t.id}" class="${t.id===style?'on':''}">${t.label} <b>${t.id==='all'?dataOf(src).length:(c[t.id]||0)}</b></button>`
+  ).join('');
+  styleWrap.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    style=b.dataset.st; buildStyleTabs(); render(); syncUrl(true);
+  }));
+}
+function buildSrcTabs(){
+  srcWrap.innerHTML = SRC_TABS.map(t=>
+    `<button type="button" data-src="${t.id}" class="${t.id===src?'on':''}">${t.label} <b>${dataOf(t.id).length}</b></button>`
+  ).join('');
+  srcWrap.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    const next=b.dataset.src;
+    if(next===src) return;
+    src=next;
+    if(style!=='all' && !countsOf(src)[style]) style='all';
+    buildStyleTabs(); buildSrcTabs(); render(); syncUrl(true);
+  }));
+}
+
+/* expand / collapse all class tabs on mobile */
+expandBtn.addEventListener('click',()=>{
+  const open=styleWrap.classList.toggle('open');
+  expandBtn.setAttribute('aria-expanded',open?'true':'false');
+  expandBtn.textContent = open ? 'Collapse ▴' : 'Expand ▾';
+});
+
+function filteredList(){
+  let list=dataOf(src);
+  if(style!=='all') list=list.filter(v=>catKey(v,src)===style);
+  if(query){
+    list=list.filter(v=>[v.name,v.maker,v.cls,v.grp,v.group,v.set,v.where].join(' ').toLowerCase().includes(query));
+  }
+  return list;
+}
+
+function render(){
+  const list=filteredList();
+  document.getElementById('secCount').textContent='/ '+list.length;
+  if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different class or search term.</div>'; return; }
+  grid.innerHTML = list.map(it=>{
+    const maker = src==='standout'
+      ? `<span class="vmaker">${esc(it.maker)}${it.set?' · '+esc(it.set):''}</span>` : '';
+    const cls = it.cls || it.grp || (src==='standout'?it.group:'Vehicle') || 'Vehicle';
+    return `<a class="vcard" href="${VURL(it.id)}"
+      data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(it.img||'')}"
+      data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(cls)}">
+      <div class="vthumb">${it.img?`<img src="${it.img}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="vcls">${esc(cls)}</span></div>
+      <div class="vbody">${maker}<h3>${esc(it.name)}</h3><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+    </a>`;
+  }).join('');
+}
+
+/* ---- comparison (up to 4) ---- */
+const CMP_KEY='cmpSel';
+let cmpSel=[];
+try{ cmpSel=JSON.parse(sessionStorage.getItem(CMP_KEY)||'[]').slice(0,4); }catch(e){ cmpSel=[]; }
+const cmpBar=document.createElement('div');
+cmpBar.className='cmp-bar';
+cmpBar.innerHTML='<span class="cnt">Compare <b>0/4</b></span><button class="clr" type="button">Clear</button><button class="go" type="button" aria-disabled="true">Start comparison</button>';
+document.body.appendChild(cmpBar);
+function cmpSave(){ try{ sessionStorage.setItem(CMP_KEY,JSON.stringify(cmpSel)); }catch(e){} }
+function cmpUpdate(){
+  cmpBar.classList.toggle('show',cmpSel.length>0);
+  document.body.classList.toggle('cmp-has-bar',cmpSel.length>0);
+  cmpBar.querySelector('.cnt b').textContent=cmpSel.length+'/4';
+  cmpBar.querySelector('.go').setAttribute('aria-disabled',cmpSel.length<2?'true':'false');
+  grid.querySelectorAll('.vcard[data-vid]').forEach(card=>{
+    const on=cmpSel.some(v=>v.id===card.dataset.vid);
+    card.classList.toggle('compare-on',on);
+    const b=card.querySelector('.cmp-btn');
+    if(b){ b.classList.toggle('on',on); b.textContent=on?'✓ Added':'+ Compare'; }
+  });
+}
+cmpBar.querySelector('.clr').addEventListener('click',()=>{ cmpSel=[]; cmpSave(); cmpUpdate(); });
+cmpBar.querySelector('.go').addEventListener('click',()=>{
+  if(cmpSel.length<2) return;
+  CompareUI.open(cmpSel.map(v=>v.id),{
+    onChange(cars){
+      cmpSel=cars.map(v=>({id:v.id,name:v.name,img:v.img||'',maker:v.maker||'',cls:v.cls||v.grp||''}));
+      cmpSave(); cmpUpdate();
+    }
+  });
+});
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('.cmp-btn');
+  if(!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card=b.closest('.vcard'), id=card.dataset.vid;
+  const i=cmpSel.findIndex(v=>v.id===id);
+  if(i>=0) cmpSel.splice(i,1);
+  else if(cmpSel.length>=4){
+    if(b.animate) b.animate([{transform:'translateX(0)'},{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'translateX(0)'}],{duration:220});
+    return;
+  } else {
+    cmpSel.push({id,name:card.dataset.vname,img:card.dataset.vimg,maker:card.dataset.vmaker,cls:card.dataset.vcls});
+  }
+  cmpSave(); cmpUpdate();
+});
+new MutationObserver(cmpUpdate).observe(grid,{childList:true});
+
+qEl.addEventListener('input',()=>{ query=qEl.value.trim().toLowerCase(); render(); });
+
+buildStyleTabs();
+buildSrcTabs();
+render();
+
+window.addEventListener('popstate',()=>{
+  const p=new URLSearchParams(location.search);
+  src=p.get('src')==='garage'?'garage':'standout';
+  style=p.get('style')||'all';
+  if(!STYLE_TABS.some(t=>t.id===style)) style='all';
+  buildStyleTabs(); buildSrcTabs(); render();
+});
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict-garage.js" defer></script>
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

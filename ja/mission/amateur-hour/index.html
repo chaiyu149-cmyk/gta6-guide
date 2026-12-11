@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<base href="/ja/">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="トラウマフロアで、ルシアはフランシスコ（シスコ）が、自分が撮影したシーンの代金をまだ借りている会社に向かって叫んでいるのを見つけた。彼には戦うのに助けは必要ない、彼らを見つけるのに助けが必要だ。ルシアは彼らを誘い出す共演者を演じる。">
+<meta name="theme-color" content="#0a0a12">
+<title>アマチュアアワー | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/mission/amateur-hour/">>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  body{overflow-anchor:none}
+  .mw{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:2.6rem;padding:2.2rem 0 1rem;align-items:start}
+  .m-main{min-width:0}
+  .ch-crumb{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:.6rem 0 .5rem}
+  .m-title{font-family:var(--font-display);font-size:clamp(2.1rem,5vw,3.3rem);font-weight:400;text-transform:uppercase;line-height:1.06;letter-spacing:.01em;color:var(--text)}
+  .m-title .en{display:block;font-family:var(--font-chakra,var(--font-body));color:var(--muted);font-size:.42em;letter-spacing:.04em;text-transform:none;margin-top:.55rem;font-weight:500}
+  .m-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+  .m-badges span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:.3rem .65rem;border-radius:100px;border:1px solid var(--line-2);color:var(--muted)}
+  .m-badges span.opt{border-color:rgba(160,107,255,.45);color:#c9b3ff;background:rgba(160,107,255,.1)}
+  .lead-caption{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin:1.6rem 0 .6rem}
+  .setup-text{font-size:1rem;line-height:1.85;color:#d9dcec;margin:0 0 1.8rem;max-width:760px}
+  .sec-h{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:2rem 0 1.1rem;display:flex;align-items:center;gap:.7rem}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .steps{list-style:none;counter-reset:st;display:grid;gap:1.05rem;margin:0;padding:0}
+  .steps li{counter-increment:st;display:flex;gap:1rem;align-items:flex-start;font-size:.98rem;line-height:1.75;color:#d9dcec}
+  .steps li::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:rgba(255,77,166,.13);border:1px solid rgba(255,77,166,.45);color:var(--pink);display:grid;place-items:center;font-size:.8rem;font-weight:700;font-family:var(--font-display);margin-top:2px}
+  .steps li b{color:#fff;font-weight:600}
+  .mtip{display:flex;gap:.8rem;align-items:flex-start;background:rgba(255,210,74,.07);border:1px solid rgba(255,210,74,.3);border-left:3px solid var(--gold);border-radius:10px;padding:.9rem 1rem;font-size:.86rem;color:#ffe9ad;line-height:1.7;margin:1.8rem 0 0}
+  .mtip b{color:#fff}
+
+  .side{position:sticky;top:82px}
+  .shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0d0d16;aspect-ratio:16/9}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .shot-cap{font-size:.62rem;color:var(--muted-2);letter-spacing:.06em;margin-top:.5rem;text-align:center}
+  .info{margin-top:1.4rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+  .info h3{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin:0 0 .9rem;font-weight:700}
+  .info .row{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .info .row:last-child{border-bottom:0}
+  .info .row small{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);flex:none}
+  .info .row b{font-size:.8rem;color:var(--text);font-weight:600;text-align:right}
+  .info .row b a{color:var(--cyan);text-decoration:none}
+  .info .row b a:hover{text-decoration:underline}
+  .mn{display:flex;flex-direction:column;gap:.55rem;margin-top:1.3rem}
+  .mn a{display:flex;align-items:center;gap:.7rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;text-decoration:none;color:var(--text);transition:.15s}
+  .mn a:hover{border-color:var(--pink);background:rgba(255,77,166,.06)}
+  .mn a.disabled{opacity:.35;pointer-events:none}
+  .mn a .arrow{font-family:var(--font-display);font-size:1.1rem;color:var(--pink);flex:none;width:1.1rem;text-align:center}
+  .mn a .t{min-width:0}
+  .mn a .t small{display:block;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .mn a .t b{display:block;font-size:.82rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .all-link{display:inline-block;margin-top:1.4rem;font-size:.78rem;color:var(--cyan);text-decoration:none}
+  .all-link:hover{text-decoration:underline}
+
+  @media(max-width:960px){
+    .mw{grid-template-columns:1fr;gap:1.4rem}
+    .side{position:static;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
+    .side .media-col{grid-column:1/2}
+    .side .info-col{grid-column:2/3}
+  }
+  @media(max-width:640px){
+    .mw{padding-top:1.4rem}
+    .side{display:block}
+    .steps li{font-size:.92rem}
+    .setup-text{font-size:.94rem}
+  }
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="アマチュアアワー">>
+<meta property="og:description" content="トラウマフロアで、ルシアはフランシスコ（シスコ）が、自分が撮影したシーンの代金をまだ借りている会社に向かって叫んでいるのを見つけた。彼には戦うのに助けは必要ない、彼らを見つけるのに助けが必要だ。ルシアは彼らを誘い出す共演者を演じる。">>
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 ミッション ウォークスルー — 章別ストーリー ガイド | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 のミッション ウォークスルー。プロットの完全な要約と段階的な目標が含まれます。">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/mission#webpage","url":"https://gta6lore.com/ja/mission/","name":"GTA 6 ミッション ウォークスルー — 章別ストーリー ガイド","description":"GTA 6 のミッション ウォークスルー。プロットの完全な要約と段階的な目標が含まれます。","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/mission#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ストーリー攻略","item":"https://gta6lore.com/ja/walkthrough/"},{"@type":"ListItem","position":3,"name":"ミッションガイド"}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/mission/amateur-hour/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/mission/amateur-hour/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/mission/amateur-hour/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/mission/amateur-hour/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/mission/amateur-hour/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/mission/amateur-hour/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/mission/amateur-hour/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/mission/amateur-hour/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/mission/amateur-hour/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/mission/amateur-hour/">>
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/ja/" class="brand" aria-label="GTA VI Guide ホーム"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="メインナビゲーション"><ul><li><a href="/ja/#guides" class="active">ガイド</a></li><li><a href="/ja/map/">インタラクティブマップ</a></li><li><a href="/ja/garage/">車両</a></li><li><a href="/ja/weapons/">武器</a></li><li><a href="/ja/cheats/">チート</a></li><li><a href="/ja/news/">ニュース</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="検索…" aria-label="検索" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="container">
+  <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/walkthrough/">ウォークスルー</a><span>›</span><a href="/ja/walkthrough/" id="crumbCh">Vice City、ベイビー</a><span>›</span><span id="crumbName">アマチュアアワー</span></div>
+  <div class="mw" id="mw">
+  <div class="m-main">
+    <div class="ch-crumb">章 04 · Vice City, Baby · Mission 13</div>
+    <h1 class="m-title">アマチュアアワー<span class="en">シスコの無給俳優活動が観客を獲得</span></h1>
+    <div class="m-badges">
+      <span>メインストーリー</span>
+      <span>ルシア・カミノス</span>
+    </div>
+    <div class="lead-caption">何が起こるか</div>
+    <p class="setup-text">トラウマフロアで、ルシアはフランシスコ（シスコ）が、自分が撮影したシーンの代金をまだ借りている会社に向かって叫んでいるのを見つけた。彼には戦うのに助けは必要ない、彼らを見つけるのに助けが必要だ。ルシアは彼らを誘い出す共演者を演じる。</p>
+    <h2 class="sec-h">ウォークスルーの手順</h2>
+    <ol class="steps"><li><span><b>トラウマフロアに行く</b> — シスコは保留中で、ロス・クーチー・カズンズが撮影したシーンの対価としてまだ未払いの金を要求している。</span></li><li><span><b>Cisco</b> — あのシーンでは血と汗と涙が流れ、彼は昼食さえ摂りませんでした。ルチアは手伝うと申し出る。</span></li><li><span><b>ロス・クーチーのいとこを見つけよう</b> — 彼には戦う手伝いは必要ありません、彼らを見つけるのに手助けが必要です — 小柄なママシータは違います。</span></li><li><span><b>ロッカーで着替える</b> — 見た目が重要です。</span></li><li><span><b>電話</b> — 隠された番号がすぐに折り返します。現在、ワシントンビーチで屋外撮影中のジャド・ビーバンさん。</span></li><li><span>フランシスコの車に行き、彼らは彼の赤いオープンカーに乗ります。</span></li><li><span>受け取り場所 (Vineyard と Oleander の角) に行きます。途中でシスコは、俳優として登場するのにどれほどの費用がかかるかを説明します。</span></li><li><span><b>Coochie Camper を待ちます</b> — キャンピングカーが車を停め、その場でイントロを撮り始めます。共演者はダミアン・パウンダモス。</span></li><li><span><b>シスコのお金</b> — ルシアが役割を果たし、彼らをおびき出し、最終的にシスコは 1,000 ドルと乗組員とのつながりを受け取ります。</span></li></ol>
+    
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="/assets/missions/amateur-hour.webp" alt="GTA 6 — Amateur Hour" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">ゲーム内のスクリーンショット</div>
+      <div class="mn">
+        <a href="/ja/mission/cash-injections/"><span class="arrow">‹</span><span class="t"><small>前回のミッション</small><b>現金注入</b></span></a>
+        <a href="/ja/mission/dirty-work/"><span class="arrow">›</span><span class="t"><small>次のミッション</small><b>汚い仕事</b></span></a>
+      </div>
+      <a class="all-link" href="/ja/walkthrough/#ch4">← All Vice City, Baby missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>ミッション情報</h3>
+        <div class="row"><small>章</small><b>04 · Vice City、ベイビー</b></div>
+        <div class="row"><small>いいえ。</small><b>13 / 28</b></div>
+        <div class="row"><small>としてプレイ可能</small><b>ルシア・カミノス</b></div>
+        <div class="row"><small>場所</small><b>Ajax Gym, ワシントンビーチ</b></div>
+        <div class="row"><small>種類</small><b>ストーリーミッション</b></div>
+      </div>
+    </div>
+  </aside>
+</div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>この GTA 6 ミッション ガイドの仕組み</h2>
+<p>このページでは、単一の GTA 6 ストーリー ミッション、つまりそのトリガー、Leonida マップ上のどこで発生するか、何がロックを解除するのかを詳しく説明します。ミッションページは私たちの中にあります <a href="/ja/walkthrough/">完全なストーリーのウォークスルー</a>、プロローグからクレジットまでキャンペーン全体を順番に説明します。</p>
+<h2>ウォークスルーを読む</h2>
+<p>すべてのミッション エントリは同じ内容をカバーします。設定 (誰から電話をかけてくるのか、その理由)、ルート (最初にエリアを偵察できるようにマップ リンク付き)、100% 完了するために再プレイする価値のあるオプションの目標、トロフィーやミッション フィードのロック解除などです。ストーリーに重要な選択肢には、存在する場所にフラグが付けられるため、コミットする前にそれがわかります。</p>
+<h2>よくある質問</h2>
+<p><b>GTA 6 のストーリーはどれくらいの長さですか?</b> キャンペーンは、Vice City、キー、および Port Gellhorn にわたる数十のミッションに及びます。ウォークスルーでは、ミッションごとのメモとともに完全なクリティカル パスを追跡します。</p>
+<p><b>ミッションの選択は重要ですか?</b> ミッションが分岐する場所と、下流で何が変わるかがウォークスルーによってフラグ付けされるため、最初の実行を台無しにすることなく反対側をリプレイできます。</p>
+<ul>
+<li><a href="/ja/walkthrough/">GTA 6 の完全なストーリーウォークスルー</a></li>
+<li><a href="/ja/map/">インタラクティブ Leonida マップ</a></li>
+<li><a href="/ja/trophies/">トロフィーのロードマップ</a></li>
+<li><a href="/ja/cheats/">チートコード — 61 入力すべて</a></li>
+</ul>
+<p class="sx-note">GTA VI Guideは非公式のファン プロジェクトです — 詳細をご覧ください。 <a href="/ja/about/">概要ページ</a> そして <a href="/ja/contact/">お問い合わせページ</a> 私たちが誰であるかのために。</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/ja/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>Grand Theft Auto VI の非公式ファンガイド。プレイヤーによって、プレイヤーのために——ネオンと街の熱気、そして微妙な判断とともに。</p></div><div class="foot"><h4>ガイド</h4><ul><li><a href="/ja/walkthrough/">ストーリー攻略</a></li><li><a href="/ja/cheats/">チートコード</a></li><li><a href="/ja/money/">稼ぎ方ガイド</a></li><li><a href="/ja/garage/">車両データベース</a></li><li><a href="/ja/animals/">GTA 6 の動物</a></li><li><a href="/ja/weapons/">GTA 6 の武器</a></li><li><a href="/ja/map/">インタラクティブマップ</a></li></ul></div><div class="foot"><h4>コミュニティ</h4><ul><li><a href="/ja/news/">ニュース</a></li><li><a href="/ja/about/">運営について</a></li><li><a href="/ja/#top">最重要手配</a></li><li><a href="/ja/contact/">情報を送る</a></li></ul></div><div class="foot"><h4>車両</h4><ul><li><a href="/ja/category/?cat=standout-vehicle">特別車両</a></li><li><a href="/ja/category/?cat=Cars">車</a></li><li><a href="/ja/category/?cat=Motorcycles%20%26%20Other">バイク</a></li><li><a href="/ja/category/?cat=Watercraft">船舶</a></li></ul></div><div class="foot"><h4>法的情報</h4><ul><li><a href="/ja/privacy/">プライバシーポリシー</a></li><li><a href="/ja/terms/">利用規約</a></li><li><a href="/ja/credits/">クレジットと出典</a></li><li><a href="/ja/contact/">お問い合わせ</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE はファンによる非公式プロジェクトです。Rockstar Games および Take-Two Interactive とは提携・承認・関係ありません。GTA、Grand Theft Auto および関連する商標は各所有者に帰属します。車両データはゲーム内の Progress メニューとコミュニティのカタログに基づき、説明文は独自に作成しています。</p><p>© 2026 GTA VI Guide. 無断転載を禁じます。Vice Beach で ♥ を込めて制作。</p></div></div></footer>
+
+<script src="/data/walkthrough.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function renderMission(){
+const qps = new URLSearchParams(location.search);
+/* Static mission pages live at /mission/<id>/ (and /<lang>/mission/<id>/), so
+   the id can come from the path as well as the old ?id= query. */
+const pathId = (location.pathname.match(/\/mission\/([^\/]+)\/?$/) || [])[1];
+const id = qps.get('id') || (pathId ? decodeURIComponent(pathId) : '');
+/* Language pages carry <base href="/">, so mission links must be absolute. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const murl = mid => `${LP ? '/' + LP : ''}/mission/${encodeURIComponent(mid)}/`;
+const idx = WALKTHROUGH.findIndex(m=>m.id===id);
+const m = idx>=0 ? WALKTHROUGH[idx] : WALKTHROUGH[0];
+const ch = CHAPTERS.find(c=>c.n===m.ch) || CHAPTERS[0];
+const numInCh = WALKTHROUGH.slice(0, WALKTHROUGH.indexOf(m)).filter(x=>x.ch===m.ch).length + 1;
+
+/* On the static path-style page the title/description were already rendered
+   with the localised mission name — do not overwrite them with the English
+   template string. */
+if (!pathId) {
+  const tt = (window.GTA6_DICT && window.GTA6_DICT[m.title]) || m.title;
+  const sd = (window.GTA6_DICT && window.GTA6_DICT[m.setup]) || m.setup || '';
+  document.title = tt + ' — GTA 6 Mission Walkthrough & Objectives | GTA VI Guide';
+  document.querySelector('meta[name="description"]').content = tt + ': ' + sd.slice(0,155);
+  /* Old ?id= URLs stay reachable but point search engines at the static page
+     so the two copies do not compete. */
+  if (idx >= 0) {
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.href = 'https://gta6lore.com' + murl(m.id);
+    const og = document.querySelector('meta[property="og:url"]');
+    if (og) og.content = 'https://gta6lore.com' + murl(m.id);
+  }
+}
+document.getElementById('crumbCh').textContent = ch.name;
+document.getElementById('crumbName').textContent = m.title;
+
+const steps = m.steps.map(s=>{
+  /* Translate the whole step first, then split it: the runtime dictionary
+     stores complete steps, so splitting the English source left the bold
+     title and the detail as two unmatchable fragments. Machine translation
+     often turns the " — " separator into a full stop, so fall back to the
+     first sentence break to keep the bold lead-in. */
+  const full = (window.GTA6_DICT && window.GTA6_DICT[s]) || s;
+  let parts = full.split(/\s*[—–]\s*/);
+  let sentence = false;
+  if (parts.length < 2) {
+    parts = full.split(/(?<=[.!?。！？])\s+/);
+    sentence = parts.length > 1;
+  }
+  let head = parts.shift() || '';
+  if (sentence) head = head.replace(/[.!?。！？]+$/, '');
+  const rest = parts.join(' — ');
+  return `<li><span>${rest?`<b>${esc(head)}</b> — ${esc(rest)}`:esc(head)}</span></li>`;
+}).join('');
+const tip = m.tip?`<div class="mtip"><div><b>Tip:</b> ${esc(m.tip)}</div></div>`:'';
+const img = `/assets/missions/${m.id}.webp`;
+
+const prev = WALKTHROUGH[idx-1], next = WALKTHROUGH[idx+1];
+const mnLink = (t,dir)=>t
+  ? `<a href="${murl(t.id)}"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>${esc(t.title)}</b></span></a>`
+  : `<a class="disabled" href="/ja/mission/#"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>—</b></span></a>`;
+
+document.getElementById('mw').innerHTML = `
+  <div class="m-main">
+    <div class="ch-crumb">Chapter ${String(ch.n).padStart(2,'0')} · ${esc(ch.name)} · Mission ${String(numInCh).padStart(2,'0')}</div>
+    <h1 class="m-title">${esc(m.title)}<span class="en">${esc(m.teaser||'')}</span></h1>
+    <div class="m-badges">
+      <span>${m.opt?'Optional':'Main story'}</span>
+      <span>${esc((m.played||'').replace(/ & /g,' + '))}</span>
+    </div>
+    <div class="lead-caption">What happens</div>
+    <p class="setup-text">${esc(m.setup)}</p>
+    <h2 class="sec-h">Walkthrough steps</h2>
+    <ol class="steps">${steps}</ol>
+    ${tip}
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="${img}" alt="GTA 6 — ${esc(m.title)}" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">In-game screenshot</div>
+      <div class="mn">
+        ${mnLink(prev,'prev')}
+        ${mnLink(next,'next')}
+      </div>
+      <a class="all-link" href="/ja/walkthrough/#ch${ch.n}">← All ${esc(ch.name)} missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>Mission info</h3>
+        <div class="row"><small>Chapter</small><b>${String(ch.n).padStart(2,'0')} · ${esc(ch.name)}</b></div>
+        <div class="row"><small>No.</small><b>${String(numInCh).padStart(2,'0')} / ${WALKTHROUGH.filter(x=>x.ch===m.ch).length}</b></div>
+        <div class="row"><small>Playable as</small><b>${esc((m.played||'').replace(/ & /g,', '))}</b></div>
+        <div class="row"><small>Location</small><b>${esc(m.where||'—')}</b></div>
+        <div class="row"><small>Type</small><b>${m.opt?'Optional':'Story mission'}</b></div>
+      </div>
+    </div>
+  </aside>
+`;
+}
+/* The runtime dictionary loads with defer, i.e. after this inline script —
+   waiting for DOMContentLoaded means window.GTA6_DICT is already populated. */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderMission);
+else renderMission();
+</script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict-walkthrough.js" defer=""></script>
+<script src="/ja/dict.js" defer=""></script>
+<!-- /i18n:dicts -->
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ 移動 · ↵ 開く · esc 閉じる</span><span class="srch-brand">GTA VI Guide 検索</span></div></div></body></html>

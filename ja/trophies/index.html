@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6 100% トロフィー ガイド — 55 個のオフライン トロフィーすべて、完全な完了チェックリスト、プラチナ ロードマップ、および見逃せないすべてのトロフィー。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 トロフィー ガイド — 全 55 トロフィー | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/trophies/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* trophy cards */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.9rem;padding-bottom:2rem}
+.tcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1rem 1.05rem;display:flex;flex-direction:column;gap:.45rem}
+.tcard.hidden-t{border-style:dashed}
+.tcard .thead{display:flex;align-items:center;gap:.55rem}
+.tcard .cup{width:26px;height:26px;flex:0 0 auto}
+.tcard h3{font-size:.9rem;font-weight:700;line-height:1.25;margin:0;flex:1}
+.tcard p{font-size:.76rem;color:var(--muted);line-height:1.55;margin:0}
+.tcard .tmeta{margin-top:auto;padding-top:.5rem;border-top:1px solid var(--line);display:flex;gap:.5rem;align-items:center;font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.rar{padding:.2rem .5rem;border-radius:5px}
+.rar.platinum{color:#e8e8f2;background:rgba(232,232,242,.1);border:1px solid rgba(232,232,242,.3)}
+.rar.gold{color:var(--gold);background:rgba(255,210,74,.09);border:1px solid rgba(255,210,74,.3)}
+.rar.silver{color:#cfd6e4;background:rgba(207,214,228,.09);border:1px solid rgba(207,214,228,.28)}
+.rar.bronze{color:#e0a172;background:rgba(224,161,114,.09);border:1px solid rgba(224,161,114,.3)}
+.tmeta .hid{color:var(--muted-2);font-weight:600;margin-left:auto}
+/* checklist tables */
+.ck-section{margin:1.6rem 0 2.2rem}
+.ck-section h3{font-size:1.05rem;font-weight:700;margin-bottom:.7rem}
+.ck-section h3 small{color:var(--muted-2);font-weight:500;font-size:.74rem;margin-left:.6rem}
+.ck-table{width:100%;border-collapse:separate;border-spacing:0;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.ck-table th,.ck-table td{padding:.72rem .95rem;text-align:left;font-size:.8rem;border-bottom:1px solid var(--line)}
+.ck-table th{font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);background:rgba(90,200,255,.06)}
+.ck-table tr:last-child td{border-bottom:0}
+.ck-table td:first-child{width:44%;color:var(--text)}
+.ck-table td:nth-child(2){white-space:nowrap;color:var(--gold);font-weight:700;font-size:.74rem}
+.ck-table td:last-child{color:var(--muted)}
+.ck-table td a{color:var(--cyan);text-decoration:none}
+.ck-table td a:hover{text-decoration:underline}
+.ck-table tr.full td:nth-child(2){color:#7fe08f}
+/* roadmap steps */
+.road{display:grid;gap:1rem;margin:1.4rem 0 2rem}
+.road .step{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1.15rem 1.3rem;display:flex;gap:1.1rem}
+.road .step .n{font-family:var(--font-display);font-style:italic;font-size:1.9rem;color:var(--pink);line-height:1;flex:0 0 auto;width:2.4rem}
+.road .step h3{margin:0 0 .35rem;font-size:.98rem}
+.road .step p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.6}
+.road .step a{color:var(--cyan);text-decoration:none}
+/* tips */
+.tip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin:1.4rem 0 2.4rem}
+.tip{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:1.05rem 1.15rem}
+.tip h3{margin:0 0 .4rem;font-size:.85rem;color:var(--cyan)}
+.tip p{margin:0;font-size:.78rem;color:var(--muted);line-height:1.6}
+.tip p a{color:var(--cyan);text-decoration:none}
+.src-note{font-size:.72rem;color:var(--muted-2);line-height:1.6;margin:.6rem 0 2.4rem;max-width:75ch}
+@media (max-width:640px){.ck-table td:first-child{width:auto}.road .step{flex-direction:column;gap:.4rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 100% トロフィー ガイド — 全 55 個のトロフィー & チェックリスト | GTA VI Guide">
+<meta property="og:description" content="GTA 6 100% トロフィー ガイド — 55 個のオフライン トロフィーすべて、完全な 100% 完了チェックリスト、プラチナ ロードマップ、および見逃せないもの。 Vice Got a Price! へのクリーンなルートが 1 つあり、2 回目のプレイスルーは必要ありません。">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 100% トロフィー ガイド — 全 55 個のトロフィー & チェックリスト | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 100% トロフィー ガイド — 55 個のオフライン トロフィーすべて、完全な 100% 完了チェックリスト、プラチナ ロードマップ、および見逃せないもの。 Vice Got a Price! へのクリーンなルートが 1 つあり、2 回目のプレイスルーは必要ありません。">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/trophies#webpage","url":"https://gta6lore.com/ja/trophies/","name":"GTA 6 トロフィー ガイド — 全 55 個のトロフィー","description":"GTA 6 100% トロフィー ガイド — 55 個のオフライン トロフィーすべて、完全な完了チェックリスト、プラチナ ロードマップ、および見逃せないすべてのトロフィー。","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/trophies#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"トロフィーロードマップ"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/trophies#faq","mainEntity":[{"@type":"Question","name":"GTA 6 にはトロフィーがいくつありますか?","acceptedAnswer":{"@type":"Answer","text":"GTA 6 には 55 個のオフライン トロフィーがあります。このガイドには、すべてのチェックリストに加えて、35 行の 100% チェックリストと、それらをストーリー中、クレジット直後、ロング グラインド パスにグループ化したプラチナ ロードマップがリストされています。"}},{"@type":"Question","name":"GTA 6 で獲得できないトロフィーはありますか?","acceptedAnswer":{"@type":"Answer","text":"100% のラインは永久に欠落することはありません。クレジット後のフリー ローミングですべてを終了できます。いくつかのオプションのタスクは章ごとに消えてしまうので、シャーリーのラム酒飲み、ルシアの第 1 章の瞑想、およびヤゴとのレースを個別に保存してください。"}},{"@type":"Question","name":"チートを使用すると GTA 6 のトロフィーが無効になりますか?","acceptedAnswer":{"@type":"Answer","text":"はい。チートを有効にすると、そのセッションのトロフィーの進行状況が無効になります。 61 個のチート コードをプラチナ以降のカオス ファイルに保存し、トロフィー ハンティングのためにクリーン セーブを保存します。"}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/trophies">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/trophies/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/trophies/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/trophies/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/trophies/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/trophies/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/trophies/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/trophies/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/trophies">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/trophies/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/trophies.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><span>トロフィー</span></div>
+    <div class="kicker">トロフィーガイド · Leonida</div>
+    <h1>GTA 6 <span class="grad">100% トロフィー ガイド</span></h1>
+    <p class="lead">55 個のオフライン トロフィー、1 個のプラチナ、および 35 行の 100% チェックリスト - 2 回目のプレイスルーを必要としないルート付き。 100% リストには見逃せないものは何もありません。チェックリストは見た目よりもはるかに寛容で、隠れたトロフィーにはすべてフラグが付けられるので、トロフィーが現れる前に何を追いかけているのかがわかります。</p>
+    <div class="stat-row">
+      <div class="st"><b>55</b><small>発売時のトロフィー</small></div>
+      <div class="st"><b>35</b><small>チェックリストの行</small></div>
+      <div class="st"><b>28</b><small>隠された</small></div>
+      <div class="st"><b>100～120時間</b><small>プラチナの見積もり</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== ROADMAP ======== -->
+  <h2 class="sec-title">プラチナ <span style="color:var(--gold)">ロードマップ</span></h2>
+  <div class="road rv">
+    <div class="step">
+      <div class="n">01</div>
+      <div>
+        <h3>ストーリー中 — チェックリストではなく習慣を構築する</h3>
+        <p>まずストーリーを終わらせてください。 100% チェックリストは以下にのみ表示されます。 <b>進捗状況 › 統計 › 100% 完了</b> クレジットの後は、それまでに行ったことすべてが重要になります。プレイ中に 3 つの習慣を身につけてください。新しい車両をすべてスキャンします。 <b>WAiNK</b> アプリ（277 個の基本モデルのうち 200 個が必要、ボートと航空機を含む）、双眼鏡で見慣れない動物を観察し（255 個のうち 100 個 - 狩猟や皮剥ぎは不要）、オプションのタスクが表示されたらそれを取得します。を実行してください <a href="/ja/weapons/">ユニークな武器</a> そして <a href="/ja/garage/">ガレージ</a> 2 番目のプレイスルーではなく、2 番目の画面でのブラウジングです。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="n">02</div>
+      <div>
+        <h3>クレジットの直後 — トロフィーの形をしたものを掃除する</h3>
+        <p>100% を待たずにアクティビティと経済のトロフィーを獲得します。 <b>最大出金額</b> (5 つの保管庫)、 <b>私のデッキに触れないでください</b> (カード3枚セット)、 <b>WAiNKerよ！</b> (100スキャン)、 <b>10セント硬貨</b> (マークされた紙幣で 25 万ドル — 第 3 章の信用調査後にロンダリングのためにロックが解除されました)、 <b>自己ベスト</b> (ジェイソンとルシアの両方で最大強度 — 一緒にトレーニングすると、パートナーが自動トレーニングし、2 倍の進歩が得られます)。アンディ、Kenton、ビリー、Randy、Tyrone の見知らぬストランドもすべてポストストーリーにラップされます。</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="n">03</div>
+      <div>
+        <h3>長い苦労 — 地域ごとのチェックリストに取り組む</h3>
+        <p>チェックリストを開いて、インタラクティブなマップ フィルターを使用して 1 行ずつクリアします。完全に完了する必要があるのは 7 つのカテゴリのみです (<b>ギャングの活動、銀行の仕事、水中発見、射撃場、ドローンレース、ブレットの狩り</b> およびペイデイ ローン);それ以外は全体の 60 ～ 90% を必要とします。 100% チェックリストは、実際のゲーム完了の約 60% に相当します。ほとんどのコレクション シリーズは、チェックリストにほとんど影響されていません。所要時間は 100 ～ 120 時間と推定されており、最大 200 時間と報告しているプレイヤーもいます。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======== 100% CHECKLIST ======== -->
+  <h2 class="sec-title">100% <span style="color:var(--cyan)">チェックリスト</span> <span class="n">35行</span></h2>
+  <p class="src-note" style="margin-top:.6rem">3 つのグループ: ストーリーとタスク、探索とアクティビティ、発見。目標が合計を下回っている場合は、一部を残すことができます。緑色の行は全か無かを示します。リンクは、一致するページまたはマップ カテゴリにジャンプします。</p>
+
+  <div class="ck-section rv">
+    <h3>ストーリーとタスク <small>12行</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>要件</th><th>ターゲット</th><th>注意事項</th></tr></thead>
+      <tbody>
+        <tr><td>物語を終わらせる</td><td>完了</td><td>5 章にわたる 94 のストーリー要約ミッションすべて — 91 は必須、3 はオプション</td></tr>
+        <tr><td>オプションのタスク</td><td>100</td><td>200 ～ 300 以上の利用可能なジョブのうち、紫色のアイコンと濃いアイコンのピンク文字のジョブ。 Moses/Randyの納品とTyroneのラボ数</td></tr>
+        <tr class="full"><td><a href="/ja/category/gang-operation/">ギャングの作戦</a></td><td>39 / 39</td><td>すべての違法行為で重要な貴重品が剥奪される (私たちの地図には 40 か所がマークされているが、1 つはチェックリストによって異なる方法でカウントされている)</td></tr>
+        <tr class="full"><td><a href="/ja/category/bank/">銀行の仕事</a></td><td>22 / 22</td><td>小規模銀行 14 行 + 大手銀行 8 行のすべての窓口業務</td></tr>
+        <tr class="full"><td><a href="/ja/category/payday-loan/">給料日ローンの仕事</a></td><td>7 / 7</td><td>どの店舗でもフル稼働</td></tr>
+        <tr><td><a href="/ja/category/smash-n-grab/">スマッシュ＆グラブ</a></td><td>34 / 35</td><td>1 つの宝石店は手つかずのままでいられる</td></tr>
+        <tr><td>スティックアップ</td><td>50 / 91</td><td>小規模なマークの武装強盗</td></tr>
+        <tr class="full"><td><a href="/ja/category/big-bank/">銀行の金庫室</a></td><td>8 / 8</td><td>各大手銀行で 1 つの完全な Vault を実行</td></tr>
+        <tr><td>フェンス麻薬</td><td>$100,000</td><td>販売先 <a href="/ja/category/fence/">フェンス</a>;第 1 章以降はレートが向上します</td></tr>
+        <tr><td>フェンスジュエリー</td><td>$100,000</td><td>スマッシュして戦利品を掴もう</td></tr>
+        <tr><td>マークの付いた紙幣を洗濯する</td><td>$250,000</td><td>第 3 章の信用調査によってロックが解除されます — 10 セント硬貨のトロフィーも獲得できます</td></tr>
+        <tr><td>盗まれた車両を販売する</td><td>$200,000</td><td>モーセが一番お金を払う。彼の配達もオプションのタスクとしてカウントされます</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ck-section rv">
+    <h3>探検とアクティビティ <small>20行</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>要件</th><th>ターゲット</th><th>注意事項</th></tr></thead>
+      <tbody>
+        <tr><td>Kentonの宝物セット</td><td>5 / 7</td><td><a href="/ja/category/kenton-treasure/">Kenton 宝物</a> 地図上のコレクション</td></tr>
+        <tr><td><a href="/ja/category/cards/">収集可能なカードセット</a></td><td>15 / 18</td><td>3 つのフルセットが箱に収まります</td></tr>
+        <tr><td>WAiNK の場所がスキャンされました</td><td>100</td><td>スキャンされたスポットも You WAiNKer トロフィーにカウントされます</td></tr>
+        <tr class="full"><td><a href="/ja/category/underwater-discovery/">水中発見</a></td><td>33 / 33</td><td>それらすべて</td></tr>
+        <tr><td>雑誌、書籍、コミック</td><td>30 / 34</td><td>含まれるもの <a href="/ja/category/magazine/">雑誌</a> そして <a href="/ja/category/book-swap/">本の交換</a></td></tr>
+        <tr><td><a href="/ja/category/meditation/">瞑想</a></td><td>15 / 18</td><td>各スポットはジェイソンとして 1 回、ルシアとして 1 回としてカウントされます。</td></tr>
+        <tr><td><a href="/ja/category/cocaine-flamingo/">コカインフラミンゴ</a></td><td>100 / 125</td><td>スマッシュ25は無視できる</td></tr>
+        <tr class="full"><td><a href="/ja/category/playlist/">ユニークなプレイリスト</a></td><td>2 / 2</td><td>両方のラジオ ストーリー セット</td></tr>
+        <tr><td><a href="/ja/category/style/">発見されたスタイル</a></td><td>70 / 79</td><td>ヘアカット、タトゥー、フィット - マップ上のスタイル グループ</td></tr>
+        <tr><td><a href="/ja/category/race/">ユニークなレースで勝利</a></td><td>30 / 40</td><td>独特のレースイベント、フィードも提供 賞賛ではなく現金を獲得</td></tr>
+        <tr><td>レースチャレンジの金メダル</td><td>10 / 13</td><td>タイムトライアル形式のチャレンジ</td></tr>
+        <tr class="full"><td><a href="/ja/category/shooting-range/">射撃場のゴールド</a></td><td>42 / 42</td><td>すべてのチャレンジでゴールド - シューティストのトロフィーも</td></tr>
+        <tr class="full"><td><a href="/ja/category/arcade/">プレイしたアーケードゲーム</a></td><td>4 / 4</td><td>各キャビネットに 1 クレジット</td></tr>
+        <tr><td><a href="/ja/category/pool/">プールの対戦相手が負けた</a></td><td>5 / 7</td><td>バーのテーブルライバル</td></tr>
+        <tr><td><a href="/ja/category/golf/">ミニゴルフの場所</a></td><td>2 / 3</td><td>3 つのコースのうち 2 つのコースでラウンドする</td></tr>
+        <tr><td><a href="/ja/category/basketball/">バスケットボールフープ</a></td><td>90 / 100</td><td>100 個の異なるフープでスコアを獲得</td></tr>
+        <tr class="full"><td><a href="/ja/category/drone-race/">ドローンタイムトライアル</a></td><td>42 / 42</td><td>すべての Top Fun トライアル - Top Fun トロフィーも</td></tr>
+        <tr><td><a href="/ja/category/stunt-jump/">スタント</a></td><td>300 / 397</td><td>スタントジャンプ 130 回 + 橋の下で 202 回 + ナイフフライト 40 回 + ベースジャンプ 25 回。トロフィーには 250 個だけ必要です</td></tr>
+        <tr><td>課題</td><td>70 / 80</td><td>マップアイコンチャレンジ (One Last Thing の 50 で使用される 80 と混同しないでください)</td></tr>
+        <tr class="full"><td>ブレットのターゲットデッキ</td><td>15 / 15</td><td>ハンティングストランド — 実際のハンティングを必要とする唯一の 100% ライン</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="ck-section rv">
+    <h3>発見 <small>3行</small></h3>
+    <table class="ck-table">
+      <thead><tr><th>要件</th><th>ターゲット</th><th>注意事項</th></tr></thead>
+      <tbody>
+        <tr><td>スキャンされたベース車両</td><td>200 / 277</td><td>WAiNK スキャン — 車、ボート、航空機はすべてカウントされます。ホイップイットグッドにもフィードします</td></tr>
+        <tr><td>入手した標準武器</td><td>50 / 66</td><td>銃 53 丁、近接攻撃 9 丁、投擲/爆発物 4 丁 - <a href="/ja/weapons/">129 のユニークなバリエーション</a> 別々です</td></tr>
+        <tr><td>研究された動物</td><td>100 / 255</td><td>双眼鏡のみで狩猟は禁止です。犬と猫の品種ごとに個別にカウントされます。を見てください <a href="/ja/animals/">野生動物データベース</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ======== TROPHY LIST ======== -->
+  <h2 class="sec-title">すべて <span style="color:var(--gold)">トロフィー 55 個</span> <span class="n" id="tCount"></span></h2>
+  <div class="filters" id="tFilters"></div>
+  <div class="searchbar"><input type="search" id="tq" placeholder="トロフィーを検索…" aria-label="トロフィーを検索する"></div>
+  <div class="tgrid" id="tGrid"></div>
+
+  <!-- ======== TIPS ======== -->
+  <h2 class="sec-title">ヒント <span style="color:var(--pink)">時間を節約する</span></h2>
+  <div class="tip-grid rv">
+    <div class="tip"><h3>チートするとトロフィーがオフになる</h3><p>チートを有効にすると、そのセッションのトロフィーの進行状況が無効になります。を保存します。 <a href="/ja/cheats/">61コード</a> プラチナ以降のカオス ファイル用。</p></div>
+    <div class="tip"><h3>本当に欠かせないものはない</h3><p>すべての 100% ラインは、クレジット後のフリー ローミングで終了できます。いくつかのオプションのタスクは章ごとに消えます。シャーリーのラム酒の実行、ルチアの第 1 章の瞑想、ヤゴとのレースなどを個別に保存します (15 スロットと自動保存)。</p></div>
+    <div class="tip"><h3>瞑想ダブルディップス</h3><p>ジェイソンとして、そしてルシアとして、それぞれの場所で瞑想することは、チェックリストの 2 項目としてカウントされます。そして、ポジティブ・メンタル・アティチュードのトロフィーはとにかくすべての場所を望んでいます。</p></div>
+    <div class="tip"><h3>スキャンしながら勉強しましょう</h3><p>WAiNK は、すべての新しい乗り物 (ボートや航空機を含む) をスキャンし、すべての新しい動物を双眼鏡で研究します。第 1 章から開始された両方のディスカバリー ラインは、ゲーム中盤までに終了します。</p></div>
+    <div class="tip"><h3>犯罪書類の通知をオンにする</h3><p>設定 › インターフェース › HUD 通知 › 犯罪関係書類。 Actions Speak Louder には評判に影響を与える 500 の選択肢が必要です。小悪魔の顔のカウンターがスコアを維持するので、推測する必要はありません。</p></div>
+    <div class="tip"><h3>自己ベストを目指して一緒にトレーニング</h3><p>パートナーに電話をかける <a href="/ja/category/gym/">ジム</a> — 一方がトレーニングすると、もう一方も自動トレーニングされ、両方のキャラクターの最大値に向けての強さが倍増します。</p></div>
+    <div class="tip"><h3>ギャングの作戦が復活する</h3><p>貴重品の鍵を紛失しましたか?この作戦は長いクールダウンの後に復活するため、ペストコントロールと 39/39 ラインを永久にロックアウトすることはできません。</p></div>
+    <div class="tip"><h3>スタント数学</h3><p>Cunning Stunts には 397 個のスタントのうち 250 個が必要です。 100% には 300 が必要です。橋の下を通るフライトは時速が最も速く、ヘリコプターと組み合わせて地図上で郡ごとに飛行します。</p></div>
+  </div>
+
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>GTA 6 にはトロフィーがいくつありますか?</h2>
+<p>GTA 6 には <b>オフライン トロフィー 55 個</b>、35 行の 100% チェックリストに裏付けられています。上記のプラチナ ロードマップでは、ストーリー中に構築する習慣、クレジット直後に片付けるトロフィー状のタスク、地域ごとに編成された長い作業の 3 つのパスに分割されています。この順序に従うことで、ゲーム終盤のチェックリストが宝探しに変わるのを防ぎます。</p>
+<h2>GTA 6 で獲得できないトロフィーはありますか?</h2>
+<p>100% チェックリストに永久に欠けてはならないものはありません。すべての行はクレジット後のフリー ローミングで完了できます。いくつかのオプションのタスクは章の終わりに終了するため、シャーリーのラム酒飲み、ルシアの第 1 章の瞑想、およびヤゴとのレースについては個別に保存しておく価値があります。チートは真のトロフィー ブロッカーです。有効化されたコードはそのセッションの進行を無効にするため、そのままにしておいてください。 <a href="/ja/cheats/">61のチートコード</a> ポストプラチナファイル用。</p>
+<h2>トロフィーランを計画していますか?</h2>
+<p>このページを <a href="/ja/map/">インタラクティブマップ</a> 収集可能なトロフィーについては、 <a href="/ja/weapons/">ユニーク武器リスト</a> 武装勢力と私たちのために <a href="/ja/walkthrough/">ストーリーウォークスルー</a> キャンペーン関連のロードマップについては。</p>
+<p class="sx-note">GTA VI Guideは非公式のファン プロジェクトです — 詳細をご覧ください。 <a href="/ja/about/">概要ページ</a> そして <a href="/ja/contact/">お問い合わせページ</a> 私たちが誰であるかのために。</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Trophies');
+
+/* ---- trophy data: 55 offline trophies (1 platinum / 2 gold / 6 silver / 46 bronze) ---- */
+const TROPHIES = [
+  {n:"Vice Got a Price!", r:"platinum", d:"Congratulations! You're a Leonida legend. Unlock every other offline trophy."},
+  {n:"You Gotta Know When to Get Off", r:"gold", h:1, d:"Complete the final mission. Hidden story trophy — the credits roll here."},
+  {n:"A Long Road", r:"gold", d:"Attain 100% Completion. The 35-line checklist above; unlocks after the story under Progress › Stats."},
+  {n:"Cunning Stunts", r:"silver", d:"Complete 250 of the 397 stunts — stunt jumps, under-the-bridge flights, knife flights and base jumps combined."},
+  {n:"The Shootist", r:"silver", d:"Earn a gold medal in every shooting range challenge — 42 medals across 12 challenges."},
+  {n:"Strangers & Freaks", r:"silver", d:"Complete 8 stranger mission strands across Leonida — the Kirk, Kyle, Iago and Pilot Pete lines all count."},
+  {n:"Don't Touch My Deck", r:"silver", d:"Complete 3 collectible card sets — 18 series run around the state, 299 cards in total."},
+  {n:"You WAiNKer!", r:"silver", d:"WAiNK-scan 100 locations across Leonida."},
+  {n:"Maximum Withdrawal", r:"silver", d:"Rob 5 bank vaults and escape with the take."},
+  {n:"Just Like Paradise", r:"bronze", h:1, d:"Complete Gone Fishing — the opening beat of Chapter 1."},
+  {n:"Paradise Lost", r:"bronze", h:1, d:"Complete Chapter 1."},
+  {n:"T**s Ass Drug Money", r:"bronze", h:1, d:"Complete Chapter 2."},
+  {n:"Vice City, Baby!", r:"bronze", h:1, d:"Complete Chapter 3."},
+  {n:"Top Of The World, Ma", r:"bronze", h:1, d:"Complete Chapter 4."},
+  {n:"Trust", r:"bronze", h:1, d:"Complete Breakfast Run."},
+  {n:"Break the Bank", r:"bronze", h:1, d:"Complete The Cartel Heist."},
+  {n:"Family Matters", r:"bronze", h:1, d:"Complete Child's Play."},
+  {n:"DWNFALL", r:"bronze", h:1, d:"Complete Headliners in Chapter 4."},
+  {n:"Hi-Jacked", r:"bronze", h:1, d:"Complete VCIA Takedown in Chapter 4."},
+  {n:"Snow Storm", r:"bronze", h:1, d:"Complete Operation Savage Glory in Chapter 5."},
+  {n:"Road to Rehabilitation", r:"bronze", h:1, d:"Complete Andy's final mission — her five jobs are Lucia-only."},
+  {n:"This Was No Boat Accident", r:"bronze", h:1, d:"Complete Kenton's final mission and explore the seven shipwrecks. He goes quiet after Chapter 1."},
+  {n:"The Lone Rider", r:"bronze", h:1, d:"Complete Billy's final mission — his five-job strand starts at the Thrillbillies club."},
+  {n:"Supply & Demand", r:"bronze", h:1, d:"Complete Randy's final mission and deliver the 16 sports cars on his list."},
+  {n:"Spin On This!", r:"bronze", h:1, d:"Complete Tyrone's final mission."},
+  {n:"Master of None", r:"bronze", d:"Try each of the nine activity types at least once — usually pops naturally."},
+  {n:"Top Fun", r:"bronze", d:"Win a Top Fun drone race at every location — 14 venues, 42 trials."},
+  {n:"Earn Cash, Not Kudos", r:"bronze", d:"Win 20 different races. 40 are enterable; 30 wins also feed the 100% checklist."},
+  {n:"Baited My Tackle", r:"bronze", d:"Beat Cal in a fishing challenge — he texts you the meet spot west of Key Lento."},
+  {n:"Stick Fiddler", r:"bronze", d:"Complete one of the four arcade games, any of them."},
+  {n:"Positive Mental Attitude", r:"bronze", d:"Meditate at every meditation spot across Leonida — each spot once as Jason and once as Lucia."},
+  {n:"Fair Game", r:"bronze", h:1, d:"Hunt a unique animal for Bret — the only strand that makes you actually hunt."},
+  {n:"One Last Thing", r:"bronze", d:"Complete 50 of the 80 map-icon challenges."},
+  {n:"Hot Together", r:"bronze", d:"Lose a 4-star Wanted Level with your partner and escape the heat together."},
+  {n:"Retail Therapy", r:"bronze", d:"Rob 3 shops back-to-back with your partner without losing the Wanted Level."},
+  {n:"Whip It Good", r:"bronze", d:"Discover 100 vehicles — WAiNK scans count here and on the 100% checklist."},
+  {n:"Gunslinger", r:"bronze", d:"Take down 5 enemies in a single use of Combat Focus."},
+  {n:"Catch Me If You Can", r:"bronze", h:1, d:"Make an unscheduled departure at VCIA — think stolen aircraft, active runway."},
+  {n:"Challenging Tank", r:"bronze", h:1, d:"\"Kinda hot in these Rhinos.\" Cause appropriate chaos in a Rhino tank."},
+  {n:"Sneakthief", r:"bronze", d:"Rob a jewelry store without being detected — cased, quiet, clean."},
+  {n:"A Classic Blitz Play", r:"bronze", d:"Rob an armored truck and escape."},
+  {n:"The Goodtime State", r:"bronze", d:"Explore all of Leonida — clear the fog on every region of the map."},
+  {n:"Pest Control", r:"bronze", d:"Rob an illegal operation belonging to each gang — the Kingfishers, and everyone else on the map."},
+  {n:"In The Beginning…", r:"bronze", h:1, d:"Enjoy a cocktail with a view on Ocean Beach."},
+  {n:"Capital Offense", r:"bronze", h:1, d:"Smash your way out of a vehicle showroom in classic style."},
+  {n:"Let's Go Bowling", r:"bronze", h:1, d:"Follow through at the Kolt & Associates' bowling alley."},
+  {n:"Personal Best", r:"bronze", h:1, d:"A partnership with mass appeal — max out Strength as both Jason and Lucia. Train together for double progress."},
+  {n:"Actions Speak Louder", r:"bronze", h:1, d:"Make 500 choices that affect your crime dossier — stealth, ruthless, violent or unhinged all count."},
+  {n:"Bad Luck, I Guess", r:"bronze", h:1, d:"\"Second time's the charm.\" Believed tied to a payday-loan store gone wrong in the prologue."},
+  {n:"The Truth Is Out There", r:"bronze", h:1, d:"\"What the hell just happened?\" Believed tied to the UFO mission strand."},
+  {n:"Ten Pin", r:"bronze", h:1, d:"Bowl 'em over with a melee drive-by — knock someone out from a moving vehicle."},
+  {n:"Dime on the Dollar", r:"bronze", d:"Launder $250,000 in marked bills through your contacts — unlocks after Chapter 3's Credit Check."},
+  {n:"Treat Yo Self", r:"bronze", d:"Spend $100,000 across all shops."},
+  {n:"Little Boxes", r:"bronze", d:"Purchase all garage properties — see the Leonida Garage for the full list."},
+  {n:"On the Spot", r:"bronze", d:"Register 10 vehicles in the Scooter Bros app."}
+];
+/* 1 + 2 + 6 + 46 = 55 */
+
+const CUP = {platinum:'#e8e8f2', gold:'#ffd24a', silver:'#cfd6e4', bronze:'#e0a172'};
+const cupSvg = r => `<svg class="cup" viewBox="0 0 24 24" fill="none" stroke="${CUP[r]}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 5H4.5a0 0 0 0 0 0 0c0 3 1.4 4.6 3.2 5"/><path d="M17 5h2.5c0 3-1.4 4.6-3.2 5"/><path d="M12 14v3"/><path d="M8.5 20h7"/><path d="M10 17h4l.6 3H9.4l.6-3z"/></svg>`;
+
+const grid = document.getElementById('tGrid');
+const filtersEl = document.getElementById('tFilters');
+const qEl = document.getElementById('tq');
+let rar = 'all', query = '';
+const FILTERS = [{id:'all',label:'All'},{id:'platinum',label:'Platinum'},{id:'gold',label:'Gold'},{id:'silver',label:'Silver'},{id:'bronze',label:'Bronze'},{id:'hidden',label:'Hidden'}];
+
+function render(){
+  const q = query.trim().toLowerCase();
+  const list = TROPHIES.filter(t=>{
+    if (rar==='hidden' ? !t.h : (rar!=='all' && t.r!==rar)) return false;
+    if (q && !(t.n+' '+t.d).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('tCount').textContent = '/ ' + list.length;
+  grid.innerHTML = list.length ? list.map(t=>`
+    <div class="tcard${t.h?' hidden-t':''}">
+      <div class="thead">${cupSvg(t.r)}<h3>${t.n}</h3></div>
+      <p>${t.d}</p>
+      <div class="tmeta"><span class="rar ${t.r}">${t.r}</span>${t.h?'<span class="hid">Hidden</span>':''}</div>
+    </div>`).join('')
+    : '<div class="empty"><b>Nothing found</b>Try a different search.</div>';
+}
+filtersEl.innerHTML = FILTERS.map(f=>`<button data-r="${f.id}" class="${f.id==='all'?'on':''}">${f.label} <b>${f.id==='all'?TROPHIES.length:f.id==='hidden'?TROPHIES.filter(t=>t.h).length:TROPHIES.filter(t=>t.r===f.id).length}</b></button>`).join('');
+filtersEl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  rar=b.dataset.r;
+  filtersEl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  render();
+}));
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+</script> <script src="/assets/filter-tabs.js" defer></script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

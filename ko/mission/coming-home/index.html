@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ko"><head>
+<base href="/ko/">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Jason은 Hamlet Correctional에서 Lucia를 수집하러갑니다. 리셉션에서 기다리는 동안 게임은 감옥에서 그녀가 처음 전화를 걸어 그에게 그의 아들인 토마스라는 이름의 아기에 대해 이야기한 4개월 전으로 거슬러 올라갑니다. 그런 다음 출시 서류 작업을 마치고 집">
+<meta name="theme-color" content="#0a0a12">
+<title>집으로 돌아옴 | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ko/mission/coming-home/">>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  body{overflow-anchor:none}
+  .mw{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:2.6rem;padding:2.2rem 0 1rem;align-items:start}
+  .m-main{min-width:0}
+  .ch-crumb{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:.6rem 0 .5rem}
+  .m-title{font-family:var(--font-display);font-size:clamp(2.1rem,5vw,3.3rem);font-weight:400;text-transform:uppercase;line-height:1.06;letter-spacing:.01em;color:var(--text)}
+  .m-title .en{display:block;font-family:var(--font-chakra,var(--font-body));color:var(--muted);font-size:.42em;letter-spacing:.04em;text-transform:none;margin-top:.55rem;font-weight:500}
+  .m-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+  .m-badges span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:.3rem .65rem;border-radius:100px;border:1px solid var(--line-2);color:var(--muted)}
+  .m-badges span.opt{border-color:rgba(160,107,255,.45);color:#c9b3ff;background:rgba(160,107,255,.1)}
+  .lead-caption{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin:1.6rem 0 .6rem}
+  .setup-text{font-size:1rem;line-height:1.85;color:#d9dcec;margin:0 0 1.8rem;max-width:760px}
+  .sec-h{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:2rem 0 1.1rem;display:flex;align-items:center;gap:.7rem}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .steps{list-style:none;counter-reset:st;display:grid;gap:1.05rem;margin:0;padding:0}
+  .steps li{counter-increment:st;display:flex;gap:1rem;align-items:flex-start;font-size:.98rem;line-height:1.75;color:#d9dcec}
+  .steps li::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:rgba(255,77,166,.13);border:1px solid rgba(255,77,166,.45);color:var(--pink);display:grid;place-items:center;font-size:.8rem;font-weight:700;font-family:var(--font-display);margin-top:2px}
+  .steps li b{color:#fff;font-weight:600}
+  .mtip{display:flex;gap:.8rem;align-items:flex-start;background:rgba(255,210,74,.07);border:1px solid rgba(255,210,74,.3);border-left:3px solid var(--gold);border-radius:10px;padding:.9rem 1rem;font-size:.86rem;color:#ffe9ad;line-height:1.7;margin:1.8rem 0 0}
+  .mtip b{color:#fff}
+
+  .side{position:sticky;top:82px}
+  .shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0d0d16;aspect-ratio:16/9}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .shot-cap{font-size:.62rem;color:var(--muted-2);letter-spacing:.06em;margin-top:.5rem;text-align:center}
+  .info{margin-top:1.4rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+  .info h3{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin:0 0 .9rem;font-weight:700}
+  .info .row{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .info .row:last-child{border-bottom:0}
+  .info .row small{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);flex:none}
+  .info .row b{font-size:.8rem;color:var(--text);font-weight:600;text-align:right}
+  .info .row b a{color:var(--cyan);text-decoration:none}
+  .info .row b a:hover{text-decoration:underline}
+  .mn{display:flex;flex-direction:column;gap:.55rem;margin-top:1.3rem}
+  .mn a{display:flex;align-items:center;gap:.7rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;text-decoration:none;color:var(--text);transition:.15s}
+  .mn a:hover{border-color:var(--pink);background:rgba(255,77,166,.06)}
+  .mn a.disabled{opacity:.35;pointer-events:none}
+  .mn a .arrow{font-family:var(--font-display);font-size:1.1rem;color:var(--pink);flex:none;width:1.1rem;text-align:center}
+  .mn a .t{min-width:0}
+  .mn a .t small{display:block;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .mn a .t b{display:block;font-size:.82rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .all-link{display:inline-block;margin-top:1.4rem;font-size:.78rem;color:var(--cyan);text-decoration:none}
+  .all-link:hover{text-decoration:underline}
+
+  @media(max-width:960px){
+    .mw{grid-template-columns:1fr;gap:1.4rem}
+    .side{position:static;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
+    .side .media-col{grid-column:1/2}
+    .side .info-col{grid-column:2/3}
+  }
+  @media(max-width:640px){
+    .mw{padding-top:1.4rem}
+    .side{display:block}
+    .steps li{font-size:.92rem}
+    .setup-text{font-size:.94rem}
+  }
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="집으로 돌아옴">>
+<meta property="og:description" content="Jason은 Hamlet Correctional에서 Lucia를 수집하러갑니다. 리셉션에서 기다리는 동안 게임은 감옥에서 그녀가 처음 전화를 걸어 그에게 그의 아들인 토마스라는 이름의 아기에 대해 이야기한 4개월 전으로 거슬러 올라갑니다. 그런 다음 출시 서류 작업을 마치고 집">>
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 미션 연습 — 장별 스토리 가이드 | GTA VI Guide">
+<meta name="twitter:description" content="전체 줄거리 요약과 단계별 목표가 포함된 GTA 6 미션 연습.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/mission#webpage","url":"https://gta6lore.com/ko/mission/","name":"GTA 6 미션 연습 — 장별 스토리 가이드","description":"전체 줄거리 요약과 단계별 목표가 포함된 GTA 6 미션 연습.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ko"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/mission#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://gta6lore.com/ko/"},{"@type":"ListItem","position":2,"name":"스토리 연습","item":"https://gta6lore.com/ko/walkthrough/"},{"@type":"ListItem","position":3,"name":"미션 가이드"}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/mission/coming-home/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/mission/coming-home/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/mission/coming-home/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/mission/coming-home/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/mission/coming-home/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/mission/coming-home/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/mission/coming-home/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/mission/coming-home/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/mission/coming-home/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ko/mission/coming-home/">>
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/ko/" class="brand" aria-label="GTA VI Guide 홈"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="메인 내비게이션"><ul><li><a href="/ko/#guides" class="active">가이드</a></li><li><a href="/ko/map/">인터랙티브 맵</a></li><li><a href="/ko/garage/">차량</a></li><li><a href="/ko/weapons/">무기</a></li><li><a href="/ko/cheats/">치트</a></li><li><a href="/ko/news/">뉴스</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="검색…" aria-label="검색" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="container">
+  <div class="crumbs"><a href="/ko/">홈</a><span>›</span><a href="/ko/walkthrough/">연습</a><span>›</span><a href="/ko/walkthrough/" id="crumbCh">마치 천국처럼</a><span>›</span><span id="crumbName">집으로 돌아옴</span></div>
+  <div class="mw" id="mw">
+  <div class="m-main">
+    <div class="ch-crumb">장 01 · Just Like Paradise · Mission 12</div>
+    <h1 class="m-title">집으로 돌아옴<span class="en">Lucia가 나가고 Tommy에 대한 진실이 드러납니다.</span></h1>
+    <div class="m-badges">
+      <span>메인 스토리</span>
+      <span>제이슨 듀발</span>
+    </div>
+    <div class="lead-caption">어떻게 되나요?</div>
+    <p class="setup-text">Jason은 Hamlet Correctional에서 Lucia를 수집하러갑니다. 리셉션에서 기다리는 동안 게임은 감옥에서 그녀가 처음 전화를 걸어 그에게 그의 아들인 토마스라는 이름의 아기에 대해 이야기한 4개월 전으로 거슬러 올라갑니다. 그런 다음 출시 서류 작업을 마치고 집으로 운전해 간 다음 Cal, Donnie, Kat, Mattia와 함께 The Rusty Anchor에서 하룻밤을 보냅니다.</p>
+    <h2 class="sec-h">연습 단계</h2>
+    <ol class="steps"><li><span><b>리셉션으로 이동 - 도중에 Donnie가 문자를 보냅니다</b> — 해군 비행사들이 Rusty에서 술을 마시고 있으며 새로운 고객이 될 수 있습니다.</span></li><li><span><b>교도관에게 말하십시오</b> — 그가 날씨를 계속 설명하는 동안 기다리십시오. — 그런 다음 루시아가 나갑니다.</span></li><li><span><b>Lucia를 집으로 데려가세요</b> — 70년대 Ganado에서. 도중에 그녀는 석방 규칙을 설명합니다. 그리고 게임은 Jason이 Tomás에 대해 알게 된 감옥에서 그녀의 첫 번째 전화로 되돌아갑니다.</span></li><li><span><b>Rusty Anchor에 들어가세요</b> — 물가에 주차하세요. — 루시아는 죄수복을 갈아입습니다.</span></li><li><span><b>음료를 주문하세요</b> — Cal과 Donnie는 이미 거기에 있습니다. — Pindayho 맥주 가격은 6달러입니다.</span></li><li><span><b>현관에서 Lucia를 만나보세요</b> — Kat과 Mattia가 Vice City에서 도착합니다. — Mattia는 안에서 Kat을 찾아준 Lucia에게 감사를 표합니다.</span></li><li><span><b>루시아와 함께 춤을 춰보세요</b> — 댄스 플로어로 이동하세요. 감각을 위해 표시된 버튼을 누르십시오.</span></li><li><span><b>Mattia와 함께 당구를 치세요</b> — 조준하고, 뒤로 물러나고, 쏘세요. — Jason이 업무를 시작하면 Mattia는 그의 상사가 그 일을 처리한다고만 말합니다.</span></li><li><span><b>D-Man과의 거래 - 현지인이 주차장으로 이동하는 싸움을 선택합니다</b> — 주먹과 블록으로 끝납니다.</span></li></ol>
+    
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="/assets/missions/coming-home.webp" alt="GTA 6 — Coming Home" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">게임 내 스크린샷</div>
+      <div class="mn">
+        <a href="/ko/mission/if-the-clothes-fit/"><span class="arrow">‹</span><span class="t"><small>이전 임무</small><b>옷이 맞으면</b></span></a>
+        <a href="/ko/mission/buck-me/"><span class="arrow">›</span><span class="t"><small>다음 임무</small><b>벅 미</b></span></a>
+      </div>
+      <a class="all-link" href="/ko/walkthrough/#ch1">← All 마치 천국처럼 missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>미션 정보</h3>
+        <div class="row"><small>장</small><b>01 · 마치 천국처럼</b></div>
+        <div class="row"><small>아니요.</small><b>12 / 23</b></div>
+        <div class="row"><small>다음으로 플레이 가능</small><b>제이슨 듀발</b></div>
+        <div class="row"><small>위치</small><b>Hamlet 교정, The Rusty Anchor</b></div>
+        <div class="row"><small>유형</small><b>스토리 미션</b></div>
+      </div>
+    </div>
+  </aside>
+</div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>GTA 6 미션 가이드 작동 방식</h2>
+<p>이 페이지에서는 GTA 6 스토리 미션 하나를 자세히 설명합니다. 무엇이 이를 유발하는지, Leonida 지도에서 이 미션이 일어나는지, 무엇이 잠금 해제되는지를 설명합니다. 임무 페이지는 우리 안에 있습니다. <a href="/ko/walkthrough/">전체 스토리 연습</a>, 프롤로그부터 크레딧까지 전체 캠페인을 순서대로 진행합니다.</p>
+<h2>연습 읽기</h2>
+<p>모든 임무 항목은 설정(누가 전화하고 왜 전화하는지), 경로(지역을 먼저 정찰할 수 있도록 지도 링크 포함), 100% 완료를 위해 다시 플레이할 가치가 있는 선택적 목표, 트로피 또는 임무 피드 잠금 해제 등 동일한 기반을 다룹니다. 스토리에 중요한 선택 사항은 존재하는 곳에 표시되므로 결정하기 전에 알 수 있습니다.</p>
+<h2>FAQ</h2>
+<p><b>GTA 6 스토리는 얼마나 되나요?</b> 캠페인은 Vice City, Keys 및 Port Gellhorn에 걸쳐 수십 개의 임무에 걸쳐 진행됩니다. 우리의 연습에서는 권한 메모를 통해 전체 중요 경로를 추적합니다.</p>
+<p><b>임무 선택이 중요합니까?</b> 미션이 분기되는 경우 연습을 통해 플래그와 다운스트림 변경 사항이 표시되므로 첫 번째 실행을 망치지 않고 반대편을 다시 플레이할 수 있습니다.</p>
+<ul>
+<li><a href="/ko/walkthrough/">전체 GTA 6 스토리 둘러보기</a></li>
+<li><a href="/ko/map/">대화형 Leonida 지도</a></li>
+<li><a href="/ko/trophies/">트로피 로드맵</a></li>
+<li><a href="/ko/cheats/">치트 코드 — 총 61개 입력</a></li>
+</ul>
+<p class="sx-note">GTA VI Guide는 비공식 팬 프로젝트입니다. <a href="/ko/about/">페이지 소개</a> 그리고 <a href="/ko/contact/">연락처 페이지</a> 우리가 누구인지.</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/ko/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>Grand Theft Auto VI 비공식 팬 가이드. 플레이어가 플레이어를 위해 만들었습니다 — 네온, 아스팔트, 그리고 다소 의심스러운 선택들.</p></div><div class="foot"><h4>가이드</h4><ul><li><a href="/ko/walkthrough/">스토리 공략</a></li><li><a href="/ko/cheats/">치트 코드</a></li><li><a href="/ko/money/">돈벌이 가이드</a></li><li><a href="/ko/garage/">차량 데이터베이스</a></li><li><a href="/ko/animals/">GTA 6 동물</a></li><li><a href="/ko/weapons/">GTA 6 무기</a></li><li><a href="/ko/map/">인터랙티브 맵</a></li></ul></div><div class="foot"><h4>커뮤니티</h4><ul><li><a href="/ko/news/">뉴스</a></li><li><a href="/ko/about/">소개</a></li><li><a href="/ko/#top">최우선 수배</a></li><li><a href="/ko/contact/">제보하기</a></li></ul></div><div class="foot"><h4>차량</h4><ul><li><a href="/ko/category/?cat=standout-vehicle">특별 차량</a></li><li><a href="/ko/category/?cat=Cars">자동차</a></li><li><a href="/ko/category/?cat=Motorcycles%20%26%20Other">오토바이</a></li><li><a href="/ko/category/?cat=Watercraft">보트</a></li></ul></div><div class="foot"><h4>법적 고지</h4><ul><li><a href="/ko/privacy/">개인정보 처리방침</a></li><li><a href="/ko/terms/">이용약관</a></li><li><a href="/ko/credits/">크레딧 및 출처</a></li><li><a href="/ko/contact/">문의하기</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE는 팬이 만든 비공식 프로젝트입니다. Rockstar Games 또는 Take-Two Interactive와 제휴·승인·연결 관계가 없습니다. GTA, Grand Theft Auto 및 관련 상표는 각 소유자에게 있습니다. 차량 데이터는 게임 내 Progress 메뉴와 커뮤니티 카탈로그를 바탕으로 하며, 설명은 직접 작성했습니다.</p><p>© 2026 GTA VI Guide. 무단 전재 및 재배포를 금합니다. Vice Beach에서 ♥을 담아 제작.</p></div></div></footer>
+
+<script src="/data/walkthrough.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function renderMission(){
+const qps = new URLSearchParams(location.search);
+/* Static mission pages live at /mission/<id>/ (and /<lang>/mission/<id>/), so
+   the id can come from the path as well as the old ?id= query. */
+const pathId = (location.pathname.match(/\/mission\/([^\/]+)\/?$/) || [])[1];
+const id = qps.get('id') || (pathId ? decodeURIComponent(pathId) : '');
+/* Language pages carry <base href="/">, so mission links must be absolute. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const murl = mid => `${LP ? '/' + LP : ''}/mission/${encodeURIComponent(mid)}/`;
+const idx = WALKTHROUGH.findIndex(m=>m.id===id);
+const m = idx>=0 ? WALKTHROUGH[idx] : WALKTHROUGH[0];
+const ch = CHAPTERS.find(c=>c.n===m.ch) || CHAPTERS[0];
+const numInCh = WALKTHROUGH.slice(0, WALKTHROUGH.indexOf(m)).filter(x=>x.ch===m.ch).length + 1;
+
+/* On the static path-style page the title/description were already rendered
+   with the localised mission name — do not overwrite them with the English
+   template string. */
+if (!pathId) {
+  const tt = (window.GTA6_DICT && window.GTA6_DICT[m.title]) || m.title;
+  const sd = (window.GTA6_DICT && window.GTA6_DICT[m.setup]) || m.setup || '';
+  document.title = tt + ' — GTA 6 Mission Walkthrough & Objectives | GTA VI Guide';
+  document.querySelector('meta[name="description"]').content = tt + ': ' + sd.slice(0,155);
+  /* Old ?id= URLs stay reachable but point search engines at the static page
+     so the two copies do not compete. */
+  if (idx >= 0) {
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.href = 'https://gta6lore.com' + murl(m.id);
+    const og = document.querySelector('meta[property="og:url"]');
+    if (og) og.content = 'https://gta6lore.com' + murl(m.id);
+  }
+}
+document.getElementById('crumbCh').textContent = ch.name;
+document.getElementById('crumbName').textContent = m.title;
+
+const steps = m.steps.map(s=>{
+  /* Translate the whole step first, then split it: the runtime dictionary
+     stores complete steps, so splitting the English source left the bold
+     title and the detail as two unmatchable fragments. Machine translation
+     often turns the " — " separator into a full stop, so fall back to the
+     first sentence break to keep the bold lead-in. */
+  const full = (window.GTA6_DICT && window.GTA6_DICT[s]) || s;
+  let parts = full.split(/\s*[—–]\s*/);
+  let sentence = false;
+  if (parts.length < 2) {
+    parts = full.split(/(?<=[.!?。！？])\s+/);
+    sentence = parts.length > 1;
+  }
+  let head = parts.shift() || '';
+  if (sentence) head = head.replace(/[.!?。！？]+$/, '');
+  const rest = parts.join(' — ');
+  return `<li><span>${rest?`<b>${esc(head)}</b> — ${esc(rest)}`:esc(head)}</span></li>`;
+}).join('');
+const tip = m.tip?`<div class="mtip"><div><b>Tip:</b> ${esc(m.tip)}</div></div>`:'';
+const img = `/assets/missions/${m.id}.webp`;
+
+const prev = WALKTHROUGH[idx-1], next = WALKTHROUGH[idx+1];
+const mnLink = (t,dir)=>t
+  ? `<a href="${murl(t.id)}"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>${esc(t.title)}</b></span></a>`
+  : `<a class="disabled" href="/ko/mission/#"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>—</b></span></a>`;
+
+document.getElementById('mw').innerHTML = `
+  <div class="m-main">
+    <div class="ch-crumb">Chapter ${String(ch.n).padStart(2,'0')} · ${esc(ch.name)} · Mission ${String(numInCh).padStart(2,'0')}</div>
+    <h1 class="m-title">${esc(m.title)}<span class="en">${esc(m.teaser||'')}</span></h1>
+    <div class="m-badges">
+      <span>${m.opt?'Optional':'Main story'}</span>
+      <span>${esc((m.played||'').replace(/ & /g,' + '))}</span>
+    </div>
+    <div class="lead-caption">What happens</div>
+    <p class="setup-text">${esc(m.setup)}</p>
+    <h2 class="sec-h">Walkthrough steps</h2>
+    <ol class="steps">${steps}</ol>
+    ${tip}
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="${img}" alt="GTA 6 — ${esc(m.title)}" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">In-game screenshot</div>
+      <div class="mn">
+        ${mnLink(prev,'prev')}
+        ${mnLink(next,'next')}
+      </div>
+      <a class="all-link" href="/ko/walkthrough/#ch${ch.n}">← All ${esc(ch.name)} missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>Mission info</h3>
+        <div class="row"><small>Chapter</small><b>${String(ch.n).padStart(2,'0')} · ${esc(ch.name)}</b></div>
+        <div class="row"><small>No.</small><b>${String(numInCh).padStart(2,'0')} / ${WALKTHROUGH.filter(x=>x.ch===m.ch).length}</b></div>
+        <div class="row"><small>Playable as</small><b>${esc((m.played||'').replace(/ & /g,', '))}</b></div>
+        <div class="row"><small>Location</small><b>${esc(m.where||'—')}</b></div>
+        <div class="row"><small>Type</small><b>${m.opt?'Optional':'Story mission'}</b></div>
+      </div>
+    </div>
+  </aside>
+`;
+}
+/* The runtime dictionary loads with defer, i.e. after this inline script —
+   waiting for DOMContentLoaded means window.GTA6_DICT is already populated. */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderMission);
+else renderMission();
+</script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+<!-- i18n:dicts -->
+<script src="/ko/dict-walkthrough.js" defer=""></script>
+<script src="/ko/dict.js" defer=""></script>
+<!-- /i18n:dicts -->
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ 이동 · ↵ 구매 · esc 닫기 0 건너편</span><span class="srch-brand">GTA VI Guide 검색</span></div></div></body></html>

@@ -44,7 +44,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide">
 <meta property="og:description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
-<meta property="og:image" content="assets/home-map-preview.jpg">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GTA 6 Vehicle Database — Stats, Prices &amp; Locations | GTA VI Guide">
 <meta name="twitter:description" content="In-game stats, location and details for a GTA 6 vehicle — speed, acceleration, handling and strength from the Progress menu.">
@@ -78,17 +78,205 @@
 <!-- GA4 / Google tag -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
 <script>
+/* Build a crawlable static category URL from a category id (language-aware). */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  return (L==='en'?'':'/'+L)+'/category/'+encodeURIComponent(s)+'/';
+}
+</script>
+<script>
   window.dataLayer=window.dataLayer||[];
   function gtag(){dataLayer.push(arguments);}
   gtag('js',new Date());
   gtag('config','GTM-NDMCTJ49');
 </script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/vehicle">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/vehicle/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/vehicle/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/vehicle/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/vehicle/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/vehicle/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/vehicle/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/vehicle/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/vehicle">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/vehicle">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
 </head>
 <body>
 <div id="siteHeader"></div>
 
 <main class="container" id="mainContent">
-  <div class="crumbs"><a href="index.html">Home</a><span>›</span><a href="garage.html">The Leonida Garage</a><span>›</span><a href="#" id="crumbCat">Vehicles</a><span>›</span><span id="crumbName">Vehicle</span></div>
+  <div class="crumbs"><a href="/">Home</a><span>›</span><a href="/garage">The Leonida Garage</a><span>›</span><a href="#" id="crumbCat">Vehicles</a><span>›</span><span id="crumbName">Vehicle</span></div>
 
   <div class="detail-wrap" id="detail"></div>
 
@@ -99,34 +287,44 @@
     <h2>About the GTA 6 vehicles database</h2>
     <p>Every vehicle page shows the in-game stat scores from the Progress menu — speed, acceleration, road handling, off-road handling and strength — plus its class, maker and every recorded spawn location on the interactive map. Standout builds also list their themed set and how to discover them.</p>
     <ul class="v-links">
-      <li><a href="garage.html">Back to the full vehicles database — 574 rides</a></li>
-      <li><a href="map.html?cats=standout-vehicle">Standout vehicle spawns on the interactive map</a></li>
-      <li><a href="cheats.html">Cheat codes — all 61 inputs</a></li>
+      <li><a href="/garage">Back to the full vehicles database — 574 rides</a></li>
+      <li><a href="/map?cats=standout-vehicle">Standout vehicle spawns on the interactive map</a></li>
+      <li><a href="/cheats">Cheat codes — all 61 inputs</a></li>
     </ul>
-    <p class="v-srcnote">GTA VI Guide is an unofficial fan project — see our <a href="about.html">About page</a> and <a href="contact.html">Contact page</a> for who we are.</p>
+    <p class="v-srcnote">GTA VI Guide is an unofficial fan project — see our <a href="/about">About page</a> and <a href="/contact">Contact page</a> for who we are.</p>
   </div>
 </main>
 
 <div id="siteFooter"></div>
 
 <script src="data/standout.js"></script>
-<script src="data/all-vehicles.js"></script>
 <script src="data/garage-vehicles.js"></script>
-<script src="assets/page-shell.js"></script>
+<script src="assets/page-shell.js?v=20261211c"></script>
 <script>
 PageShell.mount('Vehicles');
 
 const qps = new URLSearchParams(location.search);
-const id = qps.get('id') || '';
+/* Static per-vehicle pages live at /vehicle/<slug>/ and /<lang>/vehicle/<slug>/.
+   Garage ids contain a slash ("vehicle-heatmap/365"); the slug flattens it to
+   a dash, so turn it back here. */
+const pathSlug = (location.pathname.match(/\/vehicle\/([^\/]+)\/?$/) || [])[1];
+const pathId = pathSlug
+  ? decodeURIComponent(pathSlug).replace(/^(vehicle-heatmap)-(\d+)$/, '$1/$2')
+  : '';
+const id = qps.get('id') || pathId;
 const isGarage = qps.get('src') === 'garage' || id.indexOf('vehicle-heatmap/') === 0;
-const isStd = !isGarage && (qps.get('src') === 'standout' || STANDOUTS.some(x=>x.id===id));
+const isStd = !isGarage;  /* only two rosters remain: standout + garage */
+
+/* Language prefix + canonical vehicle path, for links that must not fall back
+   to the English tree (language pages carry <base href="/">). */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const vslug = vid => String(vid).replace(/\//g, '-');
+const VURL = vid => (LP ? '/' + LP : '') + '/vehicle/' + encodeURIComponent(vslug(vid)) + '/';
 
 // Source priority: garage > standout > all-vehicles
 const v = isGarage
   ? (GARAGE_VEHICLES.find(x=>x.id===id) || GARAGE_VEHICLES[0])
-  : isStd
-    ? (STANDOUTS.find(x=>x.id===id) || STANDOUTS[0])
-    : (ALL_VEHICLES.find(x=>x.id===id) || ALL_VEHICLES[0]);
+  : (STANDOUTS.find(x=>x.id===id) || STANDOUTS[0]);
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 
@@ -137,20 +335,26 @@ const crumbCat = document.getElementById('crumbCat');
 if (isGarage){
   const catMeta = GARAGE_CATS.find(c=>c.id===v.cat);
   const sub = v.sub && v.sub!=='all' ? '&sub=' + encodeURIComponent(v.sub) : '';
-  crumbCat.href = 'category.html?cat=' + encodeURIComponent(v.cat) + sub;
+  crumbCat.href = catURL(v.cat) + sub;
   crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
 } else if (isStd){
-  crumbCat.href = 'category.html?cat=standout-vehicle';
+  crumbCat.href = '/category/standout-vehicle/';
   crumbCat.textContent = 'Standout Vehicles';
 } else {
-  const CAT_URL = c => 'category.html?cat=' + encodeURIComponent(c==='Standout'?'standout-vehicle':c);
+  const CAT_URL = c => catURL(c==='Standout'?'standout-vehicle':c);
   crumbCat.href = CAT_URL(v.cat);
   crumbCat.textContent = v.catName || v.cat;
 }
 document.getElementById('crumbName').textContent = v.name;
-document.title = v.name + ' — GTA 6 ' + (v.cls || v.grp || 'Vehicle') + ' Stats & Locations | GTA VI Guide';
-document.querySelector('meta[name="description"]').content =
-  'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.';
+/* On the static path page the head was already written with the localised
+   name — leave it alone. The old ?id= URL still gets the runtime title. */
+if (!pathSlug) {
+  document.title = v.name + ' — GTA 6 ' + (v.cls || v.grp || 'Vehicle') + ' Stats & Locations | GTA VI Guide';
+  document.querySelector('meta[name="description"]').content =
+    'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.';
+  const canon = document.querySelector('link[rel="canonical"]');
+  if (canon && id) canon.href = 'https://gta6lore.com' + VURL(v.id);
+}
 document.getElementById('relTitle').textContent = (isGarage ? (v.grp||v.sub||'vehicles') : (v.cls||v.grp||'vehicles')).toLowerCase();
 
 // Per-vehicle JSON-LD (schema.org Car) — injected at render time
@@ -162,7 +366,7 @@ document.getElementById('relTitle').textContent = (isGarage ? (v.grp||v.sub||'ve
     "brand": { "@type": "Brand", "name": v.maker || 'Unknown maker' },
     "model": v.name,
     "vehicleType": String(v.cls || v.grp || 'Vehicle'),
-    "url": location.origin + '/vehicle.html?id=' + encodeURIComponent(id) + (isGarage ? '&src=garage' : '&src=standout'),
+    "url": location.origin + VURL(v.id),
     "image": v.img ? new URL(v.img, location.origin).href : undefined,
     "description": 'GTA 6 ' + v.name + ' (' + (v.maker || 'Unknown maker') + '): in-game speed, acceleration, handling and strength stats, price and every recorded spawn location on the Leonida map.'
   };
@@ -267,11 +471,16 @@ if (isGarage){
   factsHTML = `<div class="fact-grid">${facts.map(([k,val])=>`<div class="fact"><small>${esc(k)}</small><b>${esc(val)}</b></div>`).join('')}</div>`;
 }
 
-const imgSrc = v.img || '';
+/* data files store image paths relative to the site root ("assets/veh-full/x.webp").
+   On the static pages the document carries <base href="/<lang>/">, so they must be
+   made root-absolute or every vehicle image 404s. */
+const IMG = p => (!p ? '' : (/^https?:|^\//.test(p) ? p : '/' + p));
+
+const imgSrc = IMG(v.img);
 const mapLink = isGarage
-  ? `<a class="map-link cta" href="map.html?heatitem=${encodeURIComponent(v.id)}">📍 View spawn heatmap →</a>`
+  ? `<a class="map-link cta" href="/map?heatitem=${encodeURIComponent(v.id)}">📍 View spawn heatmap →</a>`
   : isStd
-    ? `<a class="map-link" href="map.html?focus=${encodeURIComponent(v.id)}">📍 Find it on the interactive map →</a>`
+    ? `<a class="map-link" href="/map?focus=${encodeURIComponent(v.id)}">📍 Find it on the interactive map →</a>`
     : '';
 
 document.getElementById('detail').innerHTML = `
@@ -308,15 +517,13 @@ if (isGarage){
   rel = STANDOUTS.filter(x=>x.id!==v.id && (x.cls===v.cls || x.set===v.set)).slice(0,8);
   if(!rel.length) rel = STANDOUTS.filter(x=>x.id!==v.id && x.group===v.group).slice(0,8);
 } else {
-  rel = ALL_VEHICLES.filter(x=>x.id!==v.id && (x.cls===v.cls || x.grp===v.grp)).slice(0,8);
-  if(!rel.length) rel = ALL_VEHICLES.filter(x=>x.id!==v.id && x.cat===v.cat).slice(0,8);
+  rel = STANDOUTS.filter(x=>x.id!==v.id && (x.cls===v.cls || x.set===v.set)).slice(0,8);
+  if(!rel.length) rel = STANDOUTS.filter(x=>x.id!==v.id && x.group===v.group).slice(0,8);
 }
 document.getElementById('related').innerHTML = rel.map(x=>{
-  const href = isGarage
-    ? `vehicle.html?id=${encodeURIComponent(x.id)}&src=garage`
-    : isStd ? `vehicle.html?id=${encodeURIComponent(x.id)}&src=standout` : `vehicle.html?id=${encodeURIComponent(x.id)}`;
+  const href = VURL(x.id);
   const sp = x.stats && x.stats.Speed;
-  const img = x.img || '';
+  const img = IMG(x.img);
   return `<a class="card" href="${href}">
     <div class="thumb">${img?`<img src="${img}" alt="${esc(x.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(isGarage?(x.grp||x.sub||'Vehicle'):(x.cls||'Vehicle'))}</span></div>
     <div class="body"><span class="maker">${esc(isGarage?(x.grp||''):(x.maker||''))}</span><h3>${esc(x.name)}</h3>
@@ -324,6 +531,6 @@ document.getElementById('related').innerHTML = rel.map(x=>{
   </a>`;
 }).join('');
 </script>
-<script src="assets/search.js" defer></script>
+<script src="assets/search.js?v=20261211d" defer></script>
 </body>
 </html>

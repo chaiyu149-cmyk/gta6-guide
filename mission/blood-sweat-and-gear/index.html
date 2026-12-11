@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Lucia keeps building her way into Kordell's crew the only way that works: training with Nate at Ajax Gym until the crew stops seeing an outsider.">
+<meta name="theme-color" content="#0a0a12">
+<title>Blood Sweat and Gear | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/mission/blood-sweat-and-gear/">>
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  body{overflow-anchor:none}
+  .mw{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:2.6rem;padding:2.2rem 0 1rem;align-items:start}
+  .m-main{min-width:0}
+  .ch-crumb{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:.6rem 0 .5rem}
+  .m-title{font-family:var(--font-display);font-size:clamp(2.1rem,5vw,3.3rem);font-weight:400;text-transform:uppercase;line-height:1.06;letter-spacing:.01em;color:var(--text)}
+  .m-title .en{display:block;font-family:var(--font-chakra,var(--font-body));color:var(--muted);font-size:.42em;letter-spacing:.04em;text-transform:none;margin-top:.55rem;font-weight:500}
+  .m-badges{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.4rem}
+  .m-badges span{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:.3rem .65rem;border-radius:100px;border:1px solid var(--line-2);color:var(--muted)}
+  .m-badges span.opt{border-color:rgba(160,107,255,.45);color:#c9b3ff;background:rgba(160,107,255,.1)}
+  .lead-caption{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);font-weight:700;margin:1.6rem 0 .6rem}
+  .setup-text{font-size:1rem;line-height:1.85;color:#d9dcec;margin:0 0 1.8rem;max-width:760px}
+  .sec-h{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700;margin:2rem 0 1.1rem;display:flex;align-items:center;gap:.7rem}
+  .sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+  .steps{list-style:none;counter-reset:st;display:grid;gap:1.05rem;margin:0;padding:0}
+  .steps li{counter-increment:st;display:flex;gap:1rem;align-items:flex-start;font-size:.98rem;line-height:1.75;color:#d9dcec}
+  .steps li::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:rgba(255,77,166,.13);border:1px solid rgba(255,77,166,.45);color:var(--pink);display:grid;place-items:center;font-size:.8rem;font-weight:700;font-family:var(--font-display);margin-top:2px}
+  .steps li b{color:#fff;font-weight:600}
+  .mtip{display:flex;gap:.8rem;align-items:flex-start;background:rgba(255,210,74,.07);border:1px solid rgba(255,210,74,.3);border-left:3px solid var(--gold);border-radius:10px;padding:.9rem 1rem;font-size:.86rem;color:#ffe9ad;line-height:1.7;margin:1.8rem 0 0}
+  .mtip b{color:#fff}
+
+  .side{position:sticky;top:82px}
+  .shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0d0d16;aspect-ratio:16/9}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .shot-cap{font-size:.62rem;color:var(--muted-2);letter-spacing:.06em;margin-top:.5rem;text-align:center}
+  .info{margin-top:1.4rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+  .info h3{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin:0 0 .9rem;font-weight:700}
+  .info .row{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .info .row:last-child{border-bottom:0}
+  .info .row small{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);flex:none}
+  .info .row b{font-size:.8rem;color:var(--text);font-weight:600;text-align:right}
+  .info .row b a{color:var(--cyan);text-decoration:none}
+  .info .row b a:hover{text-decoration:underline}
+  .mn{display:flex;flex-direction:column;gap:.55rem;margin-top:1.3rem}
+  .mn a{display:flex;align-items:center;gap:.7rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;text-decoration:none;color:var(--text);transition:.15s}
+  .mn a:hover{border-color:var(--pink);background:rgba(255,77,166,.06)}
+  .mn a.disabled{opacity:.35;pointer-events:none}
+  .mn a .arrow{font-family:var(--font-display);font-size:1.1rem;color:var(--pink);flex:none;width:1.1rem;text-align:center}
+  .mn a .t{min-width:0}
+  .mn a .t small{display:block;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .mn a .t b{display:block;font-size:.82rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .all-link{display:inline-block;margin-top:1.4rem;font-size:.78rem;color:var(--cyan);text-decoration:none}
+  .all-link:hover{text-decoration:underline}
+
+  @media(max-width:960px){
+    .mw{grid-template-columns:1fr;gap:1.4rem}
+    .side{position:static;display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:start}
+    .side .media-col{grid-column:1/2}
+    .side .info-col{grid-column:2/3}
+  }
+  @media(max-width:640px){
+    .mw{padding-top:1.4rem}
+    .side{display:block}
+    .steps li{font-size:.92rem}
+    .setup-text{font-size:.94rem}
+  }
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blood Sweat and Gear">>
+<meta property="og:description" content="Lucia keeps building her way into Kordell's crew the only way that works: training with Nate at Ajax Gym until the crew stops seeing an outsider.">>
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Mission Walkthroughs — Story Guide by Chapter | GTA VI Guide">
+<meta name="twitter:description" content="GTA 6 mission walkthrough with full plot recap and step-by-step objectives.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://gta6lore.com/mission#webpage",
+      "url": "https://gta6lore.com/mission",
+      "name": "GTA 6 Mission Walkthroughs — Story Guide by Chapter",
+      "description": "GTA 6 mission walkthrough with full plot recap and step-by-step objectives.",
+      "isPartOf": {
+        "@id": "https://gta6lore.com/#website"
+      },
+      "about": {
+        "@id": "https://gta6lore.com/#videogame"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/mission#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://gta6lore.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Story Walkthrough",
+          "item": "https://gta6lore.com/walkthrough"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mission guide"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/mission/blood-sweat-and-gear/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/mission/blood-sweat-and-gear/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/mission/blood-sweat-and-gear/">>
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/" class="brand" aria-label="GTA VI Guide home"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="Main"><ul><li><a href="/#guides" class="active">Guides</a></li><li><a href="/map">Interactive Map</a></li><li><a href="/garage">Vehicles</a></li><li><a href="/weapons">Weapons</a></li><li><a href="/cheats">Cheats</a></li><li><a href="/news">News</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="Search…" aria-label="Search" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="container">
+  <div class="crumbs"><a href="/">Home</a><span>›</span><a href="/walkthrough">Walkthrough</a><span>›</span><a href="/walkthrough" id="crumbCh">Vice City, Baby</a><span>›</span><span id="crumbName">Blood Sweat and Gear</span></div>
+  <div class="mw" id="mw">
+  <div class="m-main">
+    <div class="ch-crumb">Chapter 04 · Vice City, Baby · Mission 17</div>
+    <h1 class="m-title">Blood Sweat and Gear<span class="en">One more rep for the crew’s trust</span></h1>
+    <div class="m-badges">
+      <span>Main story</span>
+      <span>Lucia Caminos</span>
+    </div>
+    <div class="lead-caption">What happens</div>
+    <p class="setup-text">Lucia keeps building her way into Kordell's crew the only way that works: training with Nate at Ajax Gym until the crew stops seeing an outsider.</p>
+    <h2 class="sec-h">Walkthrough steps</h2>
+    <ol class="steps"><li><span><b>Meet Nate at the gym</b> — Another session on the floor with the bodybuilder.</span></li><li><span><b>Push through the workout</b> — Timed lift prompts between conversations.</span></li><li><span><b>Collect the gossip</b> — Nate talks freely about the crew between sets.</span></li><li><span><b>Leave unnoticed</b> — Walk out as one of them.</span></li></ol>
+    
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="/assets/missions/blood-sweat-and-gear.webp" alt="GTA 6 — Blood Sweat and Gear" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">In-game screenshot</div>
+      <div class="mn">
+        <a href="/mission/adventures-in-babysitting/"><span class="arrow">‹</span><span class="t"><small>Previous mission</small><b>Adventures in Babysitting</b></span></a>
+        <a href="/mission/fresh-evidence/"><span class="arrow">›</span><span class="t"><small>Next mission</small><b>Fresh Evidence</b></span></a>
+      </div>
+      <a class="all-link" href="/walkthrough#ch4">← All Vice City, Baby missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>Mission info</h3>
+        <div class="row"><small>Chapter</small><b>04 · Vice City, Baby</b></div>
+        <div class="row"><small>No.</small><b>17 / 28</b></div>
+        <div class="row"><small>Playable as</small><b>Lucia Caminos</b></div>
+        <div class="row"><small>Location</small><b>Ajax Gym</b></div>
+        <div class="row"><small>Type</small><b>Story mission</b></div>
+      </div>
+    </div>
+  </aside>
+</div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>How this GTA 6 mission guide works</h2>
+<p>This page breaks down a single GTA 6 story mission — what triggers it, where it happens on the Leonida map, and what it unlocks. Mission pages sit inside our <a href="/walkthrough">full story walkthrough</a>, which walks the whole campaign in order from the prologue to the credits.</p>
+<h2>Reading the walkthrough</h2>
+<p>Every mission entry covers the same ground: the setup (who calls you and why), the route (with map links so you can scout the area first), optional objectives worth replaying for 100% completion, and the trophies or unlocks the mission feeds. Story-critical choices are flagged where they exist, so you know before you commit.</p>
+<h2>FAQ</h2>
+<p><b>How long is the GTA 6 story?</b> The campaign spans dozens of missions across Vice City, the Keys and Port Gellhorn — our walkthrough tracks the full critical path with per-mission notes.</p>
+<p><b>Do mission choices matter?</b> Where a mission branches, the walkthrough flags it and what changes downstream, so you can replay the other side without spoiling the first run.</p>
+<ul>
+<li><a href="/walkthrough">Full GTA 6 story walkthrough</a></li>
+<li><a href="/map">Interactive Leonida map</a></li>
+<li><a href="/trophies">Trophy roadmaps</a></li>
+<li><a href="/cheats">Cheat codes — all 61 inputs</a></li>
+</ul>
+<p class="sx-note">GTA VI Guide is an unofficial fan project — see our <a href="/about">About page</a> and <a href="/contact">Contact page</a> for who we are.</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>The unofficial fan guide to Grand Theft Auto VI. Built by players, for players — with neon, grit and questionable decisions.</p></div><div class="foot"><h4>Guides</h4><ul><li><a href="/walkthrough">Story Walkthrough</a></li><li><a href="/cheats">Cheat Codes</a></li><li><a href="/money">Money Guide</a></li><li><a href="/garage">Vehicles Database</a></li><li><a href="/animals">GTA 6 Animals</a></li><li><a href="/weapons">GTA 6 Weapons</a></li><li><a href="/map">Interactive Map</a></li></ul></div><div class="foot"><h4>Community</h4><ul><li><a href="/news">News</a></li><li><a href="/about">About Us</a></li><li><a href="/#top">Most Wanted</a></li><li><a href="/contact">Submit a Tip</a></li></ul></div><div class="foot"><h4>Vehicles</h4><ul><li><a href="/category/standout-vehicle/">Exceptional</a></li><li><a href="/category/cars/">Cars</a></li><li><a href="/category/moto/">Motorcycles</a></li><li><a href="/category/water/">Watercraft</a></li></ul></div><div class="foot"><h4>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/credits">Credits &amp; Sources</a></li><li><a href="/contact">Contact Us</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE is an unofficial, fan-made project. Not affiliated with, endorsed by, or connected to Rockstar Games or Take-Two Interactive. GTA, Grand Theft Auto, and all related marks are trademarks of their respective owners. Vehicle data sourced from in-game Progress menu and community catalogs; descriptions written in our own words.</p><p>© 2026 GTA VI Guide. All rights reserved. Made with ♥ in Vice Beach.</p></div></div></footer>
+
+<script src="data/walkthrough.js"></script>
+<script src="/assets/page-shell.js?v=20261211c"></script>
+<script>
+PageShell.mount('Guides');
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function renderMission(){
+const qps = new URLSearchParams(location.search);
+/* Static mission pages live at /mission/<id>/ (and /<lang>/mission/<id>/), so
+   the id can come from the path as well as the old ?id= query. */
+const pathId = (location.pathname.match(/\/mission\/([^\/]+)\/?$/) || [])[1];
+const id = qps.get('id') || (pathId ? decodeURIComponent(pathId) : '');
+/* Language pages carry , so mission links must be absolute. */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const murl = mid => `${LP ? '/' + LP : ''}/mission/${encodeURIComponent(mid)}/`;
+const idx = WALKTHROUGH.findIndex(m=>m.id===id);
+const m = idx>=0 ? WALKTHROUGH[idx] : WALKTHROUGH[0];
+const ch = CHAPTERS.find(c=>c.n===m.ch) || CHAPTERS[0];
+const numInCh = WALKTHROUGH.slice(0, WALKTHROUGH.indexOf(m)).filter(x=>x.ch===m.ch).length + 1;
+
+/* On the static path-style page the title/description were already rendered
+   with the localised mission name — do not overwrite them with the English
+   template string. */
+if (!pathId) {
+  const tt = (window.GTA6_DICT && window.GTA6_DICT[m.title]) || m.title;
+  const sd = (window.GTA6_DICT && window.GTA6_DICT[m.setup]) || m.setup || '';
+  document.title = tt + ' — GTA 6 Mission Walkthrough & Objectives | GTA VI Guide';
+  document.querySelector('meta[name="description"]').content = tt + ': ' + sd.slice(0,155);
+  /* Old ?id= URLs stay reachable but point search engines at the static page
+     so the two copies do not compete. */
+  if (idx >= 0) {
+    const canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.href = 'https://gta6lore.com' + murl(m.id);
+    const og = document.querySelector('meta[property="og:url"]');
+    if (og) og.content = 'https://gta6lore.com' + murl(m.id);
+  }
+}
+document.getElementById('crumbCh').textContent = ch.name;
+document.getElementById('crumbName').textContent = m.title;
+
+const steps = m.steps.map(s=>{
+  /* Translate the whole step first, then split it: the runtime dictionary
+     stores complete steps, so splitting the English source left the bold
+     title and the detail as two unmatchable fragments. Machine translation
+     often turns the " — " separator into a full stop, so fall back to the
+     first sentence break to keep the bold lead-in. */
+  const full = (window.GTA6_DICT && window.GTA6_DICT[s]) || s;
+  let parts = full.split(/\s*[—–]\s*/);
+  let sentence = false;
+  if (parts.length < 2) {
+    parts = full.split(/(?<=[.!?。！？])\s+/);
+    sentence = parts.length > 1;
+  }
+  let head = parts.shift() || '';
+  if (sentence) head = head.replace(/[.!?。！？]+$/, '');
+  const rest = parts.join(' — ');
+  return `<li><span>${rest?`<b>${esc(head)}</b> — ${esc(rest)}`:esc(head)}</span></li>`;
+}).join('');
+const tip = m.tip?`<div class="mtip"><div><b>Tip:</b> ${esc(m.tip)}</div></div>`:'';
+const img = `/assets/missions/${m.id}.webp`;
+
+const prev = WALKTHROUGH[idx-1], next = WALKTHROUGH[idx+1];
+const mnLink = (t,dir)=>t
+  ? `<a href="${murl(t.id)}"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>${esc(t.title)}</b></span></a>`
+  : `<a class="disabled" href="#"><span class="arrow">${dir==='prev'?'‹':'›'}</span><span class="t"><small>${dir==='prev'?'Previous mission':'Next mission'}</small><b>—</b></span></a>`;
+
+document.getElementById('mw').innerHTML = `
+  <div class="m-main">
+    <div class="ch-crumb">Chapter ${String(ch.n).padStart(2,'0')} · ${esc(ch.name)} · Mission ${String(numInCh).padStart(2,'0')}</div>
+    <h1 class="m-title">${esc(m.title)}<span class="en">${esc(m.teaser||'')}</span></h1>
+    <div class="m-badges">
+      <span>${m.opt?'Optional':'Main story'}</span>
+      <span>${esc((m.played||'').replace(/ & /g,' + '))}</span>
+    </div>
+    <div class="lead-caption">What happens</div>
+    <p class="setup-text">${esc(m.setup)}</p>
+    <h2 class="sec-h">Walkthrough steps</h2>
+    <ol class="steps">${steps}</ol>
+    ${tip}
+  </div>
+  <aside class="side">
+    <div class="media-col">
+      <div class="shot"><img src="${img}" alt="GTA 6 — ${esc(m.title)}" loading="lazy" onerror="this.style.display='none'"></div>
+      <div class="shot-cap">In-game screenshot</div>
+      <div class="mn">
+        ${mnLink(prev,'prev')}
+        ${mnLink(next,'next')}
+      </div>
+      <a class="all-link" href="/walkthrough#ch${ch.n}">← All ${esc(ch.name)} missions</a>
+    </div>
+    <div class="info-col">
+      <div class="info">
+        <h3>Mission info</h3>
+        <div class="row"><small>Chapter</small><b>${String(ch.n).padStart(2,'0')} · ${esc(ch.name)}</b></div>
+        <div class="row"><small>No.</small><b>${String(numInCh).padStart(2,'0')} / ${WALKTHROUGH.filter(x=>x.ch===m.ch).length}</b></div>
+        <div class="row"><small>Playable as</small><b>${esc((m.played||'').replace(/ & /g,', '))}</b></div>
+        <div class="row"><small>Location</small><b>${esc(m.where||'—')}</b></div>
+        <div class="row"><small>Type</small><b>${m.opt?'Optional':'Story mission'}</b></div>
+      </div>
+    </div>
+  </aside>
+`;
+}
+/* The runtime dictionary loads with defer, i.e. after this inline script —
+   waiting for DOMContentLoaded means window.GTA6_DICT is already populated. */
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderMission);
+else renderMission();
+</script>
+<script src="/assets/search.js?v=20261211d" defer=""></script>
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ navigate · ↵ open · esc close</span><span class="srch-brand">GTA VI Guide search</span></div></div></body></html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rockstars zweiter GTA 6-Patch, Title Update 930.087.001, behebt 117 Fehler: Story-Blocker in jedem Kapitel, eingefrorenes Wetter, Abstürze, schwarze Bildschirme und ein Xbox Quick Resume-Exploit. Vollständige Aufschlüsselung der Änderungen, der Downloadgrößen und der Installation.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Patch 930.087.001 – 117 Korrekturen, Story-Blocker beseitigt | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/de/news-patch-117-fixes/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  .hero-art{max-width:920px;margin:1.6rem auto .4rem;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .hero-art img{width:100%;height:auto;display:block}
+  .hero-art figcaption{font-size:.66rem;color:var(--muted-2);padding:.55rem .9rem;background:var(--panel);letter-spacing:.04em}
+  .meta-row{display:flex;gap:1rem;align-items:center;font-size:.72rem;color:var(--muted-2);letter-spacing:.1em;text-transform:uppercase;margin-top:.8rem;flex-wrap:wrap}
+  .meta-row .tag{font-size:.58rem;letter-spacing:.15em;font-weight:700;padding:.25rem .6rem;border-radius:4px;background:rgba(70,224,138,.16);color:#8fe6b1;border:1px solid rgba(70,224,138,.45);text-transform:uppercase}
+  .article{max-width:760px;margin:0 auto}
+  .article p{font-size:.92rem;color:#d5d8e8;line-height:1.8;margin:1rem 0}
+  .article p b,.article li b{color:#fff}
+  .article h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:2.4rem 0 .4rem;color:var(--text)}
+  .article h2 span{color:var(--green)}
+  .article ul{margin:.8rem 0;padding-left:1.25rem}
+  .article li{font-size:.88rem;color:#d5d8e8;line-height:1.8;margin:.4rem 0}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#ffd8dd;line-height:1.7}
+  .warn b{color:#fff}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#c9f2d9;line-height:1.7}
+  .ok b{color:#fff}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .bignum{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+  .bignum div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+  .bignum b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--green);line-height:1.1}
+  .bignum small{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-top:.35rem;display:block}
+  .fixlist{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+  .fixlist .f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+  .fixlist .f b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:.4rem}
+  .fixlist .f p{font-size:.78rem;color:var(--muted);line-height:1.6;margin:0}
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 2.5rem}
+  .relgrid a{display:flex;flex-direction:column;gap:.3rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;text-decoration:none;transition:.18s}
+  .relgrid a:hover{border-color:var(--green);transform:translateY(-2px)}
+  .relgrid b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400}
+  .relgrid small{font-size:.68rem;color:var(--muted-2)}
+  @media(max-width:980px){.bignum{grid-template-columns:1fr 1fr}.fixlist{grid-template-columns:1fr}.relgrid{grid-template-columns:1fr}}
+  @media(max-width:680px){.bignum{grid-template-columns:1fr 1fr}.article p{font-size:.88rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Patch 930.087.001 – 117 Korrekturen, Story-Blocker beseitigt | GTA VI Guide">
+<meta property="og:description" content="Rockstars zweiter GTA 6-Patch, Title Update 930.087.001, behebt 117 Fehler: Story-Blocker in jedem Kapitel, eingefrorenes Wetter, Abstürze, schwarze Bildschirme und ein Xbox Quick Resume-Exploit. Vollständige Aufschlüsselung der Änderungen, der Downloadgrößen und der Installation.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Patch 930.087.001 – 117 Korrekturen, Story-Blocker beseitigt | GTA VI Guide">
+<meta name="twitter:description" content="Rockstars zweiter GTA 6-Patch, Title Update 930.087.001, behebt 117 Fehler: Story-Blocker in jedem Kapitel, eingefrorenes Wetter, Abstürze, schwarze Bildschirme und ein Xbox Quick Resume-Exploit. Vollständige Aufschlüsselung der Änderungen, der Downloadgrößen und der Installation.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/news-patch-117-fixes#article","headline":"GTA 6 Patch 930.087.001 – 117 Korrekturen, Story-Blocker beseitigt","description":"Rockstars zweiter GTA 6-Patch, Title Update 930.087.001, behebt 117 Fehler: Story-Blocker in jedem Kapitel, eingefrorenes Wetter, Abstürze, schwarze Bildschirme und ein Xbox Quick Resume-Exploit. Vollständige Aufschlüsselung der Änderungen, der Downloadgrößen und der Installation.","mainEntityOfPage":"https://gta6lore.com/de/news-patch-117-fixes/","inLanguage":"de","author":{"@id":"https://gta6lore.com/#org"},"publisher":{"@id":"https://gta6lore.com/#org"}},{"@type":"WebPage","@id":"https://gta6lore.com/news-patch-117-fixes#webpage","url":"https://gta6lore.com/de/news-patch-117-fixes/","name":"GTA 6 Patch 930.087.001 – 117 Korrekturen, Story-Blocker beseitigt","description":"Rockstars zweiter GTA 6-Patch, Title Update 930.087.001, behebt 117 Fehler: Story-Blocker in jedem Kapitel, eingefrorenes Wetter, Abstürze, schwarze Bildschirme und ein Xbox Quick Resume-Exploit. Vollständige Aufschlüsselung der Änderungen, der Downloadgrößen und der Installation.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"de"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/news-patch-117-fixes#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://gta6lore.com/de/"},{"@type":"ListItem","position":2,"name":"Nachrichten"}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/news-patch-117-fixes">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/news-patch-117-fixes/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/news-patch-117-fixes/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/news-patch-117-fixes/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/news-patch-117-fixes/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/news-patch-117-fixes/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/news-patch-117-fixes/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/news-patch-117-fixes/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/news-patch-117-fixes">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/de/news-patch-117-fixes/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><a href="/de/news/">Nachrichten</a><span>›</span><span>Patch 930.087.001</span></div>
+    <div class="kicker">Leonida Versand · Patches</div>
+    <h1>Die zweiten Patch-Korrekturen <span style="color:var(--green)">117 Käfer</span></h1>
+    <p class="lead">Rockstars erster Patch berührte sieben Dinge. Nach elf Tagen in GTA 6 ging das Titel-Update 930.087.001 der großen Liste nach: Story-Missionen, die nicht in jedem Kapitel vorankamen, festgefahrenes Wetter, Abstürze, schwarze Bildschirme – und ein sehr kreativer Xbox-Exploit. Hier finden Sie alles, was sich durch das Update vom 30. November ändert und was nicht.</p>
+    <div class="meta-row"><span class="tag">Patch</span><span>30. November 2026</span><span>·</span><span>5 Minuten gelesen</span><span>·</span><span>Vom GTA VI Guide-Team</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <figure class="hero-art">
+    <img src="/assets/news/patch-117.webp" width="900" height="506" alt="Jason und Lucia fahren nachts durch Vice City" loading="lazy">
+    <figcaption>Illustration: GTA VI Guide · der Reparaturauftrag</figcaption>
+  </figure>
+
+  <div class="article">
+
+    <div class="bignum">
+      <div><b>117</b><small>Totale Korrekturen</small></div>
+      <div><b>30. November</b><small>Erscheinungsdatum</small></div>
+      <div><b>~1 GB</b><small>PS5-Download</small></div>
+      <div><b>2,34 GB</b><small>Xbox-Download</small></div>
+    </div>
+
+    <h2>Die Überschrift: <span>Story-Fortschritt</span> entsperrt</h2>
+    <p>Die Korrekturen, mit denen Rockstar angeführt hat, haben die Spieler daran gehindert, das Spiel zu beenden. <b>Der Fortschritt könnte in jedem Kapitel blockiert werden</b> – Optionaler Missionsfortschritt bleibt hängen, Story-Missionen werden einfach nicht angezeigt. Eine böse Wiederholung: die Mission <b>Komplett versorgt</b> könnte zweimal ausgelöst werden und den Abschluss verweigern; Laut Rockstar wird das Problem jetzt durch einen Neustart des Spiels behoben. Kapitel 3 <b>Charakterwechsel nach „Vermisste Touristen“.</b> Endlich funktioniert der Kartenmarker für <b>Es ist ein Date</b> verschwindet nicht mehr und Jason lässt die Tasche mit Lucias Kleidung nicht mehr mitten in der Mission fallen.</p>
+
+    <h2>Wetter, Zeit und die <span>seltsamste Fehler</span></h2>
+    <p>Das gesamte Erscheinungsbild von GTA 6 hängt von seinem dynamischen Wetter ab – wenn also mehrere Wetterfehler dazu führten, dass der Fortschritt stagnierte oder voranraste, und ein Fehler in Kapitel 2 <b>hat die Tageszeit eingefroren</b> Ganz und gar, ganze Spielsitzungen wurden falsch wiedergegeben. Die sind behoben. Dasselbe gilt für die nicht synchronisierten Audiosignale, die falschen Warnmeldungen zum automatischen Speichern, Abstürze und schwarze Bildschirme, die die Support-Threads der ersten Woche prägten.</p>
+    <ul>
+      <li><b>Xbox Quick Resume-Exploit:</b> Spieler stellten fest, dass eine Änderung der Aktualisierungsrate der Konsole vor dem Neuladen über Quick Resume das Spiel auf instabile 60 fps brachte. Der Fehler bei der Bildrate nach der Wiederaufnahme wurde behoben – Rockstar hat keinen Leistungsmodus hinzugefügt.</li>
+      <li><b>Ich-Perspektive-Sperre:</b> Ein Fehler könnte dazu führen, dass Sie nach der Verwendung des In-Game-Telefons in der Ego-Perspektive stecken bleiben. Auf beiden Konsolen behoben.</li>
+      <li><b>Grafik-Sweeps:</b> In den Notizen werden verschwommene Straßentexturen, Schattenverfälschungen, Flackern, falsche Reflexionen und spät auftauchendes Gras, Wasser und Fahrzeuge mit geringen Details erwähnt.</li>
+      <li><b>Der Rest:</b> Partnerverhalten, Umgebungsbevölkerung, Polizei und das Wanted-System, Geschäfte, Fahrzeuge und die Schnittstelle runden den langen Schwanz der Liste ab.</li>
+    </ul>
+
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>Installieren Sie es vor Ihrer nächsten Sitzung.</b> Auf PS5 sollte das Update automatisch heruntergeladen werden; Ist dies nicht der Fall, markieren Sie das Spiel auf dem Startbildschirm, drücken Sie Optionen und wählen Sie <b>Suchen Sie nach Updates</b>. Auf Xbox finden Sie es unter <b>Spiele und Add-ons verwalten</b>. Der Autosave-Fix kann einen Speicherstand, der nie geschrieben wurde, nicht wiederherstellen – lernen Sie das nicht auf die harte Tour.</div>
+    </div>
+
+    <h2>Was ist das? <span>nicht</span> Tun</h2>
+    <p>Nichts in 930.087.001 fügt Inhalt hinzu. Es gibt keinen Leistungsmodus, keine Änderung der Bildrate, keine neuen Missionen – dies ist ein reiner Reparatur-Patch, und zwar ein großer: Erste Auswertungen zählen etwa 120 Korrekturen, eine zweite Zählung über 100 und Rockstars eigene Notizenliste listet 117 auf. Eine technische Analyse ergab keine Hinweise auf eine visuelle Verschlechterung im Vergleich zu frühem Filmmaterial. Die gesperrte 30-fps-Obergrenze auf allen Konsolen bleibt bestehen – PS5 Pro bleibt die flüssigste Art zu spielen.</p>
+
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4v.01"/></svg>
+      <div><b>Funkstille, erklärt:</b> Am 2. Dezember stellte der Rockstar-Support dies klar <b>Radiosender werden erst nach der Story-Mission „Gone Fishing“ freigeschaltet</b> – Es handelt sich nicht um einen Fehler und es hat nichts mit diesem Patch zu tun. Wenn Ihre Fahrt nach Vice Beach verdächtig ruhig ist, sind Sie erst am Anfang der Geschichte.</div>
+    </div>
+
+    <p>Rockstars erster Patch erschien am 23. November und enthielt sieben Korrekturen für Abstürze, automatische Speicherung und Story-Anrufe. Bei diesem zweiten Teil handelt es sich um die eigentliche Aufräumaktion, und die Geschwindigkeit deutet darauf hin, dass das Studio die Supportkanäle genau beobachtet. Bis zum 5. Dezember wurde noch kein dritter Patch angekündigt – falls einer erscheint, werden wir die Notizen hier oben veröffentlichen.</p>
+
+    <section class="source">
+      <h2>Quellen & Notizen</h2>
+      <p>Patch-Inhalte, Download-Größen und das Wetter/Schnellzusammenfassungsdetails: Offizielle Hinweise des Rockstar-Supports für Titel-Update 930.087.001, 30. November 2026, abgeglichen mit der frühen Berichterstattung zum Patch. Erster Patch (sieben Korrekturen): Rockstar Support, 23. November 2026. Zeitpunkt der Radio-Freischaltung: Rockstar Support, 2. Dezember 2026. Downgrade-Analyse: unabhängige technische Analysen, Anfang Dezember 2026. Die Anzahl der Korrekturen variiert leicht zwischen den Veröffentlichungen (117 pro Rockstar-Notizen, ~120 pro VGC), da einige Einträge mehrere Korrekturen bündeln. Aktueller Stand <strong>5. Dezember 2026</strong>. Inoffizieller Fan-Guide – nicht mit Rockstar Games verbunden.</p>
+    </section>
+
+    <h2 class="sec-title">Behalten <span style="color:var(--green)">Lesen</span></h2>
+    <div class="relgrid">
+      <a href="/de/news-record-launch/"><b>Der Plattenstart</b><small>3,79 Milliarden US-Dollar am ersten Tag, 39 Millionen PS5-Spieler, das Guinness 99</small></a>
+      <a href="/de/cheats/"><b>GTA 6 Cheat-Codes</b><small>Alle 61 D-Pad-Eingaben und Entsperrbedingungen</small></a>
+      <a href="/de/map/"><b>Interaktive Karte</b><small>3.690 Plätze – Banken, Garagen, Sammlerstücke</small></a>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+<h2>Mehr aus dem GTA VI Guide</h2>
+<p>Den Patch selbst testen? Die <a href="/de/map/">interaktive Karte</a> und <a href="/de/secrets/">Ostereierliste</a> decken Sie alles ab, was 1.17 berührt hat.</p>
+<p class="sx-note">GTA VI Guide ist ein inoffizielles Fanprojekt – siehe unser <a href="/de/about/">Über die Seite</a> und <a href="/de/contact/">Kontaktseite</a> für das, was wir sind.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('News');
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/de/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

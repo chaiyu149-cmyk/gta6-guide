@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<base href="/es/">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Todos los automóviles en el mapa interactivo de Leonida, divididos por estilo de carrocería. Elija una etiqueta arriba para limitar la lista: cada tarjeta ">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Coches — 145 El garaje Leonida | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/es/category/cars/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* place cards: title-first layout, small inline icon, full description, map link only */
+.card.place{cursor:default}
+.card.place .body{gap:.45rem}
+.card.place .body h3{display:flex;align-items:center;gap:.5rem;font-size:1rem;line-height:1.3}
+.card.place .body h3 .pico{width:22px;height:22px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.card.place .body .maker{font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2)}
+.card.place .body p{display:block;-webkit-line-clamp:unset;-webkit-box-orient:unset;overflow:visible;font-size:.78rem;line-height:1.55}
+.card.place.weapon .thumb{height:150px;background:#d8d2e1;padding:.45rem}
+.card.place.weapon .thumb img{width:100%;height:100%;object-fit:contain;filter:none}
+.maplink{margin-left:auto;flex:0 0 auto;font-size:.72rem;font-weight:600;letter-spacing:.03em;color:var(--cyan);text-decoration:none;border:1px solid rgba(90,200,255,.32);background:rgba(90,200,255,.08);padding:.38rem .7rem;border-radius:8px;transition:.2s;display:inline-flex;align-items:center;gap:.3rem}
+.maplink:hover{background:rgba(90,200,255,.18);color:#fff;border-color:rgba(90,200,255,.55)}
+/* series headings inside a grouped listing (e.g. the 18 collectible-card sets) */
+.series-head{grid-column:1/-1;display:flex;align-items:center;gap:.55rem;margin:1.7rem 0 .15rem;padding:0 0 .5rem;border-bottom:1px solid var(--line)}
+.series-head:first-child{margin-top:.2rem}
+.series-head img{width:24px;height:24px;object-fit:contain;filter:drop-shadow(0 2px 5px rgba(0,0,0,.5))}
+.series-head b{font-family:var(--font-display);font-weight:400;font-size:1.02rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text)}
+.series-head small{margin-left:auto;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);white-space:nowrap}
+/* 3 columns on desktop, 2 on tablet/mobile — place listings only */
+.grid.pl{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1020px){.grid.pl{grid-template-columns:repeat(2,1fr)}}
+/* random-event descriptions are long — one full-width card per row on phones */
+@media (max-width:760px){.grid.pl.single-mobile{grid-template-columns:1fr}}
+.card .body p{color:var(--muted)}
+.filters .fbreak{flex-basis:100%;height:0;margin:0;padding:0;border:0;background:none}
+/* ---- in-page category guide ---- */
+.cat-guide{margin:0 0 1.6rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.05rem 1.2rem 1.1rem}
+.cat-guide h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .65rem;font-weight:700}
+.cat-guide ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.cat-guide li > b{display:block;font-size:.78rem;color:var(--text);margin-bottom:.15rem;letter-spacing:.02em}
+.cat-guide li p{margin:0;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.cat-guide li a{color:var(--cyan)}
+.subcat-note{font-size:.8rem;color:var(--muted);margin:-.6rem 0 1.4rem}
+/* stop the browser from nudging scroll position when the grid is re-rendered */
+body{overflow-anchor:none}
+#grid{overflow-anchor:none}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Coches — 145 El garaje Leonida | GTA VI Guide">
+<meta property="og:description" content="Todos los automóviles en el mapa interactivo de Leonida, divididos por estilo de carrocería. Elija una etiqueta arriba para limitar la lista: cada tarjeta ">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Coches — 145 El garaje Leonida | GTA VI Guide">
+<meta name="twitter:description" content="Todos los automóviles en el mapa interactivo de Leonida, divididos por estilo de carrocería. Elija una etiqueta arriba para limitar la lista: cada tarjeta ">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/es/category/cars/#webpage","url":"https://gta6lore.com/es/category/","name":"Categorías de mapas de GTA 6: todas las ubicaciones","description":"Busque GTA 6 vehículos por clase en el garaje GTA VI Guide Leonida: automóviles, motocicletas, barcos, aviones y vehículos de servicio.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"es"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/es/category/cars/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://gta6lore.com/es/"},{"@type":"ListItem","position":2,"name":"Categorías de mapas"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/es/category/cars/#faq","mainEntity":[{"@type":"Question","name":"¿Cuántas categorías hay en el mapa de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Hay 103 categorías que cubren 3756 ubicaciones, desde capas de un solo punto de referencia hasta el conjunto coleccionable de 299 tarjetas. Se agregan nuevas categorías cuando Rockstar actualiza el juego."}},{"@type":"Question","name":"¿Qué categorías debo activar primero?","acceptedAnswer":{"@type":"Answer","text":"Comience con Importante (refugios y eventos aleatorios), luego agregue capas de lo que esté recolectando ese día. Encender todo a la vez entierra el mapa en marcadores; dos o tres capas enfocadas leen mucho más rápido."}},{"@type":"Question","name":"¿Cómo comparto una categoría de mapa de GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Cada vista de categoría tiene su propio enlace para compartir. Haga clic en una categoría para iluminarla en el mapa interactivo, luego copie la URL de la barra de direcciones para enviar exactamente la misma capa a un amigo."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer=""></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/category/cars/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/category/cars/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/category/cars/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/category/cars/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/category/cars/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/category/cars/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/category/cars/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/category/cars/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/category/cars/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/es/category/cars/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+<style id="langSelectStyle">.lang-select{background:var(--panel,#161622);border:1px solid var(--line,rgba(255,255,255,.14));border-radius:9px;color:var(--text,#f5f5f7);font:inherit;font-size:.76rem;padding:.48rem .35rem;max-width:104px;cursor:pointer}.lang-select option{background:#12121c;color:#f5f5f7}@media(max-width:760px){.lang-select{max-width:82px;font-size:.7rem}}</style></head>
+<body>
+<header class="site-head" translate="no"><div class="container nav-inner"><a href="/es/" class="brand" aria-label="Inicio de GTA VI Guide"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="Navegación principal"><ul><li><a href="/es/#guides">Guías</a></li><li><a href="/es/map/" class="active">Mapa interactivo</a></li><li><a href="/es/garage/">Vehículos</a></li><li><a href="/es/weapons/">Armas</a></li><li><a href="/es/cheats/">Trucos</a></li><li><a href="/es/news/">Noticias</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="Buscar…" aria-label="Buscar" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1920" height="2628" src="/assets/leonida-map-poster.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/es/">Inicio</a><span>›</span><a href="/es/map/">Mapa interactivo</a><span>›</span><span id="crumbNow">Coches</span></div>
+    <div class="kicker" id="catKicker">El garaje Leonida</div>
+    <h1 id="pageTitle">Coches</h1>
+    <p class="lead" id="pageLead">Todos los automóviles en el mapa interactivo de Leonida, divididos por estilo de carrocería. Elija una etiqueta arriba para limitar la lista: cada tarjeta abre la tarjeta de estadísticas completa y su mapa de calor de generación.</p>
+    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>Body styles</b><p>El garaje clasifica los autos como lo hace el juego: Super, Sports, Cupés, Muscle, Off-Road, Pickups, Sedans, SUVs y Vans: 145 modelos básicos en total.</p></li><li><b>100% objetivo</b><p>WAiNK: escanea 200 de los 277 vehículos base para obtener la lista de verificación del 100%: todos los automóviles, barcos y aviones cuentan, y cada escaneo también alimenta el <b>Batirlo bien</b> trofeo (descubre 100 vehículos).</p></li></ul></section>
+    <div class="stat-row" id="heroStats"><div class="st"><b>145</b><small>COCHES</small></div><div class="st"><b>5,273</b><small>PUNTOS DE APARICIÓN</small></div><div class="st"><b>9</b><small>ESTILOS DEL CUERPO</small></div></div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="sec-title">Todos <span style="color:var(--cyan)" id="secName">cars</span> <span class="n" id="secCount">/ 145</span></h2>
+  <div class="vtab-row"><div class="filters vtab-scroll" id="filters" data-tab-ready="1"><button data-sub="all" class="on">Todos <b>145</b></button><button data-sub="super" class="">Super <b>7</b></button><button data-sub="sport" class="">Deportivos <b>13</b></button><button data-sub="coupe" class="">Coupés <b>16</b></button><button data-sub="muscle" class="">Muscle <b>25</b></button><button data-sub="offroad" class="">Todoterreno <b>6</b></button><button data-sub="pickup" class="">Pickups <b>15</b></button><button data-sub="sedan" class="">Sedanes <b>28</b></button><button data-sub="suv" class="">SUV <b>21</b></button><button data-sub="van" class="">Furgonetas <b>14</b></button></div><button type="button" class="vtab-expand" aria-expanded="false">Expandir ▾</button></div>
+  <div class="searchbar"><input type="search" id="q" placeholder="Buscar dentro de esta categoría…" aria-label="Buscar entradas"></div>
+  <p class="subcat-note" id="subcatNote">Consejo: elija un estilo de carrocería de arriba para limitar la lista. Cada tarjeta abre una tarjeta de estadísticas completa con un enlace al mapa.</p>
+  <div class="grid" id="grid"><a class="card" data-vid="vehicle-heatmap/365" data-vname="Pegassi Vitello" data-vimg="/assets/heat-cards/365.jpg" data-vmaker="Pegassi" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-365/">
+        <div class="thumb"><img src="/assets/heat-cards/365.jpg" alt="Pegassi Vitello" loading="lazy"><span class="cls">Superdeportivos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 26 SPAWNS</span>
+          <h3>Pegassi Vitello</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 8.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/364" data-vname="Pegassi Tempesta" data-vimg="/assets/heat-cards/364.jpg" data-vmaker="Pegassi" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-364/">
+        <div class="thumb"><img src="/assets/heat-cards/364.jpg" alt="Pegassi Tempesta" loading="lazy"><span class="cls">Superdeportivos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 18 SPAWNS</span>
+          <h3>Pegassi Tempesta</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/366" data-vname="Piccia Furia" data-vimg="/assets/heat-cards-mg/366.jpg" data-vmaker="Piccia" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-366/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/366.jpg" alt="Piccia Furia" loading="lazy"><span class="cls">Superdeportivos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Piccia Furia</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/363" data-vname="Grotti Itali RSX" data-vimg="/assets/heat-cards-mg/363.jpg" data-vmaker="Grotti" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-363/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/363.jpg" alt="Grotti Itali RSX" loading="lazy"><span class="cls">Superdeportivos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 14 SPAWNS</span>
+          <h3>Grotti Itali RSX</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/262" data-vname="Granforma Zorrusso" data-vimg="/assets/heat-cards/262.jpg" data-vmaker="Granforma" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-262/">
+        <div class="thumb"><img src="/assets/heat-cards/262.jpg" alt="Granforma Zorrusso" loading="lazy"><span class="cls">Hipercoches</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Granforma Zorrusso</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/263" data-vname="Progen Emerus" data-vimg="/assets/heat-cards-mg/263.jpg" data-vmaker="Progen" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-263/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/263.jpg" alt="Progen Emerus" loading="lazy"><span class="cls">Hipercoches</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Progen Emerus</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 8.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/264" data-vname="Truffade Thrax" data-vimg="/assets/heat-cards/264.jpg" data-vmaker="Truffade" data-vcls="Super" href="/es/vehicle/vehicle-heatmap-264/">
+        <div class="thumb"><img src="/assets/heat-cards/264.jpg" alt="Truffade Thrax" loading="lazy"><span class="cls">Hipercoches</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 2 SPAWNS</span>
+          <h3>Truffade Thrax</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 8.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/356" data-vname="Pfister Comet S2" data-vimg="/assets/heat-cards-mg/356.jpg" data-vmaker="Pfister" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-356/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/356.jpg" alt="Pfister Comet S2" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 20 SPAWNS</span>
+          <h3>Pfister Comet S2</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/357" data-vname="Pfister Growler" data-vimg="/assets/heat-cards-mg/357.jpg" data-vmaker="Pfister" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-357/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/357.jpg" alt="Pfister Growler" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 18 SPAWNS</span>
+          <h3>Pfister Growler</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/354" data-vname="Invetero Coquette D10" data-vimg="/assets/heat-cards-mg/354.jpg" data-vmaker="Invetero" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-354/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/354.jpg" alt="Invetero Coquette D10" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Invetero Coquette D10</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/349" data-vname="Annis Elegy" data-vimg="/assets/heat-cards-mg/349.jpg" data-vmaker="Annis" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-349/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/349.jpg" alt="Annis Elegy" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 12 SPAWNS</span>
+          <h3>Annis Elegy</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/352" data-vname="Grotti Carbonizzare" data-vimg="/assets/heat-cards-mg/352.jpg" data-vmaker="Grotti" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-352/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/352.jpg" alt="Grotti Carbonizzare" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Grotti Carbonizzare</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/350" data-vname="Bravado Banshee" data-vimg="/assets/heat-cards-mg/350.jpg" data-vmaker="Bravado" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-350/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/350.jpg" alt="Bravado Banshee" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 9 SPAWNS</span>
+          <h3>Bravado Banshee</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/355" data-vname="Ocelot Jugular" data-vimg="/assets/heat-cards-mg/355.jpg" data-vmaker="Ocelot" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-355/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/355.jpg" alt="Ocelot Jugular" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Ocelot Jugular</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/351" data-vname="Declasse Vigero ZX Convertible" data-vimg="/assets/heat-cards/351.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-351/">
+        <div class="thumb"><img src="/assets/heat-cards/351.jpg" alt="Declasse Vigero ZX Convertible" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Declasse Vigero ZX Convertible</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/353" data-vname="Invetero Coquette" data-vimg="/assets/heat-cards-mg/353.jpg" data-vmaker="Invetero" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-353/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/353.jpg" alt="Invetero Coquette" loading="lazy"><span class="cls">Base de la vida real: Lamborghini Aventador.</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 2 SPAWNS</span>
+          <h3>Invetero Coquette</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/359" data-vname="Invetero '64 Coquette" data-vimg="/assets/heat-cards-mg/359.jpg" data-vmaker="Invetero" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-359/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/359.jpg" alt="Invetero '64 Coquette" loading="lazy"><span class="cls">Deportes clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Invetero '64 Coquette</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/361" data-vname="Pfister Comet Retro Custom" data-vimg="/assets/heat-cards-mg/361.jpg" data-vmaker="Pfister" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-361/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/361.jpg" alt="Pfister Comet Retro Custom" loading="lazy"><span class="cls">Deportes clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 6 SPAWNS</span>
+          <h3>Pfister Comet Retro Custom</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/360" data-vname="Pegassi Infernus Classic" data-vimg="/assets/heat-cards-mg/360.jpg" data-vmaker="" data-vcls="Classic Sports" href="/es/vehicle/vehicle-heatmap-360/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/360.jpg" alt="Pegassi Infernus Classic" loading="lazy"><span class="cls">Deportes clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Pegassi Infernus Classic</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/362" data-vname="Willard Lasso" data-vimg="/assets/heat-cards-mg/362.jpg" data-vmaker="Willard" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-362/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/362.jpg" alt="Willard Lasso" loading="lazy"><span class="cls">Deportes clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Willard Lasso</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/358" data-vname="Grotti Cheetah Classic" data-vimg="/assets/heat-cards-mg/358.jpg" data-vmaker="Grotti" data-vcls="Unconfirmed" href="/es/vehicle/vehicle-heatmap-358/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/358.jpg" alt="Grotti Cheetah Classic" loading="lazy"><span class="cls">Deportes clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 1 SPAWNS</span>
+          <h3>Grotti Cheetah Classic</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/278" data-vname="Vapid Dominator" data-vimg="/assets/heat-cards-mg/278.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-278/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/278.jpg" alt="Vapid Dominator" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 28 SPAWNS</span>
+          <h3>Vapid Dominator</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/275" data-vname="Imponte Phoenix" data-vimg="/assets/heat-cards-mg/275.jpg" data-vmaker="Imponte" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-275/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/275.jpg" alt="Imponte Phoenix" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 17 SPAWNS</span>
+          <h3>Imponte Phoenix</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/276" data-vname="Imponte Ruiner" data-vimg="/assets/heat-cards-mg/276.jpg" data-vmaker="Imponte" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-276/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/276.jpg" alt="Imponte Ruiner" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 14 SPAWNS</span>
+          <h3>Imponte Ruiner</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/270" data-vname="Bravado Gauntlet Hellfire" data-vimg="/assets/heat-cards-mg/270.jpg" data-vmaker="Bravado" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-270/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/270.jpg" alt="Bravado Gauntlet Hellfire" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 13 SPAWNS</span>
+          <h3>Bravado Gauntlet Hellfire</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/274" data-vname="Dundreary Chino" data-vimg="/assets/heat-cards-mg/274.jpg" data-vmaker="Dundreary" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-274/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/274.jpg" alt="Dundreary Chino" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Dundreary Chino</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.9</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/271" data-vname="Classique Stallion" data-vimg="/assets/heat-cards/271.jpg" data-vmaker="Classique" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-271/">
+        <div class="thumb"><img src="/assets/heat-cards/271.jpg" alt="Classique Stallion" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Classique Stallion</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/273" data-vname="Declasse Vamos" data-vimg="/assets/heat-cards/273.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-273/">
+        <div class="thumb"><img src="/assets/heat-cards/273.jpg" alt="Declasse Vamos" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 6 SPAWNS</span>
+          <h3>Declasse Vamos</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/277" data-vname="Vapid '65 Dominator" data-vimg="/assets/heat-cards-mg/277.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-277/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/277.jpg" alt="Vapid '65 Dominator" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Vapid '65 Dominator</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/268" data-vname="Albany Buccaneer" data-vimg="/assets/heat-cards-mg/268.jpg" data-vmaker="Albany" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-268/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/268.jpg" alt="Albany Buccaneer" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Albany Buccaneer</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/269" data-vname="Bravado Gauntlet Custom" data-vimg="/assets/heat-cards-mg/269.jpg" data-vmaker="Bravado" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-269/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/269.jpg" alt="Bravado Gauntlet Custom" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Bravado Gauntlet Custom</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/272" data-vname="Declasse Tulip" data-vimg="/assets/heat-cards/272.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-272/">
+        <div class="thumb"><img src="/assets/heat-cards/272.jpg" alt="Declasse Tulip" loading="lazy"><span class="cls">Coches musculosos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 1 SPAWNS</span>
+          <h3>Declasse Tulip</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/254" data-vname="Ubermacht Cypher" data-vimg="/assets/heat-cards-mg/254.jpg" data-vmaker="Ubermacht" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-254/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/254.jpg" alt="Ubermacht Cypher" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 30 SPAWNS</span>
+          <h3>Ubermacht Cypher</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/255" data-vname="Vapid Dominator ASP" data-vimg="/assets/heat-cards-mg/255.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-255/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/255.jpg" alt="Vapid Dominator ASP" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 27 SPAWNS</span>
+          <h3>Vapid Dominator ASP</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/250" data-vname="Karin '85 Futo" data-vimg="/assets/heat-cards-mg/250.jpg" data-vmaker="Karin" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-250/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/250.jpg" alt="Karin '85 Futo" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 25 SPAWNS</span>
+          <h3>Karin '85 Futo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/252" data-vname="Maibatsu Penumbra" data-vimg="/assets/heat-cards-mg/252.jpg" data-vmaker="Maibatsu" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-252/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/252.jpg" alt="Maibatsu Penumbra" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Maibatsu Penumbra</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/248" data-vname="Emperor Vectre" data-vimg="/assets/heat-cards/248.jpg" data-vmaker="Emperor" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-248/">
+        <div class="thumb"><img src="/assets/heat-cards/248.jpg" alt="Emperor Vectre" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 12 SPAWNS</span>
+          <h3>Emperor Vectre</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/253" data-vname="Obey 8F Drafter" data-vimg="/assets/heat-cards-mg/253.jpg" data-vmaker="Obey" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-253/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/253.jpg" alt="Obey 8F Drafter" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Obey 8F Drafter</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/249" data-vname="Fathom FR36" data-vimg="/assets/heat-cards-mg/249.jpg" data-vmaker="Fathoms" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-249/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/249.jpg" alt="Fathom FR36" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Fathom FR36</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/251" data-vname="Maibatsu Penumbra FF" data-vimg="/assets/heat-cards-mg/251.jpg" data-vmaker="Maibatsu" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-251/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/251.jpg" alt="Maibatsu Penumbra FF" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Maibatsu Penumbra FF</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/247" data-vname="Dundreary Arcturus" data-vimg="/assets/heat-cards-mg/247.jpg" data-vmaker="Dundreary" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-247/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/247.jpg" alt="Dundreary Arcturus" loading="lazy"><span class="cls">cupés</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Dundreary Arcturus</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/345" data-vname="Vapid Lowline" data-vimg="/assets/heat-cards-mg/345.jpg" data-vmaker="Vapid" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-345/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/345.jpg" alt="Vapid Lowline" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 77 SPAWNS</span>
+          <h3>Vapid Lowline</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/343" data-vname="Schyster PMP 700" data-vimg="/assets/heat-cards-mg/343.jpg" data-vmaker="Schyster" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-343/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/343.jpg" alt="Schyster PMP 700" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 42 SPAWNS</span>
+          <h3>Schyster PMP 700</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/346" data-vname="Vapid Stanier G2" data-vimg="/assets/heat-cards/346.jpg" data-vmaker="Vapid" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-346/">
+        <div class="thumb"><img src="/assets/heat-cards/346.jpg" alt="Vapid Stanier G2" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 41 SPAWNS</span>
+          <h3>Vapid Stanier G2</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/341" data-vname="Obey Animus" data-vimg="/assets/heat-cards-mg/341.jpg" data-vmaker="Obey" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-341/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/341.jpg" alt="Obey Animus" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 38 SPAWNS</span>
+          <h3>Obey Animus</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/330" data-vname="Bravado '19 Buffalo" data-vimg="/assets/heat-cards-mg/330.jpg" data-vmaker="Bravado" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-330/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/330.jpg" alt="Bravado '19 Buffalo" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 36 SPAWNS</span>
+          <h3>Bravado '19 Buffalo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/328" data-vname="Benefactor Schafter V12" data-vimg="/assets/heat-cards-mg/328.jpg" data-vmaker="Benefactor" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-328/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/328.jpg" alt="Benefactor Schafter V12" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 36 SPAWNS</span>
+          <h3>Benefactor Schafter V12</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/344" data-vname="Vapid Stanier" data-vimg="/assets/heat-cards/344.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-344/">
+        <div class="thumb"><img src="/assets/heat-cards/344.jpg" alt="Vapid Stanier" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 34 SPAWNS</span>
+          <h3>Vapid Stanier</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/337" data-vname="Emperor Sultan" data-vimg="" data-vmaker="Emperor" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-337/">
+        <div class="thumb"><div class="noimg">V</div><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 33 SPAWNS</span>
+          <h3>Emperor Sultan</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.9</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/327" data-vname="BF Greta" data-vimg="/assets/heat-cards-mg/327.jpg" data-vmaker="BF" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-327/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/327.jpg" alt="BF Greta" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 28 SPAWNS</span>
+          <h3>BF Greta</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/335" data-vname="Dinka Chavos XS" data-vimg="/assets/heat-cards-mg/335.jpg" data-vmaker="Dinka" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-335/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/335.jpg" alt="Dinka Chavos XS" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 23 SPAWNS</span>
+          <h3>Dinka Chavos XS</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/347" data-vname="Willard Grouse" data-vimg="/assets/heat-cards-mg/347.jpg" data-vmaker="Willard" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-347/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/347.jpg" alt="Willard Grouse" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 19 SPAWNS</span>
+          <h3>Willard Grouse</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/340" data-vname="Karin Intruder" data-vimg="/assets/heat-cards-mg/340.jpg" data-vmaker="Karin" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-340/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/340.jpg" alt="Karin Intruder" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 19 SPAWNS</span>
+          <h3>Karin Intruder</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/332" data-vname="Declasse '20 Impaler" data-vimg="/assets/heat-cards-mg/332.jpg" data-vmaker="Declasse" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-332/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/332.jpg" alt="Declasse '20 Impaler" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 19 SPAWNS</span>
+          <h3>Declasse '20 Impaler</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/325" data-vname="Albany Primo" data-vimg="/assets/heat-cards-mg/325.jpg" data-vmaker="Albany" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-325/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/325.jpg" alt="Albany Primo" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 18 SPAWNS</span>
+          <h3>Albany Primo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/342" data-vname="Obey Tailgater S" data-vimg="/assets/heat-cards/342.jpg" data-vmaker="" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-342/">
+        <div class="thumb"><img src="/assets/heat-cards/342.jpg" alt="Obey Tailgater S" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Obey Tailgater S</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/339" data-vname="Karin Asterope GZ" data-vimg="/assets/heat-cards-mg/339.jpg" data-vmaker="Karin" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-339/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/339.jpg" alt="Karin Asterope GZ" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Karin Asterope GZ</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/331" data-vname="Bravado Bogan" data-vimg="/assets/heat-cards-mg/331.jpg" data-vmaker="Bravado" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-331/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/331.jpg" alt="Bravado Bogan" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 14 SPAWNS</span>
+          <h3>Bravado Bogan</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/338" data-vname="Karin Feroci" data-vimg="/assets/heat-cards-mg/338.jpg" data-vmaker="Karin" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-338/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/338.jpg" alt="Karin Feroci" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 13 SPAWNS</span>
+          <h3>Karin Feroci</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/348" data-vname="Willard Transient" data-vimg="/assets/heat-cards/348.jpg" data-vmaker="Willard" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-348/">
+        <div class="thumb"><img src="/assets/heat-cards/348.jpg" alt="Willard Transient" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 11 SPAWNS</span>
+          <h3>Willard Transient</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/334" data-vname="Declasse Impaler SZ" data-vimg="/assets/heat-cards-mg/334.jpg" data-vmaker="Declasse" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-334/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/334.jpg" alt="Declasse Impaler SZ" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Declasse Impaler SZ</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/326" data-vname="Albany V-STR" data-vimg="/assets/heat-cards/326.jpg" data-vmaker="Albany" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-326/">
+        <div class="thumb"><img src="/assets/heat-cards/326.jpg" alt="Albany V-STR" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Albany V-STR</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/324" data-vname="Albany Emperor" data-vimg="/assets/heat-cards-mg/324.jpg" data-vmaker="Albany" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-324/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/324.jpg" alt="Albany Emperor" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 10 SPAWNS</span>
+          <h3>Albany Emperor</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/329" data-vname="Bravado Buffalo" data-vimg="/assets/heat-cards-mg/329.jpg" data-vmaker="Bravado" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-329/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/329.jpg" alt="Bravado Buffalo" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Bravado Buffalo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/336" data-vname="Dinka Sugoi" data-vimg="/assets/heat-cards/336.jpg" data-vmaker="Dinka" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-336/">
+        <div class="thumb"><img src="/assets/heat-cards/336.jpg" alt="Dinka Sugoi" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 7 SPAWNS</span>
+          <h3>Dinka Sugoi</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/333" data-vname="Declasse '80 Impaler" data-vimg="/assets/heat-cards-mg/333.jpg" data-vmaker="Declasse" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-333/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/333.jpg" alt="Declasse '80 Impaler" loading="lazy"><span class="cls">Sedanes</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Declasse '80 Impaler</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/242" data-vname="Declasse Akane" data-vimg="/assets/heat-cards-mg/242.jpg" data-vmaker="Declasse" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-242/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/242.jpg" alt="Declasse Akane" loading="lazy"><span class="cls">compactos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 40 SPAWNS</span>
+          <h3>Declasse Akane</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/243" data-vname="Dinka '85 Blista" data-vimg="/assets/heat-cards-mg/243.jpg" data-vmaker="Dinka" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-243/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/243.jpg" alt="Dinka '85 Blista" loading="lazy"><span class="cls">compactos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 13 SPAWNS</span>
+          <h3>Dinka '85 Blista</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/321" data-vname="Vapid Aleutian" data-vimg="/assets/heat-cards-mg/321.jpg" data-vmaker="Vapid" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-321/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/321.jpg" alt="Vapid Aleutian" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 98 SPAWNS</span>
+          <h3>Vapid Aleutian</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/307" data-vname="Albany Cavalcade XL" data-vimg="/assets/heat-cards-mg/307.jpg" data-vmaker="Albany" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-307/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/307.jpg" alt="Albany Cavalcade XL" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 76 SPAWNS</span>
+          <h3>Albany Cavalcade XL</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/315" data-vname="Gallivanter Baller" data-vimg="/assets/heat-cards-mg/315.jpg" data-vmaker="Gallivanter" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-315/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/315.jpg" alt="Gallivanter Baller" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 56 SPAWNS</span>
+          <h3>Gallivanter Baller</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/322" data-vname="Vapid Montagne" data-vimg="/assets/heat-cards-mg/322.jpg" data-vmaker="Vapid" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-322/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/322.jpg" alt="Vapid Montagne" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 53 SPAWNS</span>
+          <h3>Vapid Montagne</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/309" data-vname="Benefactor Dubsta" data-vimg="/assets/heat-cards-mg/309.jpg" data-vmaker="Benefactor" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-309/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/309.jpg" alt="Benefactor Dubsta" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 38 SPAWNS</span>
+          <h3>Benefactor Dubsta</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/323" data-vname="Vapid Montagne XL" data-vimg="/assets/heat-cards-mg/323.jpg" data-vmaker="Vapid" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-323/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/323.jpg" alt="Vapid Montagne XL" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 37 SPAWNS</span>
+          <h3>Vapid Montagne XL</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/317" data-vname="Karin Allander" data-vimg="/assets/heat-cards-mg/317.jpg" data-vmaker="Karin" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-317/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/317.jpg" alt="Karin Allander" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 36 SPAWNS</span>
+          <h3>Karin Allander</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/320" data-vname="Ubermacht Rebla GTS" data-vimg="/assets/heat-cards-mg/320.jpg" data-vmaker="Ubermacht" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-320/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/320.jpg" alt="Ubermacht Rebla GTS" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 26 SPAWNS</span>
+          <h3>Ubermacht Rebla GTS</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/316" data-vname="Gallivanter Baller ST-D" data-vimg="/assets/heat-cards-mg/316.jpg" data-vmaker="Gallivanter" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-316/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/316.jpg" alt="Gallivanter Baller ST-D" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 25 SPAWNS</span>
+          <h3>Gallivanter Baller ST-D</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/311" data-vname="Bravado Dorado" data-vimg="/assets/heat-cards-mg/311.jpg" data-vmaker="Bravado" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-311/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/311.jpg" alt="Bravado Dorado" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 25 SPAWNS</span>
+          <h3>Bravado Dorado</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/308" data-vname="Annis Hellion" data-vimg="/assets/heat-cards-mg/308.jpg" data-vmaker="Annis" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-308/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/308.jpg" alt="Annis Hellion" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 24 SPAWNS</span>
+          <h3>Annis Hellion</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/313" data-vname="Declasse Granger 3600LX" data-vimg="/assets/heat-cards-mg/313.jpg" data-vmaker="Declasse" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-313/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/313.jpg" alt="Declasse Granger 3600LX" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 23 SPAWNS</span>
+          <h3>Declasse Granger 3600LX</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/310" data-vname="Benefactor XLS" data-vimg="/assets/heat-cards/310.jpg" data-vmaker="Benefactor" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-310/">
+        <div class="thumb"><img src="/assets/heat-cards/310.jpg" alt="Benefactor XLS" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 23 SPAWNS</span>
+          <h3>Benefactor XLS</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/319" data-vname="Pfister Astron" data-vimg="/assets/heat-cards-mg/319.jpg" data-vmaker="Pfister" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-319/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/319.jpg" alt="Pfister Astron" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 18 SPAWNS</span>
+          <h3>Pfister Astron</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/318" data-vname="Pegassi Toros" data-vimg="/assets/heat-cards/318.jpg" data-vmaker="Pegassi" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-318/">
+        <div class="thumb"><img src="/assets/heat-cards/318.jpg" alt="Pegassi Toros" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 14 SPAWNS</span>
+          <h3>Pegassi Toros</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/312" data-vname="Bravado Gresley XT" data-vimg="/assets/heat-cards-mg/312.jpg" data-vmaker="Bravado" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-312/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/312.jpg" alt="Bravado Gresley XT" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 13 SPAWNS</span>
+          <h3>Bravado Gresley XT</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/314" data-vname="Dundreary Landstalker XL" data-vimg="/assets/heat-cards-mg/314.jpg" data-vmaker="Dundreary" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-314/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/314.jpg" alt="Dundreary Landstalker XL" loading="lazy"><span class="cls">SUV</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 12 SPAWNS</span>
+          <h3>Dundreary Landstalker XL</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/281" data-vname="Bravado Bison 900" data-vimg="/assets/heat-cards-mg/281.jpg" data-vmaker="Bravado" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-281/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/281.jpg" alt="Bravado Bison 900" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 253 SPAWNS</span>
+          <h3>Bravado Bison 900</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/285" data-vname="Mer-Can Outlaw" data-vimg="/assets/heat-cards-mg/285.jpg" data-vmaker="Mer-Can" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-285/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/285.jpg" alt="Mer-Can Outlaw" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 147 SPAWNS</span>
+          <h3>Mer-Can Outlaw</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/286" data-vname="Vapid Venomous Marshall" data-vimg="/assets/heat-cards-mg/286.jpg" data-vmaker="Vapid" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-286/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/286.jpg" alt="Vapid Venomous Marshall" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 45 SPAWNS</span>
+          <h3>Vapid Venomous Marshall</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/282" data-vname="Bravado Swamp Blaster" data-vimg="/assets/heat-cards/282.jpg" data-vmaker="" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-282/">
+        <div class="thumb"><img src="/assets/heat-cards/282.jpg" alt="Bravado Swamp Blaster" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 27 SPAWNS</span>
+          <h3>Bravado Swamp Blaster</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/279" data-vname="BF '73 Injection" data-vimg="/assets/heat-cards-mg/279.jpg" data-vmaker="BF" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-279/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/279.jpg" alt="BF '73 Injection" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 25 SPAWNS</span>
+          <h3>BF '73 Injection</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/283" data-vname="Canis Mesa" data-vimg="/assets/heat-cards-mg/283.jpg" data-vmaker="Canis" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-283/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/283.jpg" alt="Canis Mesa" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 20 SPAWNS</span>
+          <h3>Canis Mesa</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/284" data-vname="HVY Wastelander" data-vimg="/assets/heat-cards/284.jpg" data-vmaker="HVY" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-284/">
+        <div class="thumb"><img src="/assets/heat-cards/284.jpg" alt="HVY Wastelander" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>HVY Wastelander</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/280" data-vname="BF Bandito" data-vimg="/assets/heat-cards-mg/280.jpg" data-vmaker="BF" data-vcls="Off-Road" href="/es/vehicle/vehicle-heatmap-280/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/280.jpg" alt="BF Bandito" loading="lazy"><span class="cls">Todoterreno</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>BF Bandito</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/287" data-vname="Bravado Bison" data-vimg="/assets/heat-cards-mg/287.jpg" data-vmaker="Bravado" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-287/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/287.jpg" alt="Bravado Bison" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 429 SPAWNS</span>
+          <h3>Bravado Bison</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/288" data-vname="Bravado Bison 1800" data-vimg="/assets/heat-cards-mg/288.jpg" data-vmaker="Bravado" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-288/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/288.jpg" alt="Bravado Bison 1800" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 331 SPAWNS</span>
+          <h3>Bravado Bison 1800</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/304" data-vname="Vapid Reclaimer" data-vimg="/assets/heat-cards-mg/304.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-304/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/304.jpg" alt="Vapid Reclaimer" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 197 SPAWNS</span>
+          <h3>Vapid Reclaimer</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/303" data-vname="Vapid Montagne Pickup" data-vimg="/assets/heat-cards-mg/303.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-303/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/303.jpg" alt="Vapid Montagne Pickup" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 71 SPAWNS</span>
+          <h3>Vapid Montagne Pickup</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/301" data-vname="Vapid '70 Reclaimer" data-vimg="/assets/heat-cards-mg/301.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-301/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/301.jpg" alt="Vapid '70 Reclaimer" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 66 SPAWNS</span>
+          <h3>Vapid '70 Reclaimer</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/295" data-vname="Declasse Bobcat XL" data-vimg="/assets/heat-cards-mg/295.jpg" data-vmaker="Declasse" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-295/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/295.jpg" alt="Declasse Bobcat XL" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 54 SPAWNS</span>
+          <h3>Declasse Bobcat XL</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/298" data-vname="Karin Rebel" data-vimg="/assets/heat-cards-mg/298.jpg" data-vmaker="Karin" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-298/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/298.jpg" alt="Karin Rebel" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 49 SPAWNS</span>
+          <h3>Karin Rebel</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/297" data-vname="Declasse Yosemite 1500" data-vimg="/assets/heat-cards/297.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-297/">
+        <div class="thumb"><img src="/assets/heat-cards/297.jpg" alt="Declasse Yosemite 1500" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 49 SPAWNS</span>
+          <h3>Declasse Yosemite 1500</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/289" data-vname="Bravado Bison 3800" data-vimg="/assets/heat-cards-mg/289.jpg" data-vmaker="Bravado" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-289/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/289.jpg" alt="Bravado Bison 3800" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 46 SPAWNS</span>
+          <h3>Bravado Bison 3800</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/302" data-vname="Vapid Caracara 4x4" data-vimg="/assets/heat-cards-mg/302.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-302/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/302.jpg" alt="Vapid Caracara 4x4" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 40 SPAWNS</span>
+          <h3>Vapid Caracara 4x4</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/305" data-vname="Vapid Sandking XL" data-vimg="/assets/heat-cards-mg/305.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-305/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/305.jpg" alt="Vapid Sandking XL" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 35 SPAWNS</span>
+          <h3>Vapid Sandking XL</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/293" data-vname="Declasse Picador" data-vimg="/assets/heat-cards-mg/293.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-293/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/293.jpg" alt="Declasse Picador" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 33 SPAWNS</span>
+          <h3>Declasse Picador</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/296" data-vname="Declasse Rancher" data-vimg="/assets/heat-cards-mg/296.jpg" data-vmaker="Declasse" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-296/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/296.jpg" alt="Declasse Rancher" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 29 SPAWNS</span>
+          <h3>Declasse Rancher</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/294" data-vname="Declasse Walton" data-vimg="/assets/heat-cards/294.jpg" data-vmaker="Declasse" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-294/">
+        <div class="thumb"><img src="/assets/heat-cards/294.jpg" alt="Declasse Walton" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 28 SPAWNS</span>
+          <h3>Declasse Walton</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/306" data-vname="Vapid Sandking XT" data-vimg="/assets/heat-cards-mg/306.jpg" data-vmaker="Vapid" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-306/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/306.jpg" alt="Vapid Sandking XT" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 17 SPAWNS</span>
+          <h3>Vapid Sandking XT</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/299" data-vname="Karin Contender" data-vimg="/assets/heat-cards-mg/299.jpg" data-vmaker="Karin" data-vcls="Pickups" href="/es/vehicle/vehicle-heatmap-299/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/299.jpg" alt="Karin Contender" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 11 SPAWNS</span>
+          <h3>Karin Contender</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/290" data-vname="Canis Crawler" data-vimg="/assets/heat-cards-mg/290.jpg" data-vmaker="Canis" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-290/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/290.jpg" alt="Canis Crawler" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 9 SPAWNS</span>
+          <h3>Canis Crawler</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/291" data-vname="Canis Kamacho" data-vimg="/assets/heat-cards-mg/291.jpg" data-vmaker="Canis" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-291/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/291.jpg" alt="Canis Kamacho" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Canis Kamacho</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/300" data-vname="Vapid '70 Ganado" data-vimg="/assets/heat-cards-mg/300.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-300/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/300.jpg" alt="Vapid '70 Ganado" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Vapid '70 Ganado</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/292" data-vname="Declasse '55 Bobcat 500" data-vimg="/assets/heat-cards-mg/292.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-292/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/292.jpg" alt="Declasse '55 Bobcat 500" loading="lazy"><span class="cls">Pickups</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Declasse '55 Bobcat 500</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/245" data-vname="Ubermacht APOC" data-vimg="/assets/heat-cards/245.jpg" data-vmaker="Ubermacht" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-245/">
+        <div class="thumb"><img src="/assets/heat-cards/245.jpg" alt="Ubermacht APOC" loading="lazy"><span class="cls">Convertibles</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 11 SPAWNS</span>
+          <h3>Ubermacht APOC</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/246" data-vname="Vapid Dominator GT" data-vimg="/assets/heat-cards-mg/246.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-246/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/246.jpg" alt="Vapid Dominator GT" loading="lazy"><span class="cls">Convertibles</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Vapid Dominator GT</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.3</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/244" data-vname="Ubermacht Sentinel Classic" data-vimg="/assets/heat-cards/244.jpg" data-vmaker="Ubermacht" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-244/">
+        <div class="thumb"><img src="/assets/heat-cards/244.jpg" alt="Ubermacht Sentinel Classic" loading="lazy"><span class="cls">Convertibles</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Ubermacht Sentinel Classic</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/266" data-vname="Buckingham Jubilee" data-vimg="/assets/heat-cards-mg/266.jpg" data-vmaker="Buckingham" data-vcls="SUVs" href="/es/vehicle/vehicle-heatmap-266/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/266.jpg" alt="Buckingham Jubilee" loading="lazy"><span class="cls">Coches de lujo</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 40 SPAWNS</span>
+          <h3>Buckingham Jubilee</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 5.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/267" data-vname="Buckingham Windsor Drop" data-vimg="/assets/heat-cards/267.jpg" data-vmaker="Buckingham" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-267/">
+        <div class="thumb"><img src="/assets/heat-cards/267.jpg" alt="Buckingham Windsor Drop" loading="lazy"><span class="cls">Coches de lujo</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 18 SPAWNS</span>
+          <h3>Buckingham Windsor Drop</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/265" data-vname="Ascot Paragon" data-vimg="/assets/heat-cards-mg/265.jpg" data-vmaker="Ascot" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-265/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/265.jpg" alt="Ascot Paragon" loading="lazy"><span class="cls">Coches de lujo</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 15 SPAWNS</span>
+          <h3>Ascot Paragon</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/256" data-vname="Declasse Yosemite" data-vimg="/assets/heat-cards/256.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-256/">
+        <div class="thumb"><img src="/assets/heat-cards/256.jpg" alt="Declasse Yosemite" loading="lazy"><span class="cls">Coches personalizados</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 16 SPAWNS</span>
+          <h3>Declasse Yosemite</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/258" data-vname="Vapid Slamvan" data-vimg="/assets/heat-cards/258.jpg" data-vmaker="Vapid" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-258/">
+        <div class="thumb"><img src="/assets/heat-cards/258.jpg" alt="Vapid Slamvan" loading="lazy"><span class="cls">Coches personalizados</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Vapid Slamvan</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/257" data-vname="Vapid Hustler" data-vimg="/assets/heat-cards-mg/257.jpg" data-vmaker="Vapid" data-vcls="Coupes" href="/es/vehicle/vehicle-heatmap-257/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/257.jpg" alt="Vapid Hustler" loading="lazy"><span class="cls">Coches personalizados</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Vapid Hustler</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/237" data-vname="Albany Manana" data-vimg="/assets/heat-cards-mg/237.jpg" data-vmaker="Albany" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-237/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/237.jpg" alt="Albany Manana" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 12 SPAWNS</span>
+          <h3>Albany Manana</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/239" data-vname="Declasse Tulip M-100" data-vimg="/assets/heat-cards/239.jpg" data-vmaker="Declasse" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-239/">
+        <div class="thumb"><img src="/assets/heat-cards/239.jpg" alt="Declasse Tulip M-100" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 8 SPAWNS</span>
+          <h3>Declasse Tulip M-100</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/241" data-vname="Sirius Sungrazer" data-vimg="/assets/heat-cards/241.jpg" data-vmaker="Sirius" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-241/">
+        <div class="thumb"><img src="/assets/heat-cards/241.jpg" alt="Sirius Sungrazer" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 5 SPAWNS</span>
+          <h3>Sirius Sungrazer</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/236" data-vname="Albany Devanity" data-vimg="/assets/heat-cards-mg/236.jpg" data-vmaker="Albany" data-vcls="Muscle" href="/es/vehicle/vehicle-heatmap-236/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/236.jpg" alt="Albany Devanity" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 4 SPAWNS</span>
+          <h3>Albany Devanity</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/240" data-vname="Schyster Woodland" data-vimg="/assets/heat-cards/240.jpg" data-vmaker="Schyster" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-240/">
+        <div class="thumb"><img src="/assets/heat-cards/240.jpg" alt="Schyster Woodland" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 3 SPAWNS</span>
+          <h3>Schyster Woodland</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.8</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/238" data-vname="Declasse Parkland" data-vimg="/assets/heat-cards-mg/238.jpg" data-vmaker="Declasse" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-238/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/238.jpg" alt="Declasse Parkland" loading="lazy"><span class="cls">Clásicos</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 1 SPAWNS</span>
+          <h3>Declasse Parkland</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/259" data-vname="Benefactor Schafter S" data-vimg="/assets/heat-cards-mg/259.jpg" data-vmaker="Benefactor" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-259/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/259.jpg" alt="Benefactor Schafter S" loading="lazy"><span class="cls">Eléctrico</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 13 SPAWNS</span>
+          <h3>Benefactor Schafter S</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/260" data-vname="Coil Raiden" data-vimg="/assets/heat-cards-mg/260.jpg" data-vmaker="Coil" data-vcls="Sedans" href="/es/vehicle/vehicle-heatmap-260/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/260.jpg" alt="Coil Raiden" loading="lazy"><span class="cls">Eléctrico</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 12 SPAWNS</span>
+          <h3>Coil Raiden</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 6.7</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/261" data-vname="Pfister Neon" data-vimg="/assets/heat-cards-mg/261.jpg" data-vmaker="Pfister" data-vcls="Sports" href="/es/vehicle/vehicle-heatmap-261/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/261.jpg" alt="Pfister Neon" loading="lazy"><span class="cls">Eléctrico</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 1 SPAWNS</span>
+          <h3>Pfister Neon</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><span>VELOCIDAD 7.1</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/475" data-vname="Declasse Burrito" data-vimg="/assets/heat-cards-mg/475.jpg" data-vmaker="Declasse" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-475/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/475.jpg" alt="Declasse Burrito" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 405 SPAWNS</span>
+          <h3>Declasse Burrito</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/481" data-vname="Vapid Speedo" data-vimg="/assets/heat-cards/481.jpg" data-vmaker="Vapid" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-481/">
+        <div class="thumb"><img src="/assets/heat-cards/481.jpg" alt="Vapid Speedo" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 195 SPAWNS</span>
+          <h3>Vapid Speedo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/478" data-vname="Osprey Journey" data-vimg="/assets/heat-cards-mg/478.jpg" data-vmaker="Osprey" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-478/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/478.jpg" alt="Osprey Journey" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 180 SPAWNS</span>
+          <h3>Osprey Journey</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/474" data-vname="Brute Boxville" data-vimg="/assets/heat-cards-mg/474.jpg" data-vmaker="Brute" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-474/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/474.jpg" alt="Brute Boxville" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 99 SPAWNS</span>
+          <h3>Brute Boxville</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/482" data-vname="Willard Moocher" data-vimg="/assets/heat-cards-mg/482.jpg" data-vmaker="Willard" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-482/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/482.jpg" alt="Willard Moocher" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 98 SPAWNS</span>
+          <h3>Willard Moocher</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/480" data-vname="Vapid Shifter" data-vimg="" data-vmaker="Vapid" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-480/">
+        <div class="thumb"><div class="noimg">V</div><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 96 SPAWNS</span>
+          <h3>Vapid Shifter</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.6</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/473" data-vname="Bravado Sojourn" data-vimg="/assets/heat-cards-mg/473.jpg" data-vmaker="Bravado" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-473/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/473.jpg" alt="Bravado Sojourn" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 89 SPAWNS</span>
+          <h3>Bravado Sojourn</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 4.5</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/479" data-vname="Vapid Rumpo" data-vimg="/assets/heat-cards-mg/479.jpg" data-vmaker="Vapid" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-479/">
+        <div class="thumb"><img src="/assets/heat-cards-mg/479.jpg" alt="Vapid Rumpo" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 81 SPAWNS</span>
+          <h3>Vapid Rumpo</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/483" data-vname="Willard Trotter" data-vimg="/assets/heat-cards/483.jpg" data-vmaker="Willard" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-483/">
+        <div class="thumb"><img src="/assets/heat-cards/483.jpg" alt="Willard Trotter" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 36 SPAWNS</span>
+          <h3>Willard Trotter</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/477" data-vname="Karin Vivanite" data-vimg="/assets/heat-cards/477.jpg" data-vmaker="" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-477/">
+        <div class="thumb"><img src="/assets/heat-cards/477.jpg" alt="Karin Vivanite" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 25 SPAWNS</span>
+          <h3>Karin Vivanite</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/470" data-vname="Benefactor spritz" data-vimg="/assets/heat-cards/470.jpg" data-vmaker="" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-470/">
+        <div class="thumb"><img src="/assets/heat-cards/470.jpg" alt="Benefactor spritz" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 24 SPAWNS</span>
+          <h3>Benefactor spritz</h3>
+          <div class="meta"><span class="dots"></span><span>VER DETALLES →</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/476" data-vname="Interstate Stockade" data-vimg="/assets/heat-cards/476.jpg" data-vmaker="Interstate" data-vcls="Emergency" href="/es/vehicle/vehicle-heatmap-476/">
+        <div class="thumb"><img src="/assets/heat-cards/476.jpg" alt="Interstate Stockade" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 22 SPAWNS</span>
+          <h3>Interstate Stockade</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 2.4</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/472" data-vname="Bravado Youga XL" data-vimg="/assets/heat-cards/472.jpg" data-vmaker="Bravado" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-472/">
+        <div class="thumb"><img src="/assets/heat-cards/472.jpg" alt="Bravado Youga XL" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 14 SPAWNS</span>
+          <h3>Bravado Youga XL</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3.2</span></div>
+        </div></a><a class="card" data-vid="vehicle-heatmap/471" data-vname="Bravado Youga Classic" data-vimg="/assets/heat-cards/471.jpg" data-vmaker="Bravado" data-vcls="Vans" href="/es/vehicle/vehicle-heatmap-471/">
+        <div class="thumb"><img src="/assets/heat-cards/471.jpg" alt="Bravado Youga Classic" loading="lazy"><span class="cls">Furgonetas</span><button class="cmp-btn" type="button" aria-label="Añadir a comparación">+ Comparar</button></div>
+        <div class="body"><span class="maker">GTA VI · LEÓNIDA · 9 SPAWNS</span>
+          <h3>Bravado Youga Classic</h3>
+          <div class="meta"><span class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><span>VELOCIDAD 3</span></div>
+        </div></a></div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+
+.sx-box table{width:100%;border-collapse:collapse;margin:.45rem 0 .8rem;font-size:.79rem}
+.sx-box th,.sx-box td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid var(--line,#262636);vertical-align:top;line-height:1.5}
+.sx-box th{color:var(--text,#eee);font-weight:600;background:rgba(255,255,255,.025)}
+.sx-box td{color:var(--muted,#9aa0b8)}
+.sx-box td a{color:var(--cyan,#2ad8ff)}
+
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>Explora todas las categorías de mapas de GTA 6</h2>
+<p>El mapa interactivo de GTA 6 organiza <b>3.756 ubicaciones marcadas en 103 categorías</b>, y esta página los enumera todos en un solo lugar. Las categorías se agrupan según la forma en que los jugadores las usan: los lugares que necesitas primero (refugios y eventos aleatorios), las cosas que recolectas (tarjetas, paquetes y obsequios ocultos) y los servicios que mantienen tu carrera en movimiento (Pay 'n' Spray, Ammu-Nation y gasolineras).</p>
+<h2>Grupos de categorías en el mapa.</h2>
+<ul>
+<li><a href="/es/map/?cats=safehouse">importante</a> — refugios y escondites, la columna vertebral de tu viaje a Leonida</li>
+<li><a href="/es/map/?cats=standout-vehicle">Vehículos</a> — construcciones destacadas, tiendas de modificaciones, gasolineras, centros de transporte y más</li>
+<li><a href="/es/map/?cats=unique-weapon">Armas</a> — 129 armas únicas más todos los niveles de Ammu-Nation</li>
+<li><a href="/es/map/?group=cards">Tarjetas coleccionables</a> — 299 cartas en 18 series temáticas</li>
+<li><a href="/es/map/?cats=nightclub">Actividades</a> — discotecas, carreras, gimnasios, golf, pesca y saltos acrobáticos</li>
+<li><a href="/es/map/?cats=bank">Robos</a> — bancos, robos y robos, cajeros automáticos y vallas</li>
+<li><a href="/es/map/?cats=cocaine-flamingo">Coleccionables</a> — flamencos, arte callejero, meteoritos y búsquedas del tesoro</li>
+<li><a href="/es/map/?cats=tattoo">Estilo</a> — tatuajes, cortes de pelo y manchas de vestuario</li>
+<li><a href="/es/map/?cats=bar">Comida y bebida</a> — bares, comida callejera y tiendas de conveniencia</li>
+<li><a href="/es/map/?cats=city-town">Lugares locales</a> — ciudades, monumentos, hospitales y comisarías de policía</li>
+</ul>
+<h2>Cómo utilizar esta página</h2>
+<p>Busque por nombre de categoría para saltar directamente a una capa, luego haga clic en una categoría para iluminarla en el mapa interactivo. Cada vista de categoría tiene su propio enlace para compartir, por lo que puedes marcar las que cultivas con frecuencia: tiradas de cartas coleccionables, búsqueda de eventos aleatorios o los bucles Pay 'n' Spray más rápidos en Vice City.</p>
+<p>Las categorías a continuación siguen el menú de Progreso del juego, por lo que la lista se lee de la misma manera ya sea que estés buscando objetos coleccionables, planificando una ruta de atraco o simplemente buscando la Ammu-Nation más cercana. Cada grupo abre su propia porción del mapa: seleccionando <b>Armas</b> muestra las 129 recolecciones de armas únicas, mientras <b>Tarjetas coleccionables</b> aísla el desafío de 299 cartas en sus 18 series. Debido a que el mapa recuerda su selección entre visitas, puede crear un pequeño conjunto de capas marcadas e intercambiarlas sin volver a filtrar cada vez que abra el sitio.</p>
+<table>
+<thead><tr><th>Tipo de capa</th><th>Ejemplo</th><th>Lo mejor para</th></tr></thead>
+<tbody>
+<tr><td>Categoría única</td><td>Refugios, bancos, gimnasios</td><td>Búsquedas rápidas mientras juegas</td></tr>
+<tr><td>colección agrupada</td><td>299 cartas coleccionables en 18 series.</td><td>Largas tiradas de recogida</td></tr>
+<tr><td>Catálogo de vehículos</td><td>280 vehículos destacados y 294 regulares</td><td>Elegir un viaje antes de un trabajo</td></tr>
+<tr><td>capa de actividad</td><td>Carreras, saltos acrobáticos, lugares de pesca.</td><td>Trabajando con la lista de verificación del 100%</td></tr>
+</tbody>
+</table>
+<h2>¿Cuántas categorías hay en el mapa de GTA 6?</h2>
+<p>Hay 103 categorías que cubren 3756 ubicaciones, desde capas de un solo punto de referencia hasta el conjunto coleccionable de 299 tarjetas. Se agregan nuevas categorías cuando Rockstar actualiza el juego.</p>
+<h2>¿Qué categorías debo activar primero?</h2>
+<p>Empezar con <b>importante</b> (refugios y eventos aleatorios), luego agregue capas de lo que esté recolectando ese día. Encender todo a la vez oculta el mapa entre marcadores; dos o tres capas enfocadas leen mucho más rápido.</p>
+<p>Estas categorías se extraen de la misma base de datos que impulsa el mapa interactivo, por lo que los recuentos en esta página siempre coinciden con los marcadores que ve. Cuando Rockstar agrega una ubicación en una actualización, también aparece en su categoría aquí, lo que significa que un marcador de un grupo como Robos o Tarjetas coleccionables sigue funcionando incluso cuando la lista subyacente crece. Para ver el conjunto completo de marcadores en una vista, abra el mapa y use Mostrar todo; Para el juego diario, dos o tres capas enfocadas casi siempre son más rápidas que la imagen completa.</p>
+<p class="sx-note">GTA VI Guide es un proyecto de fans no oficial: consulte nuestro <a href="/es/about/">Acerca de la página</a> y <a href="/es/contact/">Pagina de contacto</a> por quienes somos.</p>
+</div>
+</div>
+</main>
+
+<footer translate="no"><div class="container"><div class="foot-grid"><div class="foot-brand"><a class="brand" href="/es/"><span class="brand-logo">GTA<b>VI</b></span> <span class="brand-tag">Guide</span></a><p>La guía no oficial de Grand Theft Auto VI. Hecha por jugadores, para jugadores: con neón, asfalto y decisiones cuestionables.</p></div><div class="foot"><h4>Guías</h4><ul><li><a href="/es/walkthrough/">Guía de la historia</a></li><li><a href="/es/cheats/">Códigos de trucos</a></li><li><a href="/es/money/">Guía de dinero</a></li><li><a href="/es/garage/">Base de datos de vehículos</a></li><li><a href="/es/animals/">Animales de GTA 6</a></li><li><a href="/es/weapons/">Armas de GTA 6</a></li><li><a href="/es/map/">Mapa interactivo</a></li></ul></div><div class="foot"><h4>Comunidad</h4><ul><li><a href="/es/news/">Noticias</a></li><li><a href="/es/about/">Sobre nosotros</a></li><li><a href="/es/#top">Los más buscados</a></li><li><a href="/es/contact/">Enviar un consejo</a></li></ul></div><div class="foot"><h4>Vehículos</h4><ul><li><a href="/es/category/standout-vehicle/">Excepcionales</a></li><li><a href="/es/category/cars/">Coches</a></li><li><a href="/es/category/moto/">Motos</a></li><li><a href="/es/category/water/">Embarcaciones</a></li></ul></div><div class="foot"><h4>Legal</h4><ul><li><a href="/es/privacy/">Política de privacidad</a></li><li><a href="/es/terms/">Términos de servicio</a></li><li><a href="/es/credits/">Créditos y fuentes</a></li><li><a href="/es/contact/">Contacto</a></li></ul></div></div><div class="foot-legal"><p><span class="star6">★</span> GTA VI GUIDE es un proyecto no oficial hecho por fans. No está afiliado, respaldado ni conectado con Rockstar Games o Take-Two Interactive. GTA, Grand Theft Auto y todas las marcas relacionadas son propiedad de sus respectivos dueños. Los datos de vehículos provienen del menú Progress del juego y de catálogos de la comunidad; las descripciones son nuestras.</p><p>© 2026 GTA VI Guide. Todos los derechos reservados. Hecho con ♥ en Vice Beach.</p></div></div></footer>
+
+<script src="/data/places.js"></script> <script src="/data/vehicles.js"></script> <script src="/data/standout.js"></script> <script src="/data/garage-vehicles.js"></script> <script src="/data/weapon-images.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script src="/assets/compare.js?v=20261211c"></script> <script>
+PageShell.mount('Map');
+
+/* Vehicle detail pages are real paths now (/vehicle/<slug>/). */
+const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
+const vslug = vid => String(vid).replace(/\//g, '-');
+const VURL = vid => (LP ? '/' + LP : '') + '/vehicle/' + encodeURIComponent(vslug(vid)) + '/';
+/* Data image paths are site-relative; make them root-absolute so <base href="/lang/"> works. */
+const IMG = p => (!p ? '' : (/^https?:|^\//.test(p) ? p : '/' + p));
+
+const params = new URLSearchParams(location.search);
+/* Static category pages live at /category/<slug>/ (and /<lang>/category/<slug>/);
+   read the slug from the path so the template renders the right category. */
+const pathCat = (location.pathname.match(/\/category\/([^\/]+)\/?$/) || [])[1];
+let cat = params.get('cat') || (pathCat ? decodeURIComponent(pathCat) : 'standout-vehicle');
+/* heat layers are map-only — send them straight to the interactive map */
+if (/^h[va]-/.test(cat) || /^(vehicle|animal)-heatmap\//.test(cat)) { location.replace('/es/map/?heat=' + encodeURIComponent(cat)); throw new Error('heat redirect'); }
+let isStandout = cat === 'standout-vehicle';
+const isGarage = GARAGE_CATS.some(c=>c.id===cat);
+const LEGACY_VCAT = {'Cars':'cars','Motorcycles & Other':'moto','Watercraft':'water','Aircraft':'air','Service Vehicles':'service','Standout':'standout-vehicle'};
+const mappedCat = LEGACY_VCAT[cat];
+if (mappedCat){ cat = mappedCat; }
+const isVehicle0 = false;  /* legacy all-vehicles class pages retired with the 345-model catalog */
+/* one filter row on Standout Vehicles: All, the car body styles (Super / Sports /
+   Coupes …) and the remaining vehicle groups. The old "Cars & Muscle" tab is gone —
+   its cars are covered by the body-style tags and by All. */
+const STD_OTHER_GROUPS = STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>g.id);
+let stdSel = params.get('sel') || params.get('group') || 'All';
+if (stdSel==='Cars') stdSel = 'All';   /* legacy links */
+if (!(stdSel==='All' || STD_OTHER_GROUPS.includes(stdSel) || CAR_SUBS.some(s=>s.id===stdSel))) stdSel = 'All';
+let activeSub = params.get('sub') || 'all';
+if (!CAR_SUBS.some(s=>s.id===activeSub)) activeSub = 'all';
+
+let items = [], title = '', lead = '', kicker = '';
+let vehicleMode = isVehicle0 && !isGarage;
+
+/* Practical per-category tips shown in the hero lead (English audience).
+   Keys are MAP_CATS ids; anything not listed keeps the generic lead. */
+const PLACE_TIPS = {
+  'race': "Each card lists the buy-in, rental cost, rating bracket, racer count and max payout — most races pay $2,500–$5,000, so enter with a car inside the rating bracket or the field will walk away from you.",
+  'nightclub': "Every venue doubles as a safe pit stop — each club has an ATM and a bar inside, so you can bank cash without leaving the party.",
+  'fishing': "Bring a rod — shallows hold the common species while deep water and swamp channels hide the rare ones, and a few hotspots are only reachable by boat.",
+  'shooting-range': "Beginner and Intermediate tiers are free and use the Pistol and Revolver — a zero-cost way to test a new weapon before you spend a dollar on ammo.",
+  'golf': "Each card lists hole count and total par (Leaf Links runs 9 holes, par 35) — a full round is one of the longer side activities in Leonida, so don't start one on a timer.",
+  'basketball': "Hoops hide in courtyards, marinas and loading docks — sweep one neighborhood with the category lit on the map instead of driving across the state for a single rim.",
+  'pool': "Pool tables live inside bars, usually at the far end of the room — walk the whole floor before you leave, or you'll miss the one tucked behind the overhang.",
+  'arcade': "Cabinets are tucked into bars, diners and boardwalk corners — easy to miss, so check a district's interiors while you're already there.",
+  'stunt-jump': "Each card lists the run-up and the landing challenge — build speed on the approach and aim for the marked zone; a hard landing fails the attempt.",
+  'under-the-bridge': "You'll need a plane or helicopter — come in low and slow, and thread the center span so you have clearance on both sides.",
+  'knife-flight': "Roll the wings vertical and glide between the two markers — altitude control matters more than speed here.",
+  'base-jump': "Every card lists a par time — jump between the cones, deploy late and steer to the target to beat it.",
+  'drone-race': "Each race has a par time and a fixed payout (around $750 at the entry tiers) — learn the gate order on one run, then chase the par on the next.",
+  'gym': "Each gym has food for sale and a changing room inside — handy pit stops while you're already downtown.",
+  'meditation': "Each spot counts once as Jason and once as Lucia — 2 of the 18 meditations per site, so revisit every location with both characters.",
+  'random-event': "Events trigger as you explore — the 105 marked here are the scripted ones worth stopping for, from roadside stick-ups to the stranger sightings.",
+  'bank': "Teller jobs net $10,000–$30,000 per branch at high security — have an escape vehicle idling out front before you draw a weapon.",
+  'big-bank': "These 8 branches hold the full set — teller drawer, safe and vault. Vault runs pay the most; the money guide has the per-cycle breakdown.",
+  'smash-n-grab': "$1,000–$10,000 per store with low security — quick hits you can chain in a single driving loop, then cool off before the stars climb.",
+  'gang-operation': "High security across the board — bring armor, and remember each operation holds a key valuable (unique weapons, rare gear) that only drops when you clear the spot.",
+  'payday-loan': "$5,000–$15,000 per store at medium security — most branches also have an ATM inside for a bonus hit on the way out.",
+  'atm': "Deposit the second you're paid — banked cash is the only cash you keep, and there's almost always a machine at the gas station you're already stopping at.",
+  'kitty-litter-lab': "Look for buildings venting pink smoke — each lab is a raid, and the product inside is the payout.",
+  'safe': "Most safes are key valuables inside illegal operations — check each card for the exact room and entrance before you breach.",
+  'fence': "Fences buy stolen goods, but rates are at their worst in Chapter 1 — hoard high-value items and sell once better channels open up.",
+};
+
+/* ---- per-category guide blurbs (facts cross-checked against in-game menus,
+   public progress data and our trophy guide) ---- */
+const CAT_GUIDES = {
+  /* vehicles */
+  'standout-vehicle': [
+    ['How it works','The game calls these Standout vehicles: 280 one-off builds under <b>Progress › Vehicles › Standout</b>, split into 25 themed sets from Ultra-Luxe to Lowriders. Getting in or scanning one discovers it; drive it to a Pay \'n\' Spray and register it to keep it.'],
+    ['Trophies &amp; 100%','Standouts do not count toward the 100% scan goal (any 200 of 277 base models). Discovering 100 vehicles unlocks the <b>Whip It Good</b> trophy, and finding all 16 Girlypop standouts unlocks the Neon Jungle cheat. Swapping a unique part at a mod shop removes it for good.'],
+  ],
+  'cars': [
+    ['Body styles','The garage sorts cars as the game does: Super, Sports, Coupes, Muscle, Off-Road, Pickups, Sedans, SUVs and Vans — 145 base models in total.'],
+    ['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist — cars, boats and aircraft all count, and every scan also feeds the <b>Whip It Good</b> trophy (discover 100 vehicles).'],
+  ],
+  'moto': [['How it works','29 base-model bikes plus standout builds. Bikes are fragile but weave through Vice City traffic faster than anything on four wheels.']],
+  'water': [['How it works','28 base watercraft — jet skis, speedboats and airboats for the Keys. Most standout boats cannot be registered, so treat them as rides, not keepers.']],
+  'air': [['How it works','16 base aircraft: helicopters for city hops, planes and a seaplane for cross-state travel. Helipads around the map spawn more.']],
+  'service': [['How it works','47 service vehicles — trucks, emergency responders, military and industrial hardware. Most are parked at fire stations, hospitals and docks.']],
+  /* robberies & money */
+  'bank': [
+    ['How it works','14 branch banks with vaults you can hit — case the door, start the job and escape with the take.'],
+    ['Trophies &amp; 100%','Robbing <b>5 vaults</b> unlocks the <b>Maximum Withdrawal</b> trophy, and fully completing every bank job is one of the seven categories the 100% checklist requires.'],
+  ],
+  'bank': [
+    ['How it works','14 street banks you can rob once the Chapter 3 mission <b>Credit Check</b> is done — it also grants the <b>Dye Pack Jammer</b>, without which dye packs in the cash ruin your take. Hit the register and the back safe; takes run $5,000–$45,000.'],
+    ['Trophies','Street banks and the 8 big vaults together make up the 22 bank jobs on the checklist — robbing 5 vaults earns <b>Maximum Withdrawal</b>.'],
+  ],
+  'big-bank': [
+    ['How it works','The 8 major vaults unlock after the optional end-of-Chapter-4 mission <b>That\'s Where the Money Is</b>. The vault door only opens while the armored truck delivers cash — tail the van, slip in behind the guard and load the marked bills. Pays $65,000–$205,000 a vault.'],
+    ['Trophies &amp; tips','Robbing 5 vaults earns <b>Maximum Withdrawal</b>; vaults count toward the 100% checklist. Sell marked bills to Yasmani — the best buyer — or stash them at your garage.'],
+  ],
+  'smash-n-grab': [
+    ['How it works','35 smash-and-grab stores: 15 pawn shops and 20 jewelry stores. Pawn shops unlock after the Chapter 2 mission <b>Coffee Break</b>; jewelry stores after <b>Yasmani\'s Jewelry Jobs</b> in Chapter 3, which also grants the Snap Gun for quiet back-door entries. Takes run $1,000–$25,000 per store.'],
+    ['Trophies &amp; 100%','A store only counts when you also loot the <b>back-room safe</b> — smashing display cases alone isn\'t enough. 34 of 35 feed the 100% checklist. <b>Sneakthief</b> wants an undetected jewelry heist; <b>Retail Therapy</b> wants 3 shops in a row without losing your wanted level. Sell the goods to a fence — Yasmani pays top rate for jewelry.'],
+  ],
+  'safe': [
+    ['How it works','59 standalone safes in homes, offices and back rooms. Enter the code — usually written on a note somewhere at the location — or plant a sticky bomb through the interaction prompt (throwing one at the safe doesn\'t work). Contents scale with the property.'],
+  ],
+  'atm': [
+    ['How it works','334 ATMs double as BuckMe banking points — deposit cash anywhere in the state — and as robbery targets from Chapter 3: blow them open with a sticky bomb for the cash inside. Yasmani keeps free sticky bombs in his back room.'],
+  ],
+  'gang-operation': [
+    ['How it works','40 illegal operations run by the state\'s gangs — clear the guards and take the stash.'],
+    ['Trophies &amp; 100%','Robbing an operation of every gang completes the <b>Pest Control</b> trophy, and clearing the line is one of the seven 100% categories. Missed operations respawn after a long cooldown, so nothing is lockable.'],
+  ],
+  'kitty-litter-lab': [['How it works','20 hits on the Kitty Litter Lab chain — quirky cash registers that count toward the robbery economy alongside banks and stores.']],
+  /* activities */
+  'race': [
+    ['How it works','53 race start markers: street circuits, sprints and off-road runs. Winning pays cash and counts toward the racing challenges.'],
+    ['Related challenges','<b>Winning Streak</b> — win 3 races, one each in a muscle car, a sports car and a supercar. <b>Rally Winner</b> — win at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway back to back in one day, no quits or restarts.'],
+  ],
+  'shooting-range': [
+    ['How it works','15 ranges with escalating weapons challenges.'],
+    ['Stats &amp; 100%','Range challenges are the best way to raise your <b>Focus</b> bar — permanent once earned — and fully completing them is one of the seven categories the 100% checklist requires.'],
+    ['Related challenges','<b>Marksman</b> — earn a medal at both shooting ranges in one day. <b>Pro Marksman</b> — take gold in the Master challenge for 3 different range events in a row, no fails or quits.'],
+  ],
+  'drone-race': [['Trophies &amp; 100%','42 drone race circuits. Fully completing every one is one of the seven categories the 100% checklist requires — check Progress › Stats for your counter.']],
+  'stunt-jump': [['Trophies','One of four stunt types that make up the 397 total challenges. The <b>Cunning Stunts</b> trophy needs 250 of them; the 100% checklist asks for 300.']],
+  'under-the-bridge': [['Trophies','Under-the-bridge flights are the fastest stunts per hour — pair a helicopter with our map route. 250 of 397 earns Cunning Stunts; 100% asks 300.']],
+  'knife-flight': [['Trophies','40 wing-mounted challenges over the state\'s skylines. They count toward Cunning Stunts (250 of 397) and the 100% target of 300.']],
+  'base-jump': [['Trophies','25 jump spots. Combine with a parachute and a helicopter lift for the quickest cleanups.']],
+  'gym': [
+    ['How it works','Buy a membership, then lift to build <b>Strength</b> (raises maximum health) or hit the treadmill and bike for <b>Cardio</b> (maximum stamina). Free weights also sit on Jason\'s terrace.'],
+    ['Trophies &amp; tips','When Jason and Lucia train together the partner auto-trains — max Strength on both for the <b>Personal Best</b> trophy. A protein shake after a session halves recovery time.'],
+    ['Related challenges','<b>Gym Member</b> — join any gym. <b>Balanced Workout</b> — use every type of gym equipment in one day. <b>Strength Regime</b> and <b>Cardio Regime</b> — keep both Jason and Lucia at Level 4 in that stat for 5 days running; they are the slow burners of the 80-challenge list.'],
+  ],
+  'meditation': [['Trophies','Each spot gives a temporary Focus buff. Meditate at every spot once as Jason and once as Lucia for the <b>Positive Mental Attitude</b> trophy — and both sessions count separately on the 100% checklist.']],
+  'fishing': [
+    ['How it works','35 spots for a calm minigame between missions. Slow pastimes like fishing help your <b>Focus</b> recover, and catches can be sold or cooked.'],
+    ['Related challenges','<b>Big Fish</b> — land a fish of 20 lbs or more. <b>Catch of the Day</b> — catch 3 fish with each lure type in one day. <b>Angler</b> — catch 4 different species within 6 minutes. <b>Pro Angler</b> — catch every species in the game.'],
+  ],
+  'pool': [
+    ['How it works','17 tables across the state\'s bars. A calm pastime that helps Focus recover — and cheap entertainment while you plan a job.'],
+    ['Related challenges','<b>Pool Streak</b> — win a game of pool at 3 different places in one day without losing or quitting. <b>Triple Bank</b> — bounce the cue ball off 3 cushions before potting a ball. <b>8-Ball Break</b> — win by sinking the 8-ball straight off the break.'],
+  ],
+  'golf': [
+    ['How it works','6 courses and driving ranges. The full 18-hole loop is one of Leonida\'s best time sinks — swing meter, wind and all.'],
+    ['Related challenges','<b>Golf Rookie</b> — play 18 holes at King Gator or Frontier Adventure Golf inside 30 minutes, finishing 3-under or better. <b>Golf Pro</b> — 18 holes at both courses in one day, at par or better. <b>Double Hole In One</b> — two aces in a row in a single round at either course.'],
+  ],
+  'basketball': [
+    ['How it works','100 public hoops for a quick pickup game — shoot from the mark and the ball does the rest.'],
+    ['Related challenges','<b>Basketball Rookie</b> — score at 3 different hoops in one day. <b>Basketball Streak</b> — sink 10 shots in a row within 2 minutes. <b>Basketball Tour</b> — score a basket in every county. <b>Basketball Pro</b> — score at all 100 hoops in Leonida.'],
+  ],
+  'arcade': [['How it works','31 cabinets hidden in bars, arcades and boardwalks. Each plays a real minigame; high scores are tracked per machine.']],
+  'nightclub': [['How it works','6 clubs cover the nightly map: cover charge at the door, drinks at the bar and dance floors that keep the Focus buffs rolling after a long night.']],
+  /* collectibles */
+  'underwater-discovery': [['Trophies &amp; 100%','33 sunken finds off the coast. Diving every one is one of the seven categories the 100% checklist requires fully complete.']],
+  'card-nine1nine': [['Sets &amp; trophies','36 cards in the NINE1NINE set. Completing <b>any 3 of the 18 series</b> unlocks the <b>Don\'t Touch My Deck</b> trophy, and the three biggest sets are the natural picks.']],
+  'easter-egg': [['How it works','68 secrets with their triggers, rewards and step-by-step routes — the full write-ups live on our <a href="/es/secrets/">easter eggs guide</a>.']],
+  'kenton-treasure': [['How it works','41 treasure spots in Kenton\'s treasure line — dig sites that pay out and tick the checklist as you go.']],
+  'wyman-car': [['How it works','The 15 classic cars Wyman asks you to find for his restoration line — each request names the model, and the map pins the spawn.']],
+  'luxury-watch': [['How it works','24 high-end watches tucked into penthouses, yachts and jewelry counters — grab them when the coast is clear.']],
+  'meteorite': [['How it works','35 meteorite fragments scattered across the state — a fan-favorite collectible line with a payoff at the end.']],
+  'magazine': [['How it works','49 collectible magazines on racks and coffee tables across Leonida.']],
+  'mural': [['How it works','5 street murals — photograph all of them to close the line.']],
+  'hidden-package': [['How it works','The classic GTA return: one well-hidden package with a serious payout.']],
+  'playlist': [['How it works','7 unique radio playlists tied to places and story beats — tune in when the game prompts you.']],
+  /* shopping & style */
+  'vehicle-mod-shop': [['How it works','14 mod shops for paid customization — performance parts, resprays and wheels. Swapping a part that makes a <b>Standout</b> unique removes it permanently, so leave rare builds stock.']],
+  'pay-n-spray': [['How it works','19 sprays: a respray clears your wanted level, and it\'s also how you <b>register a Standout</b> you want to keep — registration turns it into Jason\'s or Lucia\'s car.']],
+  'gas-station': [['How it works','57 stations across the state — pull up to a pump to <b>refuel</b> (the same Services menu also offers quick repairs) and stock up on snacks at the store before a long drive. Electric cars charge at separate EV chargers.'],['Tips','Cars burn fuel as you drive and stolen rides often come with a low tank — top up before a long getaway. Running dry? Push the car to the next pump, call Joey or use the Scooter Bros app.']],
+  'car-wash': [['How it works','6 washes. Cosmetic only — a clean car photographs better for the Snapmatic crowd.']],
+  'ev-charger': [['How it works','100 charging points for the state\'s electric vehicles — plug in and let the meter run while you grab a coffee.']],
+  'helipad': [
+    ['How it works','56 helipads around Leonida: helicopter spawn points for quick cross-state hops and stunt cleanups.'],
+    ['Related challenges','<b>Helipad Flyovers</b> — fly 100 feet or lower over all 41 Vice City and Vice Beach helipads inside 10 minutes. Only the city\'s 41 count, so plan a tight loop — the other markers on our map sit elsewhere in the state.'],
+  ],
+  'bus-stop': [['How it works','278 stops on the city bus network — cheap travel when your ride is boxed in.']],
+  'train-station': [['How it works','31 rail stations linking Vice City to the heartland — the fastest way to cross the state without driving.']],
+  'ferry-terminal': [['How it works','2 ferry terminals connect the mainland to the Keys — bring a vehicle aboard.']],
+  'public-transport': [['How it works','10 airports and airfields across Leonida — from Vice City International Airport (VCIA) to the county strips and Watson Bay Airport. Grab a plane to cross the state fast and clear the map fog.']],
+  'vehicle-rental': [['How it works','3 rental offices. Rent instead of steal when you need clean plates for a quiet drive.']],
+  'unique-weapon': [['How it works','129 one-off weapons with fixed spawn points and their own stats — the full breakdown lives on our <a href="/es/weapons/">unique weapons page</a>.']],
+  'ammu-nation-standard': [['How it works','12 standard Ammu-Nation outlets: pistols, SMGs, ammo and body armor at street prices.']],
+  'ammu-nation-high-end': [['How it works','5 high-end stores stock the heavier kit — rifles, launchers and the best armor in the state.']],
+  'ammu-nation-pawn': [['How it works','5 pawn counters sell the cheap end: used pistols, knives and throwables for early-game cash.']],
+  'ammu-nation-hunting': [['How it works','2 hunting outfitters — rifles, callers and supplies for the backcountry hunts.']],
+  'tattoo': [['How it works','11 parlors. Cosmetic only — ink changes nothing but the look.']],
+  'haircut': [['How it works','18 salons and barbershops. Cosmetic only — cuts and colors for both characters.']],
+  'casual-street': [['How it works','17 streetwear stores. Clothes are cosmetic — no stat or armor effect.']],
+  'sportswear': [['How it works','11 sportswear stores. Fit for the gym run; stats come from training, not the outfit.']],
+  'formal': [['How it works','10 formalwear shops for heist nights and high-society scores. Cosmetic only.']],
+  'souvenir-swimwear': [['How it works','24 souvenir and swimwear stands along the coast — beachwear for the Keys leg of the story.']],
+  'thrift': [['How it works','5 thrift stores — cheap fits for the early chapters when every dollar goes to ammo.']],
+  'footwear': [['How it works','17 sneaker and shoe stores. Cosmetic only.']],
+  'electronics': [['How it works','17 electronics stores: phones, drones and gadgets for the tech side of the story.']],
+  /* food & drink */
+  'street-food': [['What the food does','Counter meals restore <b>health</b> — pink heart icon. Orange-heart meals temporarily stretch the health bar past its normal limit. Eating too much junk adds weight; the Fitness app tracks the calorie balance.']],
+  'cafe-takeout': [['What the food does','87 counters serving meals that restore health. <b>Coffee and tea speed up Focus recovery</b> — drink before a gunfight you plan to win in slow motion.']],
+  'food-and-drink': [['What the food does','21 fast-food spots. Meals restore health (pink heart); some stretch the bar past its cap (orange heart); soda restores stamina. Going hungry stops health regeneration entirely.']],
+  'bar': [['How it works','122 bars — drinks give short stamina and Focus buffs, pool tables keep the night going, and a few hide story beats.']],
+  'liquor-store': [['How it works','14 liquor stores. Bottles give short buffs; spending more than $250 here or at convenience stores in one in-game day completes the <b>Grocery Shopper</b> challenge.']],
+  'convenience-store': [['What it does','72 stores: snacks restore health on the go, groceries restock the fridge at home, and the clerk sells <b>Zombix</b> — the mid-combat painkiller, up to five in your loadout. The same $250-a-day rule applies for the Grocery Shopper challenge.']],
+  /* places */
+  'gang-operation': [
+    ['How it works','40 gang hideouts — fishing camps, motels, warehouses, a bowling alley — run by nine gangs. Most open once you reach the area, and many are marked automatically as the story introduces each gang. Clear out guards, loot the safe, drugs and cash, then leave before reinforcements stack up.'],
+    ['Trophies &amp; 100%','A site only counts when you take every <b>key valuable</b> — usually a safe, a unique weapon or a luxury watch (hover over the pin to see the count). Fully clearing them is one of the seven categories the 100% checklist requires; <b>Pest Control</b> wants one operation hit for each of the nine gangs. Completed sites reset after a long cooldown, so nothing is permanently missable.'],
+  ],
+  'payday-loan': [
+    ['How it works','7 payday-loan stores, unlocked by the Chapter 3 mission <b>Credit Check</b> along with the Dye Pack Jammer — the marked-bill cash these hold is worthless without it. Most pay $5,000–$15,000. Doing two of these for Yasmani is also how his armored-truck intel line opens.'],
+  ],
+  'fence': [
+    ['How it works','13 fences buy what you steal — narcotics, jewelry, marked bills and cars — each with their own rates: Brian and Donnie in Chapter 1, Moses (untracked cars) and Dunk in Chapter 2, then Tyrone (best for drugs) and Yasmani (best for jewelry and marked bills) from Chapter 3. Get busted or wasted and the loot you\'re carrying is gone.'],
+    ['100% goal','Fencing targets: <b>$100,000</b> of narcotics, <b>$100,000</b> of jewelry and <b>$250,000</b> of marked bills — the running totals live in the Progress menu.'],
+  ],
+  'vehicle-request-randy': [
+    ['How it works','Randy\'s Wish List: 7 high-end sports cars he wants delivered. Opens in Chapter 3 when <b>Clonin\' Keys, Makin\' Gs</b> grants the <b>Key Cloner</b>. He pays the car\'s value plus a condition bonus of up to $10,000 — full bonus only if it arrives without a scratch — and his final job pays $50,000.'],
+    ['Trophies &amp; tips','Finishing the list unlocks <b>Supply &amp; Demand</b>. The list is finite — a one-time pot, not a farm. Many cars carry advanced trackers, so expect heat, and text Randy from Reminders for spawn tips.'],
+  ],
+  'safehouse': [['How it works','5 story safehouses — save, sleep (recovery buff) and raid the fridge for free snacks before a job.']],
+  'garage': [
+    ['How it works','Vehicle storage for your registered rides. 8 garages are bought through the <b>Vice City Real Estate</b> phone app — unlocked after the Chapter 2 mission Daily Driver — priced from $4,000 to $40,000, about $160,000 for the lot.'],
+    ['Trophies &amp; tips','Buying all 8 purchasable garages earns the <b>Little Boxes</b> trophy; 4 more come free with the story (Pegassi Residences holds 3 cars — park your best there). Register a stolen ride at a Pay \'n\' Spray first, then garage it. Both characters share every garage, and Scooter Bros will deliver a car across the map for a fee.'],
+  ],
+  'random-event': [['How it works','105 dynamic events: street performers, robberies in progress, crashed convoys. Rewards range from pocket cash to rare vehicles — scan anything you keep.']],
+  'city-town': [['How it works','The 10 settlements of Leonida, from Vice City\'s towers to Port Gellhorn\'s docks — every district has its own economy and attitude.']],
+  'landmark': [['How it works','41 sights worth the detour — the postcard side of Leonida that also hides collectibles.']],
+  'marina': [['How it works','11 marinas store your watercraft and spawn rentals for the Keys.']],
+  'police-station': [['How it works','5 stations. Heat follows you here — clean record, or clean getaway.']],
+  'fire-station': [['How it works','4 stations with rescue vehicles on standby — the Pumper spawns here.']],
+  'hospital': [['How it works','6 hospitals. Get wasted and you wake up here minus a fee — keep the nearest one in mind before a big score.']],
+  /* group-level fallbacks */
+  'cards': [['How it works','299 collectible cards across 18 series hidden around the state. Completing any 3 full sets unlocks the <b>Don\'t Touch My Deck</b> trophy.']],
+  'robberies': [
+    ['How it works','The state\'s cash economy: banks, vaults, smash-and-grabs, safes, ATMs, payday loans and gang operations. Robbing 5 vaults earns <b>Maximum Withdrawal</b>; fully clearing gang operations, banks, underwater finds and the like feeds the 100% checklist.'],
+    ['Tips','The <b>Dye Pack Jammer</b> from the Chapter 3 mission Credit Check is required kit — without it, dye packs ruin marked bills from banks and payday loans. Wear a mask before you walk in, and change clothes after every job.'],
+  ],
+  'activities': [
+    ['How it works','Races, sports, pastimes and stunts. Range and drone-race completion feed the 100% checklist; 250 of 397 stunts earns <b>Cunning Stunts</b>.'],
+    ['Related challenges','Many activities feed the 80-challenge list under Progress › Challenges — basketball, golf, pool, fishing, the gym, shooting ranges and race venues all carry their own feats. 50 of the 80 earns the <b>One Last Thing</b> trophy, 70 count toward 100%, and all 80 unlock a vehicle spawn cheat.'],
+  ],
+  'collectibles': [['How it works','Treasure lines, sunken finds and one-off finds across Leonida — most feed the 100% checklist directly.']],
+  'style': [['How it works','Shops for looks: tattoos, hair, clothing and footwear. All cosmetic — no stat changes.']],
+  'food-drink': [['What the food does','Meals restore health (pink heart); orange-heart meals overfill the bar; coffee and tea speed Focus recovery; soda restores stamina. Hunger stops health regen, and overeating adds weight tracked in the Fitness app.']],
+  'local-places': [['How it works','The settlements, landmarks and services of Leonida — hospitals respawn you, marinas store boats, landmarks hide collectibles.']],
+  'important': [['How it works','The spots the game itself tracks: 68 easter eggs, 280 standout vehicles, safehouses and 105 random events.']],
+  'vehicles': [['100% goal','WAiNK-scan any 200 of the 277 base vehicles for the 100% checklist; standouts are tracked separately under Progress › Vehicles › Standout.']],
+};
+
+function renderGuide(key){
+  const host = document.getElementById('catGuide');
+  if (!host) return;
+  const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
+  const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
+  if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
+  host.innerHTML = '<h2>Guide</h2><ul>' +
+    rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
+  host.hidden = false;
+}
+
+/* Build the listing for a category in place (used on load and when the
+   Progress-class tabs are clicked — no page reload, scroll stays put). */
+function buildCat(c){
+  cat = c;
+  isStandout = cat === 'standout-vehicle';
+  isStandout = cat === 'standout-vehicle';
+  vehicleMode = false;
+  if (isStandout){
+    // 280 standout vehicles, community cross-checked against in-game screenshots, with full in-game stats
+    items = STANDOUTS;
+    title = 'Standout Vehicles';
+    kicker = 'Standout / 280 in Leonida';
+    lead = 'The 280 one-off machines the game calls Standout vehicles — custom builds with their own paint, parts and performance figures. Filter by class, then open one for the full stat card and its exact spawn point.';
+  } else if (isGarage){
+    const meta = GARAGE_CATS.find(x=>x.id===cat);
+    items = GARAGE_VEHICLES.filter(v=>v.cat===cat);
+    title = meta.label;
+    kicker = 'The Leonida Garage';
+    lead = cat==='cars'
+      ? 'Every car on the Leonida interactive map, split by body style. Pick a tag above to narrow the list — each card opens the full stat card and its spawn heatmap.'
+      : 'Every ' + title.toLowerCase() + ' on the Leonida interactive map. Tap a card for its in-game figures and recorded spawn points.';
+  } else if (vehicleMode){
+    items = [];
+    title = cat;
+    kicker = 'Vehicles';
+    lead = 'See the vehicle database for the full roster.';
+  } else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);   /* group id as cat: aggregate all its series */
+    if (grp) {
+      items = grp.cats.flatMap(c=>PLACES.filter(p=>p.c===c));
+      title = grp.name;
+      kicker = 'Collection · ' + grp.cats.length + ' series';
+      lead = `${items.length} ${title.toLowerCase()} across ${grp.cats.length} series so far, marked on the Leonida interactive map. Open the map to see where each one sits.`;
+    } else {
+    const meta = MAP_CATS[cat] || {name:cat, group:'', icon:'', n:0};
+    items = PLACES.filter(p=>p.c===cat);
+    title = meta.name || cat;
+    kicker = (MAP_GROUPS.find(g=>g.id===meta.group)||{}).name || 'Locations';
+    lead = `${items.length} ${title.toLowerCase()} marked on the Leonida interactive map so far. ${PLACE_TIPS[cat] || 'Open the map to see where each one sits.'}`;
+    }
+  }
+  const seoKind = (isStandout || isGarage || vehicleMode) ? 'Models & Stats' : 'Locations & Map';
+  document.title = `GTA 6 ${title} — All ${items.length} ${seoKind} | GTA VI Guide`;
+  document.querySelector('meta[name="description"]').content =
+    `All ${items.length} GTA 6 ${title.toLowerCase()} — ${kicker}. Exact locations, stats and tips for every entry, cross-checked against the Leonida interactive map.`;
+  document.getElementById('crumbNow').textContent = title;
+  document.getElementById('pageTitle').textContent = title;
+  document.getElementById('catKicker').textContent = kicker;
+  document.getElementById('pageLead').textContent = lead;
+  document.getElementById('secName').textContent = title.toLowerCase();
+  renderGuide(cat);
+}
+
+buildCat(cat);
+
+// ---- filters ----
+const filters = document.getElementById('filters');
+const note = document.getElementById('subcatNote');
+
+function syncUrl(push){
+  const u = new URL(location.href);
+  u.searchParams.set('cat', cat);
+  if (isStandout){
+    if (stdSel!=='All') u.searchParams.set('sel', stdSel); else u.searchParams.delete('sel');
+  } else {
+    u.searchParams.delete('sel');
+  }
+  u.searchParams.delete('group');
+  u.searchParams.delete('style');
+  if (isGarage && cat==='cars'){
+    if (activeSub!=='all') u.searchParams.set('sub', activeSub); else u.searchParams.delete('sub');
+  } else u.searchParams.delete('sub');
+  try {
+    (push ? history.pushState : history.replaceState).call(history, null, '', u.pathname + u.search);
+  } catch(e) {
+    /* file:// may block history API — page still works, URL just isn't synced */
+    try { history.replaceState(null, '', u.pathname + u.search); } catch(_){}
+  }
+}
+function paintSubs(){
+  filters.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.sub===activeSub));
+}
+function paintStd(){
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.classList.toggle('on', b.dataset.sel===stdSel));
+}
+/* re-render without losing the scroll position (instant — no smooth animation) */
+function rerender(fn){
+  const y = window.scrollY;
+  fn();
+  window.scrollTo({ top: y, behavior: 'instant' });
+}
+/* after a tab switch: hard-cut so the new list's first row sits right under the
+   sticky filter bar; the bar itself never moves. No-op if we're above the grid. */
+function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
+
+/* hero stat chips */
+function buildStats(){
+  let statCount = 0;
+  if (isStandout) statCount = STANDOUTS.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  else if (vehicleMode) statCount = items.filter(v=>v.stats&&v.stats.Speed!=null).length;
+  let hs;
+  if (isStandout) hs = [[STANDOUTS.length,'STANDOUTS'],[statCount,'WITH STATS'],[new Set(STANDOUTS.map(v=>v.set).filter(Boolean)).size,'COLLECTIONS']];
+  else if (isGarage){
+    const spawns = items.reduce((a,v)=>a+(v.n||0),0);
+    hs = cat==='cars'
+      ? [[items.length,'CARS'],[spawns.toLocaleString(),'SPAWN POINTS'],[CAR_SUBS.length-1,'BODY STYLES']]
+      : [[items.length,title.toUpperCase()],[spawns.toLocaleString(),'SPAWN POINTS']];
+  }
+  else if (vehicleMode) hs = [[items.length,'VEHICLES'],[statCount?statCount:new Set(items.map(v=>v.maker)).size, statCount?'WITH STATS':'MAKERS']];
+  else {
+    const grp = MAP_GROUPS.find(g=>g.id===cat);
+    const parentGrp = MAP_GROUPS.find(g=>g.id===(MAP_CATS[cat]||{}).group);
+    hs = grp
+      ? [[items.length,'LOCATIONS'],[grp.cats.length,'SERIES']]
+      : [[items.length,'LOCATIONS'],[parentGrp ? parentGrp.cats.length : '—','SERIES IN GROUP']];
+  }
+  document.getElementById('heroStats').innerHTML = hs.map(([n,l])=>`<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
+}
+
+function buildFilters(){
+if (isStandout){
+  // single row: All ▸ car body styles ▸ bikes / watercraft / aircraft
+  const gc = {}; STANDOUTS.forEach(v=>gc[v.group]=(gc[v.group]||0)+1);
+  const cars = STANDOUTS.filter(v=>v.group==='Cars');
+  const sc = {}; cars.forEach(v=>{ const k=carStyleId(v); sc[k]=(sc[k]||0)+1; });
+  const chips = [{key:'All', label:'All standouts', n:STANDOUTS.length}]
+    .concat(CAR_SUBS.filter(s=>s.id!=='all' && sc[s.id]).map(s=>({key:s.id, label:s.label, n:sc[s.id]})))
+    .concat(STANDOUT_GROUPS.filter(g=>g.id!=='All' && g.id!=='Cars').map(g=>({key:g.id, label:g.label, n:gc[g.id]||0})));
+  filters.innerHTML = chips.map(c=>`<button data-sel="${esc(c.key)}" class="${c.key===stdSel?'on':''}">${c.label} <b>${c.n}</b></button>`).join('');
+  filters.querySelectorAll('button[data-sel]').forEach(b=>b.addEventListener('click',()=>{
+    stdSel = b.dataset.sel;
+    paintStd(); render(); alignGridTop(); syncUrl(true);
+  }));
+  note.textContent = 'Tip: Super, Sports and Coupes each have their own tag — pick one to see only that class, or All standouts for the full 280.';
+} else if (isGarage){
+  if (cat==='cars'){
+    // body-style sub-tabs; clicking filters in place
+    const counts = {}; items.forEach(v=>{ const k=carStyleId(v); counts[k]=(counts[k]||0)+1; });
+    filters.innerHTML = CAR_SUBS.map(s=>{
+      const n = s.id==='all' ? items.length : (counts[s.id]||0);
+      return `<button data-sub="${s.id}" class="${s.id===activeSub?'on':''}">${s.label} <b>${n}</b></button>`;
+    }).join('');
+    filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+      activeSub = b.dataset.sub; paintSubs(); render(); alignGridTop(); syncUrl();
+    }));
+    note.textContent = 'Tip: pick a body style above to narrow the list. Each card opens a full stat card with a map link.';
+  } else {
+    // no tabs for the smaller classes
+    filters.style.display = 'none';
+    note.textContent = '';
+  }
+} else if (vehicleMode){
+  const tabs = [{id:'standout-vehicle',name:'Exceptional',n:STANDOUTS.length}]
+    .concat(GARAGE_CATS.map(c=>({id:c.id,name:c.label,n:c.n})));
+  filters.innerHTML = tabs.map(t=>`<button data-cat="${t.id}" class="${t.id===cat?'on':''}">${t.name} <b>${t.n}</b></button>`).join('');
+  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    // switch class in place — no reload, tabs stay sticky under the thumb
+    rerender(()=>{
+      buildCat(b.dataset.cat);
+      buildStats();
+      buildFilters();
+      render();
+    });
+    alignGridTop();
+    syncUrl(true);
+  }));
+  note.textContent = 'Pick a class above to narrow the list. Sub-types show as badges on each card.';
+} else {
+  filters.style.display='none'; note.textContent='';
+}
+}
+buildFilters();
+buildStats();
+
+// ---- render ----
+const grid = document.getElementById('grid');
+const qEl = document.getElementById('q');
+let query = '';
+
+function statDots(v){
+  const s = v.stats && v.stats.Speed;
+  if(s==null) return '';
+  const n = Math.round(Math.max(0,Math.min(10,s))/2);
+  return Array.from({length:5},(_,i)=>`<i class="${i<n?'on':''}"></i>`).join('');
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+function render(){
+  const q = query.trim().toLowerCase();
+  let list = items;
+  if (isStandout && stdSel!=='All'){
+    list = STD_OTHER_GROUPS.includes(stdSel)
+      ? list.filter(v=>v.group===stdSel)
+      : list.filter(v=>v.group==='Cars' && carStyleId(v)===stdSel);
+  }
+  if (isGarage && cat==='cars' && activeSub!=='all') list = list.filter(v=>carStyleId(v)===activeSub);
+  list = list.filter(it=>{
+    if(!q) return true;
+    const hay = isStandout
+      ? [it.name,it.maker,it.cls,it.set,it.region,it.area].join(' ').toLowerCase()
+      : isGarage ? [it.name,it.grp].join(' ').toLowerCase()
+      : vehicleMode ? [it.name,it.maker,it.cls,it.grp,it.where].join(' ').toLowerCase()
+      : [it.n,it.d].join(' ').toLowerCase();
+    return hay.includes(q);
+  });
+  document.getElementById('secCount').textContent = '/ ' + list.length;
+  /* place listings get their own 3-column layout */
+  grid.classList.toggle('pl', !isStandout && !isGarage && !vehicleMode);
+  grid.classList.toggle('single-mobile', cat === 'random-event');
+  if(!list.length){ grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>'; return; }
+
+  if (isStandout){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb"><img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy"><span class="cls">${esc(it.cls)}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker)}${it.set?' · '+esc(it.set):''}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(it.area||it.region)}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (isGarage){
+    grid.innerHTML = list.map(it=>{
+      const sp = it.stats && it.stats.Speed;
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(it.img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${it.img?`<img src="${IMG(it.img)}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">GTA VI · LEONIDA · ${it.n} SPAWNS</span>
+          <h3>${esc(it.name)}</h3>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${sp!=null?'SPD '+sp:'VIEW DETAILS →'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else if (vehicleMode){
+    grid.innerHTML = list.map(it=>{
+      const img = it.img || '';
+      const where = (it.where||'').replace(/<[^>]+>/g,'');
+      return `<a class="card" data-vid="${esc(it.id)}" data-vname="${esc(it.name)}" data-vimg="${esc(IMG(img))}" data-vmaker="${esc(it.maker||'')}" data-vcls="${esc(it.cls||it.grp||'')}" href="${VURL(it.id)}">
+        <div class="thumb">${img?`<img src="${img}" alt="${esc(it.name)}" loading="lazy">`:'<div class="noimg">V</div>'}<span class="cls">${esc(it.cls||it.grp||'Vehicle')}</span><button class="cmp-btn" type="button" aria-label="Add to comparison">+ Compare</button></div>
+        <div class="body"><span class="maker">${esc(it.maker||'GTA VI')}</span>
+          <h3>${esc(it.name)}</h3>
+          <p>${esc(where||'An unusual ride waiting to be found in Leonida.')}</p>
+          <div class="meta"><span class="dots">${statDots(it)}</span><span>${it.stats&&it.stats.Speed!=null?'SPD '+it.stats.Speed:'STATS TBA'}</span></div>
+        </div></a>`;
+    }).join('');
+  } else {
+    const grpMode = MAP_GROUPS.some(g=>g.id===cat);
+    const grpMeta = grpMode ? MAP_GROUPS.find(g=>g.id===cat) : null;
+    const grouped = !!(grpMode && grpMeta && grpMeta.cats.length > 1);
+    const iconOf = it => (grpMode ? (MAP_CATS[it.c]||{}).icon : null) || (MAP_CATS[cat]||{}).icon || '';
+    const weaponImg = n => (typeof WEAPON_IMAGES !== 'undefined' && WEAPON_IMAGES[n]) || '';
+    const cardHtml = it => {
+      const wimg = weaponImg(it.n);
+      /* series name is only repeated per card when there is no series heading above it */
+      const maker = grpMode && !grouped ? `<span class="maker">${esc((MAP_CATS[it.c]||{}).name||'')}</span>` : '';
+      const ico = iconOf(it);
+      const title = wimg ? esc(it.n)
+        : (ico ? `<img class="pico" src="${IMG(ico)}" alt="" loading="lazy" onerror="this.remove()">` : '')
+          + `<span>${esc(it.n)}</span>`;
+      const body = `${maker}<h3>${title}</h3><p>${esc(it.d||'Marked on the Leonida interactive map.')}</p><div class="meta"><a class="maplink" href="/es/map/?focus=${encodeURIComponent(it.i)}">View on map <span aria-hidden="true">→</span></a></div>`;
+      if (wimg) {
+        return `<article class="card place weapon"><div class="thumb"><img src="${IMG(wimg)}" alt="${esc(it.n)}" loading="lazy"></div><div class="body">${body}</div></article>`;
+      }
+      return `<article class="card place"><div class="body">${body}</div></article>`;
+    };
+    /* group pages (cards, robberies, collectibles…) list several series at once —
+       a heading per series keeps 300-item pages readable */
+    if (grouped){
+      const known = new Set(grpMeta.cats);
+      let html = '';
+      grpMeta.cats.forEach(cid=>{
+        const sub = list.filter(it=>it.c===cid);
+        if (!sub.length) return;
+        const m = MAP_CATS[cid] || {};
+        const unit = cat === 'cards' ? (sub.length===1?'card':'cards') : (sub.length===1?'spot':'spots');
+        html += `<div class="series-head">${m.icon ? `<img src="${IMG(m.icon)}" alt="" loading="lazy">` : ''}<b>${esc(m.name||cid)}</b><small>${sub.length} ${unit}</small></div>`
+              + sub.map(cardHtml).join('');
+      });
+      /* anything mapped to a series outside the group still gets listed */
+      const rest = list.filter(it=>!known.has(it.c));
+      if (rest.length) html += `<div class="series-head"><b>More</b><small>${rest.length} ${rest.length===1?'spot':'spots'}</small></div>` + rest.map(cardHtml).join('');
+      grid.innerHTML = html;
+    } else {
+      grid.innerHTML = list.map(cardHtml).join('');
+    }
+  }
+}
+/* ---- vehicle compare (up to 4) ---- */
+const CMP_KEY = 'cmpSel';
+let cmpSel = [];
+try { cmpSel = JSON.parse(sessionStorage.getItem(CMP_KEY) || '[]').slice(0,4); } catch(e){ cmpSel = []; }
+const cmpBar = document.createElement('div');
+cmpBar.className = 'cmp-bar';
+cmpBar.innerHTML = '<span class="cnt">Compare <b>0/4</b></span><button class="clr" type="button">Clear</button><button class="go" type="button" aria-disabled="true">Start comparison</button>';
+document.body.appendChild(cmpBar);
+function cmpSave(){ try { sessionStorage.setItem(CMP_KEY, JSON.stringify(cmpSel)); } catch(e){} }
+function cmpUpdate(){
+  cmpBar.classList.toggle('show', cmpSel.length > 0);
+  document.body.classList.toggle('cmp-has-bar', cmpSel.length > 0);
+  cmpBar.querySelector('.cnt b').textContent = cmpSel.length + '/4';
+  const go = cmpBar.querySelector('.go');
+  go.setAttribute('aria-disabled', cmpSel.length < 2 ? 'true' : 'false');
+  document.querySelectorAll('.card[data-vid]').forEach(card => {
+    const on = cmpSel.some(v => v.id === card.dataset.vid);
+    card.classList.toggle('compare-on', on);
+    const b = card.querySelector('.cmp-btn');
+    if (b) { b.classList.toggle('on', on); b.textContent = on ? '✓ Added' : '+ Compare'; }
+  });
+}
+cmpBar.querySelector('.clr').addEventListener('click', () => { cmpSel = []; cmpSave(); cmpUpdate(); });
+/* Start comparison opens an in-page modal — no navigation, the selection stays put */
+cmpBar.querySelector('.go').addEventListener('click', () => {
+  if (cmpSel.length < 2) return;
+  CompareUI.open(cmpSel.map(v => v.id), {
+    onChange(cars){
+      cmpSel = cars.map(v => ({ id: v.id, name: v.name, img: v.img || '', maker: v.maker || '', cls: v.cls || v.grp || '' }));
+      cmpSave(); cmpUpdate();
+    }
+  });
+});
+grid.addEventListener('click', e => {
+  const b = e.target.closest('.cmp-btn');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const card = b.closest('.card');
+  const id = card.dataset.vid;
+  const i = cmpSel.findIndex(v => v.id === id);
+  if (i >= 0) cmpSel.splice(i, 1);
+  else if (cmpSel.length >= 4) {
+    if (b.animate) b.animate([{transform:'translateX(0)'},{transform:'translateX(-3px)'},{transform:'translateX(3px)'},{transform:'translateX(0)'}], {duration:220});
+    return;
+  } else {
+    cmpSel.push({ id, name: card.dataset.vname, img: card.dataset.vimg, maker: card.dataset.vmaker, cls: card.dataset.vcls });
+  }
+  cmpSave(); cmpUpdate();
+});
+new MutationObserver(cmpUpdate).observe(grid, { childList: true });
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+
+/* browser Back/Forward after in-place tab switches: re-apply the state from the URL */
+window.addEventListener('popstate', ()=>{
+  const p = new URLSearchParams(location.search);
+  const c = p.get('cat') || 'standout-vehicle';
+  if (/^h[va]-/.test(c) || /^(vehicle|animal)-heatmap\//.test(c)) return;
+  if (isGarage){
+    const s = p.get('sub') || 'all';
+    if (CAR_SUBS.some(x=>x.id===s) && s!==activeSub){ activeSub = s; paintSubs(); render(); }
+    return;
+  }
+  const s = p.get('sel') || 'All';
+  stdSel = (s==='All' || STD_OTHER_GROUPS.includes(s) || CAR_SUBS.some(x=>x.id===s)) ? s : 'All';
+  buildCat(c); buildStats(); buildFilters();
+  render();
+});
+</script><div class="cmp-bar"><span class="cnt">Comparar <b>0/4</b></span><button class="clr" type="button">Borrar</button><button class="go" type="button" aria-disabled="true">Iniciar comparación</button></div> <script src="/assets/filter-tabs.js" defer=""></script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+<!-- i18n:dicts -->
+<script src="/es/dict-map.js" defer=""></script>
+<script src="/es/dict-garage.js" defer=""></script>
+<script src="/es/dict.js" defer=""></script>
+<!-- /i18n:dicts -->
+
+
+<div class="srch-pop" hidden=""><ul class="srch-list" role="listbox"></ul><div class="srch-foot"><span>↑↓ mover · ↵ abrir · esc cerrar</span><span class="srch-brand">GTA VI Guide buscar</span></div></div><script>document.querySelectorAll('.filters button[data-cat]').forEach(function(b){b.addEventListener('click',function(){location.href=("/es")+'/category/'+encodeURIComponent(b.dataset.cat)+'/';},true);});</script></body></html>

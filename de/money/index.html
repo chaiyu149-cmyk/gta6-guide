@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6-Geldführer: Ersparnisse in Kapitel 1 überspringen, Verstecke in Kapitel 2 bewirtschaften, Banken in Kapitel 3 freischalten und die Tresorschleife im Wert von 205.000 $ ausführen, mit sicheren Bargeldlimits pro Phase.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Money Guide – In Leonida reich werden | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/de/money/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 1rem}
+  .flow .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;overflow:hidden}
+  .flow .step::after{content:attr(data-n);position:absolute;right:.6rem;top:-.7rem;font-family:var(--font-display);font-size:4rem;color:rgba(255,255,255,.045)}
+  .flow .step b{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:.35rem}
+  .flow .step p{font-size:.82rem;color:var(--muted);line-height:1.55}
+  .flow .step p b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--text)}
+
+  .rule{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,210,74,.10),rgba(42,216,255,.06));border:1px solid rgba(255,210,74,.35);border-left:3px solid var(--gold);border-radius:12px;padding:.9rem 1.1rem;margin:1.2rem 0 0;font-size:.84rem;color:#ffe9ad}
+  .rule svg{flex:none;margin-top:3px;color:var(--gold)}
+  .rule b{color:#fff}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0 0;font-size:.83rem;color:#ffd8dd;line-height:1.6}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .warn b{color:#fff}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.10),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#c9f2d9;line-height:1.6}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .ok b{color:#fff}
+  .target{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.35);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#cfe9f5;line-height:1.6}
+  .target svg{flex:none;margin-top:3px;color:var(--cyan)}
+  .target b{color:#fff}
+
+  .phase{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;margin:1.4rem 0;position:relative;overflow:hidden}
+  .phase::before{content:attr(data-phase);position:absolute;right:.4rem;bottom:-1.6rem;font-family:var(--font-display);font-size:7rem;color:rgba(255,255,255,.035);letter-spacing:-.02em}
+  .phase-tag{display:inline-flex;align-items:center;gap:.45rem;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bg);background:var(--gold);border-radius:100px;padding:.3rem .7rem;margin-bottom:.7rem}
+  .phase-tag.blue{background:var(--cyan)}.phase-tag.pink{background:var(--pink)}.phase-tag.green{background:var(--green)}
+  .phase h2{font-family:var(--font-display);font-weight:400;font-size:1.45rem;letter-spacing:.02em;margin:0 0 .25rem}
+  .phase .sub{font-size:.8rem;color:var(--muted-2);margin-bottom:1rem}
+  .phase p{font-size:.85rem;color:#d5d8e8;line-height:1.7;margin:.6rem 0}
+  .phase p b{color:#fff}
+  .phase .amount{color:var(--gold);font-weight:700}
+  .phase ul{margin:.5rem 0 .6rem;padding-left:1.2rem}
+  .phase li{font-size:.84rem;color:#d5d8e8;line-height:1.7;margin:.3rem 0}
+  .phase li b{color:#fff}
+  .mlink{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none;font-size:inherit}
+  .mlink:hover{color:#fff;border-color:#fff}
+
+  .qlist{counter-reset:q;display:grid;gap:.55rem;margin:1rem 0 .4rem}
+  .qlist .q{display:flex;gap:.8rem;align-items:flex-start;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.82rem;color:#d5d8e8;line-height:1.55}
+  .qlist .q::before{counter-increment:q;content:counter(q);flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,210,74,.14);border:1px solid rgba(255,210,74,.4);color:var(--gold);display:grid;place-items:center;font-size:.72rem;font-weight:700;margin-top:1px}
+
+  .qtable{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.8rem}
+  .qtable th{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line-2)}
+  .qtable td{padding:.7rem;border-bottom:1px solid var(--line);color:#d5d8e8;line-height:1.5;vertical-align:top}
+  .qtable td:first-child{color:var(--gold);font-weight:700;white-space:nowrap}
+  .qtable td:last-child{font-variant-numeric:tabular-nums}
+  .qtable a{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none}
+  .qtable a:hover{color:#fff;border-color:#fff}
+
+  .mapgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.2rem 0}
+  .mapcard{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1rem;text-decoration:none;transition:.18s}
+  .mapcard:hover{border-color:var(--cyan);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .mapcard img{width:34px;height:34px;object-fit:contain}
+  .mapcard b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+  .mapcard small{font-size:.68rem;color:var(--muted-2)}
+  .mapcard .go{font-size:.68rem;color:var(--cyan);margin-top:auto}
+
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .source a{color:var(--cyan);border-bottom:1px dotted var(--cyan)}
+  .source a:hover{color:#fff;border-color:#fff}
+
+  @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.mapgrid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:680px){.flow{grid-template-columns:1fr}.mapgrid{grid-template-columns:1fr 1fr}.phase{padding:1.15rem 1.05rem}.qtable td{padding:.6rem .5rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Money Guide – In Leonida reich werden | GTA VI Guide">
+<meta property="og:description" content="Ein GTA 6-Geldführer Kapitel für Kapitel: Warum Ersparnisse in Kapitel 1 eine Falle sind, die Bandenversteck-Engine in Kapitel 2, der Farbstoff-Pack-Störsender und kleine Banken in Kapitel 3 und die 205.000-Dollar-Tresorschleife – mit einem sicheren Trage-/Einzahlungsbereich für jede Phase.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Money Guide – In Leonida reich werden | GTA VI Guide">
+<meta name="twitter:description" content="Ein GTA 6-Geldführer Kapitel für Kapitel: Warum Ersparnisse in Kapitel 1 eine Falle sind, die Bandenversteck-Engine in Kapitel 2, der Farbstoff-Pack-Störsender und kleine Banken in Kapitel 3 und die 205.000-Dollar-Tresorschleife – mit einem sicheren Trage-/Einzahlungsbereich für jede Phase.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/money#webpage","url":"https://gta6lore.com/de/money/","name":"GTA 6 Money Guide – Reich werden in Leonida","description":"Ein GTA 6-Geldführer Kapitel für Kapitel: Warum Ersparnisse in Kapitel 1 eine Falle sind, die Bandenversteck-Engine in Kapitel 2, der Farbstoff-Pack-Störsender und kleine Banken in Kapitel 3 und die 205.000-Dollar-Tresorschleife – mit einem sicheren Trage-/Einzahlungsbereich für jede Phase.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"de"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/money#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://gta6lore.com/de/"},{"@type":"ListItem","position":2,"name":"Geldführer"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/money#faq","mainEntity":[{"@type":"Question","name":"Wie verdient man in GTA 6 schnell Geld?","acceptedAnswer":{"@type":"Answer","text":"Das schnellste frühe Geld kommt aus Bandenverstecken aus Kapitel 2 – sie erscheinen nach einer Abklingzeit wieder und zahlen einen fünfstelligen Betrag. In Kapitel 3 werden der Dye-Pack-Störsender und kleine Banken freigeschaltet, und die Endgame-Tresorschleife im Wert von 205.000 US-Dollar ist der höchste wiederholbare Zahltag."}},{"@type":"Question","name":"Warum sollten Sie in Kapitel 1 nicht sparen?","acceptedAnswer":{"@type":"Answer","text":"Die Ersparnisse aus Kapitel 1 sind eine Falle: Das frühe Geld sollte besser für die Waffen und Fahrzeuge ausgegeben werden, mit denen Sie die Verstecke aus Kapitel 2 schnell räumen können, und die sichere Reichweite steigt stark an, sobald kleine Banken freigeschaltet werden."}},{"@type":"Question","name":"Wie viel Bargeld sollte man in GTA 6 mit sich führen?","acceptedAnswer":{"@type":"Answer","text":"Behalten Sie nur das, was Sie in Ihrer aktuellen Phase sicher aufbewahren können. Legen Sie vor dem Dye-Pack-Störsender häufig ab und tragen Sie weniger. Sobald die 205.000-Dollar-Tresorschleife verfügbar ist, sind größere Abhebungen in Ordnung, da die Bankeinzahlungsoptionen damit skalieren."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+/* Build a crawlable static category URL from a category id (language-aware). */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  return (L==='en'?'':'/'+L)+'/category/'+encodeURIComponent(s)+'/';
+}
+</script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/money">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/money/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/money/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/money/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/money/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/money/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/money/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/money/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/money">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/de/money/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/money.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><span>Anleitungen</span><span>›</span><span>Geld</span></div>
+    <div class="kicker">Mit Leonida reich werden</div>
+    <h1>GTA 6 Geldführer</h1>
+    <p class="lead">Die Wirtschaft von GTA 6 ist eng mit der Erzählung verwoben. Jason und Lucia sind immer auf der Jagd <i>„genug, um endgültig wegzugehen“</i> Aber das Spiel lässt Sie niemals Reichtum anhäufen, ohne Konsequenzen zu haben – ein geschichtenbedingter Verlust in den ersten Kapiteln macht jeden sorgfältig gesparten Dollar aus Kapitel 1 bedeutungslos. Hier ist der Geldrhythmus Kapitel für Kapitel, mit einem sicheren Carry-/Deposit-Bereich für jede Phase.</p>
+    <div class="stat-row">
+      <div class="st"><b>205.000 $</b><small>Pro Tresorlauf</small></div>
+      <div class="st"><b>$0</b><small>Kapitel 1 Einsparziel</small></div>
+      <div class="st"><b>$5,000</b><small>Fester Notfallfonds</small></div>
+      <div class="st"><b>600+</b><small>Markierte Stellen</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== HOW MONEY WORKS ======== -->
+  <h2 class="sec-title">Wie Geld <span style="color:var(--gold)">funktioniert</span></h2>
+  <section class="flow">
+    <div class="step" data-n="1"><b>Bargeld in Ihrer Tasche</b><p><b>Vorbei, wenn du untergehst.</b> Was auch immer Sie bei sich tragen, landet auf dem Bürgersteig, wenn Sie getötet oder verhaftet werden. Ein unglücklicher Tod während einer Flucht auf Fahndungsebene kann die Arbeit eines Kapitels zunichte machen.</p></div>
+    <div class="step" data-n="2"><b>BuckMe-Überweisungen</b><p><b>Die sichere Art.</b> Ihr Girokonto lebt in der BuckMe-Banking-App – Verhaftungen, Krankenhausrechnungen und Hausbrände können Ihr Bankguthaben nicht beeinträchtigen.</p></div>
+    <div class="step" data-n="3"><b>Beute und gestohlene Waren</b><p><b>Wertlos, bis es eingezäunt ist.</b> Schmuck, Medikamente und markierte Scheine zahlen sich nur aus, wenn Sie sie über den richtigen Kanal verkaufen – und der richtige Kanal ist in jeder Phase wichtig.</p></div>
+  </section>
+  <div class="rule">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>
+    <div><b>Wo Ihr Geld liegt, ist genauso wichtig wie wie schnell Sie es verdienen.</b> Das Spiel belohnt das Sparen nicht mehr – es belohnt die Umwandlung gestohlener Waren in geschütztes Geld über den richtigen Kanal zum richtigen Zeitpunkt. Frühes Spiel, fürs Überleben ausgeben. Verwandeln Sie in der Mitte des Spiels gestohlene Waren in Bankkontonummern. Lassen Sie den Tresorerlös im späteren Spielverlauf für das dienen, was Sie tatsächlich kaufen möchten.</div>
+  </div>
+
+  <!-- ======== PHASE 1 ======== -->
+  <h2 class="sec-title">Die vier <span style="color:var(--pink)">Phasen</span></h2>
+
+  <section class="phase" data-phase="01">
+    <span class="phase-tag">Phase 1 · Kapitel 1 – Frühes Spiel</span>
+    <h2>Sparen Sie nicht – lassen Sie einfach das Licht an</h2>
+    <div class="sub">Leonida Keys · Geben Sie Geld aus, um betriebsbereit zu bleiben, und nicht, um Bargeld anzuhäufen</div>
+    <p>Am Ende von Kapitel 1, im <b>Zuhause, süßes Zuhause</b> Mission, Jasons Haus in Key Lento brennt bis auf die Grundmauern nieder. Jeder im Dielenvorrat gelagerte Dollar steigt damit – keine Rückerstattung, keine Rückerstattung. Das Spiel stellt hier bewusst eine mechanische Falle: <b>Je besser Sie sparen können, desto mehr verlieren Sie.</b></p>
+    <p>Die in Kapitel 1 verfügbaren Verdienstmethoden sind für sich genommen begrenzt: Ladenkassen ausrauben, verstreute Bandenplätze räumen, Rennen gewinnen und ein paar Gelegenheitsjobs mit Lieferungen oder Unterwasser-Sammlungen durchführen. Die Auszahlungen pro Aktivität sind niedrig und die Zäune in Kapitel 1 zahlen die schlechtesten Raten des gesamten Spiels. Es lohnt sich auch nicht, Waren für spätere Wertschätzung zu horten – besser verkaufende Kanäle öffnen sich erst im Verlauf der Geschichte. Die Suche nach Geld in Kapitel 1 ist sowohl ineffizient als auch garantiert am Ende des Kapitels weggebrannt.</p>
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>Sparziel für Kapitel 1: 0 $.</b> Jeder Dollar, den Sie verdienen, sollte in Waffen, Munition, Rüstung oder die Aufrüstung Ihres aktuellen Fahrzeugs fließen – wandeln Sie Geld in Ressourcen um, die Ihnen helfen, Missionen lebend zu beenden. Wenn Sie wirklich einen Notfallpuffer zur Hand haben, beschränken Sie ihn auf höchstens ein paar hundert Dollar. Zögern Sie nicht, Geld auszugeben, nur um „für etwas Großes zu sparen“.</div>
+    </div>
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4m0 4h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><b>Eine Sache, an die man sich erinnern sollte: der 5.000-Dollar-Notfallfonds.</b> Nachdem das Haus brennt, wird ein reparierter <span class="amount">$5,000</span> verbleibt in der Metallbox unter den Dielen – Sie können es am Ende von Kapitel 1 nicht mehr zurückholen, da der Bereich zu einem roten Polizei-Hotspot wird. Der sicherere Weg ist die Rückkehr <b>in Kapitel 3</b>, um die <b>Top-Abrechnung</b> Mission, sobald die Hitze nachgelassen hat: Annäherung an Key Lento vom Wasser aus <b>Brians Marina</b>, bahnen sich einen Weg durch den Hinterhof des Nachbarn und öffnen das Versteck, um die 5.000 Dollar und das Foto zu stehlen. Dies ist das einzige Bargeld aus Kapitel 1, das „überlebt“, und der Betrag ist festgelegt – es hat nichts damit zu tun, wie viel Sie vor dem Brand gespart haben.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 2 ======== -->
+  <section class="phase" data-phase="02">
+    <span class="phase-tag blue">Phase 2 · Kapitel 2 – Frühes bis mittleres Spiel</span>
+    <h2>Bandenverstecke sind der Hauptmotor</h2>
+    <div class="sub">Port Gellhorn · hier fängt das Bargeld an zu „kleben“</div>
+    <p>Sobald Kapitel 2 beginnt, ist die Gefahr eines völligen Geldverlusts vorerst vorbei – aber Jason und Lucia verstecken sich in Port Gellhorn und haben fast nichts, und die Geschichte wird bald um Fortschrittsgeld bitten. Die Hauptaufgabe dieses Kapitels besteht darin, schnell ein Bargeldpolster aufzubauen, und die effektivste Methode besteht darin, Fußgänger nicht zu überfallen. <b>Es trifft Bandenverstecke.</b></p>
+    <p>Bandenverstecke sind die Aktivität mit der höchsten Obergrenze in Kapitel 2. Zumindest <b>Über 10 Raubüberfälle</b> sind über Kelly County und Marion County verstreut, wobei einige Spots fünfstellige Beträge in einem Durchgang sowie einzigartige Waffenmodifikationen und seltene Fahrzeuge auszahlen. Orte, die es wert sind, priorisiert zu werden:</p>
+    <ul>
+      <li><b>Sunrise RV Camp</b> – sicherer Code <span class="amount">6769</span>; hält auch den Akurus-Revolver der Kingfish-Bande. Die Flucht über das Dock ist der sicherste Ausweg.</li>
+      <li><b>Manatee Motel</b> – ein Kingfish-Versteck mit dem Exklusiven <b>Laird 350</b> Scharfschütze, sicheres Bargeld und Kokainprodukt. Achten Sie auf den Tiger im Hof ​​und den Verstärkungswagen.</li>
+      <li><b>Kingpin Bowling Gasse</b> – neben Moses' Garage. Schlüpfen Sie durch den kaputten Zaun auf der rechten Seite oder durch den offenen hinteren Bereich, räumen Sie die Mannschaft von Kolt & Associates aus und knacken Sie den Safe mit Bargeld und einer Schrotflintenvariante.</li>
+    </ul>
+    <p>Diese Verstecke <b>Respawn</b> – Sie können zurückkommen und sie in der Mitte bis zum Ende von Kapitel 2 wiederholt als stetigen Cashflow ernten.</p>
+    <p><b>Parallel dazu: Stick Ups.</b> Freigeschaltet nach dem <b>Mädchenausflug</b> Mission, auf der Registerkarte „Raubüberfälle“ auf Ihrer Karte werden alle überfallenen Geschäfte angezeigt. Die effiziente Routine:</p>
+    <div class="qlist">
+      <div class="q">Parken Sie Ihr Auto hinter dem Geschäft. Setzen Sie eine Maske, einen Hut und eine Brille auf.</div>
+      <div class="q">Gehen Sie hinein, zielen Sie auf den Angestellten und leeren Sie die Kasse.</div>
+      <div class="q">Plündern Sie das Schließfach im Hinterzimmer und zerstören Sie die Sicherheitsaufnahmen, bevor Sie gehen.</div>
+      <div class="q">Sofort ins Auto einsteigen, Fahrzeuge wechseln, Kleidung wechseln, Gesichtsaccessoires abnehmen.</div>
+      <div class="q">Überfallen Sie innerhalb eines kurzen Zeitfensters das nächste Geschäft in der gleichen Gegend. Die einzelnen Auszahlungen sind nicht riesig, aber die Geschwindigkeit der Verkettung lohnt sich.</div>
+    </div>
+    <p><b>Autos an Moses verkaufen</b> ist die problemloseste Einkommensergänzung aus Kapitel 2. Moses kauft ausschließlich unverfolgte Fahrzeuge bei <b>Watkins Autoteile</b> in Port Gellhorn: Scannen Sie geparkte Autos mit der WAiNK-App, bestätigen Sie, dass kein Tracker vorhanden ist, zerstören Sie sie mit einem Brecheisen und liefern Sie sie in seine Garage. Auf Parkplätzen in der Nähe des Strip-Clubs stehen regelmäßig Autos im Wert von etwa 500 Euro <span class="amount">$1,300</span>, und der Verkaufserlös wird direkt Ihrem Bankkonto gutgeschrieben – es besteht kein Risiko einer Schießerei. Perfekt zum Füllen von Lücken, während Verstecke in der Abklingzeit sind.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Kapitel 2 Einzahlungsziel:</b> behalten <span class="amount">$2,000–$3,000</span> in Taschengeld für sofortige Waffen-, Munitions- und Fahrzeugkosten; Zahlen Sie alles darüber per Geldautomat auf Ihr BuckMe-Girokonto ein. Zwingen Sie in diesem Kapitel kein Geld in die Familiensparen – das Ziel hier ist ein funktionierender Bargeldkreislauf, nicht eine Sparzahl. Die Auszahlungen für Verstecke sind pauschalen; Bankieren Sie das Geld schnell, damit eine zufällige Schießerei auf der Straße oder eine Flucht auf Fahndungsebene nicht Ihr großes Taschenguthaben gefährdet.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 3 ======== -->
+  <section class="phase" data-phase="03">
+    <span class="phase-tag pink">Phase 3 · Kapitel 3 – Mittelspiel</span>
+    <h2>Dye-Pack-Störsender entsperrt – Bankjobs offiziell eröffnet</h2>
+    <div class="sub">Vice City · Die Verdiensteffizienz während des Spiels steigt um eine Stufe</div>
+    <p>In Kapitel 3 steigt die Verdiensteffizienz von GTA 6 während des Spiels um ein Vielfaches. Zwei Dinge passieren gleichzeitig: Raubüberfälle in Juweliergeschäften werden eingeführt, und das <b>Dye Pack-Störsender</b> schaltet kleine Bankjobs frei.</p>
+    <p><b>Juweliergeschäfte zuerst.</b> Zu Beginn von Kapitel 3 wird die <b>Yasmanis Schmuckgeschäft</b> Mission stellt Raubüberfälle in Juweliergeschäften vor und zahlt <span class="amount">$10,000–$25,000</span> pro Geschäft. Yasmani kauft Schmuck zu hohen Preisen in Little Cuba. Sie können mehrere Läden aneinanderreihen, den Safe im Hinterzimmer knacken, wenn Sie können, und schnell verschwinden, bevor die Polizei eintrifft. Juweliergeschäfte sind die zuverlässigste Schleife mit hohen Auszahlungen zu Beginn von Kapitel 3 – niedrigere Obergrenze als die Tresore im Spätspiel, aber niedrige Barriere, kurze Auflagen und keine spezielle Ausrüstung erforderlich.</p>
+    <p><b>Der Dye Pack Jammer ist der Artikel, der die Geldlandschaft wirklich verändert.</b> Nach der Hauptmission <b>Bonitätsprüfung</b> (Treffen mit Rauls Crew), Sie erhalten dieses Gerät. Es neutralisiert automatisch die im Bankgeld versteckten Farbstoffpackungen – ohne es löst das Tragen markierter Scheine aus einer Bank eine Farbstoffexplosion aus und ruiniert das Geld vollständig. Sobald Sie den Störsender haben, <b>14 kleine Banken</b> erscheinen auf der Karte mit grünen Symbolen. Jedes enthält eine Geldschublade und einen Safe – beides frei für einen kompletten Bankjob. Auch große Banken können in dieser Phase betroffen sein; man kommt einfach nicht in den Tresorraum.</p>
+    <p><b>Kleine Bankauszahlungen variieren je nach Filiale und wie gründlich Sie plündern:</b> Die meisten Zweige fallen in die <span class="amount">$5,000–$20,000</span> Reichweite; Filialen mit mittlerer Sicherheit erreichen können <span class="amount">$10,000–$30,000</span>; und hochwertige Ziele wie <b>Lombank</b> (Bayside / Ocean Beach) und <b>Drushers Staatsbank</b> schlagen kann <span class="amount">$45,000</span> am oberen Ende. Bei kleinen Banken ist es nicht erforderlich, gepanzerte Lastwagen zu beschatten oder ein Vier-Sterne-Fahndungslevel wie die Tresore im Spätspiel zu verschlingen – der Ablauf ist eher so: „Eintreten, den Raum kontrollieren, plündern, gehen.“ Eine Schnapppistole kann Kassentore leise öffnen; Tresore im Hinterzimmer benötigen möglicherweise Klebebomben, die Alarme auslösen. Markierte Rechnungen, die über den Jammer verarbeitet werden, sind verwendbares Bargeld – verkaufen Sie sie an <b>Yasmani</b> konvertieren.</p>
+    <p><b>Zwei weitere Kapitel-3-Boosts.</b> Die Lackierwerkstätten und erweiterten Fahrzeugkanäle können mehr Fahrzeugtypen bewegen als Moses in Kapitel 2, wobei die Auszahlungen pro Einheit deutlich höher sind – Autos in gutem Zustand sind gut <span class="amount">$4,000+</span>. Darüber hinaus bietet Ihnen der Story-Fortschritt in Kapitel 3 <span class="amount">$120,000</span> direkt – eine Kapitelauszahlung, die nicht aus einer Raubschleife stammt.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Kapitel 3 Einzahlungsziel:</b> behalten <span class="amount">$3,000–$5,000</span> in Taschengeld; Verarbeiten Sie nach jedem Besuch in einem Juweliergeschäft oder bei einer kleinen Bank zunächst die markierten Scheine in sauberes Geld und zahlen Sie dann alles, was über den unmittelbaren Ausgabenbedarf hinausgeht, auf das BuckMe-Konto ein. Sie können mit kleinen, explorativen Überweisungen in das Familiensparen beginnen – sagen wir, 20–30 % des Erlöses jedes Bankjobs – aber sperren Sie noch keine großen Summen ein, da die Tresorjobs nach Kapitel 4 einen weitaus effizienteren Cashflow bringen. Das wichtigste finanzielle Ziel von Kapitel 3 besteht darin, den Jammer in den aktiven Einsatz zu bringen und die 14 kleinen Banken – und die Schubladen und Safes der großen Banken – in wiederholbare Geldautomaten zu verwandeln.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 4 ======== -->
+  <section class="phase" data-phase="04">
+    <span class="phase-tag green">Phase 4 · Kapitel 4 & Nachspiel – Spätes Spiel</span>
+    <h2>Banktresore sind das Endspiel – tragen Sie weniger Taschengeld bei sich</h2>
+    <div class="sub">Die derzeit effizienteste wiederholbare Einnahmequelle</div>
+    <p>Die großen Banktresor-Jobs, die am Ende von Kapitel 4 freigeschaltet werden, sind die effizienteste wiederholbare Einnahmequelle, die derzeit in GTA 6 bekannt ist. Nach Abschluss der optionalen Mission <b>„Da ist das Geld … (Warten Sie im Café)“</b>, das Tresor-Tutorial wird geöffnet. Die Schleife: Beobachten Sie einen gepanzerten Geldwagen, warten Sie, bis sich die Wache öffnet und der Tresorraum kurz aufschwingt, stürmen Sie hinein und räumen Sie ihn aus, und essen Sie dann sofort etwas <b>Vier-Sterne-Fahndungsniveau</b>. Sie benötigen ein schnelles Motorrad, um sich durch den Verkehr zu schlängeln, einen Fahrzeugtausch, um die Identifizierung zu brechen, und dann Yasmani das Geld zu übergeben – oder ihn es abholen zu lassen.</p>
+    <p>Auszahlung: bis zu <span class="amount">$205,000</span> pro großer Banktresordurchlauf, ungefähr <b>5 Minuten pro Zyklus</b> – derzeit die stärkste wiederholbare Geldschleife aller Zeiten. Am Ende von Kapitel 4 deckt ein einziger erfolgreicher Tresortreffer theoretisch die Kosten für <b>alle acht Garagen</b> im Spiel (ca <span class="amount">$160,000</span> insgesamt). Sie können die Schleife nach dem Spiel weiterlaufen lassen und von Yasmani Informationen über gepanzerte Lastwagen kaufen <span class="amount">$10,000</span> um Ihre Absteckungseffizienz zu verbessern.</p>
+    <p><b>Ein leicht zu übersehendes Detail im späten Spiel:</b> Die einzige käufliche Immobilie in GTA 6 sind Garagen – und sie generieren kein passives Einkommen. Es gibt keine Unternehmensübernahmen, keine Börse und keine Mechanik im GTA V-Stil „Einen Vermögenswert kaufen, einen regulären Scheck einsammeln“. Das bedeutet, dass es sich bei den Ausgaben im späten Spielverlauf hauptsächlich um Waffen-Upgrades, Fahrzeugmodifikationen und Garagenkäufe handelt. Familienspargeld ist sicher, aber es kann <b>niemals zurückgezogen werden</b> – Es gibt also keinen Grund, den gesamten Erlös aus dem Tresor dort hineinzuwerfen, es sei denn, Sie verfolgen ausschließlich das Ziel der Geschichte, „für die Zukunft aufzubewahren“.</p>
+    <p><b>Die Einsparungen in einem Moment sind tatsächlich wichtig:</b> in Kapitel 5, bevor Jason und Lucia in der Mission ihre Begnadigung durch den Präsidenten unterzeichnen <b>„Ehrlicher Abe“</b>, der Anwalt warnt sie, dass alles, was nicht auf einem Sparkonto vermerkt ist, verschwindet, sobald das Geschäft abgeschlossen ist. Wenn Sie möchten, dass das Ende der Geschichte das von Ihnen aufgebaute Vermögen widerspiegelt, stecken Sie jeden Dollar in die Familiensparkasse, bevor Sie unterschreiben – danach sind große Ausgaben nur noch kosmetischer Natur.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Einzahlungsziel für das späte Spiel:</b> nicht mehr als <span class="amount">$2,000–$3,000</span> in Taschengeld; behalten <span class="amount">$50,000–$100,000</span> in BuckMe als revolvierendem Fonds für Ausrüstungs- und Fahrzeugausgaben; Verteilen Sie den Rest nach dem Waschen entsprechend dem aktuellen Ausgabenbedarf – opfern Sie nicht nutzbares Kapital, nur um zuzusehen, wie eine Zahl steigt. Die Tresorschleife beseitigt jegliches Problem mit „knappem Geld“ im späten Spiel. Was Sie tatsächlich verwalten, ist das <b>Bilden Sie Ihre Bargeldeinnahmen</b> – Lassen Sie nicht zu, dass ein unglücklicher Todesfall während einer Vier-Sterne-Flucht einen sechsstelligen Betrag ohne Bankkonto ans Tageslicht bringt.</div>
+    </div>
+  </section>
+
+  <!-- ======== QUICK REFERENCE ======== -->
+  <h2 class="sec-title">Schnell <span style="color:var(--cyan)">Referenz</span> <span class="n">/ alle Phasen</span></h2>
+  <table class="qtable">
+    <thead><tr><th>Phase</th><th>Hauptmotor</th><th>Trage-/Einzahlungsrhythmus</th></tr></thead>
+    <tbody>
+      <tr><td>Kapitel 1</td><td>Ladenregister, Gang-Spots, Rennen, Gelegenheitsjobs – dann <b>gib alles aus</b> vor dem Feuer</td><td>Einsparziel <b>$0</b> – Bargeld in Ausrüstung umwandeln</td></tr>
+      <tr><td>Kapitel 2</td><td><a href="/de/category/gang-operation/">Bandenverstecke</a> · <a href="/de/category/payday-loan/">Stick-Ups</a> · <a href="/de/category/vehicle-request-moses/">Verkaufe Autos an Moses</a></td><td>2.000–3.000 $ Taschengeld · Rest → BuckMe-Check</td></tr>
+      <tr><td>Kapitel 3</td><td><a href="/de/category/smash-n-grab/">Juweliergeschäfte</a> · <a href="/de/category/bank/">14 kleine Banken</a> + große Bankschubladen/Safes · Story zahlt 120.000 $</td><td>3.000–5.000 $ Taschengeld · 20–30 % der Bankjobs → Familienersparnisse</td></tr>
+      <tr><td>Kapitel 4+</td><td><a href="/de/category/big-bank/">Die 8 großen Banktresore</a> – 205.000 $ pro ~5-Minuten-Zyklus</td><td>2.000–3.000 US-Dollar im Taschengeld · 50.000–100.000 US-Dollar Scheck · Rest ausgeschüttet</td></tr>
+      <tr><td>Jederzeit</td><td>Kaution bei einem <a href="/de/category/atm/">ATM</a> in der Sekunde, in der Sie bezahlt werden</td><td>Schützt alles darüber</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ======== MAP INTEGRATION ======== -->
+  <h2 class="sec-title">Bring es zum <span style="color:var(--cyan)">Karte</span> <span class="n" id="mapCount"></span></h2>
+  <p style="font-size:.85rem;color:var(--muted);line-height:1.6;margin:.4rem 0 0">Bei jeder oben genannten Verdienstmethode sind die Punkte auf der interaktiven Karte markiert – unten werden Live-Zählungen angezeigt, die aus derselben Datenbank stammen, die die Karte verwendet.</p>
+  <div class="mapgrid" id="mapgrid"></div>
+
+  <section class="source">
+    <h2>Über diesen Leitfaden</h2>
+    <p>Geschrieben nach der Veröffentlichung des Spiels am 19. November 2026 auf PS5 und Xbox Series X|S, abgeglichen mit mehreren Day-One-Geldleitfäden und Community-Ergebnissen – einschließlich der Hausbrandsequenz in Kapitel 1 (<b>Zuhause, süßes Zuhause</b>, der feste Notfallfonds in Höhe von 5.000 US-Dollar und die Rückfahrt über Brian's Marina in Kapitel 3), die Versteckwirtschaft in Kapitel 2, die Rolle des Störsenders in den 14 kleinen Banken und die Tresorschleife hinter „That's Where the Money Is…“. Bei den Auszahlungszahlen handelt es sich um Schwankungen, die regelmäßig von mehr als einer Quelle gemeldet werden, nicht um offizielle Zahlen – Rockstar kann die Wirtschaft phasenweise wieder ins Gleichgewicht bringen und tut dies auch, also betrachten Sie sie als aktuell <strong>5. Dezember 2026</strong>.</p>
+    <p>Der Brand in Kapitel 1 ist ein Story-Moment und kein Fehler: Der Dielenvorrat geht absichtlich verloren, und das Spiel nutzt dieses einseitige Ereignis, um Ihnen beizubringen, dass in Leonida, <b>Wo Ihr Geld liegt, ist genauso wichtig wie wie schnell Sie es verdienen</b>. Inoffizieller Fan-Guide – nicht mit Rockstar Games verbunden.</p>
+  </section>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>Wie verdient man in GTA 6 schnell Geld?</h2>
+<p>Die kurze Antwort: Hören Sie in Kapitel 1 mit dem Sparen auf, nutzen Sie die Bandenverstecke in Kapitel 2 als Einkommensquelle und gehen Sie dann zu den Banken, sobald in Kapitel 3 der Farbstoffpaket-Störsender entriegelt wird <b>Tresorschleife im Wert von 205.000 $</b> ist der Zahltag des Endspiels – tragen Sie nur das bei sich, was Sie in Ihrer aktuellen Phase sicher einzahlen können, denn mit einem dicken Geldbeutel zu sterben ist der teuerste Fehler in Leonida.</p>
+<h2>Warum nicht in Kapitel 1 Geld sparen?</h2>
+<p>Frühzeitiges Geld kauft die Werkzeuge, die den Rest des Spiels schneller machen. Waffen, ein zuverlässiges Auto und Munition, die in Kapitel 1 bezahlt wurden, amortisieren sich bei der Räumung von Verstecken in Kapitel 2; Wenn Sie das gleiche Geld horten, sind Sie genau dann unzureichend gerüstet, wenn sich die ersten großen Verdienstmöglichkeiten eröffnen.</p>
+<h2>Wie viel Bargeld sollten Sie mit sich führen?</h2>
+<p>Befolgen Sie den sicheren Trage-/Deponierungsbereich in der Kurzübersichtstabelle oben für Ihr Kapitel. Zahlen Sie häufig ein, bevor die Banken aufschließen, und passen Sie dann jede Auszahlung an die jeweilige Aufgabe an – ein einziger fehlgeschlagener Lauf sollte nie mehr als den Gewinn einer Schleife zunichte machen.</p>
+<h2>Verdienen Sie schneller Geld in GTA 6</h2>
+<p>Kombinieren Sie die Strategien auf dieser Seite mit der Karte: der <a href="/de/map/?cats=bank">Bank- und Raubüberfälle</a> jeden Zahltag in Leonida zeigen, und das <a href="/de/garage/">Fahrzeugdatenbank</a> sagt Ihnen, welche Fahrgeschäfte es wert sind, verkauft oder behalten zu werden.</p>
+<p class="sx-note">GTA VI Guide ist ein inoffizielles Fanprojekt – siehe unser <a href="/de/about/">Über die Seite</a> und <a href="/de/contact/">Kontaktseite</a> für das, was wir sind.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/places.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+/* map-linked earning spots — counts come straight from the map database */
+const MONEY_CATS = [
+  ['gang-operation',  "Chapter 2's main engine — respawnable hideout clears with five-figure takes"],
+  ['big-bank',        'Vault heists live here after Chapter 4 — the $205K scores'],
+  ['bank',            "Chapter 3's 14 small banks — the jammer turns them into ATMs"],
+  ['atm',             '300+ machines — bank it the second you get paid'],
+  ['smash-n-grab',    "Chapter 3's jewelry-class scores, $10K–$25K a store"],
+  ['safe',            'Back-room safes — Sunrise RV Camp code 6769 and friends'],
+  ['payday-loan',     'Stick Ups — the register-and-lockbox chaining loop'],
+  ['fence',           'Sell to the right buyer — jewelry and marked bills go to Yasmani'],
+  ['kitty-litter-lab','The labs — exotic loot for the right fence'],
+  ['garage',          'The only purchasable property — eight of them, no passive income'],
+  ['vehicle-request-moses', "Chapter 2's hassle-free supplement — Moses' untracked-car buy list"],
+  ['vehicle-request-randy',  "Randy's high-end tickets — keep the bodywork pretty"]
+];
+const grid = document.getElementById('mapgrid');
+grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
+  const m = MAP_CATS[id] || {};
+  const g = (MAP_GROUPS.find(g => g.id === m.group) || {}).name || '';
+  return `<a class="mapcard" href="${catURL(id)}">
+    <img src="${m.icon || '/assets/icons/car_icon.png'}" alt="" loading="lazy">
+    <b>${m.name || id}</b>
+    <small>${g} · ${(m.n || 0).toLocaleString()} spots</small>
+    <span style="font-size:.72rem;color:var(--muted);line-height:1.5">${blurb}</span>
+    <span class="go">View on map →</span>
+  </a>`;
+}).join('');
+document.getElementById('mapCount').textContent = '/ ' + MONEY_CATS.reduce((a, [id]) => a + ((MAP_CATS[id] || {}).n || 0), 0).toLocaleString() + ' spots';
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/de/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

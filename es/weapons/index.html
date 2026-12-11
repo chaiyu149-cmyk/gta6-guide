@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cada variante de arma única en GTA 6 con estadísticas de daño, precisión, manejo y alcance, además de ubicaciones de generación y cómo obtener cada una.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Armas únicas: estadísticas y ubicaciones | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/es/weapons/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+/* category tabs — same two-row, expandable, swipeable system as the garage */
+.v-page.container{width:min(1200px,96vw)}
+.page-title{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.1rem);font-weight:400;
+  line-height:1.02;letter-spacing:.01em;text-transform:uppercase;
+  margin:1.6rem 0 1.3rem;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.page-title .n{font-family:var(--font-display);color:var(--muted-2);font-size:.42em;letter-spacing:0}
+.w-filter{margin:.2rem 0 1.2rem}
+.vtab-row{display:flex;align-items:flex-start;gap:.55rem;margin-bottom:.6rem}
+.vtab-scroll{display:flex;flex-wrap:wrap;gap:.42rem;flex:1;min-width:0}
+.vtab-scroll button{flex:0 0 auto;background:var(--panel);border:1px solid var(--line);border-radius:100px;
+  padding:.48rem .85rem;font-family:inherit;font-size:.75rem;font-weight:600;color:var(--muted);
+  cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.vtab-scroll button:hover{border-color:var(--pink);color:var(--text)}
+.vtab-scroll button.on{background:linear-gradient(100deg,rgba(255,77,166,.22),rgba(160,107,255,.18));border-color:var(--pink);color:#fff}
+.vtab-scroll button b{font-size:.6rem;color:var(--muted-2);font-weight:700}
+.vtab-scroll button.on b{color:var(--gold)}
+.vtab-expand{flex:0 0 auto;min-width:6.4rem;justify-content:center;background:rgba(42,216,255,.1);
+  border:1px solid rgba(42,216,255,.42);border-radius:100px;
+  padding:.48rem .8rem;font-family:inherit;font-size:.74rem;font-weight:700;color:var(--cyan);
+  cursor:pointer;white-space:nowrap;display:none;-webkit-tap-highlight-color:transparent;outline:none}
+.vtab-expand:hover,.vtab-expand:active{background:rgba(42,216,255,.2)}
+
+/* weapon cards — same tighter spacing and padding as the garage */
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:.8rem;padding-bottom:1.6rem;overflow-anchor:none}
+.wcard{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;
+  overflow:hidden;cursor:pointer;transition:transform .2s var(--ease),border-color .2s,box-shadow .2s;
+  display:flex;flex-direction:column;text-align:left;padding:0;font-family:inherit;color:var(--text)}
+.wcard:hover{transform:translateY(-4px);border-color:rgba(255,77,166,.5);box-shadow:0 16px 36px -18px rgba(255,77,166,.35)}
+.wcard .thumb{position:relative;aspect-ratio:16/9;background:#d8d2e1;padding:.4rem;overflow:hidden}
+.wcard .thumb img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));transition:transform .35s var(--ease)}
+.wcard:hover .thumb img{transform:scale(1.1)}
+.wcard .cls{position:absolute;left:.22rem;bottom:.22rem;background:rgba(10,10,18,.78);backdrop-filter:blur(5px);
+  border:0;border-radius:3px;padding:.1rem .26rem;font-size:.48rem;
+  letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.wcard .body{padding:.72rem .85rem .85rem;display:flex;flex-direction:column;gap:.3rem}
+.wcard .sub{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.wcard h3{font-size:.95rem;font-weight:700;line-height:1.28;margin:0}
+
+/* integrated intro at the bottom */
+.w-about{margin:.4rem 0 1rem;border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:12px;
+  background:linear-gradient(160deg,var(--panel-2),var(--panel));padding:1.1rem 1.25rem}
+.w-about h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);margin:0 0 .7rem;font-weight:700}
+.w-about p{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.55rem}
+.w-about p:last-of-type{margin-bottom:0}
+.w-about b{color:var(--text)}
+.w-table{width:100%;border-collapse:collapse;margin:.3rem 0 .6rem;font-size:.8rem}
+.w-table th,.w-table td{border:1px solid var(--line);padding:.42rem .6rem;text-align:left;color:var(--muted)}
+.w-table th{background:rgba(42,216,255,.08);color:var(--cyan);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
+.w-table td b{color:var(--text)}
+.w-table a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.w-table a:hover{color:#fff;border-color:var(--pink)}
+.w-about .v-links{margin:.2rem 0 .4rem;padding-left:1.1rem;display:flex;flex-direction:column;gap:.3rem}
+.w-about .v-links a{color:var(--cyan);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3);transition:.15s}
+.w-about .v-links a:hover{color:#fff;border-color:var(--pink)}
+.w-about .v-faq-q{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin:.9rem 0 .3rem;font-weight:700}
+.w-about .v-faq-a{font-size:.82rem;line-height:1.65;color:var(--muted);margin-bottom:.4rem}
+.w-srcnote{font-size:.72rem;color:var(--muted-2);margin-top:.7rem}
+.w-srcnote a{color:var(--muted)}
+
+/* side detail panel */
+.wpanel-backdrop{position:fixed;inset:0;background:rgba(5,5,10,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .22s;z-index:140}
+.wpanel-backdrop.open{opacity:1;pointer-events:auto}
+.wpanel{position:fixed;left:50%;top:50%;width:min(520px,92vw);max-height:min(86vh,780px);background:rgba(12,12,20,.985);border:1px solid var(--line-2);border-radius:16px;box-shadow:0 30px 90px -20px rgba(0,0,0,.9);transform:translate(-50%,calc(-50% + 38px));opacity:0;visibility:hidden;transition:transform .28s var(--ease),opacity .22s,visibility .22s;z-index:150;overflow-y:auto;display:flex;flex-direction:column}
+.wpanel.open{transform:translate(-50%,-50%);opacity:1;visibility:visible}
+.wpanel .close{position:absolute;top:.8rem;right:.9rem;background:var(--panel);border:1px solid var(--line-2);border-radius:8px;width:32px;height:32px;font-size:1rem;line-height:1;cursor:pointer;color:var(--muted);transition:.15s;z-index:2}
+.wpanel .close:hover{color:var(--text);border-color:var(--pink)}
+.wpanel .photo{background:#d8d2e1;padding:1.2rem 1.4rem;position:relative}
+.wpanel .photo img{width:100%;height:200px;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(0,0,0,.3))}
+.wpanel .inner{padding:1.2rem 1.3rem 1.6rem;display:flex;flex-direction:column;gap:.9rem}
+.wpanel .wsub{font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--pink);font-weight:700}
+.wpanel h2{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.5rem;line-height:1.08;margin:0}
+.wpanel .wstats{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem}
+.wpanel .wstats .row{display:grid;grid-template-columns:74px 1fr 34px;align-items:center;gap:.6rem;font-size:.66rem}
+.wpanel .wstats .row small{letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.wpanel .wstats .bar{height:6px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.wpanel .wstats .bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--orange),var(--pink));transition:width .4s var(--ease)}
+.wpanel .wstats .row b{text-align:right;color:var(--gold);font-size:.72rem}
+.wpanel .nomelee{font-size:.72rem;color:var(--muted);font-style:italic}
+.wpanel .howto{font-size:.8rem;color:var(--muted);line-height:1.6}
+.wpanel .howto h3{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin:0 0 .45rem}
+.wpanel .maplink{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(100deg,rgba(255,77,166,.2),rgba(160,107,255,.16));border:1px solid var(--pink);border-radius:10px;padding:.7rem .95rem;font-size:.76rem;font-weight:700;color:#fff;text-decoration:none;transition:.15s}
+.wpanel .maplink:hover{background:linear-gradient(100deg,rgba(255,77,166,.32),rgba(160,107,255,.26))}
+.wpanel .maplink small{display:block;font-weight:400;color:var(--muted);font-size:.62rem;margin-top:.15rem}
+.wpanel .srcnote{font-size:.62rem;color:var(--muted-2);line-height:1.5}
+/* mobile: swipeable tabs + expand button, 2-per-row cards */
+@media(max-width:760px){
+  .vtab-row{flex-wrap:nowrap;align-items:flex-start}
+  .vtab-scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+  .vtab-scroll::-webkit-scrollbar{display:none}
+  .vtab-scroll.open{flex-wrap:wrap;overflow:visible}
+  .vtab-expand{display:inline-flex}
+  .wgrid{grid-template-columns:repeat(2,1fr);gap:.6rem}
+  .wcard .body{padding:.6rem .68rem .72rem}
+  .wcard h3{font-size:.86rem}
+}
+@media(max-width:400px){.v-page.container{width:97vw}}
+@media (max-width:640px){
+  .wpanel{width:calc(100vw - 24px);max-height:90vh}
+}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Armas únicas: estadísticas y ubicaciones | GTA VI Guide">
+<meta property="og:description" content="Cada variante de arma única en GTA 6: pistolas, subfusiles, rifles, escopetas, rifles de francotirador y armas cuerpo a cuerpo, con estadísticas de daño, precisión, manejo y alcance, además de cómo obtener cada una.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Armas únicas: estadísticas y ubicaciones | GTA VI Guide">
+<meta name="twitter:description" content="Cada variante de arma única en GTA 6: pistolas, subfusiles, rifles, escopetas, rifles de francotirador y armas cuerpo a cuerpo, con estadísticas de daño, precisión, manejo y alcance, además de cómo obtener cada una.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/weapons#webpage","url":"https://gta6lore.com/es/weapons/","name":"GTA 6 Armas únicas: las 129 variantes, estadísticas __GTA_AMP__ Ubicaciones | GTA VI Guide","description":"Las 129 armas únicas de GTA 6: pistolas, subfusiles, rifles, escopetas, rifles de francotirador y cuerpo a cuerpo, con puntuaciones de estadísticas en el juego, cómo obtener cada una y su ubicación en el mapa.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"es"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/weapons#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://gta6lore.com/es/"},{"@type":"ListItem","position":2,"name":"Armas únicas","item":"https://gta6lore.com/es/weapons/"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/weapons#faq","mainEntity":[{"@type":"Question","name":"¿Cuántas armas únicas hay en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"GTA 6 tiene 129 variantes de armas únicas: 39 pistolas, 21 SMG, 27 rifles, 19 escopetas, 14 rifles de francotirador y 9 armas cuerpo a cuerpo. Se les realiza un seguimiento por separado de la lista de armas estándar."}},{"@type":"Question","name":"¿Dónde encuentras armas únicas en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Hay armas únicas escondidas en puntos fijos de Leonida: restos de naufragios, complejos, campamentos y ubicaciones de misiones en Vice City, los Cayos y Port Gellhorn. Nuestro mapa interactivo marca las 129 ubicaciones de recogida con notas paso a paso sobre cómo conseguirlo."}},{"@type":"Question","name":"¿Las armas únicas son mejores que las estándar?","acceptedAnswer":{"@type":"Answer","text":"Las variantes únicas tienen sus propios puntajes de estadísticas: daño, precisión, manejo y alcance, clasificados sobre 10 exactamente como se muestra en el menú de la tienda de armas. Muchos intercambian estilo por estadísticas, así que compare los números en cada tarjeta antes de asignar un espacio de carga."}},{"@type":"Question","name":"¿Te puedes perder armas únicas en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Sí, un puñado de las 129 variantes están vinculadas a misiones de historia o eventos únicos y no se pueden obtener si las superas. Cógelos cuando la nota del mapa lo indique, o termina la misión primero y revisa la lista para ver qué queda todavía por ahí."}}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/weapons">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/weapons/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/weapons/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/weapons/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/weapons/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/weapons/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/weapons/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/weapons/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/weapons">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/es/weapons/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main class="container v-page" id="mainContent">
+  <h1 class="page-title">GTA 6 <span class="grad">Armas únicas</span> <span class="n" id="secCount"></span></h1>
+  <div class="w-filter">
+    <div class="vtab-row">
+      <div class="vtab-scroll" id="filters"></div>
+      <button class="vtab-expand" id="catExpand" type="button" aria-expanded="false">Expandir ▾</button>
+    </div>
+  </div>
+  <div class="searchbar"><input type="search" id="q" placeholder="Buscar armas…" aria-label="buscar armas"></div>
+  <div class="wgrid" id="grid"></div>
+  <div class="w-about">
+    <h2>Acerca de las armas únicas de GTA 6</h2>
+    <p>Hay 129 variantes de armas únicas para encontrar en GTA 6, escondidas en Leonida: 39 pistolas, 21 subfusiles, 27 rifles, 19 escopetas, 14 rifles de francotirador y 9 armas cuerpo a cuerpo. Las puntuaciones de las estadísticas del juego provienen directamente del menú de la tienda de armas; cada tarjeta muestra cómo conseguir el arma y dónde se encuentra en el mapa interactivo.</p>
+    <p>Cada variante única es una versión única de un arma estándar con su propia apariencia, nombre y línea de estadísticas de daño, precisión, manejo y alcance. Algunos no se pueden perder (vinculados a misiones de la historia o eventos únicos), por lo que vale la pena revisar el mapa antes de abandonar un área.</p>
+
+    <h2>Categorías de armas de GTA 6 de un vistazo</h2>
+    <table class="w-table">
+      <thead><tr><th>categoría</th><th>Variantes únicas</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>pistolas</td><td>39</td><td><a href="/es/map/?focus=hpw0kvs5">Assassin Nipper .38</a></td></tr>
+        <tr><td>SMG</td><td>21</td><td><a href="/es/map/?focus=mbc9nnp7">Crabshack VF5</a></td></tr>
+        <tr><td>fusiles</td><td>27</td><td><a href="/es/map/?focus=h4myvnh5">Kingfishers W-22</a></td></tr>
+        <tr><td>Escopetas</td><td>19</td><td><a href="/es/map/?focus=cy6jwwy1">Smuggler Gorse 425</a></td></tr>
+        <tr><td>Rifles de francotirador</td><td>14</td><td><a href="/es/map/?focus=z9679y2y">Kingfishers Laird 350</a></td></tr>
+        <tr><td>cuerpo a cuerpo</td><td>9</td><td><a href="/es/map/?focus=m49m49eq">Buntosaurus Bat</a></td></tr>
+        <tr><td><b>totales</b></td><td><b>129</b></td><td><a href="/es/map/?cats=unique-weapon">Ver todo en el mapa →</a></td></tr>
+      </tbody>
+    </table>
+
+    <h2>Cómo utilizar esta lista</h2>
+    <p>Filtre por pestañas de categoría o busque por nombre, luego abra cualquier tarjeta para ver la línea de estadísticas completa y el tutorial de cómo conseguirlo. Cada arma enlaza con su punto de recogida exacto en el mapa interactivo, por lo que puedes dirigir una recolección a través de varias armas cercanas en un solo viaje. Consulta el mapa antes de comenzar una cadena de misiones de historia: algunas de las 129 se pueden perder una vez que pasa su momento.</p>
+
+    <h2>Preguntas frecuentes sobre armas de GTA 6</h2>
+    <h3 class="v-faq-q">¿Cuántas armas únicas hay en GTA 6?</h3>
+    <p class="v-faq-a">GTA 6 tiene 129 variantes de armas únicas: 39 pistolas, 21 SMG, 27 rifles, 19 escopetas, 14 rifles de francotirador y 9 armas cuerpo a cuerpo. Se les realiza un seguimiento por separado de la lista de armas estándar.</p>
+    <h3 class="v-faq-q">¿Dónde encuentras armas únicas en GTA 6?</h3>
+    <p class="v-faq-a">Hay armas únicas escondidas en puntos fijos de Leonida: restos de naufragios, complejos, campamentos y ubicaciones de misiones en Vice City, los Cayos y Port Gellhorn. Nuestro mapa interactivo marca las 129 ubicaciones de recogida con notas paso a paso sobre cómo conseguirlo.</p>
+    <h3 class="v-faq-q">¿Las armas únicas son mejores que las estándar?</h3>
+    <p class="v-faq-a">Las variantes únicas tienen sus propios puntajes de estadísticas: daño, precisión, manejo y alcance, clasificados sobre 10 exactamente como se muestra en el menú de la tienda de armas. Muchos intercambian estilo por estadísticas, así que compare los números en cada tarjeta antes de asignar un espacio de carga.</p>
+    <h3 class="v-faq-q">¿Te puedes perder armas únicas en GTA 6?</h3>
+    <p class="v-faq-a">Sí, un puñado de las 129 variantes están vinculadas a misiones de historia o eventos únicos y no se pueden obtener si las superas. Cógelos cuando la nota del mapa lo indique, o termina la misión primero y revisa la lista para ver qué queda todavía por ahí.</p>
+
+    <h2>Sigue explorando</h2>
+    <ul class="v-links">
+      <li><a href="/es/map/?cats=unique-weapon">Las 129 armas únicas en el mapa interactivo.</a></li>
+      <li><a href="/es/garage/">Base de datos de vehículos de GTA 6: los 574 coches y motos</a></li>
+      <li><a href="/es/cheats/">Códigos de trucos de GTA 6: las 61 entradas</a></li>
+      <li><a href="/es/secrets/">Huevos de Pascua de GTA 6: los 68 secretos</a></li>
+      <li><a href="/es/category/random-event/">Eventos aleatorios de GTA 6: 105 eventos mundiales</a></li>
+    </ul>
+    <p class="w-srcnote">GTA VI Guide es un proyecto de fans no oficial: consulte nuestro <a href="/es/about/">Acerca de la página</a> y <a href="/es/contact/">Pagina de contacto</a> por quienes somos.</p>
+  </div>
+</main>
+
+<div id="siteFooter"></div>
+
+<div class="wpanel-backdrop" id="wpBack"></div>
+<aside class="wpanel" id="wpPanel" role="dialog" aria-label="Detalles del arma">
+  <button class="close" id="wpClose" aria-label="Cerrar">✕</button>
+  <div class="photo"><img id="wpPhoto" src="" alt="" width="900" height="450"></div>
+  <div class="inner">
+    <div>
+      <div class="wsub" id="wpSub"></div>
+      <h2 id="wpName"></h2>
+    </div>
+    <div class="wstats" id="wpStats"></div>
+    <div class="howto"><h3>como conseguirlo</h3><p id="wpDesc" style="margin:0"></p></div>
+    <a class="maplink" id="wpMap" href="/es/weapons/#">📍 Ver en el mapa interactivo<small>Ver el lugar exacto de recogida en Leonida</small></a>
+    <p class="srcnote">Las puntuaciones de estadísticas (sobre 10) son las puntuaciones del juego que se muestran en el menú de la tienda de armas. Las descripciones cubren las condiciones de generación: algunas armas no se pueden detectar, así que revisa el mapa antes de continuar.</p>
+  </div>
+</aside>
+
+<script src="/data/weapons.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Weapons');
+
+const CATS = [
+  {id:'all',    label:'All',           en:'All'},
+  {id:'pistol', label:'Pistols',       en:'Pistols'},
+  {id:'smg',    label:'SMGs',          en:'SMGs'},
+  {id:'rifle',  label:'Rifles',        en:'Rifles'},
+  {id:'shotgun',label:'Shotguns',      en:'Shotguns'},
+  {id:'sniper', label:'Sniper Rifles', en:'Sniper Rifles'},
+  {id:'melee',  label:'Melee',         en:'Melee Weapons'}
+];
+const params = new URLSearchParams(location.search);
+let cat = params.get('cat') || 'all';
+if(!CATS.some(c=>c.id===cat)) cat='all';
+let query = new URLSearchParams(location.search).get('q') || '';
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+const filters = document.getElementById('filters');
+filters.innerHTML = CATS.map(c=>{
+  const n = c.id==='all' ? WEAPONS.length : WEAPONS.filter(w=>w.cat===c.id).length;
+  return `<button data-cat="${c.id}" class="${c.id===cat?'on':''}">${c.label} <b>${n}</b></button>`;
+}).join('');
+/* expand / collapse all category tabs on mobile */
+const catExpand=document.getElementById('catExpand');
+catExpand.addEventListener('click',()=>{
+  const open=filters.classList.toggle('open');
+  catExpand.setAttribute('aria-expanded',open?'true':'false');
+  catExpand.textContent=open?'Collapse ▴':'Expand ▾';
+});
+filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+  cat=b.dataset.cat;
+  filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat===cat));
+  const u=new URL(location.href);
+  if(cat==='all')u.searchParams.delete('cat');else u.searchParams.set('cat',cat);
+  history.replaceState(null,'',u.pathname+u.search);
+  render();
+}));
+
+const grid = document.getElementById('grid');
+const qEl = document.getElementById('q');
+if (query) qEl.value = query;
+
+function render(){
+  const q=query.trim().toLowerCase();
+  let list=WEAPONS.filter(w=>cat==='all'||w.cat===cat);
+  if(q) list=list.filter(w=>(w.n+' '+w.sub+' '+w.desc).toLowerCase().includes(q));
+  // A unique weapon can exist at two map pickups (two ids) but is one gun:
+  // show one card per name. Deep links by id still resolve in openPanel().
+  const seenN=new Set();
+  list=list.filter(w=>{const k=w.n.toLowerCase().trim();if(seenN.has(k))return false;seenN.add(k);return true;});
+  document.getElementById('secCount').textContent='/ '+list.length;
+  if(!list.length){grid.innerHTML='<div class="empty"><b>Nothing found</b>Try a different search.</div>';return;}
+  grid.innerHTML=list.map(w=>{
+    const catLabel=(CATS.find(c=>c.id===w.cat)||{}).en||'Weapon';
+    return `<button class="wcard" data-i="${esc(w.i)}">
+      <div class="thumb"><img src="${w.img}" alt="${esc(w.n)}" loading="lazy"><span class="cls">${esc(catLabel)}</span></div>
+      <div class="body"><span class="sub">${esc(w.sub||catLabel)}</span>
+        <h3>${esc(w.n)}</h3>
+      </div></button>`;
+  }).join('');
+  grid.querySelectorAll('.wcard').forEach(b=>b.addEventListener('click',()=>openPanel(b.dataset.i)));
+}
+
+/* ---- side detail panel ---- */
+const back=document.getElementById('wpBack'),panel=document.getElementById('wpPanel');
+function openPanel(id){
+  const w=WEAPONS.find(x=>x.i===id);if(!w)return;
+  const catLabel=(CATS.find(c=>c.id===w.cat)||{}).en||'Weapon';
+  document.getElementById('wpPhoto').src=w.img||'';
+  document.getElementById('wpPhoto').alt=w.n;
+  document.getElementById('wpSub').textContent=(w.sub||catLabel)+' · '+catLabel;
+  document.getElementById('wpName').textContent=w.n;
+  const st=document.getElementById('wpStats');
+  if(w.stats){
+    const rows=[['Damage',w.stats.dmg],['Accuracy',w.stats.acc],['Handling',w.stats.han],['Range',w.stats.rng]];
+    st.innerHTML=rows.map(([l,v])=>`<div class="row"><small>${l}</small><span class="bar"><i style="width:${Math.min(100,v*10)}%"></i></span><b>${v}</b></div>`).join('');
+  } else {
+    st.innerHTML='<p class="nomelee" style="margin:0">Melee weapon — no stat scores. The style is the whole point.</p>';
+  }
+  document.getElementById('wpDesc').textContent=w.desc||'Check the interactive map for its exact location.';
+  document.getElementById('wpMap').href='/es/map/?focus='+encodeURIComponent(w.i);
+  back.classList.add('open');panel.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closePanel(){back.classList.remove('open');panel.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('wpClose').addEventListener('click',closePanel);
+back.addEventListener('click',closePanel);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePanel();});
+
+qEl.addEventListener('input',()=>{query=qEl.value;render();});
+render();
+
+/* deep-link: ?w=<weapon id> — coming from a map card: switch to its
+   category tab and open that weapon's side panel */
+const wid=params.get('w');
+if(wid){
+  const w=WEAPONS.find(x=>x.i===wid);
+  if(w){
+    cat=w.cat;
+    filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.cat===cat));
+    render();
+    const u=new URL(location.href);
+    u.searchParams.delete('w');u.searchParams.set('cat',cat);
+    history.replaceState(null,'',u.pathname+u.search);
+    setTimeout(()=>openPanel(wid),150);
+  }
+}
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/es/dict-weapons.js" defer></script>
+<script src="/es/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

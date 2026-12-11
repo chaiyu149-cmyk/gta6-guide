@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rockstar의 두 번째 GTA 6 패치인 타이틀 업데이트 930.087.001은 117개의 버그를 수정했습니다: 모든 챕터의 스토리 차단, 얼어붙은 날씨, 충돌, 검은색 화면 및 Xbox Quick Resume 문제. 변경된 내용, 다운로드 크기 및 설치 방법에 대한 전체 분석입니다.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 패치 930.087.001 — 117개 수정 사항, 스토리 방해 요소 박살 | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ko/news-patch-117-fixes/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  .hero-art{max-width:920px;margin:1.6rem auto .4rem;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .hero-art img{width:100%;height:auto;display:block}
+  .hero-art figcaption{font-size:.66rem;color:var(--muted-2);padding:.55rem .9rem;background:var(--panel);letter-spacing:.04em}
+  .meta-row{display:flex;gap:1rem;align-items:center;font-size:.72rem;color:var(--muted-2);letter-spacing:.1em;text-transform:uppercase;margin-top:.8rem;flex-wrap:wrap}
+  .meta-row .tag{font-size:.58rem;letter-spacing:.15em;font-weight:700;padding:.25rem .6rem;border-radius:4px;background:rgba(70,224,138,.16);color:#8fe6b1;border:1px solid rgba(70,224,138,.45);text-transform:uppercase}
+  .article{max-width:760px;margin:0 auto}
+  .article p{font-size:.92rem;color:#d5d8e8;line-height:1.8;margin:1rem 0}
+  .article p b,.article li b{color:#fff}
+  .article h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:2.4rem 0 .4rem;color:var(--text)}
+  .article h2 span{color:var(--green)}
+  .article ul{margin:.8rem 0;padding-left:1.25rem}
+  .article li{font-size:.88rem;color:#d5d8e8;line-height:1.8;margin:.4rem 0}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#ffd8dd;line-height:1.7}
+  .warn b{color:#fff}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#c9f2d9;line-height:1.7}
+  .ok b{color:#fff}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .bignum{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+  .bignum div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+  .bignum b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--green);line-height:1.1}
+  .bignum small{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-top:.35rem;display:block}
+  .fixlist{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+  .fixlist .f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+  .fixlist .f b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:.4rem}
+  .fixlist .f p{font-size:.78rem;color:var(--muted);line-height:1.6;margin:0}
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 2.5rem}
+  .relgrid a{display:flex;flex-direction:column;gap:.3rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;text-decoration:none;transition:.18s}
+  .relgrid a:hover{border-color:var(--green);transform:translateY(-2px)}
+  .relgrid b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400}
+  .relgrid small{font-size:.68rem;color:var(--muted-2)}
+  @media(max-width:980px){.bignum{grid-template-columns:1fr 1fr}.fixlist{grid-template-columns:1fr}.relgrid{grid-template-columns:1fr}}
+  @media(max-width:680px){.bignum{grid-template-columns:1fr 1fr}.article p{font-size:.88rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 패치 930.087.001 — 117개 수정 사항, 스토리 방해 요소 박살 | GTA VI Guide">
+<meta property="og:description" content="Rockstar의 두 번째 GTA 6 패치인 타이틀 업데이트 930.087.001은 117개의 버그를 수정했습니다: 모든 챕터의 스토리 차단, 얼어붙은 날씨, 충돌, 검은색 화면 및 Xbox Quick Resume 문제. 변경된 내용, 다운로드 크기 및 설치 방법에 대한 전체 분석입니다.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 패치 930.087.001 — 117개 수정 사항, 스토리 방해 요소 박살 | GTA VI Guide">
+<meta name="twitter:description" content="Rockstar의 두 번째 GTA 6 패치인 타이틀 업데이트 930.087.001은 117개의 버그를 수정했습니다: 모든 챕터의 스토리 차단, 얼어붙은 날씨, 충돌, 검은색 화면 및 Xbox Quick Resume 문제. 변경된 내용, 다운로드 크기 및 설치 방법에 대한 전체 분석입니다.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/news-patch-117-fixes#article","headline":"GTA 6 패치 930.087.001 — 117개 수정 사항, 스토리 방해 요소 제거","description":"Rockstar의 두 번째 GTA 6 패치인 타이틀 업데이트 930.087.001은 117개의 버그를 수정했습니다: 모든 챕터의 스토리 차단, 얼어붙은 날씨, 충돌, 검은색 화면 및 Xbox Quick Resume 문제. 변경된 내용, 다운로드 크기 및 설치 방법에 대한 전체 분석입니다.","mainEntityOfPage":"https://gta6lore.com/ko/news-patch-117-fixes/","inLanguage":"ko","author":{"@id":"https://gta6lore.com/#org"},"publisher":{"@id":"https://gta6lore.com/#org"}},{"@type":"WebPage","@id":"https://gta6lore.com/news-patch-117-fixes#webpage","url":"https://gta6lore.com/ko/news-patch-117-fixes/","name":"GTA 6 패치 930.087.001 — 117개 수정 사항, 스토리 방해 요소 제거","description":"Rockstar의 두 번째 GTA 6 패치인 타이틀 업데이트 930.087.001은 117개의 버그를 수정했습니다: 모든 챕터의 스토리 차단, 얼어붙은 날씨, 충돌, 검은색 화면 및 Xbox Quick Resume 문제. 변경된 내용, 다운로드 크기 및 설치 방법에 대한 전체 분석입니다.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ko"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/news-patch-117-fixes#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://gta6lore.com/ko/"},{"@type":"ListItem","position":2,"name":"뉴스"}]}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/news-patch-117-fixes">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/news-patch-117-fixes/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/news-patch-117-fixes/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/news-patch-117-fixes/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/news-patch-117-fixes/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/news-patch-117-fixes/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/news-patch-117-fixes/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/news-patch-117-fixes/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/news-patch-117-fixes">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ko/news-patch-117-fixes/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="/ko/">홈</a><span>›</span><a href="/ko/news/">뉴스</a><span>›</span><span>패치 930.087.001</span></div>
+    <div class="kicker">Leonida 파견 · 패치</div>
+    <h1>두 번째 패치 수정 사항 <span style="color:var(--green)">117 버그</span></h1>
+    <p class="lead">Rockstar의 첫 번째 패치에는 7가지 사항이 포함되었습니다. GTA 6가 출시된 지 11일 만에 타이틀 업데이트 930.087.001은 모든 챕터에서 진행되지 않는 스토리 미션, 정체되는 날씨, 충돌, 검은 화면, 그리고 매우 창의적인 Xbox 공격 등 큰 목록을 따랐습니다. 11월 30일 업데이트에서 변경되는 모든 사항과 변경되지 않는 사항은 다음과 같습니다.</p>
+    <div class="meta-row"><span class="tag">패치</span><span>2026년 11월 30일</span><span>·</span><span>5분 읽기</span><span>·</span><span>GTA VI Guide 팀 작성</span></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <figure class="hero-art">
+    <img src="/assets/news/patch-117.webp" width="900" height="506" alt="밤에 Vice City를 운전하는 Jason과 Lucia" loading="lazy">
+    <figcaption>일러스트레이션: GTA VI Guide · 수리 작업</figcaption>
+  </figure>
+
+  <div class="article">
+
+    <div class="bignum">
+      <div><b>117</b><small>총 수정 사항</small></div>
+      <div><b>11월 30일</b><small>출시일</small></div>
+      <div><b>~1GB</b><small>PS5 다운로드</small></div>
+      <div><b>2.34GB</b><small>엑스박스 다운로드</small></div>
+    </div>
+
+    <h2>헤드라인: <span>스토리 진행</span> 차단 해제됨</h2>
+    <p>Rockstar가 주도한 수정 사항은 플레이어가 게임을 끝내는 것을 막는 수정 사항이었습니다. <b>모든 장에서 진행이 차단될 수 있음</b> — 선택적 미션 진행이 중단되고 스토리 미션이 표시되지 않습니다. 불쾌한 반복: 임무 <b>완전 케이터링</b> 두 번 트리거되고 완료를 거부할 수 있습니다. Rockstar는 이제 게임을 재부팅하면 게임이 지워진다고 말합니다. 3장 <b>실종된 관광객 이후 캐릭터 변경</b> 마침내 작동합니다. <b>데이트야</b> 더 이상 사라지지 않으며, 제이슨은 더 이상 미션 도중에 루시아의 옷을 담은 가방을 떨어뜨리지 않습니다.</p>
+
+    <h2>날씨와 시간 그리고 <span>가장 이상한 버그</span></h2>
+    <p>GTA 6의 전체적인 모습은 역동적인 날씨에 따라 달라집니다. 따라서 여러 가지 날씨 문제로 인해 진행이 중단되거나 앞서 나가거나 챕터 2 버그가 발생하는 경우 <b>하루의 시간을 얼렸다</b> 완전히, 전체 플레이 세션이 잘못 렌더링되었습니다. 그것들은 고쳐졌습니다. 첫 번째 주의 지원 스레드를 정의한 동기화되지 않은 오디오, 잘못된 자동 저장 경고, 충돌 및 검은색 화면도 마찬가지입니다.</p>
+    <ul>
+      <li><b>Xbox 빠른 재개 악용:</b> 플레이어들은 Quick Resume에서 다시 로드하기 전에 콘솔의 화면 주사율을 변경하면 게임이 불안정한 60fps로 느려지는 것을 발견했습니다. 재개 후 프레임 속도 오류가 패치되었습니다. Rockstar는 성능 모드를 추가하지 않았습니다.</li>
+      <li><b>1인칭 잠금:</b> 게임 내 휴대폰을 사용한 후 오류로 인해 1인칭 시점이 표시되지 않을 수 있습니다. 두 콘솔 모두에서 수정되었습니다.</li>
+      <li><b>그래픽 스윕:</b> 흐릿한 도로 질감, 그림자 손상, 깜박임, 부정확한 반사, 늦게 터지는 잔디, 물, 낮은 디테일의 차량 등이 모두 노트에 언급됩니다.</li>
+      <li><b>나머지:</b> 파트너 행동, 주변 인구, 경찰 및 수배 시스템, 상점, 차량 및 인터페이스가 목록의 긴 꼬리를 마무리합니다.</li>
+    </ul>
+
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>다음 세션 전에 설치하세요.</b> PS5에서는 업데이트가 자동으로 다운로드됩니다. 그렇지 않은 경우 홈 화면에서 게임을 강조 표시하고 옵션을 누른 다음 <b>업데이트 확인</b>. Xbox의 경우 아래에서 찾으세요. <b>게임 및 추가 콘텐츠 관리</b>. 자동 저장 수정은 한 번도 작성되지 않은 저장 내용을 복구할 수 없습니다. 어렵게 배우지 마세요.</div>
+    </div>
+
+    <h2>그게 뭐야? <span>그렇지 않다</span> 하다</h2>
+    <p>930.087.001의 어떤 내용도 내용을 추가하지 않습니다. 성능 모드도, 프레임 속도 변경도, 새로운 미션도 없습니다. 이것은 순수한 수리 패치이며 대규모 패치입니다. 초기 집계에서는 약 120개, 다른 집계에서는 100개 이상으로 기록하며 Rockstar의 자체 메모 목록은 117개입니다. 기술 분석에서는 초기 영상에 비해 시각적 다운그레이드의 증거를 찾지 못했습니다. 모든 콘솔에서 고정된 30fps 제한은 그대로 유지됩니다. PS5 Pro는 가장 원활한 플레이 방법을 유지합니다.</p>
+
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4v.01"/></svg>
+      <div><b>라디오 침묵, 설명:</b> 12월 2일 Rockstar 지원팀은 다음과 같이 밝혔습니다. <b>라디오 방송국은 "Gone Fishing" 스토리 미션 후에만 잠금 해제됩니다.</b> — 버그는 아니며, 이번 패치와 관련이 없습니다. Vice Beach 드라이브가 의심스러울 정도로 조용하다면 이야기의 초기 단계에 있는 것입니다.</div>
+    </div>
+
+    <p>Rockstar의 첫 번째 패치는 충돌, 자동 저장 및 스토리 전화 통화에 대한 7가지 수정 사항이 포함된 11월 23일에 출시되었습니다. 두 번째는 실제 정리 작업이며 속도를 보면 스튜디오가 지원 채널을 면밀히 관찰하고 있음을 알 수 있습니다. 12월 5일 현재 세 번째 패치는 발표되지 않았습니다. 패치가 적용되면 여기에 메모가 표시됩니다.</p>
+
+    <section class="source">
+      <h2>출처 및 메모</h2>
+      <p>패치 콘텐츠, 다운로드 크기 및 날씨/빠른 재개 세부 정보: 2026년 11월 30일 타이틀 업데이트 930.087.001에 대한 Rockstar 지원 공식 노트, 초기 보도와 대조 확인. 첫 번째 패치(7개 수정 사항): Rockstar 지원, 2026년 11월 23일. 라디오 잠금 해제 시기: Rockstar 지원, 2026년 12월 2일. 다운그레이드 분석: 독립적인 기술 검증, 2026년 12월 초. 일부 항목에는 여러 수정 사항이 포함되어 있기 때문에 수정 횟수는 콘센트마다 약간 다릅니다(Rockstar 노트당 117개, VGC당 ~120개). 현재 <strong>2026년 12월 5일</strong>. 비공식 팬 가이드 - Rockstar Games와 관련이 없습니다.</p>
+    </section>
+
+    <h2 class="sec-title">유지하다 <span style="color:var(--green)">독서</span></h2>
+    <div class="relgrid">
+      <a href="/ko/news-record-launch/"><b>레코드 출시</b><small>첫날 $37.9B, PS5 플레이어 3,900만 명, Guinness 99</small></a>
+      <a href="/ko/cheats/"><b>GTA 6 치트 코드</b><small>모든 61개의 D패드 입력 및 잠금 해제 조건</small></a>
+      <a href="/ko/map/"><b>인터랙티브 지도</b><small>3,690개 지점 — 은행, 차고, 수집품</small></a>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+<h2>GTA VI Guide의 추가 정보</h2>
+<p>패치를 직접 테스트하시나요? 는 <a href="/ko/map/">대화형 지도</a> 그리고 <a href="/ko/secrets/">부활절 달걀 목록</a> 1.17이 만진 모든 것을 다룹니다.</p>
+<p class="sx-note">GTA VI Guide는 비공식 팬 프로젝트입니다. <a href="/ko/about/">페이지 소개</a> 그리고 <a href="/ko/contact/">연락처 페이지</a> 우리가 누구인지.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('News');
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/ko/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

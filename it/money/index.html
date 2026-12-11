@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Guida al denaro di GTA 6: salta i risparmi del capitolo 1, coltiva i nascondigli del capitolo 2, sblocca le banche nel capitolo 3 ed esegui il ciclo del caveau da $ 205.000, con limiti di contanti sicuri per fase.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA VI Guide ai soldi – Diventare ricchi in Leonida | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/it/money/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css">
+<style>
+  .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 1rem}
+  .flow .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;overflow:hidden}
+  .flow .step::after{content:attr(data-n);position:absolute;right:.6rem;top:-.7rem;font-family:var(--font-display);font-size:4rem;color:rgba(255,255,255,.045)}
+  .flow .step b{display:block;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:.35rem}
+  .flow .step p{font-size:.82rem;color:var(--muted);line-height:1.55}
+  .flow .step p b{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:var(--text)}
+
+  .rule{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,210,74,.10),rgba(42,216,255,.06));border:1px solid rgba(255,210,74,.35);border-left:3px solid var(--gold);border-radius:12px;padding:.9rem 1.1rem;margin:1.2rem 0 0;font-size:.84rem;color:#ffe9ad}
+  .rule svg{flex:none;margin-top:3px;color:var(--gold)}
+  .rule b{color:#fff}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0 0;font-size:.83rem;color:#ffd8dd;line-height:1.6}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .warn b{color:#fff}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.10),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#c9f2d9;line-height:1.6}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .ok b{color:#fff}
+  .target{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.03));border:1px solid rgba(42,216,255,.35);border-left:3px solid var(--cyan);border-radius:12px;padding:1rem 1.15rem;margin:1rem 0 0;font-size:.83rem;color:#cfe9f5;line-height:1.6}
+  .target svg{flex:none;margin-top:3px;color:var(--cyan)}
+  .target b{color:#fff}
+
+  .phase{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;margin:1.4rem 0;position:relative;overflow:hidden}
+  .phase::before{content:attr(data-phase);position:absolute;right:.4rem;bottom:-1.6rem;font-family:var(--font-display);font-size:7rem;color:rgba(255,255,255,.035);letter-spacing:-.02em}
+  .phase-tag{display:inline-flex;align-items:center;gap:.45rem;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bg);background:var(--gold);border-radius:100px;padding:.3rem .7rem;margin-bottom:.7rem}
+  .phase-tag.blue{background:var(--cyan)}.phase-tag.pink{background:var(--pink)}.phase-tag.green{background:var(--green)}
+  .phase h2{font-family:var(--font-display);font-weight:400;font-size:1.45rem;letter-spacing:.02em;margin:0 0 .25rem}
+  .phase .sub{font-size:.8rem;color:var(--muted-2);margin-bottom:1rem}
+  .phase p{font-size:.85rem;color:#d5d8e8;line-height:1.7;margin:.6rem 0}
+  .phase p b{color:#fff}
+  .phase .amount{color:var(--gold);font-weight:700}
+  .phase ul{margin:.5rem 0 .6rem;padding-left:1.2rem}
+  .phase li{font-size:.84rem;color:#d5d8e8;line-height:1.7;margin:.3rem 0}
+  .phase li b{color:#fff}
+  .mlink{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none;font-size:inherit}
+  .mlink:hover{color:#fff;border-color:#fff}
+
+  .qlist{counter-reset:q;display:grid;gap:.55rem;margin:1rem 0 .4rem}
+  .qlist .q{display:flex;gap:.8rem;align-items:flex-start;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-size:.82rem;color:#d5d8e8;line-height:1.55}
+  .qlist .q::before{counter-increment:q;content:counter(q);flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,210,74,.14);border:1px solid rgba(255,210,74,.4);color:var(--gold);display:grid;place-items:center;font-size:.72rem;font-weight:700;margin-top:1px}
+
+  .qtable{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.8rem}
+  .qtable th{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line-2)}
+  .qtable td{padding:.7rem;border-bottom:1px solid var(--line);color:#d5d8e8;line-height:1.5;vertical-align:top}
+  .qtable td:first-child{color:var(--gold);font-weight:700;white-space:nowrap}
+  .qtable td:last-child{font-variant-numeric:tabular-nums}
+  .qtable a{color:var(--cyan);border-bottom:1px dotted var(--cyan);text-decoration:none}
+  .qtable a:hover{color:#fff;border-color:#fff}
+
+  .mapgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.2rem 0}
+  .mapcard{display:flex;flex-direction:column;gap:.55rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1rem;text-decoration:none;transition:.18s}
+  .mapcard:hover{border-color:var(--cyan);transform:translateY(-2px);box-shadow:var(--shadow)}
+  .mapcard img{width:34px;height:34px;object-fit:contain}
+  .mapcard b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400;letter-spacing:.02em}
+  .mapcard small{font-size:.68rem;color:var(--muted-2)}
+  .mapcard .go{font-size:.68rem;color:var(--cyan);margin-top:auto}
+
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .source a{color:var(--cyan);border-bottom:1px dotted var(--cyan)}
+  .source a:hover{color:#fff;border-color:#fff}
+
+  @media(max-width:980px){.flow{grid-template-columns:1fr 1fr}.mapgrid{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:680px){.flow{grid-template-columns:1fr}.mapgrid{grid-template-columns:1fr 1fr}.phase{padding:1.15rem 1.05rem}.qtable td{padding:.6rem .5rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA VI Guide ai soldi – Diventare ricchi in Leonida | GTA VI Guide">
+<meta property="og:description" content="Una guida al denaro di GTA 6 capitolo per capitolo: perché i risparmi del Capitolo 1 sono una trappola, il motore del nascondiglio delle bande nel Capitolo 2, il jammer di coloranti e le piccole banche nel Capitolo 3 e il ciclo del caveau da $ 205.000 - con un intervallo di trasporto/deposito sicuro per ogni fase.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA VI Guide ai soldi – Diventare ricchi in Leonida | GTA VI Guide">
+<meta name="twitter:description" content="Una guida al denaro di GTA 6 capitolo per capitolo: perché i risparmi del Capitolo 1 sono una trappola, il motore del nascondiglio delle bande nel Capitolo 2, il jammer di coloranti e le piccole banche nel Capitolo 3 e il ciclo del caveau da $ 205.000 - con un intervallo di trasporto/deposito sicuro per ogni fase.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://gta6lore.com/money#webpage","url":"https://gta6lore.com/it/money/","name":"Guida al denaro in GTA 6: diventare ricchi a Leonida","description":"Una guida al denaro di GTA 6 capitolo per capitolo: perché i risparmi del Capitolo 1 sono una trappola, il motore del nascondiglio delle bande nel Capitolo 2, il jammer di coloranti e le piccole banche nel Capitolo 3 e il ciclo del caveau da $ 205.000 - con un intervallo di trasporto/deposito sicuro per ogni fase.","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"it"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/money#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Casa","item":"https://gta6lore.com/it/"},{"@type":"ListItem","position":2,"name":"Guida al denaro"}]}]}</script> <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://gta6lore.com/money#faq","mainEntity":[{"@type":"Question","name":"Come si guadagna velocemente in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"I primi soldi più veloci provengono dai nascondigli delle bande del capitolo 2: si rigenerano dopo un tempo di recupero e pagano cinque cifre. Il capitolo 3 sblocca il jammer del colorante e le piccole banche, e il ciclo del caveau da $ 205.000 finale è il giorno di paga ripetibile più alto."}},{"@type":"Question","name":"Perché non dovresti risparmiare denaro nel Capitolo 1?","acceptedAnswer":{"@type":"Answer","text":"I risparmi del Capitolo 1 sono una trappola: i primi soldi sono meglio spesi per armi e veicoli che ti consentono di liberare rapidamente i nascondigli del Capitolo 2, e il raggio d'azione del trasporto sicuro aumenta notevolmente non appena le piccole banche si sbloccano."}},{"@type":"Question","name":"Quanti soldi dovresti portare con te in GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Conserva solo ciò che la tua fase attuale può tranquillamente accumulare. Prima del jammer del colorante, depositare spesso e trasportare meno; una volta disponibile il ciclo del caveau da $ 205.000, i prelievi più grandi vanno bene perché le opzioni di deposito bancario si adattano ad esso."}}]}</script>
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+/* Build a crawlable static category URL from a category id (language-aware). */
+function catURL(id){
+  var M={Cars:'cars','Motorcycles & Other':'moto',Watercraft:'water',Aircraft:'air','Service Vehicles':'service',Standout:'standout-vehicle'};
+  var s=M[id]||id;
+  var L=(document.documentElement.lang||'en').toLowerCase().split('-')[0];
+  return (L==='en'?'':'/'+L)+'/category/'+encodeURIComponent(s)+'/';
+}
+</script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/money">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/money/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/money/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/money/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/money/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/money/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/money/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/money/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/money">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/it/money/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+<div class="page-hero">
+  <img class="hero-art" width="1024" height="576" src="/assets/money.jpg" alt="" aria-hidden="true">
+  <div class="container">
+    <div class="crumbs"><a href="/it/">Casa</a><span>›</span><span>Guide</span><span>›</span><span>Soldi</span></div>
+    <div class="kicker">Diventare ricchi a Leonida</div>
+    <h1>Guida ai soldi di GTA 6</h1>
+    <p class="lead">L'economia di GTA 6 è strettamente intrecciata alla sua narrativa. Jason e Lucia si inseguono sempre <i>"abbastanza per andarsene definitivamente,"</i> ma il gioco non ti consente mai di accumulare ricchezza senza conseguenze: una distruzione guidata dalla trama nei primi capitoli rende ogni dollaro accuratamente risparmiato dal Capitolo 1 privo di significato. Ecco il ritmo del denaro capitolo per capitolo, con un intervallo di trasporto/deposito sicuro per ogni fase.</p>
+    <div class="stat-row">
+      <div class="st"><b>$ 205.000</b><small>Per esecuzione del volteggio</small></div>
+      <div class="st"><b>$0</b><small>Obiettivo di risparmio del capitolo 1</small></div>
+      <div class="st"><b>$5,000</b><small>Fondo fisso di emergenza</small></div>
+      <div class="st"><b>600+</b><small>Macchie segnate</small></div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ======== HOW MONEY WORKS ======== -->
+  <h2 class="sec-title">Quanti soldi <span style="color:var(--gold)">funziona</span></h2>
+  <section class="flow">
+    <div class="step" data-n="1"><b>Contanti in tasca</b><p><b>Andato quando scendi.</b> Qualunque cosa tu stia trasportando finisce sul marciapiede quando vieni ucciso o arrestato. Una morte sfortunata durante una fuga di livello ricercato può cancellare il lavoro di un capitolo.</p></div>
+    <div class="step" data-n="2"><b>Trasferimenti BuckMe</b><p><b>Il tipo sicuro.</b> Il tuo conto corrente risiede nell'app bancaria BuckMe: arresti, fatture ospedaliere e incendi domestici non possono toccare ciò che hai in banca.</p></div>
+    <div class="step" data-n="3"><b>Bottino e merce rubata</b><p><b>Inutile finché non recintato.</b> Gioielli, farmaci e banconote pagano solo quando li vendi attraverso il canale giusto – e il canale giusto è importante in ogni fase.</p></div>
+  </section>
+  <div class="rule">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>
+    <div><b>Dove si trovano i tuoi soldi è importante tanto quanto velocemente li guadagni.</b> Il gioco non premia il risparmio maggiore: premia la conversione dei beni rubati in denaro protetto attraverso il canale giusto al momento giusto. All'inizio del gioco, spendi per la sopravvivenza. A metà partita, trasforma i beni rubati in cifre di conti bancari. A fine partita, lascia che i proventi del caveau servano ciò che desideri effettivamente acquistare.</div>
+  </div>
+
+  <!-- ======== PHASE 1 ======== -->
+  <h2 class="sec-title">I quattro <span style="color:var(--pink)">fasi</span></h2>
+
+  <section class="phase" data-phase="01">
+    <span class="phase-tag">Fase 1 · Capitolo 1 – Inizio gioco</span>
+    <h2>Non salvare: tieni semplicemente le luci accese</h2>
+    <div class="sub">Leonida Keys · spendere per rimanere operativi, non per accumulare contanti</div>
+    <p>Alla fine del capitolo 1, nel <b>Casa dolce casa</b> missione, la casa di Jason a Key Lento viene rasa al suolo. Ogni dollaro immagazzinato nella scorta del pavimento va con esso: nessun rimborso, nessun recupero. Il gioco imposta deliberatamente una trappola meccanica qui: <b>più sei bravo a risparmiare, più perdi.</b></p>
+    <p>I metodi di guadagno disponibili nel Capitolo 1 sono limitati da soli: rapinare i registri dei negozi, ripulire i punti sparsi delle bande, vincere gare e alcuni lavoretti di consegna o collezionabili sott'acqua. I pagamenti per attività sono bassi e i recinti nel Capitolo 1 pagano le tariffe peggiori dell'intero gioco. Non vale nemmeno la pena accumulare beni per un successivo apprezzamento: i canali più venduti si aprono solo man mano che la storia procede. La macinazione di denaro nel Capitolo 1 è inefficiente e garantisce che verrà bruciata alla fine del capitolo.</p>
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>Obiettivo di risparmio del Capitolo 1: $ 0.</b> Ogni dollaro che guadagni dovrebbe essere destinato ad armi, munizioni, armature o al potenziamento della tua corsa attuale: converti i contanti in risorse che ti aiutano a completare le missioni in vita. Se hai davvero bisogno di un buffer di emergenza a portata di mano, mantienilo al massimo a poche centinaia di dollari. Non ritardare la spesa solo per "risparmiare per qualcosa di grosso".</div>
+    </div>
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 9v4m0 4h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <div><b>Una cosa che vale la pena ricordare: il fondo di emergenza di 5.000 dollari.</b> Dopo che la casa brucia, una soluzione fissa <span class="amount">$5,000</span> rimane nella scatola di metallo sotto le assi del pavimento: non puoi recuperarlo alla fine del capitolo 1, perché l'area diventa un hotspot rosso della polizia. L'approccio più sicuro è tornare <b>nel capitolo 3</b>, intorno al <b>Fatturazione superiore</b> missione una volta che il caldo si è calmato: avvicinarsi a Key Lento dall'acqua via <b>Marina di Brian</b>, attraversa il cortile del vicino e apri la scorta per prendere i $ 5.000 e la foto. Questo è l'unico denaro del Capitolo 1 che "sopravvive" e l'importo è fisso: non ha nulla a che fare con quanto hai risparmiato prima dell'incendio.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 2 ======== -->
+  <section class="phase" data-phase="02">
+    <span class="phase-tag blue">Fase 2 · Capitolo 2 – Inizio-Medio Gioco</span>
+    <h2>I nascondigli delle bande sono il motore principale</h2>
+    <div class="sub">Port Gellhorn · è qui che i contanti iniziano ad "attaccarsi"</div>
+    <p>Una volta iniziato il capitolo 2, la minaccia di una perdita totale di denaro per ora è scomparsa, ma Jason e Lucia sono rintanati a Port Gellhorn con quasi nulla e la storia presto richiederà soldi per progredire. Il compito principale di questo capitolo è creare rapidamente un cuscinetto di denaro e il metodo più efficace non è rapinare i pedoni. <b>Sta colpendo i nascondigli delle bande.</b></p>
+    <p>I nascondigli delle bande sono l'attività più importante del capitolo 2. Almeno <b>Oltre 10 opportunità di rapina</b> sono sparsi tra Kelly County e Marion County, con alcuni punti che pagano cinque cifre in una singola corsa, oltre a modifiche di armi uniche e veicoli rari. Luoghi a cui vale la pena dare priorità:</p>
+    <ul>
+      <li><b>Campo camper Sunrise</b> - codice di sicurezza <span class="amount">6769</span>; detiene anche il revolver Akurus della banda Kingfish. L'esfiltrazione attraverso il molo è la via d'uscita più sicura.</li>
+      <li><b>Manatee Motel</b> - un nascondiglio Kingfish che detiene l'esclusiva <b>Laird 350</b> cecchino, contanti sicuri e prodotto di cocaina. Fai attenzione alla tigre nel cortile e al camion dei rinforzi.</li>
+      <li><b>Kingpin Bowling Vicolo</b> — accanto al garage di Moses. Entra attraverso la recinzione rotta sulla destra o nell'area aperta sul retro, elimina l'equipaggio della Kolt & Associates e scassi la cassaforte contenente contanti e una variante del fucile.</li>
+    </ul>
+    <p>Questi nascondigli <b>rigenerarsi</b> - puoi tornare indietro e raccoglierli ripetutamente fino alla metà della fine del Capitolo 2 come flusso di cassa costante.</p>
+    <p><b>Corsa parallela: Stick Ups.</b> Sbloccato dopo il <b>Viaggio per ragazze</b> missione, la scheda Rapine sulla mappa mostra tutti i negozi derubabili. La routine efficiente:</p>
+    <div class="qlist">
+      <div class="q">Parcheggiare l'auto dietro il negozio; indossare maschera, cappello e occhiali.</div>
+      <div class="q">Entra, mira all'impiegato, svuota la cassa.</div>
+      <div class="q">Saccheggia la cassetta di sicurezza nella stanza sul retro e distruggi il filmato di sicurezza prima di andartene.</div>
+      <div class="q">Salire subito in macchina, scambiare veicolo, cambiarsi d'abito, togliere gli accessori dal viso.</div>
+      <div class="q">Rapina a catena il prossimo negozio nella stessa area in un breve lasso di tempo. I pagamenti individuali non sono enormi, ma la velocità del concatenamento ne vale la pena.</div>
+    </div>
+    <p><b>Vendere automobili a Moses</b> è il supplemento di reddito più semplice del Capitolo 2. Moses acquista solo veicoli non cingolati su <b>Ricambi auto Watkins</b> a Port Gellhorn: scansiona le auto parcheggiate con l'app WAiNK, conferma l'assenza di localizzatore, aprilo con un piede di porco e consegnalo al suo garage. I parcheggi vicino allo strip club hanno regolarmente auto che valgono circa <span class="amount">$1,300</span>e il ricavato della vendita andrà direttamente sul tuo conto bancario: non è richiesto il rischio di uno scontro a fuoco. Perfetto per colmare le lacune mentre i nascondigli sono in ricarica.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Obiettivo di deposito del capitolo 2:</b> mantenere <span class="amount">$2,000–$3,000</span> in contanti per spese immediate di armi, munizioni e veicoli; deposita tutto il resto sul tuo conto corrente BuckMe tramite bancomat. Non forzare il denaro nel risparmio familiare in questo capitolo: l'obiettivo qui è un ciclo di cassa funzionante, non un numero di risparmio. I pagamenti del nascondiglio sono grumosi; incassa rapidamente i soldi in modo che una sparatoria casuale per strada o una fuga a livello di ricercato non metta a rischio un grosso saldo in contanti.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 3 ======== -->
+  <section class="phase" data-phase="03">
+    <span class="phase-tag pink">Fase 3 · Capitolo 3 – Metà del gioco</span>
+    <h2>Bloccatore di pacchetti di coloranti sbloccato: i lavori bancari sono ufficialmente aperti</h2>
+    <div class="sub">Vice City · L'efficienza dei guadagni a metà partita sale di un livello</div>
+    <p>Il capitolo 3 è il punto in cui l'efficienza di guadagno a metà gioco di GTA 6 fa un salto di livello. Accadono due cose contemporaneamente: vengono introdotte le rapine in gioielleria e il <b>Jammer per pacchetti di coloranti</b> sblocca piccoli lavori bancari.</p>
+    <p><b>Prima le gioiellerie.</b> All'inizio del capitolo 3, il <b>La gioielleria di Yasmani</b> la missione introduce le rapine in gioielleria, a pagamento <span class="amount">$10,000–$25,000</span> per negozio. Yasmani acquista gioielli a prezzi elevati a Little Cuba. Puoi collegare più negozi, aprire la cassaforte nel retro se puoi e uscire prima che arrivi la polizia se sei veloce. Le gioiellerie sono il ciclo di vincita più affidabile all'inizio del Capitolo 3: soffitto più basso rispetto ai caveau di fine gioco, ma barriera bassa, corse brevi e nessuna attrezzatura speciale richiesta.</p>
+    <p><b>Il Dye Pack Jammer è l'oggetto che cambia davvero il panorama monetario.</b> Dopo la missione principale <b>Controllo del credito</b> (incontro con l'equipaggio di Raul), riceverai questo dispositivo. Neutralizza automaticamente le confezioni di colorante nascoste nei contanti bancari: senza di esso, portare banconote contrassegnate fuori da una banca innesca un'esplosione di colorante e rovina completamente il denaro. Una volta che hai il Jammer, <b>14 piccole banche</b> appaiono sulla mappa con icone verdi. Ciascuno contiene un cassetto portadenaro e una cassaforte: svuotali entrambi per un lavoro bancario completo. In questa fase possono essere colpite anche le grandi banche; semplicemente non puoi entrare nel caveau.</p>
+    <p><b>I piccoli pagamenti bancari variano in base alla filiale e all'entità del saccheggio:</b> la maggior parte dei rami cadono nel <span class="amount">$5,000–$20,000</span> gamma; possono raggiungere filiali di media sicurezza <span class="amount">$10,000–$30,000</span>; e obiettivi di alto valore come <b>Lombank</b> (Bayside/Ocean Beach) e <b>Banca statale di Drushers</b> può colpire <span class="amount">$45,000</span> sull'estremità superiore. Le piccole banche non richiedono di pedinare camion blindati o di mangiare un livello di ricercato a quattro stelle come i depositi di fine gioco: il flusso è più vicino a "entrare, controllare la stanza, saccheggiare, andarsene". Una pistola a scatto può aprire silenziosamente i cancelli dei cassieri; le casseforti nel retro potrebbero aver bisogno di bombe adesive, che faranno scattare gli allarmi. Le fatture contrassegnate elaborate tramite il Jammer sono contanti utilizzabili: vendile a <b>Yasmani</b> convertire.</p>
+    <p><b>Altri due potenziamenti del capitolo 3.</b> I negozi di verniciatura e i canali di veicoli ampliati possono spostare più tipi di auto rispetto a Moses nel capitolo 2, con pagamenti per unità notevolmente più alti: vengono recuperate auto in buone condizioni <span class="amount">$4,000+</span>. Oltre a ciò, la progressione della storia nel capitolo 3 ti offre <span class="amount">$120,000</span> direttamente: un pagamento del capitolo che non proviene da alcun ciclo di rapina.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Obiettivo di deposito del capitolo 3:</b> mantenere <span class="amount">$3,000–$5,000</span> in contanti; dopo ogni gioielleria o piccola corsa in banca, trasforma prima le fatture contrassegnate in denaro pulito, quindi deposita tutto ciò che supera le esigenze di spesa immediate nel controllo BuckMe. Puoi avviare piccoli trasferimenti esplorativi in ​​Family Savings - diciamo, il 20-30% dei proventi di ogni lavoro bancario - ma non bloccare ancora grandi somme, perché i lavori nel caveau del Capitolo 4 portano un flusso di cassa molto più efficiente. L'obiettivo finanziario principale del Capitolo 3 è far sì che il Jammer venga utilizzato attivamente e trasformare le 14 piccole banche - e i cassetti e le casseforti delle grandi banche - in bancomat ripetibili.</div>
+    </div>
+  </section>
+
+  <!-- ======== PHASE 4 ======== -->
+  <section class="phase" data-phase="04">
+    <span class="phase-tag green">Fase 4 · Capitolo 4 e Post-partita - Fine partita</span>
+    <h2>I caveau delle banche sono la fine del gioco: porta con te meno contanti in tasca</h2>
+    <div class="sub">La fonte di reddito ripetibile più efficiente attualmente conosciuta</div>
+    <p>I grandi lavori nel caveau di una banca sbloccati alla fine del capitolo 4 sono la fonte di reddito ripetibile più efficiente attualmente conosciuta in GTA 6. Dopo aver completato la missione opzionale <b>"Ecco dove sono i soldi ... (aspetta al bar)"</b>, si apre il tutorial del vault. Il loop: insegui un furgone portavalori blindato, attendi che la guardia si apra e il caveau si apra brevemente, corri dentro e puliscilo, quindi mangia immediatamente un <b>livello ricercato a quattro stelle</b>. Avrai bisogno di una motocicletta veloce per destreggiarti nel traffico, di uno scambio di veicoli per rompere l'identificazione e poi consegnare i soldi a Yasmani - o fargli venire a ritirarli.</p>
+    <p>Pagamento: fino a <span class="amount">$205,000</span> per corsa di caveau di una grande banca, all'incirca <b>5 minuti per ciclo</b> – attualmente il ciclo monetario ripetibile più forte mai registrato. Entro la fine del capitolo 4, un singolo colpo riuscito al caveau teoricamente copre il costo di <b>tutti e otto i garage</b> nel gioco (circa <span class="amount">$160,000</span> totale). Puoi continuare a seguire il ciclo dopo la partita e acquistare informazioni sui camion blindati da Yasmani per <span class="amount">$10,000</span> per migliorare l'efficienza del picchettamento.</p>
+    <p><b>Un dettaglio di fine gioco facilmente trascurabile:</b> l'unica proprietà acquistabile in GTA 6 sono i garage, che non generano entrate passive. Non ci sono acquisizioni aziendali, nessun mercato azionario e nessuna meccanica in stile GTA V "acquista una risorsa, ritira un assegno regolare". Ciò significa che le spese a fine partita riguardano principalmente potenziamenti di armi, modifiche ai veicoli e acquisti di garage. I soldi dei risparmi familiari sono sicuri, ma può esserlo <b>non essere mai ritirato</b> — quindi non c'è motivo di buttare lì tutti i proventi del tuo caveau a meno che tu non stia inseguendo semplicemente l'obiettivo di "salvare per il futuro" della storia.</p>
+    <p><b>Il risparmio immediato è davvero importante:</b> nel capitolo 5, prima che Jason e Lucia firmino la loro grazia presidenziale nella missione <b>"L'onesto Abe"</b>, l'avvocato li avverte che tutto ciò che non viene scritto sul conto di risparmio scompare una volta concluso l'affare. Se vuoi che il finale della storia rifletta la fortuna che hai costruito, trasferisci ogni dollaro in Family Savings prima di firmare: dopo quel punto, spendere molto è puramente cosmetico.</p>
+    <div class="target">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M2 12h20"/></svg>
+      <div><b>Obiettivo del deposito a fine partita:</b> non più di <span class="amount">$2,000–$3,000</span> in contanti; mantenere <span class="amount">$50,000–$100,000</span> nel controllo BuckMe come fondo rotativo per la spesa per attrezzature e veicoli; distribuire il resto dopo il lavaggio in base alle esigenze di spesa attuali: non sacrificare il capitale utilizzabile solo per vedere aumentare un numero. Il ciclo del caveau rimuove qualsiasi problema di "mancanza di contanti" nella parte finale del gioco. Ciò che stai effettivamente gestendo è il <b>forma i tuoi incassi in contanti</b> - non lasciare che una morte sfortunata durante una fuga a quattro stelle riveli un punteggio non in banca a sei cifre.</div>
+    </div>
+  </section>
+
+  <!-- ======== QUICK REFERENCE ======== -->
+  <h2 class="sec-title">Veloce <span style="color:var(--cyan)">riferimento</span> <span class="n">/tutte le fasi</span></h2>
+  <table class="qtable">
+    <thead><tr><th>Fase</th><th>Motore principale</th><th>Ritmo di trasporto/deposito</th></tr></thead>
+    <tbody>
+      <tr><td>Capitolo 1</td><td>Registri di archiviazione, luoghi di gang, gare, lavoretti... allora <b>spendilo tutto</b> prima dell'incendio</td><td>Obiettivo di risparmio <b>$0</b> — convertire i contanti in strumenti</td></tr>
+      <tr><td>Capitolo 2</td><td><a href="/it/category/gang-operation/">Nascondigli di bande</a> · <a href="/it/category/payday-loan/">Stick Up</a> · <a href="/it/category/vehicle-request-moses/">vendere automobili a Mosè</a></td><td>$ 2.000– $ 3.000 in tasca · resto → Controllo BuckMe</td></tr>
+      <tr><td>Capitolo 3</td><td><a href="/it/category/smash-n-grab/">Gioiellerie</a> · <a href="/it/category/bank/">14 piccole banche</a> + cassetti/casseforti di una grande banca · la storia paga $ 120.000</td><td>Tasca da $ 3.000 a $ 5.000 · 20-30% dei lavori in banca → Risparmio familiare</td></tr>
+      <tr><td>Capitolo 4+</td><td><a href="/it/category/big-bank/">Gli 8 grandi caveau delle banche</a> - $ 205.000 per ciclo di ~ 5 minuti</td><td>Tasca da $ 2.000 a $ 3.000 · assegno da $ 50.000 a $ 100.000 · resto distribuito</td></tr>
+      <tr><td>In qualsiasi momento</td><td>Deposito presso un <a href="/it/category/atm/">ATM</a> il secondo in cui vieni pagato</td><td>Protegge tutto ciò che sta sopra</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ======== MAP INTEGRATION ======== -->
+  <h2 class="sec-title">Portalo al <span style="color:var(--cyan)">mappa</span> <span class="n" id="mapCount"></span></h2>
+  <p style="font-size:.85rem;color:var(--muted);line-height:1.6;margin:.4rem 0 0">Ogni metodo di guadagno sopra riportato ha i suoi punti contrassegnati sulla mappa interattiva: conteggi in tempo reale di seguito, estratti dallo stesso database utilizzato dalla mappa.</p>
+  <div class="mapgrid" id="mapgrid"></div>
+
+  <section class="source">
+    <h2>Informazioni su questa guida</h2>
+    <p>Scritto dopo il lancio del gioco il 19 novembre 2026 su PS5 e Xbox Series X|S, confrontato con diverse guide al denaro del primo giorno e risultati della community, inclusa la sequenza dell'incendio domestico del capitolo 1 (<b>Casa dolce casa</b>, il fondo di emergenza fisso di $ 5.000 e il viaggio di ritorno del Capitolo 3 attraverso la Marina di Brian), l'economia del nascondiglio del Capitolo 2, il ruolo del jammer di coloranti nelle 14 piccole banche e il giro del caveau dietro "Ecco dove sono i soldi...". Le cifre sui pagamenti sono gli intervalli costantemente riportati da più di una fonte, non numeri ufficiali: Rockstar può riequilibrare l'economia e lo fa a intervalli, quindi trattali come attuali al momento <strong>5 dicembre 2026</strong>.</p>
+    <p>L'incendio del capitolo 1 è un momento della storia, non un bug: la scorta del pavimento è persa in base alla progettazione e il gioco utilizza quell'evento unidirezionale per insegnarti che in Leonida, <b>dove si trovano i tuoi soldi conta tanto quanto velocemente li guadagni</b>. Guida dei fan non ufficiale: non affiliata a Rockstar Games.</p>
+  </section>
+</div>
+
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box ul,.sx-box ol{margin:.2rem 0 .7rem;padding-left:1.15rem;display:flex;flex-direction:column;gap:.3rem}
+.sx-box li{font-size:.82rem;line-height:1.6;color:var(--muted,#9aa0b8)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-box a:hover{color:#fff;border-color:var(--pink,#ff4da6)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+
+<div class="container"><div class="sx-box">
+
+<h2>Come si guadagna velocemente in GTA 6?</h2>
+<p>La risposta breve: smetti di risparmiare nel Capitolo 1, usa i nascondigli delle bande del Capitolo 2 come motore di guadagno, quindi spostati nelle banche nel momento in cui il jammer della confezione di tintura si sblocca nel Capitolo 3. <b>Ciclo di caveau da $ 205.000</b> è il giorno della paga finale: porta con te solo ciò che puoi depositare in sicurezza nella tua fase attuale, perché morire con un portafoglio grasso è l'errore più costoso di Leonida.</p>
+<h2>Perché non risparmiare denaro nel Capitolo 1?</h2>
+<p>I primi soldi acquistano gli strumenti che rendono più veloce il resto del gioco. Le armi, un'auto affidabile e le munizioni pagate nel Capitolo 1 si ripagano da sole nella sgombero dei nascondigli del Capitolo 2; accumulare gli stessi soldi ti lascia sottoequipaggiato proprio quando si aprono le prime grandi opportunità di guadagno.</p>
+<h2>Quanti contanti dovresti portare con te?</h2>
+<p>Segui l'intervallo di trasporto/deposito sicuro nella tabella di riferimento rapido qui sopra per il tuo capitolo. Deposita spesso prima che le banche si sblocchino, quindi dimensiona ogni prelievo in base al lavoro da svolgere: una singola operazione fallita non dovrebbe mai cancellare più di un profitto di un ciclo.</p>
+<h2>Guadagna più velocemente in GTA 6</h2>
+<p>Abbina le strategie di questa pagina alla mappa: il <a href="/it/map/?cats=bank">livelli di banche e rapine</a> mostra ogni giorno di paga a Leonida, e il <a href="/it/garage/">banca dati dei veicoli</a> ti dice quali corse vale la pena vendere o mantenere.</p>
+<p class="sx-note">GTA VI Guide è un fan project non ufficiale: guarda il nostro <a href="/it/about/">Informazioni sulla pagina</a> e <a href="/it/contact/">Pagina dei contatti</a> per quello che siamo.</p>
+</div>
+</div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/data/places.js"></script> <script src="/assets/page-shell.js?v=20261211c"></script> <script>
+PageShell.mount('Guides');
+
+/* map-linked earning spots — counts come straight from the map database */
+const MONEY_CATS = [
+  ['gang-operation',  "Chapter 2's main engine — respawnable hideout clears with five-figure takes"],
+  ['big-bank',        'Vault heists live here after Chapter 4 — the $205K scores'],
+  ['bank',            "Chapter 3's 14 small banks — the jammer turns them into ATMs"],
+  ['atm',             '300+ machines — bank it the second you get paid'],
+  ['smash-n-grab',    "Chapter 3's jewelry-class scores, $10K–$25K a store"],
+  ['safe',            'Back-room safes — Sunrise RV Camp code 6769 and friends'],
+  ['payday-loan',     'Stick Ups — the register-and-lockbox chaining loop'],
+  ['fence',           'Sell to the right buyer — jewelry and marked bills go to Yasmani'],
+  ['kitty-litter-lab','The labs — exotic loot for the right fence'],
+  ['garage',          'The only purchasable property — eight of them, no passive income'],
+  ['vehicle-request-moses', "Chapter 2's hassle-free supplement — Moses' untracked-car buy list"],
+  ['vehicle-request-randy',  "Randy's high-end tickets — keep the bodywork pretty"]
+];
+const grid = document.getElementById('mapgrid');
+grid.innerHTML = MONEY_CATS.map(([id, blurb]) => {
+  const m = MAP_CATS[id] || {};
+  const g = (MAP_GROUPS.find(g => g.id === m.group) || {}).name || '';
+  return `<a class="mapcard" href="${catURL(id)}">
+    <img src="${m.icon || '/assets/icons/car_icon.png'}" alt="" loading="lazy">
+    <b>${m.name || id}</b>
+    <small>${g} · ${(m.n || 0).toLocaleString()} spots</small>
+    <span style="font-size:.72rem;color:var(--muted);line-height:1.5">${blurb}</span>
+    <span class="go">View on map →</span>
+  </a>`;
+}).join('');
+document.getElementById('mapCount').textContent = '/ ' + MONEY_CATS.reduce((a, [id]) => a + ((MAP_CATS[id] || {}).n || 0), 0).toLocaleString() + ' spots';
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/it/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

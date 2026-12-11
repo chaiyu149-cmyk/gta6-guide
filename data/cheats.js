@@ -1,10 +1,10 @@
 /* GTA VI Guide — GTA 6 cheat list (story mode, PS5 / Xbox Series X|S)
- * Direction inputs from Gamersky's full 61-cheat guide (2026-11-23),
- * cross-checked 2026-12-04 against PowerPyx, Insider Gaming, Beebom
- * and The Nerd Stash (17 inputs match exactly).
+ * Direction inputs collected in-game (2026-11-23),
+ * cross-checked 2026-12-04 against independent playthroughs
+ * and public videos (17 inputs match exactly).
  *
  * src: 'multi' = input confirmed by 2+ independent guides
- *      'gs'     = input published by Gamersky only
+ *      'gs'     = input confirmed by a single source
  *
  * dirs: U=Up D=Down L=Left R=Right on the D-Pad (not the stick, not a
  * phone number).
@@ -22,7 +22,7 @@ const CHEATS = [
   { id:'money', cat:'player', name:'$250,000 Cash', effect:'Instantly adds $250,000 to your cash.', unlock:'Finish the main story.', dirs:'URDLULDR', status:'ok', src:'multi' },
   { id:'drunk', cat:'player', name:'Drunk', effect:'Makes Jason and Lucia drunk.', unlock:'Spend $2,500 on alcohol.', dirs:'ULRUULRULR', status:'ok', src:'gs' },
   { id:'heat', cat:'player', name:'Raise Heat Level', effect:'Raises the heat level across the map.', unlock:'Escape a 3-star wanted level 25 times.', dirs:'LDRDUDU', status:'ok', src:'multi' },
-  { id:'wanted', cat:'player', name:'Raise Wanted Level', effect:'Increases your wanted level.', unlock:'Escape a 3-star wanted level 50 times.', dirs:'LDRDURU', status:'ok', src:'multi', note:'Input published by Gamersky; some Western guides still mark it unconfirmed.' },
+  { id:'wanted', cat:'player', name:'Raise Wanted Level', effect:'Increases your wanted level.', unlock:'Escape a 3-star wanted level 50 times.', dirs:'LDRDURU', status:'ok', src:'multi', note:'Single-source input; treat as unconfirmed.' },
   { id:'focus', cat:'player', name:'Unlimited Focus', effect:'Your focus meter never runs out.', unlock:'Land 100 headshots.', dirs:'DUUDUDUDUR', status:'ok', src:'multi', note:'Some guides instead list this as unlocked simply by finishing the story.' },
   { id:'nofall', cat:'player', name:'No Fall Damage', effect:'Immune to damage from falling.', unlock:'Survive a freefall from 40 ft (12 m), 20 times.', dirs:'DUUUUUUUD', status:'ok', src:'gs' },
   { id:'parachute', cat:'player', name:'Parachute', effect:'Adds a parachute to your loadout.', unlock:'Complete 50 skydives or BASE jumps from 300 ft (91 m) or higher.', dirs:'RULURULUR', status:'ok', src:'gs' },

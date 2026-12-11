@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="es" data-page-node-id="0pHrhCaGQeqElCVnMZYond">
+<head data-page-node-id="DiXCig16hqkYC4eKtDih1B">
+<base href="/">
+<meta charset="UTF-8" data-page-node-id="skk0toxBiSkSOvwjW8iDYH">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="1xzjDBfCO3BChpSqFo0hoG">
+<meta name="description" content="La wiki y guía para fanáticos no oficial de GTA 6: mapa interactivo con 3756 puntos, base de datos completa de vehículos, los 61 códigos de trucos, trofeos, secretos y las últimas noticias." data-page-node-id="3H8xFCotmWbwMcOU0zlFq1">
+<meta name="theme-color" content="#0a0a12" data-page-node-id="WEVoELwD9hQoCtnGnFTGVh">
+<title>GTA 6 Wiki y guía: mapas, vehículos, trucos | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/es/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="keywords" content="GTA 6, GTA VI, Grand Theft Auto 6, GTA 6 map, GTA 6 vehicles, GTA 6 cheats, GTA 6 wiki, GTA 6 guide, interactive map, Leonida, Vice City">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://gta6lore.com/#website","url":"https://gta6lore.com/es/","name":"GTA VI Guide","alternateName":"GTA 6 Wiki & Guide","description":"La wiki y guía para fanáticos no oficial de GTA 6: mapa interactivo, vehículos, códigos de trucos, trofeos y secretos.","inLanguage":"es","publisher":{"@id":"https://gta6lore.com/#org"}},{"@type":"Organization","@id":"https://gta6lore.com/#org","name":"GTA VI Guide","url":"https://gta6lore.com/es/","logo":"https://gta6lore.com/assets/favicon-512.png","contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://gta6lore.com/es/contact/"}},{"@type":"VideoGame","name":"Grand Theft Auto VI","url":"https://gta6lore.com/es/","gamePlatform":["PlayStation 5","Xbox Series X|S"],"publisher":{"@type":"Organization","name":"Rockstar Games"},"genre":"Action-adventure"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" data-page-node-id="RVY4nNBPfpBQxCo8FCoBoL">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin data-page-node-id="1jZiTO7foY790RZCinu84k">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" data-page-node-id="bAqVvyW3jKMdJgigLd1kNO">
+<style>
+/* ============ RESET & TOKENS ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  --bg:#0a0a12;
+  --bg-2:#0e0e18;
+  --panel:#131320;
+  --panel-2:#181828;
+  --line:rgba(255,255,255,.09);
+  --line-2:rgba(255,255,255,.16);
+  --text:#eef0fb;
+  --muted:#9aa0b8;
+  --muted-2:#6f7690;
+  --pink:#ff4da6;
+  --pink-d:#c026d3;
+  --purple:#a06bff;
+  --purple-d:#6d28d9;
+  --orange:#ff9f2e;
+  --orange-d:#ff4d2e;
+  --cyan:#2ad8ff;
+  --gold:#ffd24a;
+  --green:#46e08a;
+  --red:#ff3b5c;
+  --font-body:"Chakra Petch",system-ui,sans-serif;
+  --font-display:"Anton","Arial Narrow",sans-serif;
+  --radius:16px;
+  --shadow:0 18px 50px -18px rgba(0,0,0,.75);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+html{scroll-behavior:smooth;overflow-x:clip}
+@supports not (overflow:clip){html{overflow-x:hidden}}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{ /* film grain */
+  content:"";
+  position:fixed;inset:0;
+  pointer-events:none;z-index:2000;
+  opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+::selection{background:var(--pink);color:#fff}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input{font:inherit}
+ul{list-style:none}
+.container{width:min(1200px,92%);margin-inline:auto}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+@media(hover:none){:focus,:focus-visible{outline:none!important;-webkit-tap-highlight-color:transparent!important}}
+
+/* ============ REVEAL (enhanced only w/ JS) ============ */
+html.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+html.js .rv.in{opacity:1;transform:none}
+
+/* ============ BUTTONS & CHIPS ============ */
+.btn{
+  display:inline-flex;align-items:center;gap:.6em;
+  font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  font-size:.82rem;padding:.9em 1.6em;border-radius:10px;
+  border:1px solid transparent;transition:transform .18s var(--ease),box-shadow .18s var(--ease),background .18s;
+  white-space:nowrap;
+}
+.btn:active{transform:scale(.97)}
+.btn-primary{
+  background:linear-gradient(135deg,var(--orange),var(--orange-d));
+  color:#1a0c00;
+  box-shadow:0 10px 30px -10px rgba(255,120,40,.65);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(255,120,40,.85)}
+.btn-ghost{
+  border-color:var(--line-2);color:var(--text);background:rgba(255,255,255,.03);
+  backdrop-filter:blur(4px);
+}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 10px 34px -14px rgba(42,216,255,.5);transform:translateY(-2px)}
+.tag{
+  display:inline-block;font-weight:700;font-size:.64rem;letter-spacing:.16em;
+  text-transform:uppercase;padding:.34em .8em;border-radius:999px;line-height:1;
+}
+.tag-orange{background:rgba(255,159,46,.14);color:var(--orange);border:1px solid rgba(255,159,46,.4)}
+.tag-pink{background:rgba(255,77,166,.14);color:var(--pink);border:1px solid rgba(255,77,166,.4)}
+.tag-cyan{background:rgba(42,216,255,.12);color:var(--cyan);border:1px solid rgba(42,216,255,.4)}
+.tag-purple{background:rgba(160,107,255,.14);color:var(--purple);border:1px solid rgba(160,107,255,.4)}
+.tag-gold{background:rgba(255,210,74,.13);color:var(--gold);border:1px solid rgba(255,210,74,.45)}
+.tag-green{background:rgba(70,224,138,.12);color:var(--green);border:1px solid rgba(70,224,138,.4)}
+
+/* ============ HEADER / NAV ============ */
+.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(10,10,18,.78);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:2rem;height:72px}
+.brand{display:flex;align-items:baseline;gap:.45rem;line-height:1}
+.brand-logo{
+  font-family:var(--font-display);font-weight:400;font-size:1.9rem;letter-spacing:.02em;
+  font-style:italic;
+  text-shadow:0 2px 0 var(--pink-d),0 4px 0 rgba(0,0,0,.55);
+}
+.brand-logo b{
+  background:linear-gradient(100deg,var(--orange),var(--pink) 55%,var(--purple));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  font-weight:400;
+}
+.brand-tag{
+  font-weight:600;font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);
+}
+.main-nav ul{display:flex;gap:.2rem}
+.main-nav a{
+  display:block;padding:.55em .95em;font-weight:600;font-size:.88rem;letter-spacing:.04em;
+  color:var(--muted);border-radius:8px;transition:color .15s,background .15s;
+}
+.main-nav a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.main-nav a.nav-hot{color:var(--gold)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:.9rem}
+.search{
+  display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line-2);border-radius:999px;padding:.4rem .4rem .4rem .95rem;
+  background:rgba(255,255,255,.03);width:230px;transition:border-color .2s;
+}
+.search:focus-within{border-color:var(--pink)}
+.search input{background:none;border:0;outline:0;color:var(--text);width:100%;font-size:.85rem}
+.search input::placeholder{color:var(--muted-2)}
+.search svg{flex:none}
+.burger{display:none;flex-direction:column;gap:5px;padding:.5rem}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.25s}
+body.nav-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.nav-open .burger span:nth-child(2){opacity:0}
+body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;min-height:0;display:flex;flex-direction:column;
+  overflow:hidden;isolation:isolate;
+}
+.hero-bg{position:absolute;inset:0;z-index:-3;
+  background:
+    radial-gradient(900px 560px at 82% -6%, rgba(192,38,211,.4), transparent 60%),
+    radial-gradient(760px 520px at -8% 22%, rgba(255,77,166,.22), transparent 60%),
+    radial-gradient(1000px 700px at 55% 125%, rgba(109,40,217,.4), transparent 62%),
+    linear-gradient(180deg,#0b0713 0%,#0a0a14 55%,#0d0a1a 100%);
+}
+.hero-glow{position:absolute;z-index:-2;border-radius:50%;filter:blur(1px)}
+.glow-pink{width:560px;height:560px;top:-190px;right:-120px;opacity:.55;
+  background:radial-gradient(circle at 60% 55%,rgba(255,77,166,.85),rgba(192,38,211,.35) 45%,transparent 70%)}
+.glow-cyan{width:420px;height:420px;top:34%;left:-230px;opacity:.28;
+  background:radial-gradient(circle,var(--cyan),transparent 68%)}
+.sun{
+  position:absolute;z-index:-1;right:6%;top:10%;width:min(34vw,420px);aspect-ratio:1;
+  border-radius:50%;filter:blur(2px);
+  background:conic-gradient(from 215deg at 60% 55%,#ffd24a,#ff9f2e 20%,#ff4da6 45%,#a06bff 70%,#2ad8ff 95%,#ffd24a);
+  opacity:.5;mask-image:radial-gradient(circle,#000 55%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle,#000 55%,transparent 72%);
+  animation:sunspin 26s linear infinite;
+  display:none;   /* hero photo replaced the decorative sun */
+}
+@keyframes sunspin{to{transform:rotate(1turn)}}
+.hero-scan{position:absolute;inset:0;z-index:-1;opacity:.05;pointer-events:none;
+  background:repeating-linear-gradient(180deg,transparent 0 3px,rgba(255,255,255,.9) 3px 4px)}
+.hero-watermark{
+  position:absolute;z-index:-1;right:-2%;top:16%;font-family:var(--font-display);font-style:italic;
+  font-size:clamp(180px,26vw,380px);line-height:1;user-select:none;pointer-events:none;
+  color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);
+  transform:rotate(8deg);
+}
+.hero-art{position:absolute;right:0;top:0;height:100%;width:58%;max-width:1100px;object-fit:cover;
+  opacity:.3;z-index:-2;pointer-events:none;
+  mask-image:linear-gradient(90deg,transparent,#000 52%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 52%)}
+@media(max-width:900px){.hero-art{width:100%;max-width:none;opacity:.16;
+  mask-image:linear-gradient(90deg,transparent,#000 40%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%)}}
+.hero-wrap{flex:1;display:flex;align-items:center;padding:1.5rem 0 3rem;position:relative}
+.hero-copy{max-width:780px}
+.kicker{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font-weight:600;letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:var(--gold);
+  border:1px solid rgba(255,210,74,.4);border-radius:999px;padding:.5rem 1.1rem;
+  background:rgba(255,210,74,.06);
+}
+.kicker::before{content:"★";font-size:.8rem}
+.mega{
+  font-family:var(--font-display);font-weight:400;text-transform:uppercase;
+  font-style:italic;line-height:.82;letter-spacing:.01em;margin:1.1rem 0 .5rem;
+}
+.mega .l1{display:block;font-size:clamp(30px,3.6vw,50px);
+  color:#fff;text-shadow:0 3px 0 var(--pink-d),0 8px 0 rgba(0,0,0,.6),0 22px 60px rgba(255,77,166,.45)}
+.mega .l2{display:block;font-size:clamp(42px,5.6vw,80px);margin-top:-.02em;
+  background:linear-gradient(180deg,#fff 2%,#ffd9ec 26%,var(--pink) 52%,var(--pink-d) 74%,var(--purple) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 4px 0 rgba(109,40,217,.9)) drop-shadow(0 16px 42px rgba(255,77,166,.5));
+}
+.hero-sub{
+  max-width:620px;color:var(--muted);font-size:clamp(.86rem,.95vw,.94rem);font-weight:400;
+  margin-bottom:1.2rem;
+}
+.hero-sub b{color:var(--text)}
+.palm{position:absolute;z-index:-1;opacity:.85;pointer-events:none}
+.palm-l{left:-26px;bottom:0}
+.palm-r{right:-20px;bottom:0;transform:scaleX(-1)}
+.palm svg{width:min(200px,26vw)}
+
+/* ============ NEWS TICKER ============ */
+.ticker{
+  border-block:1px solid var(--line);background:var(--bg-2);overflow:hidden;position:relative;
+  background-image:linear-gradient(90deg,rgba(255,77,166,.06),transparent 18%,transparent 82%,rgba(160,107,255,.06));
+}
+.ticker::before,.ticker::after{content:"";position:absolute;top:0;bottom:0;width:60px;z-index:2;pointer-events:none}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--bg-2),transparent)}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--bg-2),transparent)}
+.ticker-track{display:flex;gap:0;width:max-content;animation:tick 46s linear infinite;padding:.72rem 0}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track span{
+  display:inline-flex;align-items:center;gap:1.2rem;white-space:nowrap;
+  font-size:.82rem;color:var(--muted);font-weight:500;
+}
+.ticker-track b{color:var(--pink);font-weight:700;letter-spacing:.1em;font-size:.68rem}
+.ticker-track a{transition:color .15s}
+.ticker-track a:hover{color:var(--text)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ============ SECTIONS ============ */
+section{padding:5.5rem 0;position:relative}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1.5rem;margin-bottom:2.8rem}
+.sec-kick{font-weight:700;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--pink);display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.sec-kick::before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--pink),transparent)}
+.sec-title{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:clamp(1.9rem,4vw,2.9rem);text-transform:uppercase;line-height:1;letter-spacing:.01em}
+.sec-title .grad{background:linear-gradient(100deg,var(--orange),var(--pink) 60%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{color:var(--muted);max-width:640px;margin-top:.8rem;font-size:.95rem}
+.more-link{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:inline-flex;gap:.5em;align-items:center;white-space:nowrap}
+.more-link:hover{color:#fff}
+.more-link svg{transition:transform .2s}
+.more-link:hover svg{transform:translateX(4px)}
+
+/* ============ GUIDE CARDS ============ */
+.guides{background:
+  radial-gradient(800px 420px at 90% 0%,rgba(160,107,255,.09),transparent 60%),
+  radial-gradient(700px 380px at -5% 100%,rgba(255,77,166,.08),transparent 60%)}
+.gcard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.gcard{
+  position:relative;display:flex;flex-direction:column;overflow:hidden;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  transition:transform .25s var(--ease),border-color .25s,box-shadow .25s;
+}
+.gcard:hover{transform:translateY(-7px);border-color:var(--line-2);box-shadow:0 26px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,77,166,.25),0 0 44px -14px rgba(255,77,166,.5)}
+.gcard-art{position:relative;height:190px;overflow:hidden;background:#181828}
+.gcard-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s var(--ease)}
+.gcard:hover .gcard-art img{transform:scale(1.06)}
+.gcard-art .num{
+  position:absolute;top:10px;left:14px;z-index:2;font-family:var(--font-display);font-style:italic;
+  font-size:2.2rem;color:#fff;line-height:1;
+  text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 1px rgba(0,0,0,.9);
+}
+.gcard-art::after{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,transparent 45%,rgba(10,10,18,.62) 100%)}
+.gcard-body{display:flex;flex-direction:column;gap:.7rem;padding:1.3rem 1.4rem 1.5rem;flex:1}
+.gcard-body h3{font-family:var(--font-display);font-weight:400;font-style:italic;font-size:1.34rem;line-height:1.05;text-transform:uppercase}
+.gcard-body p{color:var(--muted);font-size:.9rem;flex:1}
+.gcard-meta{display:flex;align-items:center;gap:.7rem;padding-top:.4rem;border-top:1px dashed var(--line);font-size:.72rem;color:var(--muted-2);font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.gcard-meta .hot{color:var(--gold);letter-spacing:.05em;margin-left:auto}
+.gcard-meta .hot::before{content:"★";margin-right:.3em}
+.news-feature{height:100%}
+.news-feature .gcard-art{height:230px}
+.news-feature .gcard-body h2{font-family:var(--font-display);font-weight:400;font-style:italic;font-size:1.6rem;line-height:1.05;text-transform:uppercase}
+.news-feature .chip-row{margin-top:.2rem}
+.news-feature .btn{margin-top:1rem;width:max-content}
+
+/* ============ CATEGORIES ============ */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.cat{
+  display:flex;flex-direction:column;gap:.5rem;padding:1.4rem 1.3rem;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  transition:transform .22s var(--ease),border-color .22s,box-shadow .22s;
+  min-height:120px;
+}
+.cat:hover{transform:translateY(-5px) rotate(-.6deg);border-color:var(--pink);box-shadow:0 18px 44px -18px rgba(0,0,0,.75),0 0 30px -10px rgba(255,77,166,.55)}
+.cat svg{color:var(--pink);transition:transform .25s;width:26px;height:26px}
+.cat:hover svg{transform:scale(1.15) rotate(-4deg)}
+.cat:nth-child(3n+2) svg{color:var(--cyan)}
+.cat:nth-child(3n+3) svg{color:var(--orange)}
+.cat b{font-size:1rem;font-weight:700;letter-spacing:.02em}
+.cat small{color:var(--muted-2);font-size:.74rem;font-weight:500}
+.cat-arrow{margin-left:auto;color:var(--muted-2);opacity:0;transition:.2s}
+.cat:hover .cat-arrow{opacity:1;color:var(--text);transform:translateX(3px)}
+/* small category chips (second row) */
+.cat-grid-sm{display:grid;grid-template-columns:repeat(6,1fr);gap:.6rem;margin-top:1.1rem}
+.cat-grid-sm .cat{min-height:0;padding:.7rem .6rem;gap:.25rem;border-radius:10px}
+.cat-grid-sm .cat:hover{transform:translateY(-3px)}
+.cat-grid-sm .cat b{font-size:.7rem;font-weight:600;line-height:1.25}
+.cat-grid-sm .cat small{font-size:.62rem}
+.cat-grid-sm .ico{width:22px;height:22px;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.55))}
+/* hero map spotlight card */
+.hero-map{position:relative;z-index:2;margin-top:2.2rem;display:grid;grid-template-columns:1fr 1.15fr;
+  background:linear-gradient(135deg,#171327,#0e0c18 70%);border:1px solid var(--line);border-radius:22px;
+  overflow:hidden;box-shadow:0 30px 70px -30px rgba(0,0,0,.85)}
+.hero-map .hm-copy{padding:2rem 2.2rem 1.6rem;display:flex;flex-direction:column;gap:.8rem;min-width:0}
+.hero-map .hm-copy{position:relative;z-index:1}
+.hm-fx{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hm-fx-grid{position:absolute;inset:0;opacity:.5;
+  background-image:linear-gradient(rgba(42,216,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(42,216,255,.09) 1px,transparent 1px);
+  background-size:54px 54px;
+  mask-image:radial-gradient(130% 110% at 25% 20%,#000,transparent 75%);
+  -webkit-mask-image:radial-gradient(130% 110% at 25% 20%,#000,transparent 75%)}
+.hm-fx-grad{position:absolute;inset:0;
+  background:radial-gradient(480px 360px at 6% -4%,rgba(255,77,166,.18),transparent 62%),
+             radial-gradient(520px 420px at 104% 108%,rgba(42,216,255,.13),transparent 62%),
+             radial-gradient(360px 300px at 55% 120%,rgba(124,77,255,.1),transparent 65%)}
+.hm-fx .map-road{height:2px}
+.map-road.road-1{left:-8%;bottom:22%;width:52%;transform:rotate(-13deg)}
+.map-road.road-2{left:24%;bottom:7%;width:62%;transform:rotate(-9deg)}
+.map-road.road-3{right:-6%;top:34%;width:44%;transform:rotate(-16deg)}
+.pin.pin-1{left:6.5%;top:9%}
+.pin.pin-2{left:41%;top:5.5%}
+.pin.pin-3{left:41.5%;top:86%}
+.pin.pin-gold{background:var(--gold);box-shadow:0 0 0 5px rgba(255,183,3,.18),0 0 22px rgba(255,183,3,.9)}
+.pin.pin-cyan{background:var(--cyan);box-shadow:0 0 0 5px rgba(42,216,255,.18),0 0 22px rgba(42,216,255,.9)}
+.hero-map .hm-copy h2{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;
+  font-size:clamp(1.5rem,2.6vw,2.2rem);line-height:1;margin:0;color:#fff}
+.hero-map .hm-copy h2 .grad{font-size:1em;background:linear-gradient(100deg,var(--cyan),var(--purple) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-map .hm-sub{color:var(--muted);font-size:.88rem;line-height:1.6;max-width:54ch;margin:0}
+.hero-map .btn{margin-top:.9rem;width:max-content}
+.hero-map .hm-note{font-size:.72rem;color:var(--muted-2);margin:0}
+.hero-map .hm-note a{color:var(--cyan)}
+.hm-chips{display:grid;grid-template-columns:1fr 1fr;gap:.2rem 1.8rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hm-chip{display:flex;align-items:center;gap:.55rem;font-size:.78rem;color:var(--muted);padding:.32rem 0;transition:color .15s}
+.hm-chip:hover{color:var(--cyan)}
+.hm-chip img{width:20px;height:20px;object-fit:contain;filter:drop-shadow(0 1px 3px rgba(0,0,0,.5))}
+.hm-chip b{margin-left:auto;color:#fff;font-weight:600;font-size:.76rem;font-variant-numeric:tabular-nums}
+.hero-map .hm-art{position:relative;min-height:360px;display:block}
+.hero-map .hm-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-map .hm-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#12101d 0%,transparent 20%)}
+.hm-hint{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:3;display:flex;align-items:center;gap:.5rem;padding:.62rem 1.15rem;border-radius:999px;background:linear-gradient(100deg,rgba(255,159,46,.2),rgba(255,77,166,.2) 55%,rgba(160,107,255,.2)),rgba(12,8,20,.55);border:1px solid rgba(255,77,166,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 0 22px -6px rgba(255,77,166,.45),0 8px 30px -10px rgba(0,0,0,.7);font-size:.76rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;pointer-events:none;white-space:nowrap;transition:transform .2s var(--ease)}
+.hm-hint span{background:linear-gradient(100deg,var(--orange),var(--pink) 55%,var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 18px rgba(255,77,166,.25)}
+.hm-hint svg{color:var(--cyan);flex:none}
+.hm-art:hover .hm-hint{transform:translate(-50%,-50%) scale(1.06)}
+@media(max-width:960px){.hm-fx .pin{width:9px;height:9px}.pin.pin-1{left:3%;top:36.5%}.pin.pin-2{left:92%;top:42%}.pin.pin-3{left:93%;top:88%}}
+@media(max-width:960px){
+  .hero-map{grid-template-columns:1fr}
+  .hero-map .hm-art{min-height:210px;order:-1}
+  .hm-hint{font-size:.6rem;padding:.45rem .8rem;gap:.35rem}
+  .hero-map .hm-art::after{background:linear-gradient(0deg,#12101d 0%,transparent 26%)}
+  .hero-map .hm-copy{padding:1.5rem 1.4rem 1.2rem}
+}
+@media (max-width:1020px){.cat-grid-sm{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:620px){.cat-grid-sm{grid-template-columns:repeat(2,1fr)}}
+
+/* ============ MAP FEATURE SPLIT ============ */
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:1.6rem;align-items:stretch}
+.split>*{min-width:0}
+.feature-card{
+  position:relative;overflow:hidden;border-radius:22px;border:1px solid var(--line);
+  padding:2.6rem 2.4rem;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;
+  background:
+    radial-gradient(600px 300px at 88% -10%,rgba(255,77,166,.28),transparent 60%),
+    radial-gradient(500px 320px at -10% 110%,rgba(42,216,255,.16),transparent 60%),
+    linear-gradient(135deg,#171327,#0e0c18 70%);
+}
+.map-art{
+  position:absolute;inset:0;opacity:.6;
+  background-image:
+    linear-gradient(rgba(42,216,255,.1) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(42,216,255,.1) 1px,transparent 1px),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;
+  mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent);
+  -webkit-mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent);
+}
+.map-road{position:absolute;background:rgba(255,255,255,.05);height:3px;border-radius:3px;box-shadow:0 0 12px rgba(42,216,255,.25)}
+.road-1{width:46%;left:-4%;top:32%;transform:rotate(9deg)}
+.road-2{width:38%;right:-6%;top:58%;transform:rotate(-14deg)}
+.road-3{width:30%;left:8%;bottom:14%;transform:rotate(-22deg)}
+.pin{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 5px rgba(255,77,166,.2),0 0 22px rgba(255,77,166,.9)}
+.pin::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid rgba(255,77,166,.55);animation:ping 2s var(--ease) infinite}
+.pin-2{left:62%;top:24%;background:var(--gold);box-shadow:0 0 0 5px rgba(255,210,74,.18),0 0 22px rgba(255,210,74,.8)}
+.pin-3{right:18%;bottom:30%;background:var(--cyan);box-shadow:0 0 0 5px rgba(42,216,255,.18),0 0 22px rgba(42,216,255,.8)}
+.pin-2::after{border-color:rgba(255,210,74,.5);animation-delay:.5s}
+.pin-3::after{border-color:rgba(42,216,255,.5);animation-delay:1s}
+@keyframes ping{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.8);opacity:0}}
+.feature-card .content{position:relative;z-index:2;max-width:520px}
+.feature-card h2{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;line-height:.95;font-size:clamp(1.8rem,3.2vw,2.7rem);margin:.7rem 0 1rem}
+.feature-card h2 .grad{background:linear-gradient(100deg,var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.feature-card p{color:var(--muted);margin-bottom:1.5rem;max-width:480px}
+.chip-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.chip{font-size:.72rem;font-weight:600;letter-spacing:.06em;padding:.42em .95em;border-radius:999px;border:1px solid var(--line-2);color:var(--muted);background:rgba(255,255,255,.03)}
+.chip b{color:var(--text)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:1.9rem 1.8rem;
+  display:flex;flex-direction:column;gap:.2rem;
+}
+.side-card .side-title{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.side-card .side-title svg{color:var(--gold)}
+.side-card .side-title b{font-family:var(--font-display);font-style:italic;font-weight:400;text-transform:uppercase;font-size:1.25rem;letter-spacing:.02em}
+.side-card .side-sub{font-size:.8rem;color:var(--muted-2);margin-bottom:1.1rem}
+.wanted-row{display:flex;align-items:center;gap:1rem;padding:1rem .4rem;border-top:1px dashed var(--line);transition:background .15s,border-radius .15s;border-radius:10px}
+.wanted-row:hover{background:rgba(255,255,255,.04)}
+.wanted-row .rank{font-family:var(--font-display);font-style:italic;font-size:1.3rem;color:var(--muted-2);width:34px;flex:none;line-height:1}
+.wanted-row:hover .rank{color:var(--gold)}
+.wanted-row .w-name{flex:1;min-width:0}
+.wanted-row .w-name b{display:block;font-size:.9rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wanted-row .w-name small{color:var(--muted-2);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em}
+.wanted-row .w-stars{color:var(--gold);font-size:.68rem;letter-spacing:.05em;flex:none}
+.wanted-row .w-stars .dim{color:#454a5c}
+
+/* ============ FOOTER ============ */
+footer{border-top:1px solid var(--line);background:linear-gradient(180deg,var(--bg-2),#08080f);padding:4rem 0 2rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2.5rem}
+.foot-brand .brand-logo{font-size:1.6rem}
+.foot-brand p{color:var(--muted);font-size:.86rem;margin-top:1rem;max-width:300px}
+.foot h4{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2);margin-bottom:1.1rem;font-weight:700}
+.foot li{margin-bottom:.55rem}
+.foot a{color:var(--muted);font-size:.88rem;transition:color .15s}
+.foot a:hover{color:var(--pink)}
+.foot-legal{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.6rem;font-size:.74rem;color:var(--muted-2);display:flex;flex-wrap:wrap;gap:.8rem 2rem;justify-content:space-between;align-items:center}
+.foot-legal p{max-width:900px;line-height:1.7}
+.star6{color:var(--pink);font-weight:700}
+
+/* ============ TOAST ============ */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,140%);z-index:3000;
+  display:flex;align-items:center;gap:.8rem;
+  background:rgba(14,12,22,.92);border:1px solid var(--red);border-radius:12px;
+  padding:.9rem 1.3rem;backdrop-filter:blur(10px);
+  box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 30px -8px rgba(255,59,92,.6);
+  transition:transform .35s var(--ease);max-width:min(92vw,560px);
+}
+.toast.show{transform:translate(-50%,0)}
+.toast b{color:var(--red);letter-spacing:.1em;font-size:.8rem;white-space:nowrap}
+.toast span{color:var(--muted);font-size:.85rem}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:1020px){
+  .gcard-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(3,1fr)}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .search{display:none}
+  .main-nav{
+    position:fixed;inset:72px 0 auto 0;background:rgba(10,10,18,.97);
+    border-bottom:1px solid var(--line);padding:1rem 4%;
+    transform:translateY(-130%);transition:transform .35s var(--ease);
+  }
+  body.nav-open .main-nav{transform:none}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .burger{display:flex;order:3}
+  .nav-right{gap:.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .gcard-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:3.8rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  html.js .rv{opacity:1;transform:none}
+}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA VI Guide __GTA_AMP__ Wiki — Mapa interactivo, vehículos, trucos __GTA_AMP__ Secretos | GTA VI Guide">
+<meta property="og:description" content="La wiki no oficial de GTA 6 y la guía para fanáticos de Leonida: un mapa interactivo con 3756 lugares, una base de datos de vehículos completa, los 61 códigos de trucos, la lista de control de trofeos al 100%, secretos ocultos y las últimas noticias de GTA 6. Ya disponible en PS5 y Xbox Series X|S, actualizado semanalmente.">
+<meta property="og:image" content="https://gta6lore.com/assets/home-map-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA VI Guide __GTA_AMP__ Wiki — Mapa interactivo, vehículos, trucos __GTA_AMP__ Secretos | GTA VI Guide">
+<meta name="twitter:description" content="La wiki no oficial de GTA 6 y la guía para fanáticos de Leonida: un mapa interactivo con 3756 lugares, una base de datos de vehículos completa, los 61 códigos de trucos, la lista de control de trofeos al 100%, secretos ocultos y las últimas noticias de GTA 6. Ya disponible en PS5 y Xbox Series X|S, actualizado semanalmente.">
+<meta name="twitter:image" content="/assets/home-map-preview.jpg">
+<!-- GA4 / Google tag -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body data-page-node-id="zIdpc67OqHNvUhIjgAiXWp">
+
+<!-- ======== HEADER ======== -->
+<header class="site-head" data-page-node-id="ovHMJaazh7Km8J3Cf0ME7V">
+  <div class="container nav-inner" data-page-node-id="97VL7XHw2dTeApyCqoR9WP">
+    <a href="/es/#top" class="brand" aria-label="GTA VI Guide casa" data-page-node-id="kuxjnovF8kNqTPrK7FPtea">
+      <span class="brand-logo" data-page-node-id="9KG0tzizMzTQwAwEMzahaU">GTA<b data-page-node-id="K5wdBB7DwB7WJdWAzmqke9">VI</b></span>
+      <span class="brand-tag" data-page-node-id="YkmyBfzTWD5ZhgWXUMWgWz">Guide</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="principal">
+      <ul>
+        <li><a href="/es/#guides">Guías</a></li>
+        <li><a href="/es/map/">Mapa interactivo</a></li>
+        <li><a href="/es/garage/">Vehículos</a></li>
+        <li><a href="/es/weapons/">Armas</a></li>
+        <li><a href="/es/cheats/">Trucos</a></li>
+        <li><a href="/es/news/">Noticias</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right" data-page-node-id="87594BZrgfNQawVZ44fnps">
+      <label class="search" data-page-node-id="Gbdk46mxF37lswKI41A2CW">
+        <input type="search" placeholder="Buscar…" aria-label="Buscar" data-page-node-id="CCFSGY1F8MC5AsuILqrh2I">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round" data-page-node-id="4EzzIijzC3AK4PG2xZQfbi"><circle cx="11" cy="11" r="7" data-page-node-id="XwgnF27Ey4a5RanrEignuI"/><path d="m20 20-3.8-3.8" data-page-node-id="XOWARTz86qZnH33dqPc8we"/></svg>
+      </label>
+      <button class="burger" id="burger" aria-label="Alternar menú" aria-expanded="false" data-page-node-id="GAhmV9qJceaiDjw0pIcNei">
+        <span data-page-node-id="rH01gUTR3X6J43tXAxnU6k"></span><span data-page-node-id="EHDJ8B4GjfNUOYi6MPLSou"></span><span data-page-node-id="798cLXGlboFCQHkC7Wkc4d"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ======== HERO ======== -->
+<main>
+<div class="hero" id="top" data-page-node-id="USNOW5ZhGQPUe2jwWrPZKS">
+  <div class="hero-bg" data-page-node-id="AWGrW5lzeP4RDF6uifWJef"></div>
+  <img class="hero-art" width="1600" height="900" src="/assets/hero-police.jpg" alt="" aria-hidden="true">
+  <div class="hero-glow glow-pink" data-page-node-id="EFrYhQC4JAN2vKJlHPGwYu"></div>
+  <div class="hero-glow glow-cyan" data-page-node-id="m566Wl36ABCqBbSYysnskv"></div>
+  <div class="sun" data-page-node-id="RMb0vJ06Pp1ZhaCunJ6f1p"></div>
+  <div class="hero-scan" data-page-node-id="sksDOhUZba5zapTEptTP7g"></div>
+  <div class="hero-watermark" aria-hidden="true" data-page-node-id="mI0AVyDXymRgJBdHN4m4WT">VI</div>
+
+  <div class="hero-wrap" data-page-node-id="HRCfWLWEGrHtMuuSN7kkAN">
+    <div class="container" data-page-node-id="1dTbUnE3q7JXwPBPwr1qpO">
+      <div class="hero-copy" data-page-node-id="KcEa3XcIX9qLvuK9nwODvc">
+        <span class="kicker" data-page-node-id="DmktFH8Cgg89dLA0mTdoIR">La wiki y guía no oficial de GTA 6</span>
+        <h1 class="mega" data-page-node-id="vNhiIIz9xfyEQZgCPqAETB">
+          <span class="l1" data-page-node-id="RX7CYsOgnl6Ewk7Y81o4AI">Grand Theft</span>
+          <span class="l2" data-page-node-id="b2iET7febsFavIV6G8H19J">Auto&nbsp;VI</span>
+        </h1>
+        <p class="hero-sub" data-page-node-id="YGmentfu4hKgAs0mm2iVwn">Todo lo que necesitas para <b data-page-node-id="pcYX8tsOSqkUj7TGwAE03I">poseer Leonida</b>: un mapa interactivo con 3756 puntos marcados, la base de datos completa de vehículos, todos los códigos de trucos, secretos ocultos y las formas más rápidas de hacerse rico. La wiki GTA 6 creada por jugadores y para jugadores.</p>
+      </div>
+
+      <!-- Hero map spotlight -->
+      <div class="hero-map rv">
+        <div class="hm-fx" aria-hidden="true">
+          <div class="hm-fx-grid"></div>
+          <div class="hm-fx-grad"></div>
+          <div class="map-road road-1"></div>
+          <div class="map-road road-2"></div>
+          <div class="map-road road-3"></div>
+          <div class="pin pin-1"></div>
+          <div class="pin pin-2 pin-gold"></div>
+          <div class="pin pin-3 pin-cyan"></div>
+        </div>
+        <div class="hm-copy">
+          <span class="tag tag-pink">Herramienta emblemática</span>
+          <h2>Mapa interactivo<br>de <span class="grad">Leonida</span></h2>
+          <p class="hm-sub">Traza atracos, cultiva objetos coleccionables y explora las rutas de escape más rápidas a través de Vice Beach, los Cayos y todos los pantanos intermedios. Totalmente filtrable, sin conjeturas.</p>
+          <div class="hm-chips">
+            <a class="hm-chip" href="/es/map/?cats=standout-vehicle"><img width="96" height="96" src="/assets/icons/standout-vehicle.webp" alt="Icono de marcador de vehículo destacado de GTA 6" loading="lazy">Vehículos destacados<b>280</b></a>
+            <a class="hm-chip" href="/es/map/?cats=unique-weapon"><img width="96" height="96" src="/assets/icons/unique-weapon.webp" alt="Icono de marcador de arma único de GTA 6" loading="lazy">Armas únicas<b>129</b></a>
+            <a class="hm-chip" href="/es/map/?cats=easter-egg"><img width="128" height="128" src="/assets/icons/easter-egg.webp" alt="Icono de marcador de huevo de Pascua de GTA 6" loading="lazy">huevos de pascua<b>68</b></a>
+            <a class="hm-chip" href="/es/map/?group=cards"><img width="96" height="96" src="/assets/icons/card-jack-of-hearts.webp" alt="Icono de marcador de tarjeta coleccionable de GTA 6" loading="lazy">Tarjetas coleccionables<b>299</b></a>
+            <a class="hm-chip" href="/es/map/?cats=random-event"><img width="128" height="128" src="/assets/icons/random-event.webp" alt="Icono de marcador de evento aleatorio de GTA 6" loading="lazy">Eventos aleatorios<b>105</b></a>
+            <a class="hm-chip" href="/es/map/?cats=meditation"><img width="96" height="96" src="/assets/icons/meditation.webp" alt="Icono de marcador de lugar de meditación de GTA 6" loading="lazy">Meditación<b>10</b></a>
+          </div>
+          <a class="btn btn-primary" href="/es/map/">Iniciar el mapa
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <p class="hm-note">Vive ahora, gratis para siempre: ¿pregunta, corrección o consejo? <a href="/es/contact/">Ponte en contacto</a>.</p>
+        </div>
+        <a class="hm-art" href="/es/map/" aria-label="Abrir el mapa interactivo">
+          <img width="1260" height="934" src="/assets/home-map-preview.jpg" alt="El mapa interactivo de Leonida cubierto de marcadores de categorías">
+          <span class="hm-hint"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9.5V5.8a1.8 1.8 0 0 1 3.6 0V12m0-2.4a1.8 1.8 0 0 1 3.6 0V12m0-1.2a1.8 1.8 0 0 1 3.6 0v4.4A6.8 6.8 0 0 1 13 22h-1.6a6.8 6.8 0 0 1-5.6-2.9l-3-4.3a1.7 1.7 0 0 1 2.7-2L9 15.6V9.5"/></svg><span>Haga clic para abrir el mapa interactivo</span></span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="palm palm-l" aria-hidden="true" data-page-node-id="7yYxe51h325D9FlEGSHxkt">
+    <svg viewBox="0 0 200 340" fill="none" data-page-node-id="zokplzKOtLOaHEdax2jebN">
+      <path d="M112 330C110 260 96 200 84 148" stroke="#050509" stroke-width="7" stroke-linecap="round" data-page-node-id="KlKI1IB4GAG6KbSeRZFjEC"/>
+      <path d="M84 148c-2-10 2-24 10-34M84 148c-16-4-30 0-42 10M84 148c2-12 0-26-6-38M84 148c16-2 28-10 38-22M84 148c10-8 22-12 34-10" stroke="#050509" stroke-width="4.5" stroke-linecap="round" data-page-node-id="Ee34J8kcHNAzaXZED9MULH"/>
+    </svg>
+  </div>
+  <div class="palm palm-r" aria-hidden="true" data-page-node-id="VE1T6vN2YojOEbEAcrW6AM">
+    <svg viewBox="0 0 200 340" fill="none" data-page-node-id="Ui8rGf0P51o4xHp3kFeEzl">
+      <path d="M112 330C110 260 96 200 84 148" stroke="#050509" stroke-width="7" stroke-linecap="round" data-page-node-id="ACJAXfGj8LduYFDH2x8lre"/>
+      <path d="M84 148c-2-10 2-24 10-34M84 148c-16-4-30 0-42 10M84 148c2-12 0-26-6-38M84 148c16-2 28-10 38-22M84 148c10-8 22-12 34-10" stroke="#050509" stroke-width="4.5" stroke-linecap="round" data-page-node-id="n2tdXDLxeMMc8vu4syca9Q"/>
+    </svg>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true" hidden><i></i></div>
+</div>
+
+<!-- ======== NEWS TICKER ======== -->
+<div class="ticker" id="news" aria-label="titulares de noticias de la comunidad" data-page-node-id="YC9oUBKaBTXn7qdHZYzsWi">
+  <div class="ticker-track" id="tickerTrack" data-page-node-id="sx1xCZSwui9xGKiRwQNMNy">
+    <span data-page-node-id="UJWn4UrZ1j7NXInDfVFMXe"><b data-page-node-id="OnG6S3zXCX9VOA7Dr5oJWX">● CALIENTE</b> <a href="/es/news-record-launch/">GTA 6 se estrena con un precio de 3.790 millones de dólares: el mayor lanzamiento en la historia del entretenimiento</a></span>
+    <span data-page-node-id="CC049qRRhFmP1UaDDjobI2"><b data-page-node-id="uKEGTAELmeMIyao7IBO2Zl">★ GRABAR</b> <a href="/es/news-record-launch/">Guinness certifica a GTA 6 como el juego más aclamado de todos los tiempos — Metacritic 99</a></span>
+    <span data-page-node-id="CEDNfzZ3zqMyL0tUaXo5U8"><b data-page-node-id="ijzrtt3u1puXMcCMxFLw3P">▲ PARCHE</b> <a href="/es/news-patch-117-fixes/">Actualización de título 930.087.001 en vivo: 117 correcciones para bloqueadores de historias, clima y fallas</a></span>
+    <span data-page-node-id="CjRhdTLYhty2VcXTmHzTiI"><b data-page-node-id="XByWuypfRfChsL4Mnc22Y4">♪ MÚSICA</b> <a href="/es/news-gta6-album-billboard/">GTA VI: The Album es la primera banda sonora de un juego que encabeza el Billboard 200</a></span>
+    <span data-page-node-id="fWMrbUbBzBtofmRrgvkQKz"><b data-page-node-id="lJlnSU3xnBBKilSSbTE3kB">◈ GUÍA</b> <a href="/es/money/">Guía de dinero: los ahorros del Capítulo 1 son una trampa: el ciclo de la bóveda de $ 205 000 comienza en el Capítulo 4</a></span>
+    <span data-page-node-id="4uB0YT7772DGvnlIuSyaok"><b data-page-node-id="TS7BRVsezBtFYlcPiznlMm">✦ MAPA</b> <a href="/es/map/">3756 lugares mapeados: huevos de Pascua, bancos, garajes y la lista de deseos de 22 autos de Randy</a></span>
+  </div>
+</div>
+
+<!-- ======== LATEST GUIDES ======== -->
+<section class="guides" id="guides" data-page-node-id="g0YWb4EoqRMlyNRLLUQslu">
+  <div class="container" data-page-node-id="9z0MVNhAx181J6C3NPBRo2">
+    <div class="sec-head rv" data-page-node-id="ByHZcfAGgiwevOfG4hUOS6">
+      <div data-page-node-id="mGN33b9j8aHtU92yO8G2w0">
+        <p class="sec-kick" data-page-node-id="4YcA4if5pycocCJ25FakvC">Recién salido de la prensa</p>
+        <h2 class="sec-title" data-page-node-id="gokahrOrwsFxlHlDFEalYJ">GTA6 más reciente <span class="grad" data-page-node-id="BTiIVGuOqISxtguL80SVp2">Guías</span></h2>
+        <p class="sec-sub" data-page-node-id="AVVg9Ltlk4rONKifJQ0Wyw">Cada misión, truco, arma y coleccionable en un solo lugar: números exactos, rutas claras, respuestas directas, sin relleno.</p>
+      </div>
+      <a class="more-link" href="/es/#guides" data-page-node-id="6HznT2lHkNryhmkAM3TNkY">Todas las guías
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="8zuAzPW5t155D4jdWalXBM"><path d="M5 12h14m-6-6 6 6-6 6" data-page-node-id="JG7ruS6ORr58fVw2TN2vL2"/></svg>
+      </a>
+    </div>
+
+    <div class="gcard-grid" data-page-node-id="QKhzzx56CXgZ7MqVhmh3IR">
+      <article class="gcard rv" data-page-node-id="mK9SSwxBMs84iTHAda1TwW">
+        <a href="/es/garage/" class="gcard-art" aria-label="Abre el garaje Leonida" data-page-node-id="EP6AkKLWyCRZKpr04nEuOc">
+          <img width="1344" height="672" src="/assets/vehicles-home.jpg" alt="Un superdeportivo retro rosa en GTA 6" loading="lazy">
+          <span class="num">01</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="uLdhBu9lHnWzM4pZtZzpwO">
+          <span class="tag tag-cyan" data-page-node-id="ELNrPc0RrunMbKYxmllHPD">Vehículos</span>
+          <h3 data-page-node-id="2XdX4JHYPmQL4s9BWwHpTs"><a href="/es/garage/">El garaje Leonida</a></h3>
+          <p data-page-node-id="zWeI9kOEAzYcAJQadKVhvX">Los súper más rápidos, los todoterreno más duros, los músculos más potentes y exactamente dónde robar cada uno sin atrapar a una estrella buscada al salir.</p>
+          <div class="gcard-meta" data-page-node-id="w8p06Lw8MYm0iwvXp3JIat"><span data-page-node-id="CQoXUIybC0DnT9wEDBkcTI">Más de 300 viajes</span><span data-page-node-id="g4g6liwMW18GdTq91iLxvH">20 minutos de lectura</span><span class="hot" data-page-node-id="AhD0oJqAJPbtehngAygCMK">Actualizado</span></div>
+        </div>
+      </article>
+      <article class="gcard rv" data-page-node-id="0vom3PT1VGjqoLCQXAuM3G">
+        <a href="/es/walkthrough/" class="gcard-art" aria-label="Abre el tutorial de la historia de GTA 6" data-page-node-id="isYSE5n3unoYxgkdeGOzka">
+          <img width="1024" height="576" src="/assets/story.jpg" alt="Jason y Lucia en una discoteca de Vice City" loading="lazy">
+          <span class="num">02</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="0jhmTp9l9xpaZhhTWaHHI9">
+          <span class="tag tag-orange" data-page-node-id="Vgab1y8Dr3Fn6MFhLw1ltC">Tutorial</span>
+          <h3 data-page-node-id="xT7Jc92an6BAIcOyislTfc"><a href="/es/walkthrough/">Tutorial de la historia principal</a></h3>
+          <p data-page-node-id="yA07C3RGjap3DaAklRXYum">Las 94 misiones principales en cinco capítulos: resúmenes de la trama y objetivos paso a paso para cada misión de Story Recap, además de los trabajos de historia opcionales que la mayoría de las listas omiten, para 100 guías de misiones en total.</p>
+          <div class="gcard-meta" data-page-node-id="uz4hHdVjFD9iqknlQ13dDi"><span data-page-node-id="X8mZFEhuIZTYxhij7Ym29q">94 misiones</span><span data-page-node-id="wyfm92QpOWadkncj2IL8QO">5 capítulos</span><span class="hot" data-page-node-id="rFFd8OgQV7YI90P53bwshJ">Nuevo</span></div>
+        </div>
+      </article>
+      <article class="gcard rv" data-page-node-id="BGES8poCTl73WmdSCRsJLz">
+        <a href="/es/cheats/" class="gcard-art" aria-label="Abre la guía de códigos de trucos de GTA 6" data-page-node-id="tC0yFHkqI0Xej9MtTGqJLA">
+          <img width="1024" height="576" src="/assets/cheats.jpg" alt="El horizonte de Vice City iluminado por la noche" loading="lazy">
+          <span class="num">03</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="eMtaD6GPuADw5BwethnFOw">
+          <span class="tag tag-pink" data-page-node-id="fcXi8zuPdv5w7DDHk0GDdw">Trucos</span>
+          <h3 data-page-node-id="migL4xXgePAkLISr7chWEn"><a href="/es/cheats/">Códigos de trucos de GTA 6</a></h3>
+          <p data-page-node-id="T2gyU59Oc0ADYmsPKdYWlx">Los 61 trucos en PS5 y Xbox: entradas confirmadas del D-pad, cada condición de desbloqueo y qué códigos aún esperan ser encontrados.</p>
+          <div class="gcard-meta" data-page-node-id="AA0qafQIxXRfYfUa4DK8b1"><span data-page-node-id="woYfLcfgrXpvvlgF4X0pm2">61 trampas</span><span data-page-node-id="8AqES2fyCpspctozZY8bRT">8 minutos de lectura</span><span class="hot" data-page-node-id="iOEW7KL99lFkeRUx5w8EJv">mas buscado</span></div>
+        </div>
+      </article>
+      <article class="gcard rv" data-page-node-id="kzOI5Cdi5LEtdn9brLXo4I">
+        <a href="/es/secrets/" class="gcard-art" aria-label="Abre la guía de huevos de Pascua de GTA 6" data-page-node-id="wgnRl8jNji1IUKWINEVoa7">
+          <img width="1024" height="576" src="/assets/secrets.jpg" alt="Un buzo explorando un arrecife de coral en el Leonida Keys" loading="lazy">
+          <span class="num">04</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="MCuJsGHozAt1aReADZY2kc">
+          <span class="tag tag-purple" data-page-node-id="AsgXSfwK56CKm81WlXUToM">Secretos</span>
+          <h3 data-page-node-id="GqSSsqP7z4kQ04MUiVwlav">Huevos de Pascua de GTA 6</h3>
+          <p data-page-node-id="McQmyDrFu9rD5zATBFKCn8">Los 68 secretos de Leonida: dónde encontrar cada uno y exactamente qué obtienes: mejoras de estadísticas, armas únicas, ovnis, barcos fantasma y un portal de regreso a Vice City.</p>
+          <div class="gcard-meta" data-page-node-id="pCqvBBzIZre3UzkQf8qBnD"><span data-page-node-id="aD6ZOnFFPOcuxJr49C4t2u">68 secretos</span><span data-page-node-id="RAEUMSkGOGkK2Aim7zk6fJ">7 grupos</span><span class="hot" data-page-node-id="Rx0c2ViipBx1tIBhXqZc4n">Nuevo</span></div>
+        </div>
+      </article>
+      <article class="gcard rv" data-page-node-id="UPbcF7gDDoOe83Fhn11KsE">
+        <a href="/es/money/" class="gcard-art" aria-label="Abre la guía de dinero de GTA 6">
+          <img width="1024" height="576" src="/assets/money.jpg" alt="Yates de lujo atracados en un puerto deportivo de Vice City" loading="lazy">
+          <span class="num">05</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="TvhXcB5ynRiWROhlUTB0XQ">
+          <span class="tag tag-gold" data-page-node-id="Si6Ul71Qk5d0omGG5kfpgM">dinero</span>
+          <h3 data-page-node-id="VItVrwKYFgiUq7BNxGHDmt"><a href="/es/money/">Hazte rico en Leonida</a></h3>
+          <p data-page-node-id="ckJ0COEcTXUJdBeu9qYiZ5">Qué sobrevive al incendio de la casa del Capítulo 1, qué trabajar en cada fase (ventas de autos de Moses, lista de Randy, bóvedas bancarias de $ 205 mil) con cada punto de ganancia vinculado al mapa interactivo.</p>
+          <div class="gcard-meta" data-page-node-id="5iGvnzaDHWAFONQGXITC6b"><span data-page-node-id="XvwBG5Q2Wzb8YpT89Gp5p8">4 fases</span><span data-page-node-id="oMAcHskHgiyJvCM3SWgSuy">12 minutos de lectura</span><span class="hot" data-page-node-id="Fg98Hckb8GzQPKa1G7j5mT">Examinado</span></div>
+        </div>
+      </article>
+      <article class="gcard rv">
+        <a href="/es/weapons/" class="gcard-art" aria-label="Abre la base de datos de armas únicas de GTA 6">
+          <img width="960" height="540" src="/assets/weapons-cover.webp" alt="GTA 6 Revólveres Hawk y Little Morgan" loading="lazy">
+          <span class="num">06</span>
+        </a>
+        <div class="gcard-body">
+          <span class="tag tag-gold">Armas</span>
+          <h3><a href="/es/weapons/">Armas únicas de GTA 6</a></h3>
+          <p>129 variantes de armas únicas en Leonida: daño, precisión, manejo y alcance desde el menú de estadísticas del juego, además de instrucciones paso a paso sobre dónde y cómo recolectar cada una.</p>
+          <div class="gcard-meta"><span>129 armas</span><span>6 categorías</span><span class="hot">Interactivo</span></div>
+        </div>
+      </article>
+      <article class="gcard rv">
+        <a href="/es/animals/" class="gcard-art" aria-label="Abrir la guía de vida silvestre de Leonida">
+          <img width="1920" height="1080" src="/assets/heat-cards-mg/1.jpg" alt="Un caimán americano en los pantanos de Leonida." loading="lazy">
+          <span class="num">07</span>
+        </a>
+        <div class="gcard-body">
+          <span class="tag tag-green">Vida silvestre</span>
+          <h3><a href="/es/animals/">Animales de GTA 6 y dónde encontrarlos</a></h3>
+          <p>189 especies en los pantanos, costas y patios traseros de Leonida: caimanes, panteras, flamencos y todas las razas de perros intermedias. Mapas de generación, notas de campo del juego y consejos de caza para cada uno.</p>
+          <div class="gcard-meta"><span>189 especies</span><span>8 categorías</span><span class="hot">Interactivo</span></div>
+        </div>
+      </article>
+      <article class="gcard rv" data-page-node-id="VlqClfxM2xmSAAHY1CjWUg">
+        <a href="/es/trophies/" class="gcard-art" aria-label="Abre la guía de trofeos de GTA 6" data-page-node-id="HhcmvcpDxOsGfvhZT5xSUV">
+          <img width="1024" height="576" src="/assets/trophies.jpg" alt="Jason y su equipo parados junto a un camión al atardecer" loading="lazy">
+          <span class="num">08</span>
+        </a>
+        <div class="gcard-body" data-page-node-id="9z93APLlQB9KQucsoHby9G">
+          <span class="tag tag-green" data-page-node-id="gxvdPvOXQDbbGAxFc0swGm">Trofeos</span>
+          <h3 data-page-node-id="1D5uYN5Pul4JjvPScNFSO0"><a href="/es/trophies/">Guía de trofeos 100%</a></h3>
+          <p data-page-node-id="mQKM37AXCU7VzL6hUoMMbT">Todos los logros, coleccionables y glorificados desperdicios de tiempo de la lista: una ruta limpia hacia el platino, no se requiere una segunda partida.</p>
+          <div class="gcard-meta" data-page-node-id="ECoFAtvNavdNV7fFEO5aH8"><span data-page-node-id="YXZPv9laxMoLhTFQHQePVA">Platino</span><span data-page-node-id="NpUuHQaXkI0BRKc7LHD7jG">30 minutos de lectura</span><span class="hot" data-page-node-id="OstyfxQPJzAvlvpsNr4DNk">Hoja de ruta</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CATEGORIES ======== -->
+<section id="categories" data-page-node-id="ByTBjhlmFHero8jDlyHI3j">
+  <div class="container" data-page-node-id="bMKWT2gyeSs3IJtseBmzeA">
+    <div class="sec-head rv" data-page-node-id="av1l30CWEjOyH9sWZ0ekhZ">
+      <div data-page-node-id="B2sj73FonIykFHpMGzqaTb">
+        <p class="sec-kick" data-page-node-id="nXD7ZusES3N1NZw7PjRDVi">Navegar por la bóveda</p>
+        <h2 class="sec-title" data-page-node-id="JnjHOU8hZEGF8dKn4463Cg">el <span class="grad" data-page-node-id="djpTpjVMxE9KtAtEQjmzTt">Base de datos</span></h2>
+        <p class="sec-sub" data-page-node-id="jd1hgqea1xyY69ArRRzHYb">Cada spot, serie y sistema de Leonida: organizado, bien engrasado y todo en su lugar.</p>
+      </div>
+    </div>
+    <div class="cat-grid-sm rv">
+      <a class="cat" href="/es/garage/"><img class="ico" width="96" height="96" src="/assets/icons/standout-vehicle.webp" alt="Icono de marcador de vehículo destacado de GTA 6" loading="lazy"><b>Vehículos</b><small>280 atracciones destacadas</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/weapons/"><img class="ico" width="96" height="96" src="/assets/icons/unique-weapon.webp" alt="Icono de marcador de arma único de GTA 6" loading="lazy"><b>Armas</b><small>129 variantes únicas</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/cheats/"><img class="ico" width="96" height="96" src="/assets/icons/label.webp" alt="Icono de marcador de código de trucos de GTA 6" loading="lazy"><b>Códigos de trucos</b><small>Las 61 entradas</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/secrets/"><img class="ico" width="128" height="128" src="/assets/icons/easter-egg.webp" alt="Icono de marcador de huevo de Pascua de GTA 6" loading="lazy"><b>huevos de pascua</b><small>68 secretos</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/cards/"><img class="ico" width="96" height="96" src="/assets/icons/card-jack-of-hearts.webp" alt="Icono de marcador de tarjeta coleccionable de GTA 6" loading="lazy"><b>Tarjetas coleccionables</b><small>299 cartas · 18 series</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/random-event/"><img class="ico" width="128" height="128" src="/assets/icons/random-event.webp" alt="Icono de marcador de evento aleatorio de GTA 6" loading="lazy"><b>Eventos aleatorios</b><small>105 eventos</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/nightclub/"><img class="ico" width="96" height="96" src="/assets/icons/nightclub.webp" alt="Icono de marcador de discoteca de GTA 6" loading="lazy"><b>discotecas</b><small>6 sedes</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/race/"><img class="ico" width="96" height="96" src="/assets/icons/race.webp" alt="Icono de marcador de pista de carreras de GTA 6" loading="lazy"><b>carreras</b><small>53 pistas</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/shooting-range/"><img class="ico" width="96" height="96" src="/assets/icons/shooting-range.webp" alt="Icono de marcador de campo de tiro de GTA 6" loading="lazy"><b>Campos de tiro</b><small>15 rangos</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/gym/"><img class="ico" width="96" height="96" src="/assets/icons/gym.webp" alt="Icono de marcador de gimnasio de GTA 6" loading="lazy"><b>Gimnasios</b><small>9 gimnasios</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/fishing/"><img class="ico" width="96" height="96" src="/assets/icons/fishing.webp" alt="Icono de marcador de lugar de pesca de GTA 6" loading="lazy"><b>Lugares de pesca</b><small>35 lugares</small><span class="cat-arrow">→</span></a>
+      <a class="cat" href="/es/category/meditation/"><img class="ico" width="96" height="96" src="/assets/icons/meditation.webp" alt="Icono de marcador de lugar de meditación de GTA 6" loading="lazy"><b>Meditación</b><small>10 lugares</small><span class="cat-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======== NEWS + MOST WANTED ======== -->
+<section id="map" style="padding-top:2rem" data-page-node-id="pdLEM4luDmBkSU7jBRUFGu">
+  <div class="container" data-page-node-id="Axy1s2b1kjiv9pFEnynFHI">
+    <div class="split" data-page-node-id="48XAnRfWXnt57mroNZYMvF">
+      <!-- News feature -->
+      <article class="gcard rv news-feature" data-page-node-id="DrnFqSPubgrd1coGTXOknj">
+        <a href="/es/news/" class="gcard-art" aria-label="Abre el centro de noticias de GTA 6">
+          <img width="960" height="540" src="/assets/news/news-cover.webp" alt="Lucía Caminos parada frente a un deportivo negro en una foto de GTA 6 en blanco y negro" loading="lazy">
+        </a>
+        <div class="gcard-body" data-page-node-id="zHPbtINDt1bicLLfYaH7lG">
+          <span class="tag tag-pink" data-page-node-id="mljQBtGHFXb9v2TZVRrRSk">Noticias</span>
+          <h2 data-page-node-id="3tlJtJs8x4lm9iHEpu8T6G"><a href="/es/news/">GTA 6 <span class="grad" data-page-node-id="OOUiQJ9YGECHcnQzWBfHkM">Noticias</span></a></h2>
+          <p data-page-node-id="CjS3mEW78OI03YklspNOMb">Números récord de lanzamiento, la puntuación de revisión de todos los tiempos certificada por Guinness, el parche de 117 correcciones de Rockstar y un Billboard 200 por primera vez: las historias que importan, comparadas con fuentes oficiales.</p>
+          <div class="chip-row" data-page-node-id="8dutVLCGCX9ASjGZ1q8mG8">
+            <span class="chip" data-page-node-id="1Gw5lGZVZi5dz3Il4xXQAF"><b data-page-node-id="wjMmCe9Zt7lk7EOxrCluiv">3</b> historias</span>
+            <span class="chip" data-page-node-id="ktHPqFlGC0UlBszjFACFHc"><b data-page-node-id="sxBy70vPbLsSShYf5VzsQZ">Semanal</b> actualizaciones</span>
+            <span class="chip" data-page-node-id="KPA8wCbTcIOzYv0s1idtRF"><b data-page-node-id="aODTZaFoEDuIjzb2nOd6cE">Fuente</b> comprobado</span>
+          </div>
+          <a class="btn btn-primary" href="/es/news/" data-page-node-id="kEoaTO9Of0JVyzQYH4YYgZ">Leer las noticias
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" data-page-node-id="MxQmPBNJzpy853QnKsB3AZ"><path d="M5 12h14m-6-6 6 6-6 6" data-page-node-id="fmJWVTHEsAuaDqNfI7FIG1"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Most wanted list -->
+      <aside class="side-card rv" data-page-node-id="k4fLAs9RapwOMLncnmpuBk">
+        <div class="side-title" data-page-node-id="1g0EG7uxJqTLb6EXjWKMy5">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" data-page-node-id="0YsAJr3b30rl0YicfrFOrW"><path d="M12 2l2.6 5.5 6 .7-4.4 4.2 1.1 6L12 15.5l-5.3 2.9 1.1-6L3.4 8.2l6-.7z" data-page-node-id="GPMensFt7AB0CjQCA74yGP"/></svg>
+          <b data-page-node-id="R8PXFBHBZzyRIrCxtAolqO">Los más buscados</b>
+        </div>
+        <p class="side-sub" data-page-node-id="kYxPxAaDlAJdxF6d8wBV35">Las páginas más vistas de esta semana en el condado de Leonida. Nivel buscado no incluido.</p>
+
+        <a class="wanted-row" href="/es/cheats/" data-page-node-id="DEtvLGajqkXkxG1wTDSeQ6">
+          <span class="rank" data-page-node-id="urfyt1WenSFYySQtZtZWFP">#1</span>
+          <span class="w-name" data-page-node-id="mzUYNiygE3mn6GeVnUrgDJ"><b data-page-node-id="YIYADCJRRzcFwv9HIiMBC3">Códigos telefónicos y trucos</b><small data-page-node-id="TqyWYoaFpG2uOIhNZeoXCn">Las 61 entradas confirmadas</small></span>
+          <span class="w-stars" data-page-node-id="U45AR4w2Xea8tH5ymxHE11">★★★★★</span>
+        </a>
+        <a class="wanted-row" href="/es/map/" data-page-node-id="RqtUtDZeY1Z5zJyEJMnBck">
+          <span class="rank" data-page-node-id="9q80gDOCUZDCpW6uu4ThXT">#2</span>
+          <span class="w-name" data-page-node-id="hBpbRDi53Hfccg9R3QzTdQ"><b data-page-node-id="tgs2eNfl0eyG6BXW2tmqwV">Mapa interactivo</b><small data-page-node-id="jjBvWhUW21KZbHCqnSw4xZ">3.756 plazas, 103 categorías</small></span>
+          <span class="w-stars" data-page-node-id="OJR3iCE5EtqrfBmCZ1KVig">★★★★★</span>
+        </a>
+        <a class="wanted-row" href="/es/news/" data-page-node-id="feyJ30ZPbLBG1BYYmWCSj9">
+          <span class="rank" data-page-node-id="KjlyjM4Qlk5G2J1BM9iszc">#3</span>
+          <span class="w-name" data-page-node-id="CD6BgdZZxARkA3AEWgLlFU"><b data-page-node-id="mODzo13wrb3rQ5U5fNzDmc">Noticias de GTA 6</b><small data-page-node-id="XqYQXTmRbHEsI9K9p3keud">Registros de lanzamiento, parches y gráficos</small></span>
+          <span class="w-stars" data-page-node-id="mmH28duUxlHQGhpM1g4zxC">★★★★<span class="dim" data-page-node-id="gbQFeYCVETAb7HK4cOwVsH">★</span></span>
+        </a>
+        <a class="wanted-row" href="/es/garage/" data-page-node-id="YQCJNtuiVPNFJepCUFq0jt">
+          <span class="rank" data-page-node-id="6sMgvFtFNboQ0UNbgVgrXt">#4</span>
+          <span class="w-name" data-page-node-id="JF9syGaaoMlJLq9sDBIufE"><b data-page-node-id="payN8W126DvpCfHDdvHDtJ">Coches más rápidos clasificados</b><small data-page-node-id="ASaLkgY2y8CiE1cHc92GYI">280 atracciones y engendros destacados</small></span>
+          <span class="w-stars" data-page-node-id="CizUjlMl3V86jnGXC4lE6H">★★★★<span class="dim" data-page-node-id="zeAUNtFR2mSB1tNWEUF2GE">★</span></span>
+        </a>
+        <a class="wanted-row" href="/es/money/" data-page-node-id="uV59hu3lquTiVm597aM9x8">
+          <span class="rank" data-page-node-id="u6UOyoGwxJGH3PqL8FDEtM">#5</span>
+          <span class="w-name" data-page-node-id="39yznY5REAQqQUULHkgb4O"><b data-page-node-id="Y53zyGugFXjyhrnjWAhEJp">Hazte rico en Leonida</b><small data-page-node-id="aBgSTZVaGSuWSREwEOqV6P">Guía de dinero: 580 lugares para ganar dinero</small></span>
+          <span class="w-stars" data-page-node-id="zudxa58X1SElEhBr7HOezI">★★★<span class="dim" data-page-node-id="Crrz2eWom0qBRdQL7bYuvs">★★</span></span>
+        </a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ======== GAME INFO: SPECS + FAQ ======== -->
+<style>
+.facts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1rem;margin-top:1.6rem}
+.fact{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.15rem;transition:border-color .2s}
+.fact:hover{border-color:rgba(255,77,166,.45)}
+.fact small{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:.4rem}
+.fact b{font-size:.92rem;font-weight:700;line-height:1.4}
+.spec-block{margin-top:2.2rem}
+.spec-block h3{font-size:1.15rem;font-weight:700}
+.spec-block .blk-sub{font-size:.82rem;color:var(--muted);margin:.4rem 0 1.1rem;max-width:60ch}
+.spec-table{width:100%;border-collapse:separate;border-spacing:0;background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.spec-table th,.spec-table td{padding:.85rem 1rem;text-align:left;font-size:.82rem;border-bottom:1px solid var(--line)}
+.spec-table th{font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);background:rgba(90,200,255,.06)}
+.spec-table tr:last-child td{border-bottom:0}
+.spec-table td:first-child{color:var(--muted-2);width:120px;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+.spec-note{font-size:.74rem;color:var(--muted-2);margin-top:.85rem;line-height:1.55}
+.faq-list{margin-top:1.6rem;display:grid;gap:.7rem;max-width:860px}
+.faq{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.faq[open]{border-color:rgba(90,200,255,.4)}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.92rem;list-style:none;display:flex;align-items:center;gap:.7rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:'+';font-family:var(--font-display,inherit);color:var(--pink);font-size:1.15rem;width:1.1rem;flex:0 0 auto}
+.faq[open] summary::before{content:'–'}
+.faq summary:hover{color:var(--cyan)}
+.faq .a{padding:0 1.2rem 1.1rem 3.1rem;font-size:.82rem;color:var(--muted);line-height:1.65}
+@media (max-width:620px){.spec-table{table-layout:fixed}.spec-table th,.spec-table td{padding:.55rem .4rem;font-size:.64rem;overflow-wrap:anywhere}.spec-table th{font-size:.56rem;letter-spacing:.04em;line-height:1.35}.spec-table td:first-child{width:88px;font-size:.56rem;letter-spacing:.03em}.faq .a{padding-left:1.2rem}}
+
+/* ---- site search results panel ---- */
+.srch-pop{position:fixed;z-index:9999;background:#12101c;border:1px solid rgba(255,255,255,.13);
+  border-radius:14px;box-shadow:0 26px 60px -14px rgba(0,0,0,.85);overflow:hidden;font-family:inherit}
+.srch-list{list-style:none;margin:0;padding:.35rem;max-height:min(58vh,430px);overflow:auto}
+.srch-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.65rem;align-items:center;
+  padding:.5rem .6rem;border-radius:9px;cursor:pointer}
+.srch-item.on{background:rgba(255,77,166,.14)}
+.srch-badge{font-size:.58rem;letter-spacing:.07em;text-transform:uppercase;padding:.24rem .42rem;
+  border-radius:5px;background:rgba(255,255,255,.07);color:#b8b3c8;font-weight:700;white-space:nowrap}
+.srch-badge.srch-p{background:rgba(255,77,166,.16);color:#ff9cc9}
+.srch-badge.srch-v{background:rgba(42,216,255,.14);color:#8fe6ff}
+.srch-badge.srch-w{background:rgba(255,159,46,.16);color:#ffc78a}
+.srch-badge.srch-m{background:rgba(255,210,74,.14);color:#ffe08f}
+.srch-badge.srch-e{background:rgba(180,92,255,.18);color:#d2a8ff}
+.srch-badge.srch-g{background:rgba(74,222,128,.14);color:#9ff0bb}
+.srch-badge.srch-a{background:rgba(255,210,74,.12);color:#ffe6a8}
+.srch-name{color:#f4f2fa;font-size:.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.srch-meta{color:#8f8aa3;font-size:.7rem;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srch-empty{color:#8f8aa3;font-size:.82rem;padding:.9rem .8rem;line-height:1.55;list-style:none}
+.srch-foot{display:flex;justify-content:space-between;gap:1rem;padding:.5rem .8rem;
+  border-top:1px solid rgba(255,255,255,.08);font-size:.64rem;color:#6f6a80;letter-spacing:.02em}
+</style>
+<section id="game-info">
+  <div class="container">
+    <div class="sec-head rv">
+      <div>
+        <p class="sec-kick">conoce el juego</p>
+        <h2 class="sec-title">GTA 6 <span class="grad">Esenciales</span></h2>
+        <p class="sec-sub">Plataformas, precio, tamaño de instalación y las preguntas que todos hacen: verificados con fuentes oficiales y actualizados a medida que Rockstar parchea el juego.</p>
+      </div>
+    </div>
+    <div class="facts-grid rv">
+      <div class="fact"><small>fecha de lanzamiento</small><b>19 de noviembre de 2026: disponible ahora</b></div>
+      <div class="fact"><small>Plataformas</small><b>PS5 y Xbox Series X|S</b></div>
+      <div class="fact"><small>Precio</small><b>$79.99 Estándar · $99.99 Último</b></div>
+      <div class="fact"><small>Configuración</small><b>Estado de Leonida — Vice City y los Cayos</b></div>
+      <div class="fact"><small>Protagonistas</small><b>Jason Duval y Lucía Caminos</b></div>
+      <div class="fact"><small>Tamaño de instalación</small><b>Hasta 212 GB (precarga a partir del 10 de noviembre)</b></div>
+      <div class="fact"><small>Tamaño del mapa</small><b>~125 km² — estimación de la comunidad, ≈2× GTA V</b></div>
+      <div class="fact"><small>Registro de lanzamiento</small><b>Apertura de 3.790 millones de dólares: la mayor en entretenimiento</b></div>
+    </div>
+    <div class="spec-block rv">
+      <h3>¿Tu PC puede ejecutarlo?</h3>
+      <p class="blk-sub">GTA 6 se lanzó solo en consolas: Rockstar no ha anunciado una versión para PC, por lo que la hoja de especificaciones a continuación es una estimación de la comunidad creada a partir del hardware de la consola y el historial del catálogo de Rockstar. Cambiaremos los números oficiales en el momento en que existan.</p>
+      <table class="spec-table">
+        <thead><tr><th>Componente</th><th>Mínimo: 1080p · 30 fps</th><th>Recomendado: 1440p · 60 fps</th><th>Ultra — 4K · 60 fps + RT</th></tr></thead>
+        <tbody>
+          <tr><td>SO</td><td>Windows 10 de 64 bits</td><td>Windows 11 de 64 bits</td><td>Windows 11 de 64 bits</td></tr>
+          <tr><td>CPU</td><td>Intel Core i5-10400 / Ryzen 5 3600</td><td>Core i7-12700K / Ryzen 7 5800X3D</td><td>Core i9-13900K / Ryzen 9 7950X</td></tr>
+          <tr><td>GPU</td><td>RTX 2060 8 GB / RX 6600 XT</td><td>RTX 4070 / RX 7800 XT</td><td>RTX 4080 / RX 7900 XTX</td></tr>
+          <tr><td>RAM</td><td>16 GB DDR4</td><td>32GB DDR4/DDR5</td><td>32GB DDR5</td></tr>
+          <tr><td>Almacenamiento</td><td>SSD de 150GB</td><td>SSD NVMe de 150 GB</td><td>NVMe Gen4 de 150 GB</td></tr>
+          <tr><td>Ampliación</td><td>Se recomienda DLSS/FSR</td><td>Calidad DLSS/FSR</td><td>DLSS / FSR + generación de cuadros</td></tr>
+        </tbody>
+      </table>
+      <p class="spec-note">En la consola no hay una hoja de especificaciones que verificar: cualquier PS5 o Xbox Series X|S la ejecuta. Simplemente borre ~212 GB y precargue. Las áreas densamente Downtown dependen en gran medida de los núcleos de la CPU; lo mismo ocurrirá con la PC cuando llegue.</p>
+    </div>
+    <div class="rv">
+      <div class="spec-block" style="margin-top:2.4rem">
+        <h3>Preguntas frecuentes</h3>
+        <p class="blk-sub">Las preguntas posteriores al lanzamiento llenan cada sección de comentarios, respondidas en una línea cada una.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq"><summary>¿Cuándo salió GTA 6?</summary><div class="a">19 de noviembre de 2026 en PS5 y Xbox Series X|S. Se inauguró con 3.790 millones de dólares, el mayor lanzamiento en la historia del entretenimiento.</div></details>
+        <details class="faq"><summary>¿Existe una versión para PC?</summary><div class="a">Todavía no. Rockstar solo ha anunciado PS5 y Xbox Series X|S. GTA V y Red Dead Redemption 2 llegaron a PC aproximadamente un año después del debut de sus consolas, por lo que la historia sugiere que sucederá, pero no hay nada confirmado.</div></details>
+        <details class="faq"><summary>¿Cuánto cuesta GTA 6?</summary><div class="a">$ 79,99 para la edición estándar y $ 99,99 para la edición Ultimate (precio en EE. UU.).</div></details>
+        <details class="faq"><summary>¿Qué hay en la edición definitiva?</summary><div class="a">Una colección de vehículos, armas y ropa premium exclusivos, además de contenido adicional de la historia de Jason y Lucia.</div></details>
+        <details class="faq"><summary>¿Qué es el bono de reserva?</summary><div class="a">Cada edición incluye el Vice City Vintage Pack: vehículos clásicos, atuendos retro y libreas de armas estilo Tommy Vercetti.</div></details>
+        <details class="faq"><summary>¿Quiénes son los personajes principales?</summary><div class="a">Jason Duval y Lucia Caminos, una pareja de forajidos que se abre camino en Leonida. Lucía es la primera protagonista femenina jugable en la historia de la serie.</div></details>
+        <details class="faq"><summary>¿Qué tan grande es el mapa?</summary><div class="a">Rockstar no ha publicado cifras oficiales. La comunidad estimada es de aproximadamente 125 km² (aproximadamente el doble de GTA V) y cubre seis regiones sin pantallas de carga entre ellas.</div></details>
+        <details class="faq"><summary>¿Cuánto dura la historia?</summary><div class="a">Cinco capítulos con 94 misiones en el resumen de la historia (91 obligatorias, 3 opcionales) además de docenas de trabajos extraños y secundarios. Las guías que se saltan las entradas de resumen opcionales cuentan 91.</div></details>
+        <details class="faq"><summary>¿Qué tan grande es la descarga?</summary><div class="a">Hasta 212 GB. La precarga se abrió el 10 de noviembre de 2026: los jugadores de consola deben liberar espacio mucho antes de la noche de instalación.</div></details>
+        <details class="faq"><summary>¿GTA 6 es realmente bueno?</summary><div class="a">Metacritic 99: certificado Guinness como el juego más aclamado jamás creado. Nuestro <a href="/es/news/" style="color:var(--cyan)">centro de noticias</a> rastrea los registros y el parche de 117 correcciones de Rockstar.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== FOOTER ======== -->
+</main>
+<footer data-page-node-id="gfZU7fbHsdH2hwcSGPo7JS">
+  <div class="container" data-page-node-id="XvZ3nbI2Qr4cubFijELJsD">
+    <div class="foot-grid" data-page-node-id="GSyaxBxS65Sk2QOBNfBCVZ">
+      <div class="foot-brand" data-page-node-id="vfEGEYdJv1hDqZdmgpLQik">
+        <a class="brand" href="/es/#top" data-page-node-id="gAe2WGDwDQxBVODH3MqOB5"><span class="brand-logo" data-page-node-id="PHp2TbkMrrEC6U7AdpUpWk">GTA<b data-page-node-id="FXsjimioyYVi6KNHGS4hIB">VI</b></span> <span class="brand-tag" data-page-node-id="WjjeCdCPmGlRWCBqtZbw8M">Guide</span></a>
+        <p data-page-node-id="t58Ag70LGVhzgDIJeYstJ4">La guía no oficial para fanáticos de Grand Theft Auto VI. Creado por jugadores, para jugadores, con neón, determinación y decisiones cuestionables.</p>
+      </div>
+      <div class="foot" data-page-node-id="Xbw2H8emVdC1aVPSSMboex">
+        <h4 data-page-node-id="1PBuadnQW1f0sXsn184JgK">Guías</h4>
+        <ul data-page-node-id="RFpTibLw7sEPBevBYEUzBm">
+          <li data-page-node-id="DP69gdvIR5akuDvM1jl4HF"><a href="/es/money/" data-page-node-id="1egm1pDBqpHl14R1GD2lxd">Guía de dinero</a></li>
+          <li data-page-node-id="4e2MEBqkiOtRy8Q5WgX4HF"><a href="/es/cheats/" data-page-node-id="9mVDVZqusGb7E29jv6zC6f">Códigos de trucos</a></li>
+          <li data-page-node-id="jeY2S4hY5ZDHLBvJLnuEzH"><a href="/es/garage/" data-page-node-id="Jb5nHsf8lOLylbCnzoeQue">Base de datos de vehículos</a></li>
+          <li data-page-node-id="1FPY5Qc31IOSTPRxuJlTuA"><a href="/es/animals/" data-page-node-id="X9ghcX2DdPbHgwodyXXa1m">GTA 6 Animales</a></li>
+          <li><a href="/es/weapons/">Armas de GTA 6</a></li>
+        </ul>
+      </div>
+      <div class="foot" data-page-node-id="wFShGqL0sVrfEldcMe1rH6">
+        <h4 data-page-node-id="rVI2W4YxOeEb4A5fHBa0oi">Comunidad</h4>
+        <ul data-page-node-id="PvbVwOw8h6G3AUMq8f1WoQ">
+          <li data-page-node-id="GC6HO91Il3lM8F3cHqVDqj"><a href="/es/news/" data-page-node-id="jYdFudxMskASAkeCHWjDl9">Noticias</a></li>
+          <li data-page-node-id="qpuhGx9ZSRm4vArxy5Qzmm"><a href="/es/#top" data-page-node-id="4I3pqqomjFshTzuWvxZnnF">Los más buscados</a></li>
+          <li data-page-node-id="zFyn8QHHD2jbfKCpwP5Nkb"><a href="/es/map/" data-page-node-id="fYgouO5DsNntNkp8Gc0jI6">Mapa interactivo</a></li>
+          <li data-page-node-id="WzHmprgCcteNTPMlMpnsdD"><a href="/es/contact/" data-page-node-id="C5pm1zURhVPxZ59bmaVqr4">Enviar un consejo</a></li>
+          <li><a href="/es/about/">Sobre nosotros</a></li>
+        </ul>
+      </div>
+      <div class="foot" data-page-node-id="VW88Lgvsk6i7oVzPvE44Kx">
+        <h4 data-page-node-id="TofQnWpXByxIrfKpO2OuO2">Legales</h4>
+        <ul data-page-node-id="esa4DWP80c3mqT9x90vB1D">
+          <li><a href="/es/privacy/">Política de privacidad</a></li>
+          <li><a href="/es/terms/">Términos de servicio</a></li>
+          <li><a href="/es/credits/">Créditos y fuentes</a></li>
+          <li><a href="/es/contact/">Contáctenos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-legal" data-page-node-id="VWzSDciRn1rPiRQB2YECKx">
+      <p data-page-node-id="atbsX8GgBupuSBpiGQHxIh"><span class="star6" data-page-node-id="FXDjXhGJ2Gmji4dtIz9tF5">★</span> LA GUÍA DE GTA VI es un proyecto no oficial creado por fans. No está afiliado, respaldado ni conectado con Rockstar Games o Take-Two Interactive. GTA, Grand Theft Auto y todas las marcas relacionadas son marcas comerciales de sus respectivos propietarios. Datos del vehículo obtenidos del menú de progreso del juego y catálogos de la comunidad; descripciones escritas con nuestras propias palabras. Las cifras y estimaciones de ventas de los analistas siempre están etiquetadas como tales.</p>
+      <p data-page-node-id="pRKpUzb7sB9ibk0PQuEGBx">© 2026 GTA VI Guide. Reservados todos los derechos. <span style="white-space:nowrap" data-page-node-id="HX4Syir5lYeWFHtZ56I010"><span style="color:var(--red)" data-page-node-id="EVHyVhGdc2iSZfVYzCE81K">♥</span> Realizado en Vice Beach.</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite" data-page-node-id="WcInTJ11ruuaCwQGd7aSvE">
+  <b id="toastTitle">PRÓXIMAMENTE</b>
+  <span id="toastMsg">La búsqueda se activa con el sitio completo.</span>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+
+/* ---- Mobile nav ---- */
+const burger = document.getElementById('burger');
+burger.addEventListener('click', () => {
+  const open = document.body.classList.toggle('nav-open');
+  burger.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('.main-nav a').forEach(a => a.addEventListener('click', () => {
+  document.body.classList.remove('nav-open');
+  burger.setAttribute('aria-expanded', 'false');
+}));
+
+/* ---- Toast (used by search) ---- */
+const toast = document.getElementById('toast');
+let toastTimer;
+function showToast(msg){
+  toast.querySelector('#toastMsg').textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 3200);
+}
+
+/* ---- Duplicate ticker for seamless loop ---- */
+const track = document.getElementById('tickerTrack');
+track.innerHTML += track.innerHTML;
+
+/* ---- Scroll reveal ---- */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* ---- Fake search: just keep the placeholder vibe for MVP ---- */
+const searchInput = document.querySelector('.search input');
+searchInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter'){ e.preventDefault(); showToast('Search goes live with the full site. MVP life.'); searchInput.blur(); }
+});
+</script> <script src="/assets/search.js?v=20261211d" defer></script>
+<!-- i18n:dicts -->
+<script src="/es/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>
