@@ -445,10 +445,10 @@ function render(){
     if (activeCat!=='all' && c.cat!==activeCat) return false;
     if (confirmedOnly && c.src!=='multi') return false;
     if (!term) return true;
-    return [c.name,c.effect,c.unlock,catLabel(c.cat),STATUS_LABEL[c.src],
+    const D=window.GTA6_DICT||{};const tr=s=>D[s]||s;const g=[c.name,c.effect,c.unlock,catLabel(c.cat),STATUS_LABEL[c.src],
       SEARCH_ALIAS[c.id]||'',
       c.dirs?Array.from(c.dirs).map(d=>DIR_WORD[d]).join(' '):'']
-      .join(' ').toLowerCase().includes(term);
+      ;const raw=g.join(' ').toLowerCase();const loc=g.map(x=>tr(x)||'').join(' ').toLowerCase();return raw.includes(term)||loc.includes(term);
   });
   grid.innerHTML = list.length ? list.map(cardHTML).join('')
     : '<div class="empty">No cheats match that search. Try “ammo”, “vehicle” or “weather”.</div>';

@@ -939,12 +939,11 @@ function render(){
   if (isGarage && cat==='cars' && activeSub!=='all') list = list.filter(v=>carStyleId(v)===activeSub);
   list = list.filter(it=>{
     if(!q) return true;
-    const hay = isStandout
-      ? [it.name,it.maker,it.cls,it.set,it.region,it.area].join(' ').toLowerCase()
-      : isGarage ? [it.name,it.grp].join(' ').toLowerCase()
-      : vehicleMode ? [it.name,it.maker,it.cls,it.grp,it.where].join(' ').toLowerCase()
-      : [it.n,it.d].join(' ').toLowerCase();
-    return hay.includes(q);
+    const D=window.GTA6_DICT||{};const tr=s=>D[s]||s;const f=isStandout
+      ? [it.name,it.maker,it.cls,it.set,it.region,it.area]
+      : isGarage ? [it.name,it.grp]
+      : vehicleMode ? [it.name,it.maker,it.cls,it.grp,it.where]
+      : [it.n,it.d];const raw=f.join(' ').toLowerCase();const loc=f.map(x=>tr(x)||'').join(' ').toLowerCase();return raw.includes(q)||loc.includes(q);
   });
   document.getElementById('secCount').textContent = '/ ' + list.length;
   /* place listings get their own 3-column layout */
