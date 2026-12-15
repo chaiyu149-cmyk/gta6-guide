@@ -52,7 +52,7 @@ function slotTr(v){
     v=v.replace(re,function(){
       var caps=arguments,off=caps[caps.length-2],m0=caps[0];
       var out=tpl.replace(/\ue010(\d+)\ue011/g,function(_x,d){
-        return caps[(+d)+1]||'';
+        var hole=caps[(+d)+1]||'';return D[hole]||hole;
       });
       /* the neighbouring sentences live in the same text node — keep one gap */
       if(/\s/.test(v.charAt(off+m0.length))&&!/\s$/.test(out))out+=' ';
