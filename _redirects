@@ -193,3 +193,6 @@
 /ko/category/card-legends-of-ratface/  /ko/category/cards/#series-card-legends-of-ratface  301
 /ko/category/card-right-wing/  /ko/category/cards/#series-card-right-wing  301
 /ko/category/card-ed-comics/  /ko/category/cards/#series-card-ed-comics  301
+
+# www -> apex redirect (canonical host)
+https://www.gta6lore.com/*  https://gta6lore.com/:splat  301

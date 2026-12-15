@@ -368,17 +368,17 @@ if(!v){ document.getElementById('detail').innerHTML='<div class="empty"><b>Vehic
 
 // Breadcrumb
 const crumbCat = document.getElementById('crumbCat');
+const CAT_SLUG = {'Cars':'cars','Motorcycles & Other':'moto','Watercraft':'water','Aircraft':'air','Service Vehicles':'service','Standout':'standout-vehicle'};
+const catURL = c => (LP ? '/'+LP : '') + '/category/' + (CAT_SLUG[c] || c) + '/';
 if (isGarage){
   const catMeta = GARAGE_CATS.find(c=>c.id===v.cat);
-  const sub = v.sub && v.sub!=='all' ? '&sub=' + encodeURIComponent(v.sub) : '';
-  crumbCat.href = '/category?cat=' + encodeURIComponent(v.cat) + sub;
+  crumbCat.href = catURL(v.cat);
   crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
 } else if (isStd){
-  crumbCat.href = '/category/standout-vehicle/';
+  crumbCat.href = catURL('standout-vehicle');
   crumbCat.textContent = 'Standout Vehicles';
 } else {
-  const CAT_URL = c => '/category?cat=' + encodeURIComponent(c==='Standout'?'standout-vehicle':c);
-  crumbCat.href = CAT_URL(v.cat);
+  crumbCat.href = catURL(v.cat === 'Standout' ? 'standout-vehicle' : v.cat);
   crumbCat.textContent = v.catName || v.cat;
 }
 document.getElementById('crumbName').textContent = v.name;
