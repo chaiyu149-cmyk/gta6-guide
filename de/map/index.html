@@ -2242,8 +2242,31 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- Init ---------- */
+/* Deep-link params (?focus/?heatitem/?cats/?group/?heat) describe the FIRST
+   arrival at a history entry. If the visitor leaves the map by following a
+   card link and then presses Back, the browser reloads this same URL; running
+   the deep-link again would wipe the sidebar categories they picked afterwards
+   and re-open the old vehicle/weapon card. Consume the deep-link once and
+   remember it on the history entry, and never re-run it on a back/forward
+   navigation. Category choices themselves already persist via localStorage. */
+const MAP_DEEP_DONE = '__mapDeepDone';
+let _mapNavType = 'navigate';
+try {
+  const _nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]);
+  if (_nav && _nav.type) _mapNavType = _nav.type;
+} catch(e){}
+/* A real reload (F5 / fresh load of a shared link) must still honour the URL;
+   only a back/forward restore should skip it. Older engines that mis-report
+   back as "navigate" are still covered by the history-state marker. */
+const APPLY_DEEPLINK = _mapNavType === 'reload' ||
+  (_mapNavType !== 'back_forward' && !(history.state && history.state[MAP_DEEP_DONE]));
+function markDeeplinkDone(){
+  try { history.replaceState(Object.assign({}, history.state, { [MAP_DEEP_DONE]: true }), ''); } catch(e){}
+}
+
 /* pre-seed deep-link filters BEFORE the first render so the map never
    flashes every icon for a second before ?focus/?cats/?group narrows it */
+if (APPLY_DEEPLINK) {
 try {
   const p0 = new URLSearchParams(location.search);
   const f0 = p0.get('focus');
@@ -2261,6 +2284,7 @@ try {
     }
   }
 } catch(e){}
+} /* APPLY_DEEPLINK */
 buildTree();
 buildHeatTree();
 buildBrowseByType();
@@ -2283,7 +2307,7 @@ window.addEventListener('load', fitShell);
 /* once layout settles, snap back to the full-island overview — unless a
    deep-link (?focus=) is about to fly: it wants the "whole map first,
    then track in" sequence instead */
-const DEEPLINK_FOCUS = new URLSearchParams(location.search).get('focus');
+const DEEPLINK_FOCUS = APPLY_DEEPLINK ? new URLSearchParams(location.search).get('focus') : null;
 window.addEventListener('load', () => setTimeout(() => { if (!DEEPLINK_FOCUS) map.fitBounds(HOME); }, 120));
 
 /* expand the sidebar group that owns a category + scroll its row into view */
@@ -2303,7 +2327,10 @@ function expandGroupOf(catId, scroll){
 }
 
 /* deep-link: ?focus=<place id> — open & fly to a marker coming from a category page
-              ?heat=<heat cat ids> — turn on spawn-heat layers (from category.html redirect) */
+               ?heat=<heat cat ids> — turn on spawn-heat layers (from category.html redirect) */
+/* Only on a fresh arrival — never re-run on Back (see APPLY_DEEPLINK above),
+   otherwise the visitor's later sidebar picks get overwritten. */
+if (APPLY_DEEPLINK) {
 try {
   const params = new URLSearchParams(location.search);
   const focusId = params.get('focus');
@@ -2374,6 +2401,9 @@ try {
     else window.addEventListener('load', () => setTimeout(goItem, 400));
   }
 } catch(e){}
+/* this history entry has now consumed its deep-link */
+markDeeplinkDone();
+} /* APPLY_DEEPLINK */
 </script> <script src="/assets/search.js?v=20261211d" defer></script>
 <!-- i18n:dicts -->
 <script src="/de/dict-map.js" defer></script>
