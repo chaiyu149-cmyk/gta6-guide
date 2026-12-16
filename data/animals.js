@@ -45,7 +45,7 @@ window.ANIMAL_SPECIAL = {
         "av9awe4n"
       ],
       "slug": "unique-golf-course-alligator",
-      "img": "assets/animals/unique-golf-course-alligator-area.webp",
+      "img": "assets/animals/unique-golf-course-alligator.jpg",
       "desc": "A famous golf-course alligator found around the 4th hole at Leaf Links. It only appears after Bret sends a lead."
     },
     {

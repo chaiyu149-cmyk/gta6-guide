@@ -374,7 +374,7 @@
 
 <div id="siteFooter"></div>
 
-<script src="data/animals.js"></script>
+<script src="data/animals.js?v=20261217a"></script>
 <script src="assets/page-shell.js?v=20261211c"></script>
 <script>
 PageShell.mount('Guides');
@@ -574,16 +574,12 @@ function render(){
     const metaLeft = tier && it.areas
       ? areasText(it.areas)
       : fmt(it.n) + ' spawns';
-    const badge = it.tier
-      ? `<span class="tier-tag ${it.tier}">${esc(tierLabel(it.tier))}</span>`
-      : '';
     const href = it.cardHref || mapLink('heatitem', it.id);
     return `
     <a class="card animal-card${it.tier ? ' is-special' : ''}" href="${href}">
       <div class="thumb">${it.img
         ? `<img src="${it.img}" alt="${esc(it.name)}" loading="lazy">`
         : '<div class="noimg">A</div>'}
-        ${badge}
         <span class="cls">${esc(groupName)}</span>
       </div>
       <div class="body">
