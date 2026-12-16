@@ -13,8 +13,8 @@
     if (!filters || filters.dataset.tabReady) return;
     filters.dataset.tabReady = '1';
 
-    // skip containers that already use the inline vtab system
-    if (filters.classList.contains('vtab-scroll')) return;
+    // skip containers that manage their own compact layout or explicitly opt out
+    if (filters.classList.contains('vtab-scroll') || filters.hasAttribute('data-no-expand')) return;
 
     var parent = filters.parentNode;
     var row = document.createElement('div');

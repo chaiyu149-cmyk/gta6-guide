@@ -97,37 +97,59 @@
   /* Core dict.js has no animal names; /<lang>/animals/ loads dict-animals.js
      itself, but a reader searching from the homepage or a guide page does not.
      Pull that table in on first search so localized animal queries resolve. */
-  let animalDictState = 0;
+  const animalDict = { state: 0 };
   const animalDictWaiters = [];
-  function ensureAnimalDict(cb) {
-    if (!LP || animalDictState === 2 ||
-        (window.GTA6_DICT && window.GTA6_DICT['Southern Toad'])) {
-      animalDictState = 2;
+  const mapDict = { state: 0 };
+  const mapDictWaiters = [];
+  function loadDictScript(src, holder, waiters, readyKey, cb) {
+    if (!LP || holder.state === 2 ||
+        (window.GTA6_DICT && window.GTA6_DICT[readyKey])) {
+      holder.state = 2;
       cb();
       return;
     }
-    animalDictWaiters.push(cb);
-    if (animalDictState === 1) return;
-    animalDictState = 1;
+    waiters.push(cb);
+    if (holder.state === 1) return;
+    holder.state = 1;
     const d = document.createElement('script');
-    d.src = P + '/dict-animals.js?v=20261211b';
+    d.src = src;
     const finish = () => {
-      animalDictState = 2;
-      const waiters = animalDictWaiters.splice(0);
-      waiters.forEach(fn => fn());
+      holder.state = 2;
+      const queued = waiters.splice(0);
+      queued.forEach(fn => fn());
     };
     d.onload = finish;
     d.onerror = finish;
     document.head.appendChild(d);
   }
+  function ensureAnimalDict(cb) {
+    loadDictScript(P + '/dict-animals.js?v=20261211b',
+      animalDict, animalDictWaiters, 'Southern Toad', cb);
+  }
+  function ensureMapDict(cb) {
+    if (document.querySelector('script[src*="/dict-map.js"]')) {
+      mapDict.state = 2;
+      cb();
+      return;
+    }
+    loadDictScript(P + '/dict-map.js?v=20261216b',
+      mapDict, mapDictWaiters, 'Yellow Loot Boxes', cb);
+  }
+  function ensureLocalDicts(cb) {
+    if (!LP) { cb(); return; }
+    let pending = 2;
+    const done = () => { if (--pending === 0) cb(); };
+    ensureAnimalDict(done);
+    ensureMapDict(done);
+  }
 
   let indexWaiters = [];
   function loadIndex(done) {
-    if (idx) { ensureAnimalDict(done); return; }
+    if (idx) { ensureLocalDicts(done); return; }
     indexWaiters.push(done);
     if (loading) return;
     loading = true;
-    let pending = 2;
+    let pending = 3;
     const finish = () => {
       if (--pending) return;
       loading = false;
@@ -135,11 +157,11 @@
       waiters.forEach(fn => fn());
     };
     const s = document.createElement('script');
-    s.src = '/assets/search-index.js?v=20261211b';
+    s.src = '/assets/search-index.js?v=20261216b';
     s.onload = () => { idx = window.SEARCH_INDEX || { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     s.onerror = () => { idx = { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     document.head.appendChild(s);
-    ensureAnimalDict(finish);
+    ensureLocalDicts(finish);
   }
 
   /* Unicode-aware: the old [^a-z0-9] filter erased every kana / hangul /
@@ -205,7 +227,9 @@
        and never show the same entry twice (hundreds of POIs share a category) */
     const seen = {}, dup = new Set(), picked = [];
     for (const it of out) {
-      const sig = it.key + '|' + it.name + '|' + it.url;
+      /* De-duplicate by destination, not display name: one heat layer can be
+         indexed under both its local name and a reference-site alias. */
+      const sig = it.key + '|' + it.url;
       if (dup.has(sig)) continue;
       dup.add(sig);
       seen[it.key] = (seen[it.key] || 0) + 1;

@@ -1655,10 +1655,12 @@ function buildBrowseByType(){
   if (!host) return;
   MAP_GROUPS.forEach((g, gi) => {
     if (g.noPage) return;   /* heat layers are map-only, no location pages */
-    const total = g.cats.reduce((a, c) => a + MAP_CATS[c].n, 0);
+    const browseCats = g.cats.filter(cat => !MAP_CATS[cat].mapOnly);
+    if (!browseCats.length) return;
+    const total = browseCats.reduce((a, c) => a + MAP_CATS[c].n, 0);
     const card = document.createElement('div');
     card.className = 'browse-group';
-    const cats = g.cats.map(cat => {
+    const cats = browseCats.map(cat => {
       const m = MAP_CATS[cat];
       const icon = m.icon
         ? '<img src="' + m.icon + '" alt="" loading="lazy">'
@@ -1994,28 +1996,30 @@ function fillPlace(it){
      (banks, random events, collectible-card series, …) */
   const catLink = document.getElementById('dCatLink');
   const meta = MAP_CATS[it.cat] || {};
-  const skipCat = it.cat === 'easter-egg' || it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons' || it.cat === 'standout-vehicle';
+  const skipCat = it.cat === 'easter-egg' || it.cat === 'unique-weapon' || GROUP_OF[it.cat] === 'weapons' || it.cat === 'standout-vehicle' || (MAP_CATS[it.cat] || {}).mapOnly;
   if (skipCat) {
     catLink.hidden = true;
   } else {
     const n = meta.n || PLACES.filter(p => p.c === it.cat).length;
-    const name = meta.name || catName(it.cat);
+    const rawName = meta.name || catName(it.cat);
+    const name = tr(rawName);
     /* a single card set (NINE1NINE, Jack of Hearts…) would open a 36-item page —
        card pins send you to the full 299-card collection instead */
     let href = catURL(it.cat);
     /* The sentence needs a different word order in Japanese and Korean, so it
        comes from the dictionary as a whole template rather than being glued
        together in JS. */
-    let label = viewAll(/s$/i.test(name) ? '__VIEWALL__' : '__VIEWALL_IN__',
-                        /s$/i.test(name) ? '{all} {n} {name}' : '{all} {n} {in} {name}',
+    const pluralName = /s$/i.test(rawName);
+    let label = viewAll(pluralName ? '__VIEWALL__' : '__VIEWALL_IN__',
+                        pluralName ? '{all} {n} {name}' : '{all} {n} {in} {name}',
                         { n: n, name: escapeHtml(name), all: 'View all', in: 'in' });
-    let sub = 'Full list · every location, filterable';
+    let sub = tr('Full list · every location, filterable');
     if (GROUP_OF[it.cat] === 'cards') {
       const cardsGrp = MAP_GROUPS.find(g => g.id === 'cards');
       const total = cardsGrp ? cardsGrp.cats.reduce((a, c) => a + ((MAP_CATS[c] || {}).n || 0), 0) : n;
       href = '/category/cards/';
       label = viewAll('__VIEWALL_CARDS__', '{all} {n} collectible cards', { n: total, all: 'View all' });
-      sub = `${escapeHtml(name)} · every card, filterable`;
+      sub = viewAll('__CARD_FILTER_SUB__', '{name} · every card, filterable', { name: escapeHtml(name) });
     }
     catLink.href = href;
     catLink.innerHTML = `<span><span class="wl-t">${meta.icon ? `<img src="${meta.icon}" alt="" loading="lazy">` : '📍'}${label}</span><small>${sub}</small></span><span>→</span>`;
@@ -2045,13 +2049,13 @@ function showHeatCard(iid, latlng){
   photo.onerror = () => photo.setAttribute('data-hidden', '');
   photo.removeAttribute('data-hidden');
   if (it.img) photo.src = it.img; else photo.setAttribute('data-hidden', '');
-  document.getElementById('dTag').textContent = g ? g.name : '';
+  document.getElementById('dTag').textContent = g ? tr(g.name) : '';
   const nameLink = document.getElementById('dNameLink');
-  nameLink.textContent = it.name;
+  nameLink.textContent = tr(it.name);
   nameLink.removeAttribute('href');
   document.getElementById('dArea').hidden = false;
-  document.getElementById('dArea').textContent = (sec ? sec.name + ' · ' : '') + it.n.toLocaleString('en-US') + ' ' + tr('spawn points');
-  document.getElementById('dWhere').textContent = it.desc || ('Spawn heat layer for ' + it.name + ' across Leonida.');
+  document.getElementById('dArea').textContent = (sec ? tr(sec.name) + ' · ' : '') + it.n.toLocaleString('en-US') + ' ' + tr('spawn points');
+  document.getElementById('dWhere').textContent = (it.desc && tr(it.desc)) || ('Spawn heat layer for ' + it.name + ' across Leonida.');
   /* heat cards link back to their source page: garage vehicles -> the vehicle
      detail page, animals -> the full animal list (pre-filtered to its class) */
   const hlink = document.getElementById('dHeatLink');
@@ -2062,8 +2066,10 @@ function showHeatCard(iid, latlng){
   } else if (iid.indexOf('animal-heatmap/') === 0) {
     hlink.hidden = false;
     hlink.href = '/ja/animals/?cat=' + encodeURIComponent(it.group || 'animal-heatmap/other');
-    const grpName = (HEAT_GROUPS[it.group] || {}).name || '';
-    hlink.innerHTML = '<span>🐾 Browse all animals<small>Full species list · ' + escapeHtml(grpName) + '</small></span><span>→</span>';
+    const grpName = tr((HEAT_GROUPS[it.group] || {}).name || '');
+    const animalTitle = escapeHtml(tr('🐾 Browse all animals'));
+    const animalSub = viewAll('__SPECIES_LIST_IN__', 'Full species list · {name}', { name: escapeHtml(grpName) });
+    hlink.innerHTML = `<span>${animalTitle}<small>${animalSub}</small></span><span>→</span>`;
   } else {
     hlink.hidden = true;
   }

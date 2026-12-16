@@ -20,6 +20,12 @@
 .card .noimg{display:grid;place-items:center;width:100%;height:100%;font-family:var(--font-display);font-size:2.2rem;color:var(--muted-2);background:radial-gradient(circle at 50% 45%,var(--panel-2),#0d0d16)}
 .card .body p{min-height:2.6em}
 .subcat-note{font-size:.78rem;color:var(--muted-2);margin:-.7rem 0 1.2rem}
+.tier-filters{margin-top:-.35rem;margin-bottom:1.05rem}
+.tier-filters button[data-tier="unique"].on{border-color:#ffd24a;background:linear-gradient(100deg,rgba(255,210,74,.24),rgba(255,151,74,.16));color:#fff}
+.tier-filters button[data-tier="rare"].on{border-color:var(--pink);background:linear-gradient(100deg,rgba(255,77,166,.24),rgba(160,107,255,.18));color:#fff}
+.tier-tag{position:absolute;top:.42rem;left:.42rem;z-index:2;border-radius:999px;padding:.16rem .46rem;font-size:.54rem;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.tier-tag.unique{background:rgba(255,210,74,.94);color:#201708}
+.tier-tag.rare{background:rgba(255,77,166,.94);color:#fff}
 </style>
 <meta property="og:site_name" content="GTA VI Guide">
 <meta property="og:type" content="website">
@@ -299,6 +305,7 @@
 <div class="container">
   <h2 class="sec-title">Browse by <span style="color:var(--pink)">category</span> <span class="n">/ 8</span></h2>
   <div class="filters" id="filters"></div>
+  <div class="filters tier-filters" id="tierTabs" data-no-expand></div>
   <div class="searchbar"><input type="search" id="q" placeholder="Search animals…" aria-label="Search animals"></div>
   <p class="subcat-note" id="subcatNote"></p>
   <div class="grid" id="grid"></div>
@@ -372,8 +379,8 @@
 <script>
 PageShell.mount('Guides');
 
-/* same eight animal heat-map classes as the interactive map, in the order
-   requested: Hunting first, then Fish and Mammals, then the rest */
+/* Same eight animal heat-map classes as the interactive map, in the order
+   requested: Hunting first, then Fish and Mammals, then the rest. */
 const ORDER = [
   'animal-heatmap/hunting',
   'animal-heatmap/fishing',
@@ -384,20 +391,56 @@ const ORDER = [
   'animal-heatmap/cats-dogs',
   'animal-heatmap/other'
 ];
+const HUNTING_ID = ORDER[0];
 const BY_ID = {};
-ANIMAL_GROUPS.forEach(g => { BY_ID[g.id] = g; });
+const BY_GID = new Map();
+ANIMAL_GROUPS.forEach(g => {
+  BY_ID[g.id] = g;
+  g.items.forEach(it => { if (it.gid != null) BY_GID.set(it.gid, it); });
+});
 const GROUPS = ORDER.map(id => BY_ID[id]).filter(Boolean);
 const DEFAULT_ID = GROUPS[0].id;
+const SPECIAL = window.ANIMAL_SPECIAL || { unique: [], rare: [] };
+const TIERS = [
+  { id: 'unique', key: '__TAB_UNIQUE_ANIMALS__', fallback: 'Unique Animals' },
+  { id: 'rare',   key: '__TAB_RARE_ANIMALS__',   fallback: 'Rare Animals' }
+];
+
+const htmlLang = (document.documentElement.lang || 'en').toLowerCase();
+const langCode = htmlLang.split('-')[0];
+const MAP_BASE = langCode === 'en' ? '/map' : '/' + langCode + '/map/';
+const mapLink = (param, id) => MAP_BASE + '?' + param + '=' + encodeURIComponent(id);
 
 const params = new URLSearchParams(location.search);
-/* legacy links used Chinese group ids (e.g. ?cat=animal-heatmap/鸟类) — map them to the new slugs */
+/* Legacy links used Chinese group ids (e.g. ?cat=animal-heatmap/鸟类). */
 const LEGACY_CAT = {'哺乳类':'mammals','鸟类':'birds','爬行动物与两栖动物':'reptiles-amphibians','水生':'aquatic','钓鱼':'fishing','狩猎':'hunting','猫狗':'cats-dogs','其他':'other'};
 const rawCat = (params.get('cat') || '').replace(/^(animal-heatmap\/)([\s\S]+)$/, (m, p, tail) => p + (LEGACY_CAT[tail] || tail));
 let current = GROUPS.some(g => g.id === rawCat) ? rawCat : DEFAULT_ID;
+let tier = ['unique', 'rare'].includes(params.get('tier')) ? params.get('tier') : '';
+/* Every special encounter belongs to Hunting; deep links without cat still open a valid list. */
+if (tier) current = HUNTING_ID;
 let query = '';
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt = n => Number(n).toLocaleString('en-US');
+function tf(key, fallback, vars){
+  let out = fallback;
+  if (window.GTA6_TF) out = window.GTA6_TF(key, fallback, vars || {});
+  else if (vars) Object.keys(vars).forEach(k => { out = out.split('{' + k + '}').join(vars[k]); });
+  return out;
+}
+function tierLabel(id){
+  const t = TIERS.find(x => x.id === id);
+  return t ? tf(t.key, t.fallback, {}) : id;
+}
+function areasText(n){
+  if (langCode === 'en') return n === 1 ? `${n} map location` : `${n} map locations`;
+  let variant = 'other';
+  if (n === 1) variant = 'one';
+  else if (langCode === 'pl' && n % 10 >= 2 && n % 10 <= 4 && !(n % 100 >= 12 && n % 100 <= 14)) variant = 'few';
+  const fallback = tf('__ANIMAL_AREAS__', '{n} map locations', { n });
+  return tf('__ANIMAL_AREAS_' + variant.toUpperCase() + '__', fallback, { n });
+}
 
 document.getElementById('heroStats').innerHTML = [
   [ANIMAL_GROUPS.reduce((a,g) => a + g.items.length, 0), 'SPECIES'],
@@ -406,65 +449,171 @@ document.getElementById('heroStats').innerHTML = [
 ].map(([n,l]) => `<div class="st"><b>${n}</b><small>${l}</small></div>`).join('');
 
 const filters = document.getElementById('filters');
-filters.innerHTML = GROUPS.map(g =>
-  `<button data-cat="${g.id}" class="${g.id === current ? 'on' : ''}">${esc(g.name)} <b>${g.items.length}</b></button>`
-).join('');
-
+const tierFilters = document.getElementById('tierTabs');
 const grid = document.getElementById('grid');
+
+function specialEntries(id){
+  return (SPECIAL[id] || []).map(sp => {
+    if (sp.gid != null){
+      const it = BY_GID.get(sp.gid);
+      if (!it) return null;
+      return Object.assign({}, it, {
+        tier: id,
+        areas: sp.areas,
+        markers: sp.markers,
+        cardHref: mapLink('heatitem', it.id)
+      });
+    }
+    const heatId = 'animal-heatmap/special-' + sp.slug;
+    return {
+      id: heatId,
+      gid: null,
+      group: HUNTING_ID,
+      name: sp.name,
+      desc: sp.desc,
+      img: sp.img,
+      n: sp.areas,
+      areas: sp.areas,
+      markers: sp.markers,
+      tier: id,
+      cardHref: mapLink('heatitem', heatId)
+    };
+  }).filter(Boolean);
+}
+function tierTotals(id){
+  const entries = SPECIAL[id] || [];
+  return {
+    species: entries.length,
+    markers: entries.reduce((a, sp) => a + (sp.areas || (sp.markers || []).length || 0), 0)
+  };
+}
+function currentEntries(){
+  if (!tier) return BY_ID[current].items.slice();
+  return specialEntries(tier).filter(it => (it.group || HUNTING_ID) === current);
+}
+
+function buildCatTabs(){
+  filters.innerHTML = GROUPS.map(g =>
+    `<button type="button" data-cat="${g.id}" class="${g.id === current && !tier ? 'on' : ''}">${esc(g.name)} <b>${g.items.length}</b></button>`
+  ).join('');
+  filters.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => {
+    current = btn.dataset.cat;
+    tier = '';
+    syncUrl();
+    buildCatTabs();
+    buildTierTabs();
+    render();
+  }));
+}
+function buildTierTabs(){
+  if (!tierFilters) return;
+  tierFilters.innerHTML = TIERS.map(t => {
+    const count = (SPECIAL[t.id] || []).length;
+    return `<button type="button" data-tier="${t.id}" class="${tier === t.id ? 'on' : ''}" aria-pressed="${tier === t.id}">${esc(tf(t.key, t.fallback, {}))} <b>${count}</b></button>`;
+  }).join('');
+  tierFilters.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => {
+    const next = btn.dataset.tier;
+    tier = tier === next ? '' : next;
+    if (tier) current = HUNTING_ID;
+    syncUrl();
+    buildCatTabs();
+    buildTierTabs();
+    render();
+  }));
+}
+function syncUrl(){
+  const u = new URL(location.href);
+  u.searchParams.set('cat', current);
+  if (tier) u.searchParams.set('tier', tier);
+  else u.searchParams.delete('tier');
+  history.replaceState(null, '', u);
+}
+
 function render(){
-  const g = BY_ID[current];
+  const g = BY_ID[current] || GROUPS[0];
   const q = query.trim().toLowerCase();
   const D = window.GTA6_DICT || {};
   const loc = s => D[s] || s;
-  const list = g.items.filter(it => {
+  let all = currentEntries();
+  /* Supplemental Unique/Rare species live only in the curated tabs. While
+     searching Hunting, also match those extra heat layers without changing
+     the normal grid when the search box is empty. */
+  if (q && !tier && current === HUNTING_ID) {
+    const known = new Set(all.map(it => it.id));
+    const curated = specialEntries('unique').concat(specialEntries('rare'))
+      .filter(it => it && !known.has(it.id));
+    all = all.concat(curated);
+  }
+  const list = all.filter(it => {
     if (!q) return true;
-    // Match the English source AND the localized name/desc shown on the card,
-    // so searching the translated species name works in every language.
     const hay = [it.name, loc(it.name), it.desc, loc(it.desc)].join(' ').toLowerCase();
     return hay.includes(q);
   });
-  document.getElementById('subcatNote').textContent = window.GTA6_TF
-    ? GTA6_TF('__SPECIES_NOTE__', '{n} species · {t} recorded spawn points in Leonida',
-              { n: g.items.length, t: fmt(g.n) })
-    : g.items.length + ' species · ' + fmt(g.n) + ' recorded spawn points in Leonida';
+
+  if (tier){
+    const totals = tierTotals(tier);
+    document.getElementById('subcatNote').textContent = tf(
+      '__SPECIAL_NOTE__',
+      '{n} species · {a} map locations',
+      { n: totals.species, a: totals.markers }
+    );
+  } else {
+    document.getElementById('subcatNote').textContent = window.GTA6_TF
+      ? GTA6_TF('__SPECIES_NOTE__', '{n} species · {t} recorded spawn points in Leonida',
+                { n: g.items.length, t: fmt(g.n) })
+      : g.items.length + ' species · ' + fmt(g.n) + ' recorded spawn points in Leonida';
+  }
+
   if (!list.length){
     grid.innerHTML = '<div class="empty"><b>Nothing found</b>Try a different search.</div>';
     return;
   }
-  grid.innerHTML = list.map(it => `
-    <a class="card" href="/map?heatitem=${encodeURIComponent(it.id)}">
+
+  grid.innerHTML = list.map(it => {
+    const groupName = (BY_ID[it.group] || g).name;
+    const metaLeft = tier && it.areas
+      ? areasText(it.areas)
+      : fmt(it.n) + ' spawns';
+    const badge = it.tier
+      ? `<span class="tier-tag ${it.tier}">${esc(tierLabel(it.tier))}</span>`
+      : '';
+    const href = it.cardHref || mapLink('heatitem', it.id);
+    return `
+    <a class="card animal-card${it.tier ? ' is-special' : ''}" href="${href}">
       <div class="thumb">${it.img
         ? `<img src="${it.img}" alt="${esc(it.name)}" loading="lazy">`
         : '<div class="noimg">A</div>'}
-        <span class="cls">${esc(g.name)}</span>
+        ${badge}
+        <span class="cls">${esc(groupName)}</span>
       </div>
       <div class="body">
         <span class="maker">GTA VI · LEONIDA</span>
         <h3>${esc(it.name)}</h3>
         <p>${esc(it.desc || ('Spawn heat layer for ' + it.name + ' across Leonida.'))}</p>
-        <div class="meta"><span>${fmt(it.n)} spawns</span><span>View on map →</span></div>
+        <div class="meta"><span>${metaLeft}</span><span>View on map →</span></div>
       </div>
-    </a>`).join('');
+    </a>`;
+  }).join('');
 }
 
-/* hard-cut the grid's first row under the sticky filter bar on tab switch */
-function alignGridTop(){ /* tabs are no longer sticky — no scroll correction needed */ }
-filters.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => {
-  current = btn.dataset.cat;
-  filters.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === btn));
-  const u = new URL(location.href);
-  u.searchParams.set('cat', current);
-  history.replaceState(null, '', u);
-  render();
-  alignGridTop();
-}));
 document.getElementById('q').addEventListener('input', e => { query = e.target.value; render(); });
+window.addEventListener('popstate', () => {
+  const p = new URLSearchParams(location.search);
+  current = GROUPS.some(x => x.id === p.get('cat')) ? p.get('cat') : HUNTING_ID;
+  tier = ['unique','rare'].includes(p.get('tier')) ? p.get('tier') : '';
+  if (tier) current = HUNTING_ID;
+  buildCatTabs();
+  buildTierTabs();
+  render();
+});
+
+buildCatTabs();
+buildTierTabs();
 render();
 
-/* the dictionary arrives after this script (defer), so the species count line
-   is re-applied once it is there */
-document.addEventListener('DOMContentLoaded', () => render());
-window.addEventListener('load', () => render());
+/* Dictionaries are deferred; re-render once translation tables are ready. */
+document.addEventListener('DOMContentLoaded', () => { buildTierTabs(); render(); });
+window.addEventListener('load', () => { buildTierTabs(); render(); });
 </script>
 <script src="assets/filter-tabs.js" defer></script>
 <script src="assets/search.js?v=20261211d" defer></script>
