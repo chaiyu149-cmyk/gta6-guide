@@ -791,7 +791,7 @@ function catURL(id){
 
 <script src="vendor/leaflet.js"></script>
 <script src="data/vehicles.js"></script>
-<script src="data/heatmap.js?v=20261217a"></script>
+<script src="data/heatmap.js?v=20261217b"></script>
 <script src="data/places.js"></script>
 <script src="data/kv-lookup.js"></script>
 <script src="data/weapon-images.js"></script>
@@ -1712,6 +1712,42 @@ function buildHeatTree(){
   });
 }
 
+/* ---------- Deep-linked heat-tree reveal ----------
+   A ?heatitem= card can arrive while its sidebar branch is collapsed, especially
+   on mobile. Expand the owning section/class group and remember the row so the
+   first sidebar opening can scroll it into view after the slide transition. */
+let pendingHeatReveal = null;
+function revealHeatTreeItem(iid, shouldScroll){
+  if (!iid) return false;
+  const m = MAP_CATS[iid];
+  if (!m || !m.section || !m.group) return false;
+
+  const sec = treeEl.querySelector('section.heat-sec[data-grp="' + m.section + '"]');
+  const grp = treeEl.querySelector('.heat-grp[data-hgrp="' + m.group + '"]');
+
+  if (sec){
+    sec.classList.add('open');
+    const secToggle = sec.querySelector('.grp-toggle');
+    if (secToggle) secToggle.setAttribute('aria-expanded', 'true');
+  }
+  if (grp){
+    grp.classList.add('open');
+    const grpToggle = grp.querySelector('.hgrp-toggle');
+    if (grpToggle) grpToggle.setAttribute('aria-expanded', 'true');
+  }
+
+  const row = treeEl.querySelector('.cat-row[data-cat="' + iid + '"]');
+  if (row && shouldScroll !== false){
+    setTimeout(() => row.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 0);
+  }
+  return !!(sec && grp && row);
+}
+function queueHeatTreeReveal(iid){
+  pendingHeatReveal = iid;
+  const sidebarOpen = typeof shell !== 'undefined' && shell.classList.contains('side-open');
+  if (revealHeatTreeItem(iid, sidebarOpen) && sidebarOpen) pendingHeatReveal = null;
+}
+
 /* ---------- Browse-by-type section (below the map) ---------- */
 function buildBrowseByType(){
   const host = document.getElementById('browseGroups');
@@ -2286,6 +2322,13 @@ function setSide(open){
   shell.classList.toggle('side-open', open);
   shell.classList.toggle('side-hidden', !open);
   document.getElementById('sideFold').setAttribute('aria-expanded', String(open));
+  if (open && pendingHeatReveal){
+    const revealId = pendingHeatReveal;
+    pendingHeatReveal = null;
+    setTimeout(() => {
+      if (shell.classList.contains('side-open')) revealHeatTreeItem(revealId, true);
+    }, 360);
+  }
   /* invalidateSize() already keeps the current centre. Do NOT setView(c,z)
      here: when a focus flyTo is running, its animation is still in progress
      at capture time, so restoring the captured centre/zoom would snap the
@@ -2465,7 +2508,10 @@ try {
   /* ?heatitem=<heat item id> — deep-link from animals.html etc.: select the
      item exclusively (heat layer on + detail card open) */
   if (heatItemParam && typeof HEAT_ITEMS !== 'undefined' && HEAT_ITEMS[heatItemParam]) {
-    const goItem = () => setTimeout(() => selectHeatItem(heatItemParam, false), 350);
+    const goItem = () => setTimeout(() => {
+        selectHeatItem(heatItemParam, false);
+        queueHeatTreeReveal(heatItemParam);
+      }, 350);
     if (document.readyState === 'complete') goItem();
     else window.addEventListener('load', () => setTimeout(goItem, 400));
   }
