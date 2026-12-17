@@ -249,7 +249,7 @@ function catURL(id){
 <header class="site-head" translate="no"><div class="container nav-inner"><a href="/pl/" class="brand" aria-label="Strona główna GTA VI Guide"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="Nawigacja główna"><ul><li><a href="/pl/#guides">Poradniki</a></li><li><a href="/pl/map/">Interaktywna mapa</a></li><li><a href="/pl/garage/" class="active">Pojazdy</a></li><li><a href="/pl/weapons/">Broń</a></li><li><a href="/pl/cheats/">Kody</a></li><li><a href="/pl/news/">Wiadomości</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="Szukaj…" aria-label="Szukaj" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="Przełącz menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
 
 <main class="container" id="mainContent">
-  <div class="crumbs"><a href="/pl/">Dom</a><span>›</span><a href="/pl/garage/">Garaż Leonida</a><span>›</span><a href="/category/standout-vehicle/" id="crumbCat">Wyróżniające się pojazdy</a><span>›</span><span id="crumbName">Ubermacht Dogfight Fcr</span></div>
+  <div class="crumbs"><a href="/pl/">Dom</a><span>›</span><a href="/pl/garage/">Garaż Leonida</a><span>›</span><a href="/pl/category/standout-vehicle/" id="crumbCat">Wyróżniające się pojazdy</a><span>›</span><span id="crumbName">Ubermacht Dogfight Fcr</span></div>
 
   <div class="detail-wrap" id="detail">
   <div>
@@ -366,7 +366,7 @@ if (isGarage){
   crumbCat.href = catURL(v.cat) + sub;
   crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
 } else if (isStd){
-  crumbCat.href = '/category/standout-vehicle/';
+  crumbCat.href = catURL('standout-vehicle');
   crumbCat.textContent = 'Standout Vehicles';
 } else {
   const CAT_URL = c => catURL(c==='Standout'?'standout-vehicle':c);
@@ -558,7 +558,7 @@ document.getElementById('related').innerHTML = rel.map(x=>{
       <div class="meta"><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div></div>
   </a>`;
 }).join('');
-</script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+</script> <script src="/assets/search.js?v=20261217a" defer=""></script>
 <!-- i18n:dicts -->
 <script src="/pl/dict-garage.js" defer=""></script>
 <script src="/pl/dict.js" defer=""></script>

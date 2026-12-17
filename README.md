@@ -9,7 +9,7 @@ This is a **static site**. No build step, no framework, no server-side code. Eve
 | Area | Pages |
 |---|---|
 | Home & guides | `index.html`, `walkthrough.html`, `money.html`, `trophies.html`, `news.html` |
-| Interactive map | `map.html` — Leaflet viewer with 3,756 locations, spawn heatmaps and category filters |
+| Interactive map | `map.html` — Leaflet viewer with 4,770 locations, spawn heatmaps and category filters |
 | Databases | `garage.html`, `vehicle.html`, `category.html`, `weapons.html`, `animals.html`, `compare.html` |
 | Collectibles & secrets | `secrets.html`, `mission.html` |
 | Cheats | `cheats.html` |

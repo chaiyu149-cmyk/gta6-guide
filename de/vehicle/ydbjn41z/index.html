@@ -249,7 +249,7 @@ function catURL(id){
 <header class="site-head" translate="no"><div class="container nav-inner"><a href="/de/" class="brand" aria-label="GTA VI Guide Startseite"><span class="brand-logo">GTA<b>VI</b></span><span class="brand-tag">Guide</span></a><nav class="main-nav" id="mainNav" aria-label="Hauptnavigation"><ul><li><a href="/de/#guides">Anleitungen</a></li><li><a href="/de/map/">Interaktive Karte</a></li><li><a href="/de/garage/" class="active">Fahrzeuge</a></li><li><a href="/de/weapons/">Waffen</a></li><li><a href="/de/cheats/">Cheats</a></li><li><a href="/de/news/">Nachrichten</a></li></ul></nav><div class="nav-right"><label class="search"><input type="search" placeholder="Suchen…" aria-label="Suche" autocomplete="off"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9aa0b8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.8-3.8"></path></svg></label><button class="burger" id="burger" aria-label="Menü umschalten" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
 
 <main class="container" id="mainContent">
-  <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><a href="/de/garage/">Die Leonida-Garage</a><span>›</span><a href="/category/standout-vehicle/" id="crumbCat">Herausragende Fahrzeuge</a><span>›</span><span id="crumbName">Sirius Holdout Sungrazer</span></div>
+  <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><a href="/de/garage/">Die Leonida-Garage</a><span>›</span><a href="/de/category/standout-vehicle/" id="crumbCat">Herausragende Fahrzeuge</a><span>›</span><span id="crumbName">Sirius Holdout Sungrazer</span></div>
 
   <div class="detail-wrap" id="detail">
   <div>
@@ -366,7 +366,7 @@ if (isGarage){
   crumbCat.href = catURL(v.cat) + sub;
   crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
 } else if (isStd){
-  crumbCat.href = '/category/standout-vehicle/';
+  crumbCat.href = catURL('standout-vehicle');
   crumbCat.textContent = 'Standout Vehicles';
 } else {
   const CAT_URL = c => catURL(c==='Standout'?'standout-vehicle':c);
@@ -558,7 +558,7 @@ document.getElementById('related').innerHTML = rel.map(x=>{
       <div class="meta"><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div></div>
   </a>`;
 }).join('');
-</script> <script src="/assets/search.js?v=20261211d" defer=""></script>
+</script> <script src="/assets/search.js?v=20261217a" defer=""></script>
 <!-- i18n:dicts -->
 <script src="/de/dict-garage.js" defer=""></script>
 <script src="/de/dict.js" defer=""></script>

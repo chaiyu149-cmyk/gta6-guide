@@ -1,4 +1,4 @@
-/* GTA VI Leonida map - 3756 places in 103 categories.
+/* GTA VI Leonida map - 4770 places in 107 categories.
    Coordinates checked against in-game screenshots; descriptions community-sourced. (Leonida game units.) */
 const MAP_GROUPS = [
   {

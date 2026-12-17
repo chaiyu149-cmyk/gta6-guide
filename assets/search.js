@@ -10,7 +10,43 @@
       prefix (or left relative on English pages). */
 (function () {
   const input = document.querySelector('.search input');
-  if (!input) return;
+
+  /* The interactive map uses its own sidebar filter instead of the site-wide
+     header field. On phones that sidebar starts collapsed, so give its header
+     the same magnifier entry point and focus the map filter after opening. */
+  if (!input) {
+    const mapInput = document.querySelector('#searchInput');
+    const navRight = document.querySelector('header .nav-right');
+    if (mapInput && navRight && !document.getElementById('mobileMapSearchToggle')) {
+      const style = document.createElement('style');
+      style.textContent = `
+        #mobileMapSearchToggle{
+          display:none;align-items:center;justify-content:center;width:38px;height:38px;
+          padding:0;border:1px solid var(--line-2,rgba(255,255,255,.16));border-radius:50%;
+          background:rgba(255,255,255,.04);color:var(--text,#eef0fb);cursor:pointer;flex:none;
+        }
+        #mobileMapSearchToggle svg{width:18px;height:18px}
+        @media(max-width:960px){#mobileMapSearchToggle{display:inline-flex}}
+      `;
+      document.head.appendChild(style);
+
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.id = 'mobileMapSearchToggle';
+      toggle.setAttribute('aria-label', mapInput.getAttribute('aria-label') || 'Search the map');
+      toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>';
+      navRight.insertBefore(toggle, navRight.querySelector('.burger'));
+
+      toggle.addEventListener('click', () => {
+        const shell = document.getElementById('mapShell');
+        const openBtn = document.getElementById('mapOpen');
+        const alreadyOpen = shell && shell.classList.contains('side-open');
+        if (!alreadyOpen && openBtn) openBtn.click();
+        setTimeout(() => mapInput.focus(), alreadyOpen ? 0 : 380);
+      });
+    }
+    return;
+  }
 
   /* Language pages carry <base href="/">, so build absolute URLs for them. */
   const LP = (location.pathname.match(/^\/([a-z]{2})\//) || [])[1] || '';
@@ -309,6 +345,87 @@
   document.addEventListener('click', e => { if (!pop.contains(e.target) && e.target !== input) close(); });
   window.addEventListener('resize', () => { if (!pop.hidden) place(); });
   window.addEventListener('scroll', () => { if (!pop.hidden) place(); }, { passive: true });
+
+  /* Mobile header search: the inline field is hidden on narrow screens by
+     page CSS, so expose an icon that expands the existing search bar. */
+  const searchLabel = input.closest('label') || input.parentElement;
+  if (searchLabel && !document.querySelector('.mobile-search-toggle')) {
+    const mobileStyle = document.createElement('style');
+    mobileStyle.id = 'gta-mobile-search-style';
+    mobileStyle.textContent = `
+      .mobile-search-toggle{
+        display:none;align-items:center;justify-content:center;width:38px;height:38px;
+        padding:0;border:1px solid var(--line-2,rgba(255,255,255,.16));border-radius:50%;
+        background:rgba(255,255,255,.04);color:var(--text,#eef0fb);cursor:pointer;flex:none;
+      }
+      .mobile-search-toggle svg{width:18px;height:18px}
+      @media(max-width:860px){
+        .mobile-search-toggle{display:inline-flex}
+        .nav-right .search{display:none !important}
+        body.gta-mobile-search .mobile-search-toggle{
+          border-color:rgba(255,77,166,.65);color:var(--pink,#ff4da6);
+          background:rgba(255,77,166,.10);
+        }
+        body.gta-mobile-search .nav-right{position:static}
+        body.gta-mobile-search .search{
+          display:flex !important;position:fixed;top:var(--gta-search-top,68px);
+          left:12px;right:12px;width:auto;z-index:10002;margin:0;
+          padding:.68rem .85rem;border-radius:14px;background:#12101c;
+          border-color:rgba(255,77,166,.55);
+          box-shadow:0 22px 55px -18px rgba(0,0,0,.9);
+        }
+        body.gta-mobile-search .search input{width:100%;min-width:0;font-size:16px}
+        .srch-pop{max-width:calc(100vw - 24px) !important}
+      }
+    `;
+    document.head.appendChild(mobileStyle);
+
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'mobile-search-toggle';
+    toggle.setAttribute('aria-label', input.getAttribute('aria-label') || 'Search');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>';
+    searchLabel.parentNode.insertBefore(toggle, searchLabel);
+
+    const header = input.closest('header');
+    const updateBarPosition = () => {
+      if (!document.body.classList.contains('gta-mobile-search')) return;
+      const bottom = header ? header.getBoundingClientRect().bottom : 64;
+      document.documentElement.style.setProperty('--gta-search-top', Math.ceil(bottom + 8) + 'px');
+      if (!pop.hidden) place();
+    };
+    const setMobileOpen = (open, focusInput = true) => {
+      document.body.classList.toggle('gta-mobile-search', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        updateBarPosition();
+        if (focusInput) setTimeout(() => input.focus(), 60);
+      } else {
+        input.blur();
+        close();
+      }
+    };
+
+    toggle.addEventListener('click', e => {
+      e.preventDefault();
+      e.stopPropagation();
+      setMobileOpen(!document.body.classList.contains('gta-mobile-search'));
+    });
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Escape') setMobileOpen(false, false);
+    });
+    document.addEventListener('click', e => {
+      if (!document.body.classList.contains('gta-mobile-search')) return;
+      if (e.target === toggle || toggle.contains(e.target) || searchLabel.contains(e.target) || pop.contains(e.target)) return;
+      setMobileOpen(false, false);
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 860) setMobileOpen(false, false);
+      else updateBarPosition();
+    });
+    window.addEventListener('scroll', updateBarPosition, { passive: true });
+  }
 
   /* ⌘K / Ctrl+K focus */
   document.addEventListener('keydown', e => {

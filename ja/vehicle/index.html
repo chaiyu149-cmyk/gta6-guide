@@ -308,7 +308,7 @@ if (isGarage){
   crumbCat.href = catURL(v.cat) + sub;
   crumbCat.textContent = catMeta ? catMeta.label : (v.grp || 'The Leonida Garage');
 } else if (isStd){
-  crumbCat.href = '/category/standout-vehicle/';
+  crumbCat.href = catURL('standout-vehicle');
   crumbCat.textContent = 'Standout Vehicles';
 } else {
   const CAT_URL = c => catURL(c==='Standout'?'standout-vehicle':c);
@@ -500,7 +500,7 @@ document.getElementById('related').innerHTML = rel.map(x=>{
       <div class="meta"><span>${sp!=null?'SPD '+sp:'STATS TBA'}</span></div></div>
   </a>`;
 }).join('');
-</script> <script src="/assets/search.js?v=20261211d" defer></script>
+</script> <script src="/assets/search.js?v=20261217a" defer></script>
 <!-- i18n:dicts -->
 <script src="/ja/dict-garage.js" defer></script>
 <script src="/ja/dict.js" defer></script>
