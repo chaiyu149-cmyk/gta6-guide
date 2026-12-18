@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A practical GTA 6 beginner guide: what to do first, how to protect early money, Family Savings explained, controls, Focus, wanted heat, character switching and Chapter 1 missables.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Beginner Guide: What to Do First in Leonida</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/beginner-guide">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 Beginner Guide: What to Do First in Leonida">
+<meta property="og:description" content="The first-hours GTA 6 guide: money protection, Family Savings, early crimes, controls, Focus, wanted heat, fast travel, character switching and Chapter 1 missables.">
+<meta property="og:url" content="https://gta6lore.com/beginner-guide">
+<meta property="og:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Beginner Guide: What to Do First in Leonida">
+<meta name="twitter:description" content="What to do first, how to protect early money, and which Chapter 1 mistakes are permanent.">
+<meta name="twitter:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://gta6lore.com/beginner-guide#article",
+      "url": "https://gta6lore.com/beginner-guide",
+      "headline": "GTA 6 Beginner Guide: What to Do First in Leonida",
+      "description": "A practical first-hours guide to GTA 6 money, banking, controls, combat, wanted heat, travel, character switching, map orientation and Chapter 1 missables.",
+      "image": "https://gta6lore.com/assets/missions/gone-fishing.webp",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "inLanguage": "en",
+      "author": {
+        "@type": "Organization",
+        "name": "GTA VI Guide",
+        "url": "https://gta6lore.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "GTA VI Guide",
+        "url": "https://gta6lore.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gta6lore.com/beginner-guide"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://gta6lore.com/beginner-guide#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta6lore.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://gta6lore.com/guides"},
+        {"@type": "ListItem", "position": 3, "name": "Beginner Guide"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://gta6lore.com/beginner-guide#faq",
+      "mainEntity": [
+        {"@type": "Question", "name": "What should I do first in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "After Gone Fishing opens free roam, protect your cash, follow the main story until Buck Me unlocks banking, use Focus while looting, sell contraband to the best available fence, and collect missable Chapter 1 weapons before Tourist Trap."}},
+        {"@type": "Question", "name": "When do you get a bank account in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "The BuckMe account is introduced during the Buck Me mission. After that, deposit wallet cash at ATMs and move money from checking into Family Savings through the BuckMe app."}},
+        {"@type": "Question", "name": "Do you lose Chapter 1 money in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "Wallet cash, ordinary BuckMe checking balance and the money stored under Jason's floorboards are caught by the Chapter 1 story reset. A separate fixed $5,000 Rainy Day Fund can later be recovered from a metal box in the burned house; it is not the same as every dollar previously hidden there."}},
+        {"@type": "Question", "name": "Can you withdraw money from Family Savings?", "acceptedAnswer": {"@type": "Answer", "text": "No. Family Savings deposits are protected but are not withdrawable as ordinary spending cash, so transfer money there deliberately rather than treating it as a normal checking account."}},
+        {"@type": "Question", "name": "When does character switching unlock in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "Free switching between Jason and Lucia unlocks after the Chapter 2 Coffee Break sequence following Breakfast Run. Hold right on the D-pad and press R1 on PlayStation or RB on Xbox."}},
+        {"@type": "Question", "name": "Is there fast travel in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "There is no traditional map warp. You can use taxis or RydeMe rides, buses and trains, or switch characters when the mechanic is available; taxi skip options may add a fee on top of the displayed fare."}},
+        {"@type": "Question", "name": "How do you use Focus in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "Press L3 and R3 together on PlayStation, or both stick clicks on Xbox. In combat it slows time; outside combat it can highlight cash, interactable objects, clues, tracks and useful doors."}},
+        {"@type": "Question", "name": "Should beginners use cheats in GTA 6?", "acceptedAnswer": {"@type": "Answer", "text": "Avoid cheats on a save where you want trophies, achievements or normal progression. Cheat use can disable trophy or save-related functionality for that session, and many codes also have unlock requirements."}}
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','GTM-NDMCTJ49');
+</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide">
+<!-- /i18n:alts -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+  <div class="page-hero">
+    <img class="hero-art" width="602" height="339" src="assets/missions/gone-fishing.webp" alt="Jason and Cal on a boat in the Leonida Keys" loading="eager">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/">Home</a><span>›</span><a href="/guides">Guides</a><span>›</span><span>Beginner Guide</span></div>
+      <div class="kicker">First hours in Leonida</div>
+      <h1>GTA 6 Beginner Guide</h1>
+      <p class="lead">The opening chapter teaches GTA 6's systems quickly, but it does not always tell you which decisions are temporary, which money is protected, or which weapons can disappear forever. This guide gives you a clean first-hours route through Key Lento, the banking rules that matter before the Chapter 1 reset, the controls worth learning early, and the checklist to finish before you leave the Keys.</p>
+      <div class="guide-meta-row">
+        <span class="guide-pill">No story-spoiler route beyond Chapter 1 setup</span>
+        <span class="guide-pill">PS5 &amp; Xbox Series X|S</span>
+        <span class="guide-pill">Updated December 2026</span>
+      </div>
+      <div class="stat-row">
+        <div class="st"><b>$5K</b><small>First savings target</small></div>
+        <div class="st"><b>2</b><small>Slots per weapon type</small></div>
+        <div class="st"><b>6</b><small>Police heat clues</small></div>
+        <div class="st"><b>Ch. 2</b><small>Character swap unlock</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="Guide contents">
+      <b>On this page</b>
+      <a href="#first-hour">1. What to do in your first hour</a>
+      <a href="#money">2. Protect your money before BuckMe</a>
+      <a href="#chapter-reset">3. The Chapter 1 reset and rainy-day box</a>
+      <a href="#early-money">4. Early earning loop</a>
+      <a href="#controls">5. Controls, Focus and combat</a>
+      <a href="#wanted">6. Wanted level and Heat</a>
+      <a href="#travel">7. Travel and character switching</a>
+      <a href="#map">8. Leonida map orientation</a>
+      <a href="#missables">9. Chapter 1 missables checklist</a>
+      <a href="#faq">10. Beginner FAQ</a>
+    </nav>
+
+    <section class="guide-section" id="first-hour">
+      <h2>1. What to do in your first hour</h2>
+      <p>If you only want the shortest reliable route, follow the main story until the game has introduced banking, the map, fences and the first optional jobs. GTA 6 is not a game where the optimal opening is to ignore the story for ten hours: several systems, contacts and map layers are unlocked by missions.</p>
+      <ul class="checklist">
+        <li><b>Finish the early free-roam handoff.</b> <a href="/mission/gone-fishing/">Gone Fishing</a> is the point where the Keys open up more naturally; use it to learn movement, the phone and the map rather than fast-traveling through the tutorial.</li>
+        <li><b>Do not carry more cash than you can afford to lose.</b> Before the bank opens, leave excess money in Jason's bedroom floor stash when you pass the safehouse.</li>
+        <li><b>Loot with Focus.</b> Click both sticks when searching a camp, shop, wreck or back room. It highlights valuables and interactive objects that are easy to miss in normal lighting.</li>
+        <li><b>Sell contraband to a fence, not from the menu.</b> Drugs, jewelry and marked bills need a buyer. In the Keys, Donnie is generally the better early contact for narcotics, while different buyers can pay differently by item type.</li>
+        <li><b>Prioritize permanent or unique weapons.</b> Gang operations and hidden cases can contain named variants. Once collected, unique weapons are permanently registered to your collection and can be managed or recovered at weapon lockers and through your personal-vehicle trunk when stored there; all of them are recorded in the <a href="/weapons">weapons database</a>. Ordinary enemy drops are less reliable if you are arrested or the mission ends.</li>
+        <li><b>Keep a change of clothes in a vehicle.</b> A mask before a robbery and a clean outfit afterward are two of the cheapest ways to reduce police identification.</li>
+      </ul>
+      <div class="callout">
+        <b>Beginner mindset:</b> early money is a tool for survival and progression, not a high-score counter. The first chapter deliberately removes part of your accumulated wealth, so converting surplus cash into useful weapons, ammunition and upgrades can be more valuable than leaving it in the wrong account.
+      </div>
+    </section>
+
+    <section class="guide-section" id="money">
+      <h2>2. Protect your money before BuckMe</h2>
+      <p>Before the <a href="/mission/buck-me/">Buck Me</a> mission, Jason has no normal bank account. Cash in your pocket can be lost when you are killed or arrested, and the early fence payment loop can also be delayed because goods are left in a drop box and paid through the mailbox.</p>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="assets/missions/buck-me.webp" alt="A bank manager sitting behind a Fleeca bank desk during the Buck Me mission" loading="lazy">
+        <figcaption>Buck Me is the mission that introduces the BuckMe app, checking transfers and Family Savings.</figcaption>
+      </figure>
+
+      <h3>The early places your money can sit</h3>
+      <table class="guide-table">
+        <thead><tr><th>Location</th><th>What it is for</th><th>Important limitation</th></tr></thead>
+        <tbody>
+          <tr><td>Cash on hand</td><td>Small purchases, ammunition and immediate costs.</td><td>Exposed to death and arrest; do not carry your whole balance after a successful score.</td></tr>
+          <tr><td>Floorboard stash</td><td>A pre-bank hiding spot in Jason's bedroom.</td><td>Convenient during the opening chapter, but not a permanent account and tied to the Key Lento house story.</td></tr>
+          <tr><td>Mailbox payments</td><td>Early fence proceeds before banking is active.</td><td>Payments are not always instant; collect them before a story cutoff changes the contact arrangement.</td></tr>
+          <tr><td>BuckMe checking</td><td>Normal account accessed through ATMs and the phone app.</td><td>Use ATMs for deposits; it is not the same as locked Family Savings.</td></tr>
+          <tr><td>Family Savings</td><td>A protected, non-withdrawable savings track with account perks.</td><td>Once moved in, it should not be treated as spendable checking money.</td></tr>
+        </tbody>
+      </table>
+
+      <p>After Buck Me, deposit wallet cash at an ATM. The BuckMe app can then move money from checking into Family Savings. Reported launch savings thresholds include account-cap and service perks at <b>$5,000</b>, <b>$10,000</b> and <b>$100,000</b>, but the important opening target is the first <b>$5,000</b> tier rather than dumping every dollar into an account you cannot withdraw from.</p>
+
+      <div class="callout gold">
+        <b>Family Savings is not a high-yield wallet.</b> Its value is protection and threshold rewards, not liquidity. Keep enough in checking or cash for weapons, ammo, vehicle recovery and mission costs, and only move money into Family Savings when you understand that the transfer is locked.
+      </div>
+
+      <p>For the full chapter-by-chapter earning curve—including Moses car deliveries, Stick-Ups, jewelry stores, banks and the later vault loop—use the dedicated <a href="/money">GTA 6 money guide</a>. This page only covers the decisions a new player needs in the first hours.</p>
+    </section>
+
+    <section class="guide-section" id="chapter-reset">
+      <h2>3. The Chapter 1 reset and the separate $5,000 box</h2>
+      <p>The end of Chapter 1 is the biggest financial trap for completionists. The sequence beginning with <a href="/mission/tourist-trap/">Tourist Trap</a> moves into <a href="/mission/home-sweet-home/">Home Sweet Home</a> without the usual free-roam breaks, and the Key Lento safehouse is destroyed.</p>
+      <p>Ordinary wallet money, checking balance and cash left in the old floor stash do not simply transfer as usable Chapter 2 spending money. Some story systems and collected equipment carry forward, but the opening safehouse and its stored cash are part of a one-way story transition.</p>
+
+      <div class="callout red">
+        <b>Do not confuse the floor stash with the Rainy Day Fund.</b> A separate fixed <b>$5,000</b> envelope and Jason's photo collection can later be recovered from a metal box in the burned house. That box is a scripted recovery item; it is not a guarantee that every dollar you previously hid under the floorboards survived.
+      </div>
+
+      <p>The burned house is initially inside a high-attention police area. It is possible to return early with stealth or force, but most players will have an easier trip after the early Chapter 2/Chapter 3 pressure on that location eases. The money is not on a short timer, so there is no need to rush back during the most dangerous early transition.</p>
+      <p>Before the cutoff, spend surplus checking and wallet money on useful permanent upgrades, collect pending fence payments, and move the amount you intentionally want protected into the available savings track. Do not spend heavily upgrading the opening car if the story is about to remove access to it.</p>
+    </section>
+
+    <section class="guide-section" id="early-money">
+      <h2>4. A clean early earning loop</h2>
+      <p>You do not need an exploit in the first chapter. The opening map introduces several repeatable or one-time sources that teach the game's systems while giving enough money for ammunition, armor and early weapons.</p>
+
+      <h3>Sell drugs and stolen goods to the right buyer</h3>
+      <p>Fences buy narcotics, jewelry and marked bills, but their rates differ. In the Leonida Keys, Donnie is the more useful early narcotics contact after his drop-off setup is available. Hovering over an active fence map marker can show the current buying preference when you are carrying the relevant bag.</p>
+      <p>Use the <a href="/category/fence/">fence locations</a> on the interactive map, and remember that early sales may be paid through a stash box or mailbox rather than immediately in cash.</p>
+
+      <h3>Recover Lost Drugs after Buck Me</h3>
+      <p>Once the BuckMe phone app is available, Cal can tip you to scattered drug packages. Early reporting places several packages around the Keys, each worth roughly <b>$900</b> when sold, with limited resistance at the pickup sites. An off-road vehicle or boat helps because the locations are not all on paved roads.</p>
+
+      <h3>Clear early Illegal Operations</h3>
+      <p>Gang-controlled operations combine cash, drugs, safes and named weapons. The Kingfishers sites are especially useful in the opening region because they are compact and can yield a weapon you would otherwise pay for. Track them through the <a href="/category/gang-operation/">gang operations map layer</a> and search every building before leaving; the weapon case is often treated as a key valuable rather than lying on the first enemy you defeat.</p>
+
+      <h3>Try Stick-Ups if you are prepared for heat</h3>
+      <p>Store robberies are formally introduced later, but the opening map already contains robbable shops. A basic attempt should include a mask, a vehicle parked close to an exit, awareness of the clerk and customers, and a plan to change appearance afterward. The register is only the obvious payout; back rooms can contain safes or lockboxes, but spending too long gives witnesses and police time to respond.</p>
+      <p>See the <a href="/category/payday-loan/">Stick-Up locations</a> if you want to plan a short chain. In Chapter 2, <a href="/mission/moses/">Moses</a> adds a lower-combat vehicle-delivery loop through <a href="/category/vehicle-request-moses/">his untracked-car requests</a>.</p>
+
+      <h3>Collect free and unique weapons</h3>
+      <p>Several early named weapons are hidden rather than purchased. Examples already documented in the <a href="/weapons">weapon database</a> include:</p>
+      <table class="guide-table">
+        <thead><tr><th>Weapon</th><th>Type</th><th>Early source</th></tr></thead>
+        <tbody>
+          <tr><td>Assassin Nipper .38</td><td>Compact pistol</td><td>Hidden in a shipwreck hatch on Permit Keys, east of Mile Zero Air Station.</td></tr>
+          <tr><td>Smuggler Gorse 425</td><td>Stubby shotgun</td><td>Abandoned smuggler boat on a small island east of Mile Zero Air Station.</td></tr>
+          <tr><td>Kingfishers W-22</td><td>Small-game rifle</td><td>Weapon case in the Fishing Shacks Illegal Operation at Wetman Bay.</td></tr>
+          <tr><td>Crabshack VF5</td><td>Military SMG</td><td>Pelican Valley research-outpost boathouse; the local keypad code is <b>0212</b>, and marked bills are also inside.</td></tr>
+          <tr><td>Donnie's H&amp;L .38</td><td>Double-action revolver</td><td>In the trunk of Donnie's car during <a href="/mission/don-gone/">Don Gone</a>, before the car is destroyed.</td></tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        For exact map positions, stat comparisons and collection steps, open the relevant entry from the <a href="/weapons">unique weapons page</a>. The weapon detail pages also connect back to the interactive map when a physical pickup location exists.
+      </div>
+    </section>
+
+    <section class="guide-section" id="controls">
+      <h2>5. Controls, Focus and combat basics</h2>
+      <p>GTA 6 changes enough default inputs that long-time GTA players should not rely entirely on muscle memory. The table below covers the default controller layout; the Classic scheme moves several actions back toward older GTA conventions.</p>
+
+      <table class="guide-table">
+        <thead><tr><th>Action</th><th>PlayStation</th><th>Xbox</th></tr></thead>
+        <tbody>
+          <tr><td>Move</td><td>Left stick</td><td>Left stick</td></tr>
+          <tr><td>Run / sprint</td><td>L3</td><td>Left-stick click</td></tr>
+          <tr><td>Jump / climb</td><td>Cross</td><td>A</td></tr>
+          <tr><td>Crouch</td><td>Circle</td><td>B</td></tr>
+          <tr><td>Take or leave cover</td><td>R1</td><td>RB</td></tr>
+          <tr><td>Aim / interact with a person</td><td>Hold L2</td><td>Hold LT</td></tr>
+          <tr><td>Fire</td><td>R2</td><td>RT</td></tr>
+          <tr><td>Melee</td><td>Square</td><td>X</td></tr>
+          <tr><td>Interact with objects or vehicles</td><td>Triangle</td><td>Y</td></tr>
+          <tr><td>Open carried loadout</td><td>Hold L1</td><td>Hold LB</td></tr>
+          <tr><td>Focus</td><td>L3 + R3</td><td>Both stick clicks</td></tr>
+          <tr><td>Phone</td><td>D-pad up</td><td>D-pad up</td></tr>
+          <tr><td>WAiNK vehicle scanner</td><td>Hold D-pad up</td><td>Hold D-pad up</td></tr>
+          <tr><td>Partner menu</td><td>Hold D-pad right</td><td>Hold D-pad right</td></tr>
+          <tr><td>Quick navigation</td><td>Hold D-pad down</td><td>Hold D-pad down</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Focus is both a combat and exploration tool</h3>
+      <p>With a weapon drawn, Focus slows the fight and makes target selection easier. Outside combat, it does not consume the combat meter in the same way and can reveal cash, clues, tracks, usable objects, trunk contents and door states. If you cannot find a safe code, a hidden hatch or a collectible during an optional job, activate Focus before searching every room manually.</p>
+
+      <h3>Carry a small loadout on your person</h3>
+      <p>Jason and Lucia do not carry the entire arsenal at once. The launch carry rules allow a limited set of longarms and sidearms, with additional weapons stored in a vehicle trunk or Ammu-Nation locker. Before a mission, decide whether you need a quiet sidearm, a long gun for cover, explosives or armor; returning to a trunk in the middle of a police escape is not always practical.</p>
+      <p>Shots to arms or legs can disable rather than kill, which is useful when a mission asks for restraint or when you want to avoid escalating an encounter. Long guns are also visibly carried, so brandishing one in public changes how civilians and police respond.</p>
+
+      <h3>Settings are personal, but check these first</h3>
+      <ul>
+        <li><b>Targeting mode:</b> Lock-On gives the strongest snap, Partial gives lighter assistance, and Free Aim removes lock behavior. New players can start with Lock-On or high assistance and reduce it later.</li>
+        <li><b>Aim Assist Strength:</b> if Partial or Free Aim feels unstable, increase the assist strength rather than immediately changing every sensitivity slider.</li>
+        <li><b>Movement settings:</b> if full stick movement still feels slow, inspect the movement-speed options under Gameplay instead of assuming sprint is broken.</li>
+        <li><b>Stick deadzones:</b> lower them gradually until input feels responsive, but stop if the camera or reticle drifts on an older controller.</li>
+        <li><b>Control scheme:</b> GTA 5 veterans can test Classic, but learn the current vehicle and partner inputs rather than assuming every button was preserved.</li>
+      </ul>
+
+      <h3>Stats and recovery</h3>
+      <p>Strength and health improve through training such as lifting, while cardio and stamina improve through running, cycling, swimming and similar exertion. Focus improves through repeated use and associated calm activities. Eating, sleeping and showering can provide temporary status bonuses, so a safehouse routine before a long mission is useful rather than cosmetic.</p>
+    </section>
+
+    <section class="guide-section" id="wanted">
+      <h2>6. Wanted level and Heat: read the icons under the stars</h2>
+      <p>GTA 6 police respond to reported crime, not merely to the act itself. A robbery in an isolated area with no witness or camera may develop differently from one where a customer immediately calls emergency services. After the chase, residual Heat can remain in the area, meaning returning in the same clothes or vehicle can restart the search.</p>
+
+      <table class="guide-table">
+        <thead><tr><th>Heat clue</th><th>What police know</th><th>How to reduce it</th></tr></thead>
+        <tbody>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/appearance.png" width="32" height="32" alt="" loading="lazy"><span>Face / appearance</span></span></td><td>A physical description or accessory set.</td><td>Wear a mask before the crime; afterward remove it, change hats or glasses, or change hairstyle.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/outfit.png" width="32" height="32" alt="" loading="lazy"><span>Outfit</span></span></td><td>The exact clothing worn during the incident.</td><td>Change into a spare outfit, ideally stored in the vehicle trunk before the job.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/vehicle.png" width="32" height="32" alt="" loading="lazy"><span>Vehicle</span></span></td><td>The car, bike or boat used to escape.</td><td>Switch vehicles, use a respray service, or abandon the known vehicle; trackers can continue broadcasting on some cars.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/cctv.png" width="32" height="32" alt="" loading="lazy"><span>CCTV</span></span></td><td>Local camera footage or a cloud-connected record.</td><td>Destroy on-site footage when prompted; cloud footage generally cannot be erased after the alarm is out.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/weapon.png" width="32" height="32" alt="" loading="lazy"><span>Visible weapon</span></span></td><td>The type of weapon displayed during the escape.</td><td>Holster concealable sidearms; put long guns away in a trunk rather than carrying them openly.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="assets/heat-icons/partner.png" width="32" height="32" alt="" loading="lazy"><span>Partner</span></span></td><td>That Jason and Lucia acted together.</td><td>Split up or use partner commands when the game allows it, dividing police attention.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout green">
+        <b>A practical pre-robbery checklist:</b> mask on, spare clothes in the trunk, exit route chosen, vehicle positioned, phone or map checked for cameras and back rooms. Afterward, break line of sight first, change identity second, and avoid driving straight back into the red Heat zone.
+      </div>
+      <p>For map planning, the <a href="/map">interactive map</a> can be filtered to robbery, fence, ATM, vehicle and service categories so you are not guessing where the next respray, deposit or escape route should be.</p>
+    </section>
+
+    <section class="guide-section" id="travel">
+      <h2>7. Travel, taxis and character switching</h2>
+      <p>There is no old-school map warp that instantly moves Jason across Leonida. Your main options are driving, boats, aircraft later in the game, public transport, ride services and character switching once it is unlocked.</p>
+      <ul>
+        <li><b>RydeMe and taxis:</b> mark a destination and ride rather than driving manually. A skip option can speed the trip but may add a fee on top of the metered fare, so read the confirmation prompt.</li>
+        <li><b>Buses and trains:</b> useful inside denser regions and along established lines, though less flexible for remote Keys or swamp objectives.</li>
+        <li><b>Personal vehicles:</b> best for robbery chains because the trunk can hold outfits, weapons and loot bags.</li>
+        <li><b>Character switching:</b> often the fastest way to move between separated protagonists once available, but it is story-gated and can be disabled during missions, indoors or while a partner is busy.</li>
+      </ul>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="assets/missions/coffee-break.webp" alt="Lucia's map of early Port Gellhorn activities on a motel table" loading="lazy">
+        <figcaption>Coffee Break in Chapter 2 is followed by the free-roam partner and character-switch tutorial.</figcaption>
+      </figure>
+
+      <h3>When Jason and Lucia switching unlocks</h3>
+      <p>Most of Chapter 1 is Jason-led, with scripted Lucia sequences. Free switching arrives in Chapter 2 after the <a href="/mission/breakfast-run/">Breakfast Run</a> sequence and the following <a href="/mission/coffee-break/">Coffee Break</a> setup at the Starlet Motel. Once the prompt appears, hold right on the D-pad and press <b>R1</b> on PlayStation or <b>RB</b> on Xbox.</p>
+      <p>If a portrait is greyed out, check whether you are inside a safehouse interaction, wanted, in a solo mission, or waiting for the other character's scripted call. Jason and Lucia also have separate carried weapons, stats and criminal profiles; the shared savings layer should not be confused with each character's personal loadout.</p>
+    </section>
+
+    <section class="guide-section" id="map">
+      <h2>8. Leonida orientation: five counties, six featured regions</h2>
+      <p>GTA 6 uses two overlapping geography labels. The official promotional regions are not identical to the five counties shown on the in-game map, so a mission may say both that you are in a named region and a larger county.</p>
+      <div class="callout">
+        <b>Opening-location check:</b> the first chapter is set in <b>Key Lento</b> in the <b>Leonida Keys</b>, not in a separate in-game city called Key West. The island chain is the Florida Keys analogue; Key Lento's name and upper-Keys presentation primarily evoke Key Largo, while the western Mile Zero Air Station references the Key West naval airfield and US 1's Mile Zero marker.
+      </div>
+      <table class="guide-table">
+        <thead><tr><th>County</th><th>Major areas</th><th>New-player relevance</th></tr></thead>
+        <tbody>
+          <tr><td>Mariana County</td><td>Leonida Keys, Key Lento, Grassrivers, Watson Bay, Pelican Valley</td><td>Chapter 1 starting region: early fences, boat travel, swamps, Lost Drugs and first gang operations.</td></tr>
+          <tr><td>Kelly County</td><td>Port Gellhorn, Ambrosia, Frogswater, Draper Island</td><td>Chapter 2 hub: Moses, Stick-Up chains, vehicle jobs and denser illegal operations.</td></tr>
+          <tr><td>Vice-Dale County</td><td>Vice City, Vice Beach, Little Cuba, the airport, Hamlet and the port</td><td>Later urban jobs, jewelry stores, banks, vendors and endgame services.</td></tr>
+          <tr><td>Leonard County</td><td>Waning Sands, Belville, Lake Leonida</td><td>Northeastern coast and lake region reached as the story expands.</td></tr>
+          <tr><td>Lummox County</td><td>Mount Kalaga, Grayson, Millport and northern wilderness</td><td>Hunting, off-road trails, remote activities and northern collectibles.</td></tr>
+        </tbody>
+      </table>
+      <p>For a visual route, use the <a href="/map">interactive Leonida map</a> or browse the <a href="/category/city-town/">settlement layer</a>. If you are looking for wildlife rather than shops, the <a href="/animals">animal guide</a> links hunting species and heat-map data to map locations.</p>
+    </section>
+
+    <section class="guide-section" id="missables">
+      <h2>9. Chapter 1 cutoff and missables checklist</h2>
+      <p>The safest habit is to treat <a href="/mission/tourist-trap/">Tourist Trap</a> as the final free-roam warning. The missions around it form a tighter story run, and returning to ordinary Keys cleanup afterward is not the same as finishing loose ends beforehand.</p>
+
+      <h3>Before the final Chapter 1 run</h3>
+      <ul class="checklist">
+        <li><b>Collect pending fence and mailbox money.</b> Do not leave a paid drop sitting in a box or mailbox if the contact's story role is about to close.</li>
+        <li><b>Use or protect excess cash.</b> Move intended savings through BuckMe/Family Savings after the account unlocks; spend the rest on ammunition, armor and weapons you will keep.</li>
+        <li><b>Collect trunk weapons.</b> Donnie's H&amp;L .38 during Don Gone is a clear example: open the trunk before the car is destroyed.</li>
+        <li><b>Finish available Illegal Operations and hidden weapon pickups.</b> Named weapon cases are more valuable than generic cash because they are permanent collection entries.</li>
+        <li><b>Check mission-specific items.</b> Some optional keepsakes, clothing and gifts are tied to specific missions or dialogue choices; consult the relevant <a href="/walkthrough">mission walkthrough</a> if a trophy or completion item matters to you.</li>
+        <li><b>Create a separate manual save.</b> Keep it distinct from autosaves before the cutoff if you may want to revisit the pre-reset state.</li>
+      </ul>
+
+      <div class="callout gold">
+        <b>Do not panic if you miss the burned-house cash immediately.</b> The fixed Rainy Day Fund remains available later, but the police presence makes an early return unnecessarily risky. The same is not true for mission-locked weapons or pending fence transactions, which should be handled before their cutoff.
+      </div>
+
+      <h3>What to prioritize after the move to Port Gellhorn</h3>
+      <ol>
+        <li>Follow the Lucia/Jason Chapter 2 missions until vehicle jobs, robberies and partner switching are fully introduced.</li>
+        <li>Build a repeatable cash loop rather than chasing every map icon at once: gang operations, Stick-Ups and Moses deliveries all serve different moods and risk levels.</li>
+        <li>Upgrade the loadout you actually use and store spare clothes in a vehicle trunk.</li>
+        <li>Open the map filters for <a href="/category/atm/">ATMs</a>, <a href="/category/pay-n-spray/">resprays</a>, <a href="/category/garage/">garages</a> and <a href="/category/weapons/">weapon shops</a> so escape routes are planned before a wanted level starts.</li>
+        <li>Use the <a href="/trophies">completion and trophy checklist</a> only after the core story route is clear; many collectibles are easier to clean up with later mobility and map access.</li>
+      </ol>
+    </section>
+
+    <section class="guide-section" id="faq">
+      <h2>10. GTA 6 beginner FAQ</h2>
+      <div class="faq-block">
+        <div class="faq-item">
+          <h3>What should I do first in GTA 6?</h3>
+          <p>Follow the opening missions until free roam and BuckMe are available, use the floor stash or ATM instead of carrying all cash, sell early contraband to the best fence, and collect named weapons from gang sites. Then explore at a pace that keeps ammunition and escape transport ready.</p>
+        </div>
+        <div class="faq-item">
+          <h3>When do you get a bank account?</h3>
+          <p>During <a href="/mission/buck-me/">Buck Me</a>. The game introduces BuckMe rather than a traditional full-service bank, and ATMs handle cash deposits before transfers into savings.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you lose all Chapter 1 money?</h3>
+          <p>Wallet and ordinary account balances are caught by the story transition, and floor-stored cash is lost in the house fire. A separate fixed $5,000 Rainy Day Fund can be recovered later from a metal box, but it is not a full refund of everything deposited before the fire.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I put money into Family Savings?</h3>
+          <p>Only money you intentionally want locked. Family Savings is protected and unlocks reported account perks, but it is not withdrawable checking cash. Keep operating funds available for weapons, ammo and vehicles.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I switch between Jason and Lucia?</h3>
+          <p>After Chapter 2's Coffee Break sequence, hold right on the D-pad and press R1/RB. The option remains unavailable during some missions, indoor scenes, wanted states or when the other character is occupied.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is there fast travel?</h3>
+          <p>There is no map-warp system. Taxis, RydeMe rides, public transport and character switching are the main alternatives to driving manually.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I use Focus?</h3>
+          <p>Press L3 and R3 together, or click both sticks. In combat it slows aiming; outside combat it highlights loot, clues, tracks and interactive objects.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What are the best early weapons?</h3>
+          <p>Look for named variants such as the Kingfishers W-22, Assassin Nipper .38, Smuggler Gorse 425, Crabshack VF5 and Donnie's H&amp;L .38. Their exact locations and stats are in the <a href="/weapons">weapons guide</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I lose cops faster?</h3>
+          <p>Break line of sight, leave the search area, change clothes and appearance, switch or respray the vehicle, and split from your partner if the partner clue is active. Destroy local CCTV footage before leaving a robbery when the prompt is available.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Should I use cheat codes as a new player?</h3>
+          <p>Avoid them on a save intended for trophies or normal progression. Cheats can disable trophy or save functionality for the active session, and many codes have their own unlock requirements. The full list is in the <a href="/cheats">GTA 6 cheat guide</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Where can I find every map location?</h3>
+          <p>Use the <a href="/map">interactive map</a> for live category filters, or start with the most useful beginner layers: <a href="/category/atm/">ATMs</a>, <a href="/category/fence/">fences</a>, <a href="/category/gang-operation/">gang operations</a>, <a href="/category/payday-loan/">Stick-Ups</a>, <a href="/category/pay-n-spray/">resprays</a> and <a href="/animals">hunting wildlife</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How long does character switching stay locked?</h3>
+          <p>It unlocks during the early Chapter 2 Port Gellhorn sequence after Breakfast Run and Coffee Break. The exact playtime depends on how much optional Chapter 1 content you complete.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>Keep exploring</h2>
+      <p>This beginner route is an orientation layer, not the end of the database. Once you reach Port Gellhorn, the most useful next pages are the <a href="/money">money phases guide</a>, the <a href="/walkthrough">mission walkthrough</a>, the <a href="/map">interactive map</a>, the <a href="/garage">vehicle database</a>, the <a href="/animals">wildlife guide</a> and the <a href="/trophies">completion checklist</a>.</p>
+      <div class="callout">
+        <b>About accuracy:</b> GTA 6 was released on November 19, 2026 for PlayStation 5 and Xbox Series X|S. Mechanics, mission order, named weapons and map categories on this page were checked against the launch version and this site's local mission, weapon and map databases. Payouts and savings thresholds can be adjusted by patches; unofficial fan guide, not affiliated with Rockstar Games.
+      </div>
+    </section>
+  </div>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261217a" defer></script>
+</body>
+</html>

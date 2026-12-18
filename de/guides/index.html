@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Alle GTA 6-Anleitungen auf einer Seite: erste Stunden, komplette Story-Lösung, Geldmethoden nach Kapiteln und die Trophäen-Checkliste.">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 Guides-Hub — Einsteiger, Walkthrough, Geld &amp; Trophäen</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/de/guides/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 Guides-Hub — Einsteiger, Walkthrough, Geld &amp; Trophäen">
+<meta property="og:description" content="Alle GTA 6-Anleitungen auf einer Seite: erste Stunden, komplette Story-Lösung, Geldmethoden nach Kapiteln und die Trophäen-Checkliste.">
+<meta property="og:url" content="https://gta6lore.com/de/guides/">
+<meta property="og:image" content="https://gta6lore.com/assets/story.jpg">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 Guides-Hub — Einsteiger, Walkthrough, Geld &amp; Trophäen">
+<meta name="twitter:description" content="Alle GTA 6-Anleitungen auf einer Seite: erste Stunden, komplette Story-Lösung, Geldmethoden nach Kapiteln und die Trophäen-Checkliste.">
+<meta name="twitter:image" content="https://gta6lore.com/assets/story.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261218a">
+<style>
+  .hub-wrap{max-width:1120px}
+  .hub-hero{padding-bottom:2.1rem}
+  .hub-hero .lead{max-width:780px}
+  .answer-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:1.55rem 0 .4rem}
+  .answer-strip a{display:block;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:14px;padding:.9rem .95rem;text-decoration:none;color:#d7dbed;transition:.2s}
+  .answer-strip a:hover{border-color:var(--cyan);transform:translateY(-3px);background:rgba(42,216,255,.07)}
+  .answer-strip b{display:block;color:#fff;font-size:.82rem;margin-bottom:.25rem}
+  .answer-strip span{font-size:.74rem;line-height:1.45;color:var(--muted)}
+  .hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin:1.6rem 0 2.6rem}
+  .hub-card{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.018));transition:transform .25s var(--ease),border-color .2s,box-shadow .25s}
+  .hub-card:hover{transform:translateY(-5px);border-color:rgba(42,216,255,.55);box-shadow:0 22px 48px -24px rgba(42,216,255,.35)}
+  .hub-media{position:relative;display:block;aspect-ratio:16/8.2;overflow:hidden}
+  .hub-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
+  .hub-card:hover .hub-media img{transform:scale(1.035)}
+  .hub-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,10,18,.72))}
+  .hub-num{position:absolute;left:1rem;top:.9rem;z-index:2;font-family:var(--font-display);font-size:1.05rem;color:#fff;background:rgba(5,5,12,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.22rem .62rem}
+  .hub-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column}
+  .hub-body .tag{align-self:flex-start;margin-bottom:.62rem;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:.25rem .55rem;border-radius:4px}
+  .hub-body .tag-cyan{background:rgba(42,216,255,.14);color:var(--cyan);border:1px solid rgba(42,216,255,.4)}
+  .hub-body .tag-orange{background:rgba(255,138,61,.14);color:#ff9a4d;border:1px solid rgba(255,138,61,.42)}
+  .hub-body .tag-gold{background:rgba(255,210,74,.13);color:var(--gold);border:1px solid rgba(255,210,74,.45)}
+  .hub-body .tag-pink{background:rgba(255,77,166,.14);color:var(--pink);border:1px solid rgba(255,77,166,.4)}
+  .hub-body h2{font-family:var(--font-display);font-weight:400;font-size:1.55rem;line-height:1.08;text-transform:uppercase;margin:0 0 .55rem}
+  .hub-body h2 a{color:#fff;text-decoration:none}
+  .hub-body h2 a:hover{color:var(--cyan)}
+  .hub-body p{font-size:.86rem;line-height:1.72;color:#d0d4e6;margin:0 0 .9rem}
+  .hub-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+  .hub-meta span{border:1px solid var(--line);border-radius:999px;padding:.28rem .58rem;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  .hub-cta{margin-left:auto;color:var(--cyan);font-size:.76rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.35rem}
+  .hub-panel{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:1.35rem 1.45rem;margin:1.2rem 0}
+  .hub-panel h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.45rem,2.6vw,2rem);text-transform:uppercase;margin:0 0 .8rem}
+  .hub-table{width:100%;border-collapse:collapse;font-size:.84rem}
+  .hub-table th{text-align:left;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);padding:.72rem .8rem;border-bottom:1px solid var(--line-2)}
+  .hub-table td{padding:.82rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.62;color:#d2d6e8}
+  .hub-table tr:last-child td{border-bottom:0}
+  .hub-table td:first-child{color:#fff;font-weight:700}
+  .hub-table a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .hub-table a:hover{color:#fff;border-bottom-color:#fff}
+  .faq-block{display:grid;gap:.72rem;margin-top:1rem}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);padding:1rem 1.12rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.94rem;color:#fff}
+  .faq-item p{margin:0;font-size:.85rem;line-height:1.72;color:#d2d6e8}
+  .faq-item a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .hub-note{font-size:.76rem;line-height:1.65;color:var(--muted-2);margin-top:1.4rem}
+  @media(max-width:860px){.answer-strip{grid-template-columns:repeat(2,1fr)}.hub-grid{grid-template-columns:1fr}}
+  @media(max-width:560px){.answer-strip{grid-template-columns:1fr}.hub-panel{padding:1.1rem .95rem}.hub-table{display:block;overflow-x:auto;white-space:normal}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://gta6lore.com/de/guides/#page","url":"https://gta6lore.com/de/guides/","name":"GTA 6 Guides","description":"Alle GTA 6-Anleitungen auf einer Seite: erste Stunden, komplette Story-Lösung, Geldmethoden nach Kapiteln und die Trophäen-Checkliste.","inLanguage":"de","isPartOf":{"@id":"https://gta6lore.com/de/#website"},"breadcrumb":{"@id":"https://gta6lore.com/de/guides/#breadcrumb"},"mainEntity":{"@id":"https://gta6lore.com/de/guides/#list"}},{"@type":"ItemList","@id":"https://gta6lore.com/de/guides/#list","name":"GTA 6 Guides","itemListElement":[{"@type":"ListItem","position":1,"name":"GTA 6 Einsteiger-Guide: Was zuerst tun?","url":"https://gta6lore.com/de/beginner-guide/"},{"@type":"ListItem","position":2,"name":"Komplettlösung zur GTA 6-Hauptgeschichte","url":"https://gta6lore.com/de/walkthrough/"},{"@type":"ListItem","position":3,"name":"GTA 6 Geld-Guide: Reich werden in Leonida","url":"https://gta6lore.com/de/money/"},{"@type":"ListItem","position":4,"name":"GTA 6 Trophäen-Guide und 100 %-Checkliste","url":"https://gta6lore.com/de/trophies/"}]},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/de/guides/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://gta6lore.com/de/"},{"@type":"ListItem","position":2,"name":"Anleitungen"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/de/guides/#faq","mainEntity":[{"@type":"Question","name":"Was ist der beste GTA 6-Guide für Anfänger?","acceptedAnswer":{"@type":"Answer","text":"Starte mit dem Einsteiger-Guide. Er konzentriert sich auf leicht verpassbare Entscheidungen im ersten Kapitel: geschützte Ersparnisse, Waffenaufbewahrung, polizeiliche Erkennungsmerkmale und den Punkt vor dem Kapitel-1-Geldübergang."}},{"@type":"Question","name":"Enthält die Lösung auch optionale Missionen?","acceptedAnswer":{"@type":"Answer","text":"Ja. Der Story-Walkthrough listet die 94 Story-Rückblick-Einträge in fünf Kapiteln und zusätzlich optionale Story-Jobs, die in vielen Hauptmissionslisten fehlen."}},{"@type":"Question","name":"Wann sollte ich den Geld-Guide nutzen?","acceptedAnswer":{"@type":"Answer","text":"Nutze den Geld-Guide vor Kapitelwechseln, wenn BuckMe-Einzahlungsziele die Story ausbremsen oder du eine wiederholbare Einnahmeroute statt zufälliger Straßenkriminalität suchst."}},{"@type":"Question","name":"Wie viele Trophäen gibt es?","acceptedAnswer":{"@type":"Answer","text":"Der Trophäen-Guide behandelt alle 55 Offline-Trophäen und die größere Abschluss-Checkliste. Cheats können Trophäenfunktionen in der aktiven Sitzung deaktivieren."}},{"@type":"Question","name":"Sind die Guides spoilerfrei?","acceptedAnswer":{"@type":"Answer","text":"Der Einsteiger-Guide ist als Orientierung für die frühe Spielphase angelegt. Der Missions-Walkthrough enthält notwendigerweise Ziele und Story-Ereignisse; Geld-, Karten- und Trophäenseiten sind besser, wenn du spätere Handlungsdetails vermeiden möchtest."}},{"@type":"Question","name":"Wo finde ich Kartenpositionen aus den Guides?","acceptedAnswer":{"@type":"Answer","text":"Positionsabhängige Seiten verlinken zur interaktiven Karte und gefilterten Kategorien wie Hehlern, Banken, illegalen Operationen, Stick-Ups und Jagdtieren."}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','GTM-NDMCTJ49');
+</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/guides">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides">
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <section class="page-hero hub-hero">
+    <img class="hero-art" width="1024" height="576" src="/assets/story.jpg" alt="Jason und Lucia in einem Nachtclub in Vice City." loading="eager">
+    <div class="container hub-wrap">
+      <div class="crumbs"><a href="/de/">Startseite</a><span>›</span><span>Anleitungen</span></div>
+      <div class="kicker">GTA VI Strategie-Hub</div>
+      <h1>GTA 6 Guides</h1>
+      <p class="lead">Wähle den Weg zu deinem aktuellen Spielstand: die ersten Stunden meistern, Story-Missionen abschließen, zwischen Kapiteln Geld aufbauen oder die Trophäen- und Abschluss-Checkliste abarbeiten. Jeder Guide behält seine eigene URL und verlinkt direkt zu den passenden Karten-Tools.</p>
+      <div class="answer-strip" aria-label="GTA 6 Guides"><a href="/de/beginner-guide/"><b>Neu dabei?</b><span>Starte mit der Checkliste für die ersten Stunden.</span></a><a href="/de/walkthrough/"><b>In einer Mission?</b><span>Öffne die Lösung nach Kapiteln.</span></a><a href="/de/money/"><b>Brauchst du Geld?</b><span>Nutze die Geldroute nach Kapiteln.</span></a><a href="/de/trophies/"><b>Auf 100 %-Jagd?</b><span>Folge der Trophäen-Roadmap.</span></a></div>
+    </div>
+  </section>
+  <div class="container hub-wrap">
+    <section class="hub-grid" aria-label="GTA 6 Guides">
+      <article class="hub-card">
+        <a class="hub-media" href="/de/beginner-guide/" aria-label="GTA 6 Einsteiger-Guide: Was zuerst tun?">
+          <img width="602" height="339" src="/assets/missions/gone-fishing.webp" alt="Jason und Cal auf einem Boot während der Eröffnungssequenz in den Leonida Keys." loading="eager">
+          <span class="hub-num">01</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-cyan">Einsteiger-Guide</span>
+          <h2><a href="/de/beginner-guide/">GTA 6 Einsteiger-Guide: Was zuerst tun?</a></h2>
+          <p>Eine praktische Route durch Key Lento: Einzahlungen, BuckMe und Family Savings, Focus, Polizei-Heat, Charakterwechsel, Reisen, Leonidas Regionen und Verpassbares in Kapitel 1.</p>
+          <div class="hub-meta"><span>Erste Stunden</span><span>Geldgrundlagen</span><span>FAQ</span><a class="hub-cta" href="/de/beginner-guide/">Guide lesen →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/de/walkthrough/" aria-label="Komplettlösung zur GTA 6-Hauptgeschichte">
+          <img width="1024" height="576" src="/assets/story.jpg" alt="Jason und Lucia in einem Nachtclub in Vice City." loading="lazy">
+          <span class="hub-num">02</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-orange">Story-Walkthrough</span>
+          <h2><a href="/de/walkthrough/">Komplettlösung zur GTA 6-Hauptgeschichte</a></h2>
+          <p>Alle 94 Story-Rückblick-Missionen in fünf Kapiteln mit Zielen, Routenhinweisen und optionalen Story-Jobs, die in vielen Listen fehlen.</p>
+          <div class="hub-meta"><span>5 Kapitel</span><span>94 Einträge</span><span>Missionsrouten</span><a class="hub-cta" href="/de/walkthrough/">Missionen öffnen →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/de/money/" aria-label="GTA 6 Geld-Guide: Reich werden in Leonida">
+          <img width="1024" height="576" src="/assets/money.jpg" alt="Yachten in einem Jachthafen von Vice City." loading="lazy">
+          <span class="hub-num">03</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-gold">Geld-Guide</span>
+          <h2><a href="/de/money/">GTA 6 Geld-Guide: Reich werden in Leonida</a></h2>
+          <p>Einnahmewege nach Kapiteln: Hehler, illegale Operationen, Stick-Ups, Fahrzeugaufträge, Bankjobs und spätere Tresor-Schleifen mit sicheren Bargeldbereichen.</p>
+          <div class="hub-meta"><span>Frühes Geld</span><span>Bankjobs</span><span>Tresor-Schleife</span><a class="hub-cta" href="/de/money/">Methoden ansehen →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/de/trophies/" aria-label="GTA 6 Trophäen-Guide und 100 %-Checkliste">
+          <img width="1024" height="576" src="/assets/trophies.jpg" alt="Jason und seine Crew stehen bei Sonnenuntergang neben einem Truck." loading="lazy">
+          <span class="hub-num">04</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-pink">Trophäen-Guide</span>
+          <h2><a href="/de/trophies/">GTA 6 Trophäen-Guide und 100 %-Checkliste</a></h2>
+          <p>Alle 55 Offline-Trophäen, Story-Freischaltungen, verpassbare Ziele, Abschlusskategorien und eine Route zur Platin-Trophäe ohne zweiten Durchlauf.</p>
+          <div class="hub-meta"><span>55 Trophäen</span><span>Checkliste</span><span>Verpassbares</span><a class="hub-cta" href="/de/trophies/">Roadmap ansehen →</a></div>
+        </div>
+      </article>
+    </section>
+    <section class="hub-panel">
+      <h2>Welcher GTA 6-Guide ist der richtige?</h2>
+      <table class="hub-table">
+        <thead><tr><th>Wenn du…</th><th>Dieser Guide</th><th>Was er löst</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Neuer Spielstand</td>
+            <td><a href="/de/beginner-guide/">Einsteiger-Guide</a></td>
+            <td>Erste Route, frühes Banking, Steuerung, Heat, Reisen und Vorbereitung auf Kapitel 1.</td>
+          </tr>
+          <tr>
+            <td>Du hängst an einem Missionsziel</td>
+            <td><a href="/de/walkthrough/">Story-Walkthrough</a></td>
+            <td>Ziele, Rückblicke und optionale Jobs für jede Mission.</td>
+          </tr>
+          <tr>
+            <td>Das Geld wird knapp</td>
+            <td><a href="/de/money/">Geld-Guide</a></td>
+            <td>Kapitelgerechte Einnahmemethoden, Hehler, Raubüberfälle, Fahrzeugarbeit und Banken.</td>
+          </tr>
+          <tr>
+            <td>Trophäen werden aufgeräumt</td>
+            <td><a href="/de/trophies/">Trophäen-Guide</a></td>
+            <td>Trophäenbedingungen, Warnungen vor Verpassbarem und Abschluss-Checklisten.</td>
+          </tr>
+          <tr>
+            <td>Du suchst einen genauen Ort</td>
+            <td><a href="/de/map/">Interaktive Karte</a></td>
+            <td>Filter für Missionen, Hehler, Banken, Waffen, Fahrzeuge, Tiere und Sammlerstücke.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="hub-panel">
+      <h2>Häufige Fragen zu den GTA 6-Anleitungen</h2>
+      <div class="faq-block">
+        <div class="faq-item">
+          <h3>Was ist der beste GTA 6-Guide für Anfänger?</h3>
+          <p>Starte mit dem <a href="/de/beginner-guide/">Einsteiger-Guide</a>. Er konzentriert sich auf leicht verpassbare Entscheidungen im ersten Kapitel: geschützte Ersparnisse, Waffenaufbewahrung, polizeiliche Erkennungsmerkmale und den Punkt vor dem Kapitel-1-Geldübergang.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Enthält die Lösung auch optionale Missionen?</h3>
+          <p>Ja. Der <a href="/de/walkthrough/">Story-Walkthrough</a> listet die 94 Story-Rückblick-Einträge in fünf Kapiteln und zusätzlich optionale Story-Jobs, die in vielen Hauptmissionslisten fehlen.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Wann sollte ich den Geld-Guide nutzen?</h3>
+          <p>Nutze den <a href="/de/money/">Geld-Guide</a> vor Kapitelwechseln, wenn BuckMe-Einzahlungsziele die Story ausbremsen oder du eine wiederholbare Einnahmeroute statt zufälliger Straßenkriminalität suchst.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Wie viele Trophäen gibt es?</h3>
+          <p>Der <a href="/de/trophies/">Trophäen-Guide</a> behandelt alle 55 Offline-Trophäen und die größere Abschluss-Checkliste. Cheats können Trophäenfunktionen in der aktiven Sitzung deaktivieren.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Sind die Guides spoilerfrei?</h3>
+          <p>Der Einsteiger-Guide ist als Orientierung für die frühe Spielphase angelegt. Der Missions-Walkthrough enthält notwendigerweise Ziele und Story-Ereignisse; Geld-, Karten- und Trophäenseiten sind besser, wenn du spätere Handlungsdetails vermeiden möchtest.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Wo finde ich Kartenpositionen aus den Guides?</h3>
+          <p>Positionsabhängige Seiten verlinken zur <a href="/de/map/">interaktiven Karte</a> und gefilterten Kategorien wie <a href="/de/category/fence/">Hehlern</a>, <a href="/de/category/bank/">Banken</a>, <a href="/de/category/gang-operation/">illegalen Operationen</a>, <a href="/de/category/payday-loan/">Stick-Ups</a> und <a href="/de/animals/">Jagdtieren</a>.</p>
+        </div>
+      </div>
+      <p class="hub-note">Inoffizieller Fan-Guide für Grand Theft Auto VI. Nicht mit Rockstar Games oder Take-Two Interactive verbunden, von ihnen unterstützt oder genehmigt. Missionszahlen, Auszahlungen und Mechaniken entsprechen der Launch-Version und können sich durch Updates ändern.</p>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218a"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261217a" defer></script>
+</body>
+</html>

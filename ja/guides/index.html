@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6の攻略ガイドを一か所に集約。序盤の進め方、章別ミッション攻略、章ごとの金稼ぎ、トロフィーと達成チェックリスト。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 攻略ハブ：初心者・ストーリー・金稼ぎ・トロフィー</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/guides/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 攻略ハブ：初心者・ストーリー・金稼ぎ・トロフィー">
+<meta property="og:description" content="GTA 6の攻略ガイドを一か所に集約。序盤の進め方、章別ミッション攻略、章ごとの金稼ぎ、トロフィーと達成チェックリスト。">
+<meta property="og:url" content="https://gta6lore.com/ja/guides/">
+<meta property="og:image" content="https://gta6lore.com/assets/story.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 攻略ハブ：初心者・ストーリー・金稼ぎ・トロフィー">
+<meta name="twitter:description" content="GTA 6の攻略ガイドを一か所に集約。序盤の進め方、章別ミッション攻略、章ごとの金稼ぎ、トロフィーと達成チェックリスト。">
+<meta name="twitter:image" content="https://gta6lore.com/assets/story.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261218a">
+<style>
+  .hub-wrap{max-width:1120px}
+  .hub-hero{padding-bottom:2.1rem}
+  .hub-hero .lead{max-width:780px}
+  .answer-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin:1.55rem 0 .4rem}
+  .answer-strip a{display:block;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:14px;padding:.9rem .95rem;text-decoration:none;color:#d7dbed;transition:.2s}
+  .answer-strip a:hover{border-color:var(--cyan);transform:translateY(-3px);background:rgba(42,216,255,.07)}
+  .answer-strip b{display:block;color:#fff;font-size:.82rem;margin-bottom:.25rem}
+  .answer-strip span{font-size:.74rem;line-height:1.45;color:var(--muted)}
+  .hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin:1.6rem 0 2.6rem}
+  .hub-card{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.018));transition:transform .25s var(--ease),border-color .2s,box-shadow .25s}
+  .hub-card:hover{transform:translateY(-5px);border-color:rgba(42,216,255,.55);box-shadow:0 22px 48px -24px rgba(42,216,255,.35)}
+  .hub-media{position:relative;display:block;aspect-ratio:16/8.2;overflow:hidden}
+  .hub-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
+  .hub-card:hover .hub-media img{transform:scale(1.035)}
+  .hub-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,10,18,.72))}
+  .hub-num{position:absolute;left:1rem;top:.9rem;z-index:2;font-family:var(--font-display);font-size:1.05rem;color:#fff;background:rgba(5,5,12,.62);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:.22rem .62rem}
+  .hub-body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column}
+  .hub-body .tag{align-self:flex-start;margin-bottom:.62rem;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;padding:.25rem .55rem;border-radius:4px}
+  .hub-body .tag-cyan{background:rgba(42,216,255,.14);color:var(--cyan);border:1px solid rgba(42,216,255,.4)}
+  .hub-body .tag-orange{background:rgba(255,138,61,.14);color:#ff9a4d;border:1px solid rgba(255,138,61,.42)}
+  .hub-body .tag-gold{background:rgba(255,210,74,.13);color:var(--gold);border:1px solid rgba(255,210,74,.45)}
+  .hub-body .tag-pink{background:rgba(255,77,166,.14);color:var(--pink);border:1px solid rgba(255,77,166,.4)}
+  .hub-body h2{font-family:var(--font-display);font-weight:400;font-size:1.55rem;line-height:1.08;text-transform:uppercase;margin:0 0 .55rem}
+  .hub-body h2 a{color:#fff;text-decoration:none}
+  .hub-body h2 a:hover{color:var(--cyan)}
+  .hub-body p{font-size:.86rem;line-height:1.72;color:#d0d4e6;margin:0 0 .9rem}
+  .hub-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto}
+  .hub-meta span{border:1px solid var(--line);border-radius:999px;padding:.28rem .58rem;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  .hub-cta{margin-left:auto;color:var(--cyan);font-size:.76rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:.35rem}
+  .hub-panel{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:1.35rem 1.45rem;margin:1.2rem 0}
+  .hub-panel h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.45rem,2.6vw,2rem);text-transform:uppercase;margin:0 0 .8rem}
+  .hub-table{width:100%;border-collapse:collapse;font-size:.84rem}
+  .hub-table th{text-align:left;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);padding:.72rem .8rem;border-bottom:1px solid var(--line-2)}
+  .hub-table td{padding:.82rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.62;color:#d2d6e8}
+  .hub-table tr:last-child td{border-bottom:0}
+  .hub-table td:first-child{color:#fff;font-weight:700}
+  .hub-table a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .hub-table a:hover{color:#fff;border-bottom-color:#fff}
+  .faq-block{display:grid;gap:.72rem;margin-top:1rem}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);padding:1rem 1.12rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.94rem;color:#fff}
+  .faq-item p{margin:0;font-size:.85rem;line-height:1.72;color:#d2d6e8}
+  .faq-item a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .hub-note{font-size:.76rem;line-height:1.65;color:var(--muted-2);margin-top:1.4rem}
+  @media(max-width:860px){.answer-strip{grid-template-columns:repeat(2,1fr)}.hub-grid{grid-template-columns:1fr}}
+  @media(max-width:560px){.answer-strip{grid-template-columns:1fr}.hub-panel{padding:1.1rem .95rem}.hub-table{display:block;overflow-x:auto;white-space:normal}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://gta6lore.com/ja/guides/#page","url":"https://gta6lore.com/ja/guides/","name":"GTA 6 ガイド","description":"GTA 6の攻略ガイドを一か所に集約。序盤の進め方、章別ミッション攻略、章ごとの金稼ぎ、トロフィーと達成チェックリスト。","inLanguage":"ja","isPartOf":{"@id":"https://gta6lore.com/ja/#website"},"breadcrumb":{"@id":"https://gta6lore.com/ja/guides/#breadcrumb"},"mainEntity":{"@id":"https://gta6lore.com/ja/guides/#list"}},{"@type":"ItemList","@id":"https://gta6lore.com/ja/guides/#list","name":"GTA 6 ガイド","itemListElement":[{"@type":"ListItem","position":1,"name":"GTA 6 初心者ガイド：最初にやるべきこと","url":"https://gta6lore.com/ja/beginner-guide/"},{"@type":"ListItem","position":2,"name":"GTA 6 メインストーリー攻略","url":"https://gta6lore.com/ja/walkthrough/"},{"@type":"ListItem","position":3,"name":"GTA 6 マネーガイド：レオナイダで稼ぐ","url":"https://gta6lore.com/ja/money/"},{"@type":"ListItem","position":4,"name":"GTA 6 トロフィー＆100%チェックリスト","url":"https://gta6lore.com/ja/trophies/"}]},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/guides/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/ja/guides/#faq","mainEntity":[{"@type":"Question","name":"初心者が最初に読むべきガイドは？","acceptedAnswer":{"@type":"Answer","text":"まず初心者ガイドを開いてください。第1章で見落としやすい資産保護、武器の保管、警察の識別要素、章をまたぐ資金の扱いを中心に解説しています。"}},{"@type":"Question","name":"任意ミッションも攻略されていますか？","acceptedAnswer":{"@type":"Answer","text":"はい。ストーリー攻略には5章の94件の回想エントリーに加え、多くのメインミッション一覧で省略される任意ストーリージョブも掲載しています。"}},{"@type":"Question","name":"マネーガイドを使うタイミングは？","acceptedAnswer":{"@type":"Answer","text":"章の移行前、BuckMeの入金目標で進行が止まったとき、または再現性のある稼ぎルートが必要なときにマネーガイドを使ってください。"}},{"@type":"Question","name":"トロフィーはいくつありますか？","acceptedAnswer":{"@type":"Answer","text":"トロフィーガイドではオフライントロフィー55個と達成チェックリストを扱います。チートは使用中のセッションでトロフィー機能を無効にする場合があります。"}},{"@type":"Question","name":"ネタバレはありますか？","acceptedAnswer":{"@type":"Answer","text":"初心者ガイドは序盤の操作とシステムに限定しています。ミッション攻略には目標と物語上の出来事が含まれるため、先の展開を避けたい場合はお金、マップ、トロフィーのページを利用してください。"}},{"@type":"Question","name":"マップの場所へのリンクはありますか？","acceptedAnswer":{"@type":"Answer","text":"位置が重要なページからはインタラクティブマップや、買取屋、銀行、違法オペレーション、Stick-Ups、狩猟動物のカテゴリへリンクしています。"}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','GTM-NDMCTJ49');
+</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/guides">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides">
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <section class="page-hero hub-hero">
+    <img class="hero-art" width="1024" height="576" src="/assets/story.jpg" alt="バイスシティのナイトクラブにいるジェイソンとルシア。" loading="eager">
+    <div class="container hub-wrap">
+      <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><span>ガイド</span></div>
+      <div class="kicker">GTA VI ストラテジーハブ</div>
+      <h1>GTA 6 ガイド</h1>
+      <p class="lead">今の進行状況に合うルートを選んでください。最初の数時間、ストーリーミッション、章の合間の金策、トロフィーと100%達成までをまとめています。各ガイドのURLは変更せず、関連するマップカテゴリへ直接リンクしています。</p>
+      <div class="answer-strip" aria-label="GTA 6 ガイド"><a href="/ja/beginner-guide/"><b>初めてプレイする</b><span>序盤のチェックリストから始める。</span></a><a href="/ja/walkthrough/"><b>ミッション中</b><span>章別の攻略を開く。</span></a><a href="/ja/money/"><b>お金が必要</b><span>章別の稼ぎルートを見る。</span></a><a href="/ja/trophies/"><b>100%達成を狙う</b><span>トロフィーロードマップへ。</span></a></div>
+    </div>
+  </section>
+  <div class="container hub-wrap">
+    <section class="hub-grid" aria-label="GTA 6 ガイド">
+      <article class="hub-card">
+        <a class="hub-media" href="/ja/beginner-guide/" aria-label="GTA 6 初心者ガイド：最初にやるべきこと">
+          <img width="602" height="339" src="/assets/missions/gone-fishing.webp" alt="レオナイダ・キーズの冒頭シーンでボートに乗るジェイソンとカル。" loading="eager">
+          <span class="hub-num">01</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-cyan">初心者ガイド</span>
+          <h2><a href="/ja/beginner-guide/">GTA 6 初心者ガイド：最初にやるべきこと</a></h2>
+          <p>キーレントでの実践ルート。入金、BuckMeとFamily Savings、Focus、警察のHeat、キャラクター切り替え、移動、レオナイダの地理、第1章の取り逃しを解説します。</p>
+          <div class="hub-meta"><span>序盤</span><span>お金の基本</span><span>FAQ</span><a class="hub-cta" href="/ja/beginner-guide/">ガイドを読む →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/ja/walkthrough/" aria-label="GTA 6 メインストーリー攻略">
+          <img width="1024" height="576" src="/assets/story.jpg" alt="バイスシティのナイトクラブにいるジェイソンとルシア。" loading="lazy">
+          <span class="hub-num">02</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-orange">ストーリー攻略</span>
+          <h2><a href="/ja/walkthrough/">GTA 6 メインストーリー攻略</a></h2>
+          <p>5章にわたる94件のストーリー回想ミッションを、目標、攻略ルート、多くのリストで省略される任意ストーリージョブまで含めて掲載。</p>
+          <div class="hub-meta"><span>5章</span><span>94エントリー</span><span>ミッションルート</span><a class="hub-cta" href="/ja/walkthrough/">ミッションを開く →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/ja/money/" aria-label="GTA 6 マネーガイド：レオナイダで稼ぐ">
+          <img width="1024" height="576" src="/assets/money.jpg" alt="バイスシティのマリーナに並ぶヨット。" loading="lazy">
+          <span class="hub-num">03</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-gold">金稼ぎガイド</span>
+          <h2><a href="/ja/money/">GTA 6 マネーガイド：レオナイダで稼ぐ</a></h2>
+          <p>密売品の買取、違法オペレーション、Stick-Ups、車両依頼、銀行強盗、後半の金庫ループまで、章ごとの稼ぎ方と安全な所持金目安を紹介。</p>
+          <div class="hub-meta"><span>序盤の金策</span><span>銀行強盗</span><span>金庫ループ</span><a class="hub-cta" href="/ja/money/">方法を見る →</a></div>
+        </div>
+      </article>
+      <article class="hub-card">
+        <a class="hub-media" href="/ja/trophies/" aria-label="GTA 6 トロフィー＆100%チェックリスト">
+          <img width="1024" height="576" src="/assets/trophies.jpg" alt="夕暮れのトラックのそばに立つジェイソンと仲間たち。" loading="lazy">
+          <span class="hub-num">04</span>
+        </a>
+        <div class="hub-body">
+          <span class="tag tag-pink">トロフィーガイド</span>
+          <h2><a href="/ja/trophies/">GTA 6 トロフィー＆100%チェックリスト</a></h2>
+          <p>オフライントロフィー55個、ストーリー解除要素、取り逃しやすい目標、達成カテゴリ、2周目なしでプラチナを目指すルートをまとめています。</p>
+          <div class="hub-meta"><span>55トロフィー</span><span>チェックリスト</span><span>取り逃し</span><a class="hub-cta" href="/ja/trophies/">ロードマップを見る →</a></div>
+        </div>
+      </article>
+    </section>
+    <section class="hub-panel">
+      <h2>どのGTA 6ガイドを開くべきか</h2>
+      <table class="hub-table">
+        <thead><tr><th>こんな状況なら</th><th>開くガイド</th><th>解決できること</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>新しいセーブを始めた</td>
+            <td><a href="/ja/beginner-guide/">初心者ガイド</a></td>
+            <td>序盤ルート、銀行の基本、操作、Heat、移動、第1章の準備。</td>
+          </tr>
+          <tr>
+            <td>ミッション目標で詰まった</td>
+            <td><a href="/ja/walkthrough/">ストーリー攻略</a></td>
+            <td>各ミッションの目標、あらすじ、任意ジョブ。</td>
+          </tr>
+          <tr>
+            <td>所持金が不足している</td>
+            <td><a href="/ja/money/">マネーガイド</a></td>
+            <td>章に合った稼ぎ方、買取、強盗、車両の仕事、銀行。</td>
+          </tr>
+          <tr>
+            <td>トロフィーを回収している</td>
+            <td><a href="/ja/trophies/">トロフィーガイド</a></td>
+            <td>解除条件、取り逃し注意、達成チェックリスト。</td>
+          </tr>
+          <tr>
+            <td>正確な場所を探している</td>
+            <td><a href="/ja/map/">インタラクティブマップ</a></td>
+            <td>ミッション、買取屋、銀行、武器、車両、動物、収集品を絞り込み。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="hub-panel">
+      <h2>GTA 6ガイドに関するよくある質問</h2>
+      <div class="faq-block">
+        <div class="faq-item">
+          <h3>初心者が最初に読むべきガイドは？</h3>
+          <p>まず<a href="/ja/beginner-guide/">初心者ガイド</a>を開いてください。第1章で見落としやすい資産保護、武器の保管、警察の識別要素、章をまたぐ資金の扱いを中心に解説しています。</p>
+        </div>
+        <div class="faq-item">
+          <h3>任意ミッションも攻略されていますか？</h3>
+          <p>はい。<a href="/ja/walkthrough/">ストーリー攻略</a>には5章の94件の回想エントリーに加え、多くのメインミッション一覧で省略される任意ストーリージョブも掲載しています。</p>
+        </div>
+        <div class="faq-item">
+          <h3>マネーガイドを使うタイミングは？</h3>
+          <p>章の移行前、BuckMeの入金目標で進行が止まったとき、または再現性のある稼ぎルートが必要なときに<a href="/ja/money/">マネーガイド</a>を使ってください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>トロフィーはいくつありますか？</h3>
+          <p><a href="/ja/trophies/">トロフィーガイド</a>ではオフライントロフィー55個と達成チェックリストを扱います。チートは使用中のセッションでトロフィー機能を無効にする場合があります。</p>
+        </div>
+        <div class="faq-item">
+          <h3>ネタバレはありますか？</h3>
+          <p>初心者ガイドは序盤の操作とシステムに限定しています。ミッション攻略には目標と物語上の出来事が含まれるため、先の展開を避けたい場合はお金、マップ、トロフィーのページを利用してください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>マップの場所へのリンクはありますか？</h3>
+          <p>位置が重要なページからは<a href="/ja/map/">インタラクティブマップ</a>や、<a href="/ja/category/fence/">買取屋</a>、<a href="/ja/category/bank/">銀行</a>、<a href="/ja/category/gang-operation/">違法オペレーション</a>、<a href="/ja/category/payday-loan/">Stick-Ups</a>、<a href="/ja/animals/">狩猟動物</a>のカテゴリへリンクしています。</p>
+        </div>
+      </div>
+      <p class="hub-note">Grand Theft Auto VIの非公式ファンガイドです。Rockstar GamesおよびTake-Two Interactiveとの提携・承認・支援はありません。ミッション数、報酬、仕様は発売時点のもので、アップデートで変更される可能性があります。</p>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218a"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261217a" defer></script>
+</body>
+</html>

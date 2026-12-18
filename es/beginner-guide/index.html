@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Una ruta práctica para las primeras horas en Key Lento: protege el dinero inicial, entiende BuckMe y Family Savings, aprende Focus y el sistema Heat, desbloquea el cambio de personaje y consigue los objetos que se pueden perder del capítulo 1.">
+<meta name="theme-color" content="#0a0a12">
+<title>Guía de GTA 6 para principiantes: qué hacer primero</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/es/beginner-guide/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Guía de GTA 6 para principiantes: qué hacer primero">
+<meta property="og:description" content="Una ruta práctica para las primeras horas en Key Lento: protege el dinero inicial, entiende BuckMe y Family Savings, aprende Focus y el sistema Heat, desbloquea el cambio de personaje y consigue los objetos que se pueden perder del capítulo 1.">
+<meta property="og:url" content="https://gta6lore.com/es/beginner-guide/">
+<meta property="og:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guía de GTA 6 para principiantes: qué hacer primero">
+<meta name="twitter:description" content="Una ruta práctica para las primeras horas en Key Lento: protege el dinero inicial, entiende BuckMe y Family Savings, aprende Focus y el sistema Heat, desbloquea el cambio de personaje y consigue los objetos que se pueden perder del capítulo 1.">
+<meta name="twitter:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/es/beginner-guide/#article","url":"https://gta6lore.com/es/beginner-guide/","headline":"Guía de GTA 6 para principiantes: qué hacer primero","description":"Una ruta práctica para las primeras horas en Key Lento: protege el dinero inicial, entiende BuckMe y Family Savings, aprende Focus y el sistema Heat, desbloquea el cambio de personaje y consigue los objetos que se pueden perder del capítulo 1.","image":"https://gta6lore.com/assets/missions/gone-fishing.webp","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"es","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/es/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/es/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/es/beginner-guide/"}},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/es/beginner-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://gta6lore.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://gta6lore.com/es/guides/"},{"@type":"ListItem","position":3,"name":"Guía para principiantes"}],"inLanguage":"es"},{"@type":"FAQPage","@id":"https://gta6lore.com/es/beginner-guide/#faq","mainEntity":[{"@type":"Question","name":"¿Qué debo hacer primero en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"Sigue las misiones iniciales hasta que el modo libre y BuckMe estén disponibles, usa el alijo del piso o ATM en lugar de llevar todo el efectivo, vende contrabando temprano a la mejor cerca y recolecta armas con nombre en sitios de pandillas. Luego explora a un ritmo que mantenga listas las municiones y el transporte de escape."}},{"@type":"Question","name":"¿Cuándo se obtiene una cuenta bancaria?","acceptedAnswer":{"@type":"Answer","text":"Durante Buck Me. El juego presenta BuckMe en lugar de un banco tradicional con todos los servicios, y los cajeros automáticos manejan depósitos en efectivo antes de transferirlos a cajas de ahorro."}},{"@type":"Question","name":"¿Pierdes todo el dinero del Capítulo 1?","acceptedAnswer":{"@type":"Answer","text":"Los saldos de la billetera y de las cuentas ordinarias quedan atrapados en la transición de la historia, y el efectivo almacenado en el piso se pierde en el incendio de la casa. Una cantidad fija separada de 5.000 Rainy Day Fund se puede recuperar más tarde de una caja de metal, pero no es un reembolso completo de todo lo depositado antes del incendio."}},{"@type":"Question","name":"¿Debería poner dinero en Family Savings?","acceptedAnswer":{"@type":"Answer","text":"Solo el dinero que deseas bloquear intencionalmente. Family Savings está protegido y desbloquea los beneficios de la cuenta informados, pero no es efectivo corriente retirable. Mantener fondos operativos disponibles para armas, municiones y vehículos."}},{"@type":"Question","name":"¿Cómo cambio entre Jason y Lucia?","acceptedAnswer":{"@type":"Answer","text":"Después de la secuencia Coffee Break del Capítulo 2, mantén presionado el D-pad y presiona R1/RB. La opción no está disponible durante algunas misiones, escenas interiores, estados buscados o cuando el otro personaje está ocupado."}},{"@type":"Question","name":"¿Existen viajes rápidos?","acceptedAnswer":{"@type":"Answer","text":"No existe un sistema de deformación de mapas. Los taxis, los viajes RydeMe, el transporte público y el cambio de personajes son las principales alternativas a la conducción manual."}},{"@type":"Question","name":"¿Cómo uso Focus?","acceptedAnswer":{"@type":"Answer","text":"Presiona L3 y R3 juntos, o haz clic en ambos joysticks. En combate ralentiza la puntería; Fuera del combate destaca botín, pistas, pistas y objetos interactivos."}},{"@type":"Question","name":"¿Cuáles son las mejores armas tempranas?","acceptedAnswer":{"@type":"Answer","text":"Busque variantes con nombre como Kingfishers W-22, Assassin Nipper .38, Smuggler Gorse 425, Crabshack VF5 y Donnie H&L .38. Sus ubicaciones exactas y estadísticas están en el guía de armas."}},{"@type":"Question","name":"¿Cómo pierdo policías más rápido?","acceptedAnswer":{"@type":"Answer","text":"Rompe la línea de visión, abandona el área de búsqueda, cambia de ropa y apariencia, cambia o vuelve a rociar el vehículo y sepárate de tu compañero si la pista del compañero está activa. Destruya las imágenes de CCTV locales antes de abandonar un robo cuando el aviso esté disponible."}},{"@type":"Question","name":"¿Debo usar códigos de trucos como jugador nuevo?","acceptedAnswer":{"@type":"Answer","text":"Evítalos en una partida guardada destinada a trofeos o progresión normal. Los trucos pueden desactivar la funcionalidad de trofeos o guardar para la sesión activa, y muchos códigos tienen sus propios requisitos de desbloqueo. La lista completa está en el GTA 6 guía de trucos."}},{"@type":"Question","name":"¿Dónde puedo encontrar cada ubicación en el mapa?","acceptedAnswer":{"@type":"Answer","text":"Utilice el mapa interactivo para filtros de categorías en vivo, o comience con las capas para principiantes más útiles: cajeros automáticos, vallas, operaciones de pandillas, Stick-Ups, repintados y cazando vida silvestre."}},{"@type":"Question","name":"¿Cuánto tiempo permanece bloqueado el cambio de personaje?","acceptedAnswer":{"@type":"Answer","text":"Se desbloquea durante la secuencia inicial Port Gellhorn del Capítulo 2 después de Breakfast Run y Coffee Break. El tiempo de reproducción exacto depende de la cantidad de contenido opcional del Capítulo 1 que completes."}}],"inLanguage":"es"}]}</script> <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/es/beginner-guide/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+
+  <div class="page-hero">
+    <img class="hero-art" width="602" height="339" src="/assets/missions/gone-fishing.webp" alt="Jason y Cal en un barco en el Leonida Keys" loading="eager">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/es/">Inicio</a><span>›</span><a href="/es/guides/">Guías</a><span>›</span><span>Guía para principiantes</span></div>
+      <div class="kicker">Primeras horas en Leonida</div>
+      <h1>GTA 6 Guía para principiantes</h1>
+      <p class="lead">El capítulo inicial enseña los sistemas de GTA 6 rápidamente, pero no siempre te dice qué decisiones son temporales, qué dinero está protegido o qué armas pueden desaparecer para siempre. Esta guía le brinda una ruta clara para las primeras horas a través de Key Lento, las reglas bancarias importantes antes del reinicio del Capítulo 1, los controles que vale la pena aprender con anticipación y la lista de verificación que debe finalizar antes de abandonar los Cayos.</p>
+      <div class="guide-meta-row">
+        <span class="guide-pill">No hay ruta para spoilers de la historia más allá de la configuración del Capítulo 1</span>
+        <span class="guide-pill">PS5 y Xbox Series X|S</span>
+        <span class="guide-pill">Actualizado en diciembre de 2026</span>
+      </div>
+      <div class="stat-row">
+        <div class="st"><b>$5K</b><small>Primer objetivo de ahorro</small></div>
+        <div class="st"><b>2</b><small>Espacios por tipo de arma</small></div>
+        <div class="st"><b>6</b><small>La policía calienta pistas</small></div>
+        <div class="st"><b>Cap. 2</b><small>Desbloqueo de intercambio de personajes</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="Contenidos de la guía">
+      <b>En esta página</b>
+      <a href="/es/beginner-guide/#first-hour">1. Qué hacer en tu primera hora</a>
+      <a href="/es/beginner-guide/#money">2. Protege tu dinero antes del BuckMe</a>
+      <a href="/es/beginner-guide/#chapter-reset">3. El reinicio del Capítulo 1 y la caja de días lluviosos</a>
+      <a href="/es/beginner-guide/#early-money">4. Ciclo de obtención de ingresos anticipados</a>
+      <a href="/es/beginner-guide/#controls">5. Controles, Focus y combate</a>
+      <a href="/es/beginner-guide/#wanted">6. Nivel de búsqueda y Heat</a>
+      <a href="/es/beginner-guide/#travel">7. Viajes y cambio de personajes</a>
+      <a href="/es/beginner-guide/#map">8. Leonida orientación del mapa</a>
+      <a href="/es/beginner-guide/#missables">9. Lista de verificación de elementos descartables del Capítulo 1</a>
+      <a href="/es/beginner-guide/#faq">10. Preguntas frecuentes para principiantes</a>
+    </nav>
+
+    <section class="guide-section" id="first-hour">
+      <h2>1. Qué hacer en tu primera hora</h2>
+      <p>Si solo quieres la ruta más corta y confiable, sigue la historia principal hasta que el juego haya introducido los bancos, el mapa, las vallas y los primeros trabajos opcionales. GTA 6 no es un juego en el que el comienzo óptimo sea ignorar la historia durante diez horas: varios sistemas, contactos y capas de mapas se desbloquean mediante misiones.</p>
+      <ul class="checklist">
+        <li><b>Finaliza el traspaso temprano en libertad.</b> <a href="/es/mission/gone-fishing/">Gone Fishing</a> es el punto donde las Claves se abren de forma más natural; Úselo para aprender el movimiento, el teléfono y el mapa en lugar de viajar rápidamente a través del tutorial.</li>
+        <li><b>No lleve consigo más efectivo del que pueda permitirse perder.</b> Antes de que abra el banco, deja el exceso de dinero en el piso del dormitorio de Jason cuando pases por la casa segura.</li>
+        <li><b>Botín con Focus.</b> Haz clic en ambos joysticks cuando busques en un campamento, una tienda, un naufragio o una trastienda. Destaca objetos de valor y objetos interactivos que son fáciles de pasar por alto con iluminación normal.</li>
+        <li><b>Vender contrabando a una valla, no del menú.</b> Las drogas, las joyas y los billetes marcados necesitan un comprador. En los Cayos, Donnie es generalmente el mejor contacto temprano para los narcóticos, mientras que diferentes compradores pueden pagar de manera diferente según el tipo de artículo.</li>
+        <li><b>Prioriza las armas permanentes o únicas.</b> Las operaciones de pandillas y los casos ocultos pueden contener variantes con nombre. Una vez recolectadas, las armas únicas quedan registradas permanentemente en su colección y pueden administrarse o recuperarse en los casilleros de armas y en el baúl de su vehículo personal cuando se almacenan allí; todos ellos están registrados en el <a href="/es/weapons">base de datos de armas</a>. Los lanzamientos enemigos normales son menos fiables si te arrestan o la misión termina.</li>
+        <li><b>Mantener una muda de ropa en un vehículo.</b> Una mascarilla antes de un robo y un traje limpio después son dos de las formas más económicas de reducir la identificación policial.</li>
+      </ul>
+      <div class="callout">
+        <b>Mentalidad de principiante:</b> El dinero anticipado es una herramienta para la supervivencia y el progreso, no un contador de puntuación alta. El primer capítulo elimina deliberadamente parte de tu riqueza acumulada, por lo que convertir el excedente de efectivo en armas, municiones y mejoras útiles puede ser más valioso que dejarlo en la cuenta equivocada.
+      </div>
+    </section>
+
+    <section class="guide-section" id="money">
+      <h2>2. Protege tu dinero antes del BuckMe</h2>
+      <p>Antes del <a href="/es/mission/buck-me/">Buck Me</a> misión, Jason no tiene una cuenta bancaria normal. El dinero en efectivo que tiene en su bolsillo se puede perder cuando lo matan o lo arrestan, y el ciclo de pago anticipado también puede retrasarse porque los bienes se dejan en un buzón y se pagan a través del buzón.</p>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="/assets/missions/buck-me.webp" alt="Un gerente de banco sentado detrás de un Fleeca escritorio bancario durante la misión Buck Me" loading="lazy">
+        <figcaption>Buck Me es la misión que presenta la aplicación BuckMe, verificando transferencias y Family Savings.</figcaption>
+      </figure>
+
+      <h3>Los primeros lugares donde puede ubicarse su dinero</h3>
+      <table class="guide-table">
+        <thead><tr><th>Ubicación</th><th>Para qué sirve</th><th>Limitación importante</th></tr></thead>
+        <tbody>
+          <tr><td>Efectivo disponible</td><td>Pequeñas compras, municiones y costes inmediatos.</td><td>Expuestos a muerte y arresto; No cargue con todo su saldo después de una puntuación exitosa.</td></tr>
+          <tr><td>Alijo de tablas del suelo</td><td>Un escondite previo al banco en el dormitorio de Jason.</td><td>Conveniente durante el capítulo inicial, pero no es una cuenta permanente y está ligada a la historia de la casa Key Lento.</td></tr>
+          <tr><td>Pagos al buzón</td><td>Ingresos anticipados antes de que la banca esté activa.</td><td>Los pagos no siempre son instantáneos; recójalos antes de que un corte en la historia cambie el acuerdo de contacto.</td></tr>
+          <tr><td>BuckMe comprobando</td><td>Cuenta normal a la que se accede a través de cajeros automáticos y la aplicación del teléfono.</td><td>Utilice cajeros automáticos para depósitos; no es lo mismo que bloqueado Family Savings.</td></tr>
+          <tr><td>Family Savings</td><td>Una pista de ahorros protegida y no retirable con beneficios de cuenta.</td><td>Una vez que se haya mudado, no debe tratarse como dinero corriente para gastar.</td></tr>
+        </tbody>
+      </table>
+
+      <p>Después de Buck Me, deposite efectivo en la billetera a un ATM. Luego, la aplicación BuckMe puede transferir dinero del registro a Family Savings. Los umbrales de ahorro de lanzamiento informados incluyen beneficios de servicio y límite de cuenta en <b>$5,000</b>, <b>$10,000</b> y <b>$100,000</b>, pero el objetivo inicial importante es el primero <b>$5,000</b> nivel en lugar de volcar cada dólar en una cuenta de la que no puede retirar dinero.</p>
+
+      <div class="callout gold">
+        <b>Family Savings no es una billetera de alto rendimiento.</b> Su valor es protección y recompensas umbral, no liquidez. Mantenga suficiente dinero en cheques o en efectivo para armas, municiones, recuperación de vehículos y costos de misión, y solo mueva dinero a Family Savings cuando comprenda que la transferencia está bloqueada.
+      </div>
+
+      <p>Para conocer la curva de ganancias completa capítulo por capítulo (incluidas las entregas de automóviles Moses, Stick-Ups, joyerías, bancos y el bucle de bóveda posterior), utilice el enlace dedicado <a href="/es/money">GTA 6 guía de dinero</a>. Esta página sólo cubre las decisiones que un nuevo jugador necesita en las primeras horas.</p>
+    </section>
+
+    <section class="guide-section" id="chapter-reset">
+      <h2>3. El reinicio del Capítulo 1 y la caja separada de $5,000</h2>
+      <p>El final del Capítulo 1 es la mayor trampa financiera para los completistas. La secuencia que comienza con <a href="/es/mission/tourist-trap/">Tourist Trap</a> se mueve hacia <a href="/es/mission/home-sweet-home/">Home Sweet Home</a> sin los habituales descansos para moverse libremente, y la casa segura Key Lento queda destruida.</p>
+      <p>El dinero ordinario de la billetera, el saldo corriente y el efectivo que queda en el antiguo fondo del piso no se transfieren simplemente como dinero utilizable para gastos del Capítulo 2. Algunos sistemas de historias y equipos recolectados continúan, pero la casa segura de apertura y su efectivo almacenado son parte de una transición de historia unidireccional.</p>
+
+      <div class="callout red">
+        <b>No confundas el alijo del suelo con el Rainy Day Fund.</b> Un fijo separado <b>$5,000</b> y la colección de fotografías de Jason se pueden recuperar más tarde de una caja de metal en la casa quemada. Ese cuadro es un elemento de recuperación programado; no es garantía de que cada dólar que previamente escondió debajo del piso sobreviviera.
+      </div>
+
+      <p>La casa quemada se encuentra inicialmente dentro de una zona de alta atención policial. Es posible regresar temprano con sigilo o fuerza, pero la mayoría de los jugadores tendrán un viaje más fácil después de que la presión inicial del Capítulo 2/Capítulo 3 sobre esa ubicación disminuya. El dinero no dura poco tiempo, por lo que no hay necesidad de apresurarse a regresar durante la transición temprana más peligrosa.</p>
+      <p>Antes de la fecha límite, gaste el excedente de cheques y dinero de su billetera en actualizaciones permanentes útiles, cobre los pagos pendientes y mueva la cantidad que intencionalmente desea proteger a la ruta de ahorros disponible. No gastes mucho en mejorar el auto de apertura si la historia está a punto de eliminar el acceso a él.</p>
+    </section>
+
+    <section class="guide-section" id="early-money">
+      <h2>4. Un ciclo limpio de ganancias tempranas</h2>
+      <p>No necesitas un exploit en el primer capítulo. El mapa inicial presenta varias fuentes repetibles o únicas que enseñan los sistemas del juego y al mismo tiempo dan suficiente dinero para municiones, armaduras y las primeras armas.</p>
+
+      <h3>Vender drogas y bienes robados al comprador adecuado</h3>
+      <p>vallas compran estupefacientes, joyas y billetes marcados, pero sus tarifas difieren. En el Leonida Keys, Donnie es el contacto temprano de narcóticos más útil después de que su configuración de entrega esté disponible. Al pasar el cursor sobre un marcador de mapa de cerca activo se puede mostrar la preferencia de compra actual cuando lleva la bolsa correspondiente.</p>
+      <p>Utilice el <a href="/es/category/fence/">ubicaciones de vallas</a> en el mapa interactivo, y recuerde que las ventas anticipadas se pueden pagar a través de una caja de seguridad o un buzón de correo en lugar de hacerlo inmediatamente en efectivo.</p>
+
+      <h3>Recuperar medicamentos perdidos después de Buck Me</h3>
+      <p>Una vez que la aplicación de teléfono BuckMe esté disponible, Cal puede indicarle paquetes de drogas dispersos. Los primeros informes ubican varios paquetes alrededor de los Cayos, cada uno con un valor aproximado de <b>$900</b> cuando se vende, con resistencia limitada en los sitios de recogida. Un vehículo todoterreno o un barco son útiles, ya que no todos los lugares están asfaltados.</p>
+
+      <h3>Despejar temprano Operaciones ilegales</h3>
+      <p>Las operaciones controladas por pandillas combinan dinero en efectivo, drogas, cajas fuertes y armas con nombre. Los sitios Kingfishers son especialmente útiles en la región de apertura porque son compactos y pueden producir un arma por la que de otro modo pagarías. Siguelos a través del <a href="/es/category/gang-operation/">capa de mapa de operaciones de pandillas</a> y busca en todos los edificios antes de salir; La caja del arma a menudo se trata como una llave valiosa en lugar de residir en el primer enemigo que derrotas.</p>
+
+      <h3>Prueba Stick-Ups si estás preparado para el calor</h3>
+      <p>Los robos a tiendas se introducen formalmente más adelante, pero el mapa inicial ya contiene tiendas a las que se pueden robar. Un intento básico debe incluir una mascarilla, un vehículo estacionado cerca de una salida, estar atento al empleado y a los clientes y un plan para cambiar de apariencia después. La caja registradora es sólo el pago obvio; Las habitaciones traseras pueden contener cajas fuertes o cajas de seguridad, pero pasar demasiado tiempo les da tiempo a los testigos y a la policía para responder.</p>
+      <p>Ver el <a href="/es/category/payday-loan/">Lugares de atraco</a> si quieres planificar una cadena corta. En el Capítulo 2, <a href="/es/mission/moses/">Moses</a> agrega un circuito de entrega de vehículos de combate inferior <a href="/es/category/vehicle-request-moses/">sus solicitudes de vehículos sin seguimiento</a>.</p>
+
+      <h3>Recoge armas únicas y gratuitas</h3>
+      <p>Varias de las primeras armas con nombres están ocultas en lugar de compradas. Ejemplos ya documentados en el <a href="/es/weapons">base de datos de armas</a> incluye:</p>
+      <table class="guide-table">
+        <thead><tr><th>Arma</th><th>Tipo</th><th>Fuente temprana</th></tr></thead>
+        <tbody>
+          <tr><td>Assassin Nipper .38</td><td>Pistola compacta</td><td>Escondido en la escotilla de un naufragio el Permit Keys, al este de Mile Zero Air Station.</td></tr>
+          <tr><td>Smuggler Gorse 425</td><td>Escopeta rechoncha</td><td>Barco contrabandista abandonado en una pequeña isla al este de Mile Zero Air Station.</td></tr>
+          <tr><td>Kingfishers W-22</td><td>Rifle de caza menor</td><td>Caja de armas en el Fishing Shacks Operaciones ilegales a las Wetman Bay.</td></tr>
+          <tr><td>Crabshack VF5</td><td>Subfusil militar</td><td>Pelican Valley cobertizo para botes del puesto de investigación; el código del teclado local es <b>0212</b>, y en el interior también hay billetes marcados.</td></tr>
+          <tr><td>Donnie H&L .38</td><td>Revólver de doble acción</td><td>En la cajuela del auto de Donnie durante <a href="/es/mission/don-gone/">Don Gone</a>, antes de que el coche sea destruido.</td></tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        Para posiciones exactas en el mapa, comparaciones de estadísticas y pasos de recopilación, abra la entrada correspondiente desde <a href="/es/weapons">página de armas únicas</a>. Las páginas de detalles del arma también se conectan al mapa interactivo cuando existe una ubicación física de recogida.
+      </div>
+    </section>
+
+    <section class="guide-section" id="controls">
+      <h2>5. Controles, Focus y conceptos básicos de combate</h2>
+      <p>GTA 6 cambia suficientes entradas predeterminadas como para que los jugadores veteranos de GTA no deban depender completamente de la memoria muscular. La siguiente tabla cubre el diseño predeterminado del controlador; el esquema Clásico retrocede varias acciones hacia convenciones GTA más antiguas.</p>
+
+      <table class="guide-table">
+        <thead><tr><th>Acción</th><th>Estación de juegos</th><th>Xbox</th></tr></thead>
+        <tbody>
+          <tr><td>Mover</td><td>Joystick izquierdo</td><td>Joystick izquierdo</td></tr>
+          <tr><td>Correr/esprintar</td><td>L3</td><td>Clic con el joystick izquierdo</td></tr>
+          <tr><td>Saltar/escalar</td><td>Cruz</td><td>Un</td></tr>
+          <tr><td>Agacharse</td><td>Círculo</td><td>B</td></tr>
+          <tr><td>Tomar o dejar cobertura</td><td>R1</td><td>BR</td></tr>
+          <tr><td>Apuntar/interactuar con una persona</td><td>Mantenga presionado L2</td><td>Mantenga presionado LT</td></tr>
+          <tr><td>Fuego</td><td>R2</td><td>RT</td></tr>
+          <tr><td>Cuerpo a cuerpo</td><td>Cuadrado</td><td>X</td></tr>
+          <tr><td>Interactuar con objetos o vehículos</td><td>Triángulo</td><td>Sí</td></tr>
+          <tr><td>Abrir carga llevada</td><td>Mantenga presionado L1</td><td>Mantenga presionado LB</td></tr>
+          <tr><td>Focus</td><td>L3 + R3</td><td>Ambos clics del joystick</td></tr>
+          <tr><td>Teléfono</td><td>D-pad arriba</td><td>D-pad arriba</td></tr>
+          <tr><td>Escáner de vehículos WAiNK</td><td>Mantenga el mando direccional hacia arriba</td><td>Mantenga el mando direccional hacia arriba</td></tr>
+          <tr><td>Menú de socios</td><td>Mantenga presionado el D-pad hacia la derecha</td><td>Mantenga presionado el D-pad hacia la derecha</td></tr>
+          <tr><td>Navegación rápida</td><td>Mantenga presionado el control D</td><td>Mantenga presionado el control D</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Focus es una herramienta de combate y exploración.</h3>
+      <p>Con el arma desenvainada, Focus ralentiza la pelea y facilita la selección del objetivo. Fuera del combate, no consume el medidor de combate de la misma manera y puede revelar dinero en efectivo, pistas, huellas, objetos utilizables, contenido del baúl y estados de las puertas. Si no puedes encontrar un código de seguridad, una trampilla oculta o un objeto coleccionable durante un trabajo opcional, activa Focus antes de buscar en cada habitación manualmente.</p>
+
+      <h3>Lleva una pequeña carga encima</h3>
+      <p>Jason y Lucia no llevan todo el arsenal a la vez. Las reglas de transporte de lanzamiento permiten un conjunto limitado de armas largas y de mano, con armas adicionales almacenadas en el baúl del vehículo o en el casillero de Ammu-Nation. Antes de una misión, decide si necesitas un arma silenciosa, un arma larga para cubrirte, explosivos o armadura; regresar a un baúl en medio de una fuga policial no siempre es práctico.</p>
+      <p>Los disparos en brazos o piernas pueden incapacitar en lugar de matar, lo cual es útil cuando una misión requiere moderación o cuando quieres evitar que un encuentro se agrave. También se portan armas largas visiblemente, por lo que blandir una en público cambia la forma en que responden los civiles y la policía.</p>
+
+      <h3>Las configuraciones son personales, pero verifíquelas primero</h3>
+      <ul>
+        <li><b>Modo de orientación:</b> Lock-On brinda el movimiento más fuerte, Partial brinda una asistencia más ligera y Free Aim elimina el comportamiento de bloqueo. Los nuevos jugadores pueden comenzar con Lock-On o asistencia alta y reducirla más tarde.</li>
+        <li><b>Fuerza de asistencia de puntería:</b> si la puntería parcial o libre se siente inestable, aumente la fuerza de asistencia en lugar de cambiar inmediatamente cada control deslizante de sensibilidad.</li>
+        <li><b>Configuración de movimiento:</b> si el movimiento completo del joystick aún se siente lento, inspecciona las opciones de velocidad de movimiento en Juego en lugar de asumir que el sprint está interrumpido.</li>
+        <li><b>Stick zonas muertas:</b> bájelos gradualmente hasta que la entrada se sienta receptiva, pero deténgase si la cámara o la retícula se desvían en un controlador más antiguo.</li>
+        <li><b>Esquema de control:</b> GTA 5 veteranos pueden probar Classic, pero aprenden las entradas actuales del vehículo y del compañero en lugar de asumir que se conservaron todos los botones.</li>
+      </ul>
+
+      <h3>Estadísticas y recuperación</h3>
+      <p>La fuerza y la salud mejoran mediante ejercicios como el levantamiento de pesas, mientras que el cardio y la resistencia mejoran mediante la carrera, el ciclismo, la natación y esfuerzos similares. Focus mejora mediante el uso repetido y actividades tranquilas asociadas. Comer, dormir y ducharse puede proporcionar bonificaciones de estado temporales, por lo que una rutina de refugio antes de una misión larga es más útil que cosmética.</p>
+    </section>
+
+    <section class="guide-section" id="wanted">
+      <h2>6. Nivel de búsqueda y Heat: lee los íconos debajo de las estrellas</h2>
+      <p>GTA 6 la policía responde al delito denunciado, no simplemente al acto en sí. Un robo en una zona aislada, sin testigos ni cámaras, puede desarrollarse de manera diferente a uno en el que un cliente llama inmediatamente a los servicios de emergencia. Después de la persecución, los Heat residuales pueden permanecer en el área, lo que significa que regresar con la misma ropa o vehículo puede reiniciar la búsqueda.</p>
+
+      <table class="guide-table">
+        <thead><tr><th>Heat pista</th><th>Lo que sabe la policía</th><th>Cómo reducirlo</th></tr></thead>
+        <tbody>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/appearance.png" width="32" height="32" alt="" loading="lazy"><span>Cara / apariencia</span></span></td><td>Una descripción física o conjunto de accesorios.</td><td>Usar mascarilla antes del delito; luego quítelo, cámbiese de sombrero o gafas, o cambie de peinado.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/outfit.png" width="32" height="32" alt="" loading="lazy"><span>Traje</span></span></td><td>La ropa exacta que se usó durante el incidente.</td><td>Póngase un equipo de repuesto, idealmente guardado en el maletero del vehículo antes del trabajo.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/vehicle.png" width="32" height="32" alt="" loading="lazy"><span>Vehículo</span></span></td><td>El coche, la bicicleta o la embarcación se escaparon.</td><td>Cambiar de vehículo, utilizar un servicio de repintado o abandonar el vehículo conocido; Los rastreadores pueden continuar transmitiendo en algunos automóviles.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/cctv.png" width="32" height="32" alt="" loading="lazy"><span>CCTV</span></span></td><td>Imágenes de una cámara local o un registro conectado a la nube.</td><td>Destruir imágenes del sitio cuando se le solicite; Las imágenes en la nube generalmente no se pueden borrar una vez que se activa la alarma.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/weapon.png" width="32" height="32" alt="" loading="lazy"><span>Arma visible</span></span></td><td>El tipo de arma mostrada durante la fuga.</td><td>Funda para armas ocultas; guarde las armas largas en un baúl en lugar de llevarlas abiertamente.</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/partner.png" width="32" height="32" alt="" loading="lazy"><span>Socio</span></span></td><td>Que Jason y Lucia actuaron juntos.</td><td>Sepárate o usa comandos de compañeros cuando el juego lo permita, dividiendo la atención de la policía.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout green">
+        <b>Una práctica lista de verificación previa al robo:</b> mascarilla puesta, ropa de repuesto en el maletero, ruta de salida elegida, vehículo posicionado, teléfono o mapa revisado en busca de cámaras y trastiendas. Luego, primero rompa la línea de visión, luego cambie de identidad y evite regresar directamente a la zona roja Heat.
+      </div>
+      <p>Para la planificación de mapas, el <a href="/es/map">mapa interactivo</a> se puede filtrar por categorías de robo, valla, ATM, vehículo y servicio para que no tengas que adivinar dónde debería estar la siguiente ruta de repintado, depósito o escape.</p>
+    </section>
+
+    <section class="guide-section" id="travel">
+      <h2>7. Viajes, taxis y cambio de personaje</h2>
+      <p>No existe una deformación de mapa de la vieja escuela que mueve instantáneamente Jason a través de Leonida. Tus opciones principales son conducir, barcos, aviones más adelante en el juego, transporte público, servicios de viaje y cambio de personaje una vez que se desbloquea.</p>
+      <ul>
+        <li><b>RydeMe y taxis:</b> marque un destino y viaje en lugar de conducir manualmente. Una opción de omisión puede acelerar el viaje, pero puede agregar un cargo además de la tarifa medida, así que lea el mensaje de confirmación.</li>
+        <li><b>Buscarros y trenes:</b> útil dentro de regiones más densas y a lo largo de líneas establecidas, aunque menos flexible para Cayos remotos u objetivos pantanosos.</li>
+        <li><b>Vehículos personales:</b> mejor para cadenas de robo porque el baúl puede contener trajes, armas y bolsas de botín.</li>
+        <li><b>Cambio de personaje:</b> suele ser la forma más rápida de moverse entre protagonistas separados una vez que está disponible, pero está controlado por la historia y se puede desactivar durante las misiones, en interiores o mientras un compañero está ocupado.</li>
+      </ul>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="/assets/missions/coffee-break.webp" alt="Mapa de Lucia de las primeras actividades de Port Gellhorn en la mesa de un motel" loading="lazy">
+        <figcaption>Coffee Break en el Capítulo 2 es seguido por el tutorial de cambio de personaje y compañero de movimiento libre.</figcaption>
+      </figure>
+
+      <h3>Cuando se desbloquea el cambio de Jason y Lucia</h3>
+      <p>La mayor parte del Capítulo 1 está dirigido por Jason, con secuencias escritas por Lucia. El cambio gratuito llega en el Capítulo 2 después de la <a href="/es/mission/breakfast-run/">Breakfast Run</a> secuencia y lo siguiente <a href="/es/mission/coffee-break/">Coffee Break</a> configuración en Starlet Motel. Una vez que aparezca el mensaje, mantén presionado el D-pad y presiona <b>R1</b> en PlayStation o <b>BR</b> en Xbox.</p>
+      <p>Si un retrato está atenuado, verifica si estás dentro de una interacción de casa segura, si te buscan, en una misión en solitario o esperando la llamada programada del otro personaje. Jason y Lucia también tienen armas, estadísticas y perfiles criminales separados; La capa de ahorro compartida no debe confundirse con la carga personal de cada personaje.</p>
+    </section>
+
+    <section class="guide-section" id="map">
+      <h2>8. Leonida orientación: cinco condados, seis regiones destacadas</h2>
+      <p>GTA 6 utiliza dos etiquetas geográficas superpuestas. Las regiones promocionales oficiales no son idénticas a los cinco condados que se muestran en el mapa del juego, por lo que una misión puede decir que estás en una región con nombre y en un condado más grande.</p>
+      <div class="callout">
+        <b>Verificación de ubicación de apertura:</b> el primer capítulo está ambientado en <b>Key Lento</b> en el <b>Leonida Keys</b>, no en una ciudad separada del juego llamada Key West. La cadena de islas es el análogo de los Cayos de Florida; El nombre de Key Lento y la presentación de las teclas superiores evocan principalmente a Key Largo, mientras que el Mile Zero Air Station occidental hace referencia al aeródromo naval Key West y al marcador Milla Cero de US 1.
+      </div>
+      <table class="guide-table">
+        <thead><tr><th>Condado</th><th>Áreas principales</th><th>Relevancia para nuevos jugadores</th></tr></thead>
+        <tbody>
+          <tr><td>Mariana County</td><td>Leonida Keys, Key Lento, Grassrivers, Watson Bay, Pelican Valley</td><td>Región de inicio del Capítulo 1: vallas tempranas, viajes en barco, pantanos, drogas perdidas y primeras operaciones de pandillas.</td></tr>
+          <tr><td>Kelly County</td><td>Port Gellhorn, Ambrosia, Agua de ranas, Draper Island</td><td>Centro del Capítulo 2: Moses, cadenas de atraco, trabajos de vehículos y operaciones ilegales más densas.</td></tr>
+          <tr><td>Vice-Dale County</td><td>Vice City, Vice Beach, Pequeña Cuba, el aeropuerto, Hamlet y el puerto</td><td>Posteriormente empleos urbanos, joyerías, bancos, vendedores y servicios finales.</td></tr>
+          <tr><td>Leonard County</td><td>Waning Sands, Belville, Lago Leonida</td><td>Se llega a la costa noreste y a la región de los lagos a medida que se expande la historia.</td></tr>
+          <tr><td>Lummox County</td><td>Mount Kalaga, Grayson, Millport y desierto del norte</td><td>Caza, senderos todoterreno, actividades remotas y coleccionables del norte.</td></tr>
+        </tbody>
+      </table>
+      <p>Para una ruta visual, utilice el <a href="/es/map">mapa Leonida interactivo</a> o navegar por el <a href="/es/category/city-town/">capa de asentamiento</a>. Si busca vida silvestre en lugar de tiendas, el <a href="/es/animals">guía de animales</a> vincula especies de caza y datos de mapas de calor con ubicaciones de mapas.</p>
+    </section>
+
+    <section class="guide-section" id="missables">
+      <h2>9. Lista de verificación de límites y faltas de cumplimiento del Capítulo 1</h2>
+      <p>El hábito más seguro es tratar <a href="/es/mission/tourist-trap/">Tourist Trap</a> como advertencia final de movimiento libre. Las misiones a su alrededor forman una historia más ajustada, y volver a la limpieza normal de Keys después no es lo mismo que terminar los cabos sueltos de antemano.</p>
+
+      <h3>Antes de la ejecución final del Capítulo 1</h3>
+      <ul class="checklist">
+        <li><b>Recoge el dinero pendiente de la cerca y del buzón.</b> No deje un envío pagado en una casilla o buzón de correo si la función de la historia del contacto está a punto de cerrarse.</li>
+        <li><b>Utilice o proteja el exceso de efectivo.</b> Mover los ahorros previstos a través de BuckMe/Family Savings después de que se desbloquee la cuenta; Gasta el resto en municiones, armaduras y armas que conservarás.</li>
+        <li><b>Recoge armas de baúl.</b> El H&amp;L .38 de Donnie durante Don Gone es un claro ejemplo: abrir el maletero antes de que el coche quede destruido.</li>
+        <li><b>Acabados disponibles Operaciones ilegales y recogidas de armas ocultas.</b> Los estuches de armas con nombre son más valiosos que el efectivo genérico porque son entradas de colección permanente.</li>
+        <li><b>Verifique los elementos específicos de la misión.</b> Algunos recuerdos, ropa y obsequios opcionales están vinculados a misiones específicas o opciones de diálogo; consultar lo pertinente <a href="/es/walkthrough">recorrido por la misión</a> si un trofeo o un objeto de finalización te importa.</li>
+        <li><b>Cree un guardado manual independiente.</b> Manténgalo distinto de los guardados automáticos antes del corte si desea volver al estado previo al restablecimiento.</li>
+      </ul>
+
+      <div class="callout gold">
+        <b>No entre en pánico si pierde el efectivo de la casa quemada inmediatamente.</b> El Rainy Day Fund fijo sigue estando disponible más tarde, pero la presencia policial hace que un regreso anticipado sea innecesariamente arriesgado. No ocurre lo mismo con las armas con misión bloqueada o las transacciones de vallas pendientes, que deben manejarse antes de su corte.
+      </div>
+
+      <h3>Qué priorizar después del cambio a Port Gellhorn</h3>
+      <ol>
+        <li>Sigue las misiones del Capítulo 2 Lucia/Jason hasta que se introduzcan por completo los trabajos de vehículos, los robos y el cambio de pareja.</li>
+        <li>Crea un circuito de efectivo repetible en lugar de perseguir todos los íconos del mapa a la vez: las operaciones de pandillas, las entregas Stick-Ups y Moses sirven para diferentes estados de ánimo y niveles de riesgo.</li>
+        <li>Mejora el equipamiento que realmente utilizas y guarda ropa de repuesto en el maletero de un vehículo.</li>
+        <li>Abre los filtros del mapa para <a href="/es/category/atm/">cajeros automáticos</a>, <a href="/es/category/pay-n-spray/">repintados</a>, <a href="/es/category/garage/">garajes</a> y <a href="/es/category/weapons/">tiendas de armas</a> para que las rutas de escape se planifiquen antes de que comience un nivel buscado.</li>
+        <li>Utilice el <a href="/es/trophies">lista de verificación de finalización y trofeos</a> solo después de que la ruta principal de la historia esté clara; Muchos objetos coleccionables son más fáciles de limpiar con movilidad posterior y acceso a mapas.</li>
+      </ol>
+    </section>
+
+    <section class="guide-section" id="faq">
+      <h2>10. GTA 6 Preguntas frecuentes para principiantes</h2>
+      <div class="faq-block">
+        <div class="faq-item">
+          <h3>¿Qué debo hacer primero en GTA 6?</h3>
+          <p>Sigue las misiones iniciales hasta que el modo libre y BuckMe estén disponibles, usa el alijo del piso o ATM en lugar de llevar todo el efectivo, vende contrabando temprano a la mejor cerca y recolecta armas con nombre en sitios de pandillas. Luego explora a un ritmo que mantenga listas las municiones y el transporte de escape.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cuándo se obtiene una cuenta bancaria?</h3>
+          <p>Durante <a href="/es/mission/buck-me/">Buck Me</a>. El juego presenta BuckMe en lugar de un banco tradicional con todos los servicios, y los cajeros automáticos manejan depósitos en efectivo antes de transferirlos a cajas de ahorro.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Pierdes todo el dinero del Capítulo 1?</h3>
+          <p>Los saldos de la billetera y de las cuentas ordinarias quedan atrapados en la transición de la historia, y el efectivo almacenado en el piso se pierde en el incendio de la casa. Una cantidad fija separada de 5.000 Rainy Day Fund se puede recuperar más tarde de una caja de metal, pero no es un reembolso completo de todo lo depositado antes del incendio.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Debería poner dinero en Family Savings?</h3>
+          <p>Solo el dinero que deseas bloquear intencionalmente. Family Savings está protegido y desbloquea los beneficios de la cuenta informados, pero no es efectivo corriente retirable. Mantener fondos operativos disponibles para armas, municiones y vehículos.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cómo cambio entre Jason y Lucia?</h3>
+          <p>Después de la secuencia Coffee Break del Capítulo 2, mantén presionado el D-pad y presiona R1/RB. La opción no está disponible durante algunas misiones, escenas interiores, estados buscados o cuando el otro personaje está ocupado.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Existen viajes rápidos?</h3>
+          <p>No existe un sistema de deformación de mapas. Los taxis, los viajes RydeMe, el transporte público y el cambio de personajes son las principales alternativas a la conducción manual.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cómo uso Focus?</h3>
+          <p>Presiona L3 y R3 juntos, o haz clic en ambos joysticks. En combate ralentiza la puntería; Fuera del combate destaca botín, pistas, pistas y objetos interactivos.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cuáles son las mejores armas tempranas?</h3>
+          <p>Busque variantes con nombre como Kingfishers W-22, Assassin Nipper .38, Smuggler Gorse 425, Crabshack VF5 y Donnie H&amp;L .38. Sus ubicaciones exactas y estadísticas están en el <a href="/es/weapons">guía de armas</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cómo pierdo policías más rápido?</h3>
+          <p>Rompe la línea de visión, abandona el área de búsqueda, cambia de ropa y apariencia, cambia o vuelve a rociar el vehículo y sepárate de tu compañero si la pista del compañero está activa. Destruya las imágenes de CCTV locales antes de abandonar un robo cuando el aviso esté disponible.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Debo usar códigos de trucos como jugador nuevo?</h3>
+          <p>Evítalos en una partida guardada destinada a trofeos o progresión normal. Los trucos pueden desactivar la funcionalidad de trofeos o guardar para la sesión activa, y muchos códigos tienen sus propios requisitos de desbloqueo. La lista completa está en el <a href="/es/cheats">GTA 6 guía de trucos</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Dónde puedo encontrar cada ubicación en el mapa?</h3>
+          <p>Utilice el <a href="/es/map">mapa interactivo</a> para filtros de categorías en vivo, o comience con las capas para principiantes más útiles: <a href="/es/category/atm/">cajeros automáticos</a>, <a href="/es/category/fence/">vallas</a>, <a href="/es/category/gang-operation/">operaciones de pandillas</a>, <a href="/es/category/payday-loan/">Stick-Ups</a>, <a href="/es/category/pay-n-spray/">repintados</a> y <a href="/es/animals">cazando vida silvestre</a>.</p>
+        </div>
+        <div class="faq-item">
+          <h3>¿Cuánto tiempo permanece bloqueado el cambio de personaje?</h3>
+          <p>Se desbloquea durante la secuencia inicial Port Gellhorn del Capítulo 2 después de Breakfast Run y Coffee Break. El tiempo de reproducción exacto depende de la cantidad de contenido opcional del Capítulo 1 que completes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>Sigue explorando</h2>
+      <p>Esta ruta para principiantes es una capa de orientación, no el final de la base de datos. Una vez que llegue a Port Gellhorn, las siguientes páginas más útiles son las <a href="/es/money">guía de fases del dinero</a>, el <a href="/es/walkthrough">recorrido por la misión</a>, el <a href="/es/map">mapa interactivo</a>, el <a href="/es/garage">base de datos de vehículos</a>, el <a href="/es/animals">guía de vida silvestre</a> y el <a href="/es/trophies">lista de verificación de finalización</a>.</p>
+      <div class="callout">
+        <b>Acerca de la precisión:</b> GTA 6 se lanzó el 19 de noviembre de 2026 para PlayStation 5 y Xbox Series X|S. La mecánica, el orden de las misiones, las armas nombradas y las categorías de mapas de esta página se compararon con la versión de lanzamiento y las bases de datos locales de misiones, armas y mapas de este sitio. Los umbrales de pagos y ahorros se pueden ajustar mediante parches; Guía de fans no oficial, no afiliada a Rockstar Games.
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script> <script>PageShell.mount('Guides');</script> <script src="/assets/search.js?v=20261217a" defer></script>
+<!-- i18n:dicts -->
+<script src="/es/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

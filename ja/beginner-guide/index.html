@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6の序盤で迷わないための実践ガイド。キーレントでの最初の行動、BuckMeと家族貯蓄、第1章の資金リセット、フォーカスとHeat、移動、キャラクター切り替え、取り逃しやすい要素までを解説します。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 初心者ガイド：レオナイダで最初にやるべきこと</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/beginner-guide/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 初心者ガイド：レオナイダで最初にやるべきこと">
+<meta property="og:description" content="キーレントでの最初の数時間を整理。資金を守る方法、BuckMeとFamily Savingsの注意点、手配Heatの対処、序盤の武器と第1章のチェックリストをまとめました。">
+<meta property="og:url" content="https://gta6lore.com/ja/beginner-guide/">
+<meta property="og:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 初心者ガイド：レオナイダで最初にやるべきこと">
+<meta name="twitter:description" content="序盤のお金、操作、手配、移動、第1章の取り逃しを短時間で理解するための初心者向けルート。">
+<meta name="twitter:image" content="https://gta6lore.com/assets/missions/gone-fishing.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/ja/beginner-guide/#article","url":"https://gta6lore.com/ja/beginner-guide/","headline":"GTA 6 初心者ガイド：レオナイダで最初にやるべきこと","description":"GTA 6の序盤で迷わないための実践ガイド。キーレントでの最初の行動、BuckMeと家族貯蓄、第1章の資金リセット、フォーカスとHeat、移動、キャラクター切り替え、取り逃しやすい要素までを解説します。","image":"https://gta6lore.com/assets/missions/gone-fishing.webp","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"ja","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/ja/beginner-guide/"}},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/beginner-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://gta6lore.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"初心者ガイド"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/ja/beginner-guide/#faq","mainEntity":[{"@type":"Question","name":"GTA 6で最初に何をすべきですか？","acceptedAnswer":{"@type":"Answer","text":"自由行動とBuckMeが利用可能になるまで序盤ミッションを進め、現金を床の隠し場所やATMに預け、密輸品をフェンスに売り、ギャング拠点で名前付き武器を集めます。その後、弾薬と脱出用の移動手段を確保して探索しましょう。"}},{"@type":"Question","name":"銀行口座はいつ取得できますか？","acceptedAnswer":{"@type":"Answer","text":"『バック・ミー』のミッション中にBuckMeが紹介されます。ATMで現金を預け、BuckMeアプリからFamily Savingsへ送金できるようになります。"}},{"@type":"Question","name":"第1章のお金はすべて失いますか？","acceptedAnswer":{"@type":"Answer","text":"財布の現金と通常口座の残高は物語の移行で区切られ、床に隠した現金は家の火事で失われます。別枠の固定5,000ドルのRainy Day Fundを後で金属製の箱から回収できますが、隠した全額が戻るわけではありません。"}},{"@type":"Question","name":"Family Savingsからお金を引き出せますか？","acceptedAnswer":{"@type":"Answer","text":"Family Savingsは保護された貯蓄枠で、すぐに使える通常の生活資金として引き出せるとは限りません。意図的にロックしてよい金額だけを送金し、武器や弾薬用の資金は別に残してください。"}},{"@type":"Question","name":"ジェイソンとルシアの切り替えはいつ解放されますか？","acceptedAnswer":{"@type":"Answer","text":"第2章の『ブレックファスト ラン』と『コーヒーブレイク』の後です。方向キー右を長押しし、PlayStationではR1、XboxではRBを押します。"}},{"@type":"Question","name":"GTA 6にファストトラベルはありますか？","acceptedAnswer":{"@type":"Answer","text":"マップワープはありません。タクシー、RydeMe、公共交通機関、キャラクター切り替えが主な代替手段です。タクシーのスキップでは追加料金が発生する場合があります。"}},{"@type":"Question","name":"フォーカスはどう使いますか？","acceptedAnswer":{"@type":"Answer","text":"L3とR3を同時に押すか、両スティックを押し込みます。戦闘中は動きが遅くなり、戦闘外では戦利品、手がかり、足跡、操作可能な物が強調されます。"}},{"@type":"Question","name":"初心者はチートを使うべきですか？","acceptedAnswer":{"@type":"Answer","text":"トロフィーや通常進行を目的としたセーブでは避けてください。チートはそのセッションのトロフィーやセーブ機能を無効にする場合があり、多くのコードには解放条件もあります。"}}]}]}</script> <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script> <script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());
+gtag('config','GTM-NDMCTJ49');
+</script> <script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/beginner-guide/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+
+<main id="mainContent">
+  <div class="page-hero">
+    <img class="hero-art" width="602" height="339" src="/assets/missions/gone-fishing.webp" alt="レオナイダ・キーズでボートに乗るジェイソンとカル" loading="eager">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/guides/">ガイド</a><span>›</span><span>初心者ガイド</span></div>
+      <div class="kicker">レオナイダでの最初の数時間</div>
+      <h1>GTA 6 初心者ガイド</h1>
+      <p class="lead">オープニングの第1章は、GTA 6のシステムを次々と紹介します。ただし、どの選択が一時的なもので、どのお金が守られ、どの武器が二度と手に入らなくなるのかまでは教えてくれません。このガイドでは、キーレントでの最初の回り方、第1章のリセット前に理解しておきたい銀行の仕組み、早めに覚えたい操作、そしてキーズを離れる前に終わらせておきたいチェックリストをまとめています。</p>
+      <div class="guide-meta-row">
+        <span class="guide-pill">第1章の導入範囲を超える物語のネタバレなし</span>
+        <span class="guide-pill">PS5 &amp; Xbox Series X|S</span>
+        <span class="guide-pill">2026年12月更新</span>
+      </div>
+      <div class="stat-row">
+        <div class="st"><b>$5K</b><small>最初の貯蓄目標</small></div>
+        <div class="st"><b>2</b><small>武器種ごとの携行スロット</small></div>
+        <div class="st"><b>6</b><small>Heatの手がかり</small></div>
+        <div class="st"><b>第2章</b><small>キャラクター切り替え解放</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="ガイド目次">
+      <b>このページの内容</b>
+      <a href="/ja/beginner-guide/#first-hour">1. 最初の1時間にやるべきこと</a>
+      <a href="/ja/beginner-guide/#money">2. BuckMe解放までにお金を守る</a>
+      <a href="/ja/beginner-guide/#chapter-reset">3. 第1章のリセットと別枠の箱</a>
+      <a href="/ja/beginner-guide/#early-money">4. 序盤の金策ループ</a>
+      <a href="/ja/beginner-guide/#controls">5. 操作、フォーカス、戦闘の基本</a>
+      <a href="/ja/beginner-guide/#wanted">6. 手配レベルとHeatのアイコン</a>
+      <a href="/ja/beginner-guide/#travel">7. 移動とキャラクター切り替え</a>
+      <a href="/ja/beginner-guide/#map">8. レオナイダの地理をつかむ</a>
+      <a href="/ja/beginner-guide/#missables">9. 第1章の取り逃しチェックリスト</a>
+      <a href="/ja/beginner-guide/#faq">10. 初心者FAQ</a>
+    </nav>
+
+    <section class="guide-section" id="first-hour">
+      <h2>1. 最初の1時間にやるべきこと</h2>
+      <p>最短で確実に進めたいなら、銀行、マップ、フェンス（故買屋）、最初の任意の仕事が紹介されるまでメインストーリーを追うのがおすすめです。GTA 6では、物語を無視して10時間自由行動するのが必ずしも最適なわけではありません。多くのシステム、連絡先、マップレイヤーはミッションによって解放されます。</p>
+      <ul class="checklist">
+        <li><b>序盤の自由行動への引き継ぎを終わらせる。</b><a href="/ja/mission/gone-fishing/">『ゴーン・フィッシング』</a>は、キーズの移動が自然に開けてくる区間です。チュートリアルをファストトラベルで飛ばすのではなく、移動、スマートフォン、マップの操作を覚える時間として使いましょう。</li>
+        <li><b>失ってもよい額だけを持ち歩く。</b>銀行が使えるようになるまで、セーフハウスを通りかかったときに余った現金をジェイソンの寝室の床の隠し場所に入れておきます。</li>
+        <li><b>フォーカスで戦利品を探す。</b>キャンプ、店舗、難破船、奥の部屋を調べるときは左右のスティックを押し込みましょう。通常の照明では見逃しやすい貴重品や操作可能な物が強調表示されます。</li>
+        <li><b>密輸品はメニューではなくフェンスに売る。</b>ドラッグ、宝石、マーク付き紙幣には専用の買い手が必要です。キーズでは、ドニーが序盤のドラッグ売却先として使いやすく、品目ごとに買取価格は異なります。</li>
+        <li><b>永続登録されるユニーク武器を優先する。</b>ギャングの違法拠点や隠しケースには、名前付きの武器が入っていることがあります。一度入手したユニーク武器はコレクションに永続登録され、武器ロッカーや、トランクに入れた場合は個人車両のトランクから管理・回収できます。すべて<a href="/ja/weapons/">武器データベース</a>に記録されています。敵が落とす通常武器は、逮捕やミッション終了後に残るとは限りません。</li>
+        <li><b>着替えを車に用意する。</b>強盗前のマスクと、犯行後のきれいな服装は、警察による特定を抑える安価で有効な方法です。</li>
+      </ul>
+      <div class="callout">
+        <b>序盤の心構え：</b>初期資金はハイスコアの得点ではなく、生存と進行のための道具です。第1章では蓄えた資産の一部が意図的にリセットされるため、余剰現金を武器、弾薬、役立つアップグレードに変えておく方が、使えない口座に残すより価値がある場合があります。
+      </div>
+    </section>
+
+    <section class="guide-section" id="money">
+      <h2>2. BuckMe解放までにお金を守る</h2>
+      <p><a href="/ja/mission/buck-me/">『バック・ミー』</a>のミッションまで、ジェイソンは通常の銀行口座を持っていません。死亡や逮捕で所持現金を失う可能性があるほか、序盤のフェンスの売上はドロップボックスに置かれ、郵便受けで支払われるため、現金化まで時間がかかることもあります。</p>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="/assets/missions/buck-me.webp" alt="『バック・ミー』のミッション中、フリーカ銀行の机の後ろに座る支店長" loading="lazy">
+        <figcaption>『バック・ミー』は、BuckMeアプリ、送金、Family Savingsが紹介されるミッションです。</figcaption>
+      </figure>
+
+      <h3>序盤にお金を置ける場所</h3>
+      <table class="guide-table">
+        <thead><tr><th>場所</th><th>用途</th><th>注意点</th></tr></thead>
+        <tbody>
+          <tr><td>所持現金</td><td>少額の買い物、弾薬、その場で必要な費用。</td><td>死亡や逮捕の影響を受けます。大きな稼ぎの直後は全額を持ち歩かないでください。</td></tr>
+          <tr><td>床の隠し場所</td><td>ジェイソンの寝室にある、銀行解放以前の隠し場所。</td><td>第1章では便利ですが、永続的な口座ではなく、キーレントの家の物語に紐づいています。</td></tr>
+          <tr><td>郵便受けの支払い</td><td>銀行が使えるようになる前のフェンス売上。</td><td>支払いが即時とは限りません。物語の区切りで連絡先の状況が変わる前に回収しましょう。</td></tr>
+          <tr><td>BuckMeの通常口座</td><td>ATMとスマホアプリから利用できる口座。</td><td>入金はATMで行います。ロックされるFamily Savingsとは別物です。</td></tr>
+          <tr><td>Family Savings</td><td>口座特典がある、保護された貯蓄枠。</td><td>一度移すと、すぐに使える普通預金としては引き出せない場合があります。</td></tr>
+        </tbody>
+      </table>
+
+      <p>『バック・ミー』の後は、ATMで財布の現金を入金しましょう。BuckMeアプリでは通常口座からFamily Savingsへ資金を移動できます。発売時点で報告されている貯蓄額の節目には、口座上限やサービス特典として<b>$5,000</b>、<b>$10,000</b>、<b>$100,000</b>があります。ただし序盤の目標は、すべてのお金を引き出せない貯蓄枠に入れることではなく、最初の<b>$5,000</b>の節目を意識することです。</p>
+
+      <div class="callout gold">
+        <b>Family Savingsは高利回りの財布ではありません。</b>価値は資金の保護と節目の報酬であり、流動性ではありません。武器、弾薬、車両の回収、ミッション費用に必要な現金は通常口座や財布に残し、送金がロックされることを理解したうえでFamily Savingsへ移しましょう。
+      </div>
+
+      <p>モーゼスの車両配送、スティックアップ、宝石店、銀行、その後の金庫ループまで含めた章ごとの稼ぎ方は、専用の<a href="/ja/money/">GTA 6マネーガイド</a>を参照してください。このページでは、新規プレイヤーが最初の数時間で必要となる判断だけを扱います。</p>
+    </section>
+
+    <section class="guide-section" id="chapter-reset">
+      <h2>3. 第1章のリセットと別枠の$5,000の箱</h2>
+      <p>第1章の終盤は、やり込み要素を回収したいプレイヤーにとって最大の金銭的な落とし穴です。<a href="/ja/mission/tourist-trap/">『ツーリスト・トラップ』</a>から始まる一連の流れは、通常の自由行動の休憩をほとんど挟まず<a href="/ja/mission/home-sweet-home/">『ホーム スイート ホーム』</a>へ進み、キーレントのセーフハウスは破壊されます。</p>
+      <p>財布の現金、通常口座の残高、古い床の隠し場所に残したお金が、そのまま第2章で使えるとは限りません。一部の物語システムや収集した装備は引き継がれますが、序盤のセーフハウスとそこに保管した現金は、一方通行の物語の移行に含まれます。</p>
+
+      <div class="callout red">
+        <b>床の隠し場所と「Rainy Day Fund」を混同しないでください。</b>別枠の固定<b>$5,000</b>の封筒とジェイソンの写真コレクションは、後で焼けた家の金属製の箱から回収できます。この箱は決められた回収アイテムであり、以前に床の下へ隠したすべての現金が無事だったことを保証するものではありません。
+      </div>
+
+      <p>焼けた家は当初、警察の警戒が強いエリアにあります。ステルスや武力で早めに戻ることも可能ですが、第2章前半から第3章にかけてのその場所への圧力が落ち着いてからの方が移動しやすいでしょう。資金に短い制限時間はないため、危険な移行直後に無理して戻る必要はありません。</p>
+      <p>区切りの前に、通常口座と財布の余剰金を役立つ永続アップグレードに使い、保留中のフェンスの支払いを回収し、意図的に保護したい金額を利用可能な貯蓄枠へ移してください。物語が序盤の車へのアクセスを奪おうとしているなら、その車のアップグレードに大金を費やさない方がよい場合もあります。</p>
+    </section>
+
+    <section class="guide-section" id="early-money">
+      <h2>4. 無理のない序盤の金策ループ</h2>
+      <p>第1章で裏技的な増殖やエクスプロイトを使う必要はありません。序盤のマップには、ゲームの仕組みを学びながら弾薬、アーマー、初期武器をまかなえる、繰り返し可能な稼ぎと一度きりの稼ぎが用意されています。</p>
+
+      <h3>ドラッグや盗品を適切な買い手に売る</h3>
+      <p>フェンスはドラッグ、宝石、マーク付き紙幣を買い取りますが、買取価格は相手によって異なります。レオナイダ・キーズでは、ドニーのドロップオフ設定が利用可能になった後、ドラッグの序盤の売却先として使いやすくなります。関連するバッグを持っている状態で、マップ上の活動中のフェンスマーカーにカーソルを合わせると、現在の買取品目が表示されることがあります。</p>
+      <p>インタラクティブマップの<a href="/ja/category/fence/">フェンス位置</a>を確認してください。序盤の売上は即時の現金ではなく、隠しボックスや郵便受けを通じて支払われる場合があることも覚えておきましょう。</p>
+
+      <h3>『バック・ミー』後に散らばったドラッグを回収する</h3>
+      <p>BuckMeのスマホアプリが使えるようになると、カルが散らばったドラッグの包みについて情報をくれることがあります。序盤の報告ではキーズ周辺に複数の包みがあり、売却時の価値は1つあたりおおよそ<b>$900</b>、回収地点の抵抗も限定的です。すべてが舗装路にあるわけではないため、オフロード車やボートが役立ちます。</p>
+
+      <h3>序盤の違法拠点を掃除する</h3>
+      <p>ギャングが管理する違法拠点には、現金、ドラッグ、金庫、名前付き武器がまとまっています。キングフィッシャーズの拠点はコンパクトで、本来なら購入が必要な武器を入手できることがあるため、序盤のエリアで特に有用です。<a href="/ja/category/gang-operation/">ギャングの違法拠点マップレイヤー</a>で場所を追い、離れる前にすべての建物を調べましょう。武器ケースは、最初に倒した敵が落とすのではなく、重要な貴重品として扱われることがよくあります。</p>
+
+      <h3>Heatに備えるならスティックアップに挑戦する</h3>
+      <p>店舗強盗は後半で正式に紹介されますが、序盤のマップにも強盗可能な店がすでに存在します。基本的な準備は、マスク、出口に近い車、店員と客の動きの把握、犯行後に見た目を変える計画です。レジの現金だけが報酬ではなく、奥の部屋に金庫やロックボックスがある場合もあります。ただし時間をかけすぎると、目撃者と警察に対応時間を与えてしまいます。</p>
+      <p>短い連続強盗を計画するなら<a href="/ja/category/payday-loan/">スティックアップの位置</a>を確認してください。第2章では、<a href="/ja/mission/moses/">モーゼス</a>が<a href="/ja/category/vehicle-request-moses/">追跡不能車両の依頼</a>を通じて、戦闘の少ない車両配送ループを追加します。</p>
+
+      <h3>無料で手に入るユニーク武器を集める</h3>
+      <p>序盤の名前付き武器のいくつかは、購入ではなく隠し場所にあります。すでに<a href="/ja/weapons/">武器データベース</a>に記録している例は次のとおりです。</p>
+      <table class="guide-table">
+        <thead><tr><th>武器</th><th>種類</th><th>序盤の入手元</th></tr></thead>
+        <tbody>
+          <tr><td>Assassin Nipper .38</td><td>コンパクトピストル</td><td>マイル・ゼロ・エア・ステーション東のパーミット・キーズにある難破船のハッチ。</td></tr>
+          <tr><td>Smuggler Gorse 425</td><td>ショートショットガン</td><td>マイル・ゼロ・エア・ステーション東の小さな島にある放置された密輸船。</td></tr>
+          <tr><td>Kingfishers W-22</td><td>小型狩猟ライフル</td><td>ウェットマン湾のフィッシング・シャックス違法拠点にある武器ケース。</td></tr>
+          <tr><td>Crabshack VF5</td><td>軍用SMG</td><td>ペリカン・バレーの研究前哨基地のボートハウス。キーパッドコードは<b>0212</b>で、マーク付き紙幣もあります。</td></tr>
+          <tr><td>Donnie's H&amp;L .38</td><td>ダブルアクションリボルバー</td><td><a href="/ja/mission/don-gone/">『ドンゴーン』</a>で車が破壊される前に、ドニーの車のトランクから入手。</td></tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        正確なマップ位置、性能比較、入手手順は<a href="/ja/weapons/">ユニーク武器のページ</a>を開いてください。物理的な入手場所がある武器の詳細ページは、インタラクティブマップへも接続されています。
+      </div>
+    </section>
+
+    <section class="guide-section" id="controls">
+      <h2>5. 操作、フォーカス、戦闘の基本</h2>
+      <p>GTA 6は初期操作が大きく変更されているため、長年GTAをプレイしてきた人でも指の記憶だけに頼らない方がよいでしょう。以下はデフォルトのコントローラー配置です。クラシック操作では、いくつかの動作が従来のGTA寄りに戻ります。</p>
+
+      <table class="guide-table">
+        <thead><tr><th>操作</th><th>PlayStation</th><th>Xbox</th></tr></thead>
+        <tbody>
+          <tr><td>移動</td><td>左スティック</td><td>左スティック</td></tr>
+          <tr><td>走る／ダッシュ</td><td>L3</td><td>左スティック押し込み</td></tr>
+          <tr><td>ジャンプ／登る</td><td>×ボタン</td><td>A</td></tr>
+          <tr><td>しゃがむ</td><td>○ボタン</td><td>B</td></tr>
+          <tr><td>カバーに入る／離れる</td><td>R1</td><td>RB</td></tr>
+          <tr><td>照準／人物との対話</td><td>L2長押し</td><td>LT長押し</td></tr>
+          <tr><td>射撃</td><td>R2</td><td>RT</td></tr>
+          <tr><td>近接攻撃</td><td>□ボタン</td><td>X</td></tr>
+          <tr><td>物や車両との対話</td><td>△ボタン</td><td>Y</td></tr>
+          <tr><td>携行装備を開く</td><td>L1長押し</td><td>LB長押し</td></tr>
+          <tr><td>フォーカス</td><td>L3 + R3</td><td>左右スティック押し込み</td></tr>
+          <tr><td>スマートフォン</td><td>方向キー上</td><td>方向キー上</td></tr>
+          <tr><td>WAiNK車両スキャナー</td><td>方向キー上を長押し</td><td>方向キー上を長押し</td></tr>
+          <tr><td>相棒メニュー</td><td>方向キー右を長押し</td><td>方向キー右を長押し</td></tr>
+          <tr><td>クイックナビ</td><td>方向キー下を長押し</td><td>方向キー下を長押し</td></tr>
+        </tbody>
+      </table>
+
+      <h3>フォーカスは戦闘にも探索にも使える</h3>
+      <p>武器を構えているとき、フォーカスは戦闘の流れを遅くし、対象を選びやすくします。戦闘外では戦闘ゲージを同じように消費せず、現金、手がかり、足跡、使用可能な物、トランクの中身、ドアの状態を表示できます。任意の仕事で暗証番号、隠しハッチ、収集品が見つからない場合は、各部屋を手作業で探す前にフォーカスを起動してみましょう。</p>
+
+      <h3>携行できる武器は多くない</h3>
+      <p>ジェイソンとルシアは、すべての武器を一度に持ち歩けるわけではありません。発売時の携行ルールでは、長銃とハンドガンをそれぞれ限られた数だけ装備でき、追加の武器は車両のトランクやアミュネーションのロッカーに保管されます。ミッション前に、静かなサイドアーム、応戦用の長銃、爆発物、アーマーが必要かを判断してください。警察の追跡中にトランクまで戻るのは常に現実的ではありません。</p>
+      <p>腕や足を撃てば殺さずに無力化できる場合があり、拘束が求められるミッションや、交戦の激化を避けたいときに役立ちます。また、長銃は携行している様子が見えるため、公共の場で見せびらかすと民間人や警察の反応が変わります。</p>
+
+      <h3>設定は好みだが、まず確認したい項目</h3>
+      <ul>
+        <li><b>照準モード：</b>ロックオンは最も強い吸い付き、パーシャルは弱めのアシスト、フリーエイムはロック動作をなくします。初心者はロックオンまたは高めのアシストから始め、後で弱めても構いません。</li>
+        <li><b>エイムアシストの強さ：</b>パーシャルやフリーエイムが安定しない場合、感度スライダーをすべて変える前にアシスト強度を上げてみてください。</li>
+        <li><b>移動設定：</b>スティックを大きく倒しても遅く感じるなら、ダッシュの不具合と決めつけず、ゲームプレイ設定内の移動速度オプションを確認しましょう。</li>
+        <li><b>スティックのデッドゾーン：</b>入力が反応するまで徐々に下げ、古いコントローラーでカメラや照準がドリフトする場合は止めてください。</li>
+        <li><b>操作体系：</b>GTA 5の経験者はクラシックを試せますが、すべてのボタン配置が同じとは限らないため、現在の車両と相棒の操作を覚えましょう。</li>
+      </ul>
+
+      <h3>ステータスと回復</h3>
+      <p>筋力と体力はウェイトトレーニングなどで向上し、心肺機能とスタミナはランニング、サイクリング、水泳などの運動で向上します。フォーカスは繰り返し使用し、関連する落ち着いた行動を続けることで成長します。食事、睡眠、シャワーは一時的なステータスボーナスを得られる場合があるため、長いミッションの前にセーフハウスでルーティンをこなす意味はあります。</p>
+    </section>
+
+    <section class="guide-section" id="wanted">
+      <h2>6. 手配レベルとHeat：星の下のアイコンを読む</h2>
+      <p>GTA 6の警察は、犯罪行為そのものだけでなく通報にも反応します。目撃者もカメラもいない孤立した場所での強盗と、客がすぐに緊急通報する店では、その後の展開が異なります。追跡を振り切った後も、その地域にHeatが残ることがあり、同じ服装や車両で戻ると捜索が再開する場合があります。</p>
+
+      <table class="guide-table">
+        <thead><tr><th>Heatの手がかり</th><th>警察が把握する情報</th><th>減らし方</th></tr></thead>
+        <tbody>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/appearance.png" width="32" height="32" alt="" loading="lazy"><span>顔・見た目</span></span></td><td>身体的な特徴や、帽子・眼鏡などの装飾品。</td><td>犯行前にマスクを着用し、犯行後は外すか、帽子や眼鏡、髪型を変える。</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/outfit.png" width="32" height="32" alt="" loading="lazy"><span>服装</span></span></td><td>事件時に着ていた服装の特徴。</td><td>予備の服に着替える。仕事の前に車のトランクへ入れておくのが理想。</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/vehicle.png" width="32" height="32" alt="" loading="lazy"><span>車両</span></span></td><td>逃走に使った車、バイク、ボート。</td><td>車両を乗り換える、ペイントスプレーを利用する、知られた車を捨てる。一部の車には追跡装置が残ることがある。</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/cctv.png" width="32" height="32" alt="" loading="lazy"><span>監視カメラ</span></span></td><td>ローカルカメラの映像、またはクラウドに保存された記録。</td><td>指示があれば現場の映像を破棄する。警報が広まった後、クラウド映像を消すことは通常できない。</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/weapon.png" width="32" height="32" alt="" loading="lazy"><span>露出した武器</span></span></td><td>逃走中に見えていた武器の種類。</td><td>隠せるハンドガンはホルスターにしまい、長銃は公然と持ち歩かずトランクへ戻す。</td></tr>
+          <tr><td><span class="heat-cell"><img class="heat-icon" src="/assets/heat-icons/partner.png" width="32" height="32" alt="" loading="lazy"><span>相棒</span></span></td><td>ジェイソンとルシアが一緒に行動していたこと。</td><td>ゲームが許す状況では別行動を取るか、相棒への指示で警察の注意を分散させる。</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout green">
+        <b>実践的な強盗前チェックリスト：</b>マスクを着け、トランクに着替えを入れ、脱出ルートを選び、車を出口へ近づけ、カメラと奥の部屋をマップやスマホで確認する。犯行後はまず視線を切り、次に見た目を変え、赤いHeatエリアへすぐに戻らないようにしましょう。
+      </div>
+      <p>逃走計画には<a href="/ja/map/">インタラクティブマップ</a>を使い、強盗、フェンス、ATM、車両、サービスのカテゴリで絞り込めます。次のペイントスプレー、入金先、脱出ルートを勘に頼る必要はありません。</p>
+    </section>
+
+    <section class="guide-section" id="travel">
+      <h2>7. 移動、タクシー、キャラクター切り替え</h2>
+      <p>ジェイソンをレオナイダ上の別の場所へ瞬時に移動させる、昔ながらのマップワープはありません。主な移動手段は、運転、ボート、後半の航空機、公共交通機関、配車サービス、そして解放後のキャラクター切り替えです。</p>
+      <ul>
+        <li><b>RydeMeとタクシー：</b>自分で運転せず、目的地をマークして乗車できます。スキップ機能で移動を短縮できる場合がありますが、メーター運賃に追加料金がかかることがあるため確認プロンプトを読みましょう。</li>
+        <li><b>バスと電車：</b>密度の高い地域や整備された路線沿いでは便利ですが、離れたキーズや沼地の目的地への柔軟性は低くなります。</li>
+        <li><b>個人車両：</b>トランクに服装、武器、戦利品バッグを入れられるため、連続強盗に適しています。</li>
+        <li><b>キャラクター切り替え：</b>一度利用可能になると、離れた主人公間を移動する最速の手段になることが多いですが、物語で制限され、ミッション中、屋内、相棒が忙しい間は無効になる場合があります。</li>
+      </ul>
+
+      <figure class="guide-figure">
+        <img width="602" height="339" src="/assets/missions/coffee-break.webp" alt="モーテルのテーブルに広げられた、ルシアのポート・ゲルホーン初期活動マップ" loading="lazy">
+        <figcaption>第2章の『コーヒーブレイク』の後、自由行動での相棒とキャラクター切り替えのチュートリアルが続きます。</figcaption>
+      </figure>
+
+      <h3>ジェイソンとルシアの切り替えが解放されるタイミング</h3>
+      <p>第1章の大半はジェイソン主導で、一部ルシアの操作シーンがあります。自由な切り替えは第2章に入り、<a href="/ja/mission/breakfast-run/">『ブレックファスト ラン』</a>の流れと、その後のスターレット・モーテルでの<a href="/ja/mission/coffee-break/">『コーヒーブレイク』</a>の導入後に登場します。プロンプトが表示されたら、方向キー右を長押しし、PlayStationでは<b>R1</b>、Xboxでは<b>RB</b>を押します。</p>
+      <p>ポートレートがグレー表示の場合、セーフハウスの対話中、手配中、単独ミッション中、またはもう一方のキャラクターのスクリプト上の呼び出し待ちではないか確認してください。ジェイソンとルシアは、携行武器、ステータス、犯罪者プロフィールも別々です。共有される貯蓄の仕組みと、各キャラクターの個人装備を混同しないようにしましょう。</p>
+    </section>
+
+    <section class="guide-section" id="map">
+      <h2>8. レオナイダの地理：5つの郡と6つの主要地域</h2>
+      <p>GTA 6には重なり合う2種類の地理ラベルがあります。公式に紹介された地域と、ゲーム内マップに表示される5つの郡は一致しないため、ミッションでは名前付き地域と、より大きな郡の両方が表示されることがあります。</p>
+      <div class="callout">
+        <b>序盤の場所の確認：</b>第1章の舞台は、レオナイダ・キーズにある<b>キーレント</b>です。ゲーム内に「キーウェスト」という別の都市があるわけではありません。この島々はフロリダ・キーズがモデルで、キーレントの名前とアッパーキーズ的な景観は主にキーラルゴを想起させます。西側のマイル・ゼロ・エア・ステーションは、キーウェストの海軍飛行場とUS 1のマイルゼロ標識を参照しています。
+      </div>
+      <table class="guide-table">
+        <thead><tr><th>郡</th><th>主な地域</th><th>新規プレイヤーにとっての関連性</th></tr></thead>
+        <tbody>
+          <tr><td>マリアナ郡</td><td>レオナイダ・キーズ、キーレント、グラスリバーズ、ワトソン湾、ペリカン・バレー</td><td>第1章の開始地域。序盤のフェンス、ボート移動、沼地、紛失ドラッグ、最初の違法拠点。</td></tr>
+          <tr><td>ケリー郡</td><td>ポート・ゲルホーン、アンブロシア、フロッグスウォーター、ドレイパー島</td><td>第2章の拠点。モーゼス、スティックアップの連鎖、車両の仕事、より密度の高い違法活動。</td></tr>
+          <tr><td>バイスデール郡</td><td>バイスシティ、バイスビーチ、リトル・キューバ、空港、ハムレット、港</td><td>後半の都市部の仕事、宝石店、銀行、販売店、終盤のサービス。</td></tr>
+          <tr><td>レナード郡</td><td>ワニング・サンズ、ベルビル、レオナイダ湖</td><td>物語が広がる中で到達する北東の海岸と湖の地域。</td></tr>
+          <tr><td>ラモックス郡</td><td>カラガ山、グレイソン、ミルポート、北部の荒野</td><td>狩猟、オフロードコース、遠隔地の活動、北部の収集品。</td></tr>
+        </tbody>
+      </table>
+      <p>視覚的に移動計画を立てるなら<a href="/ja/map/">インタラクティブ・レオナイダマップ</a>、または<a href="/ja/category/city-town/">都市・町レイヤー</a>を使ってください。店舗ではなく野生動物を探す場合は、<a href="/ja/animals/">動物ガイド</a>が狩猟対象の種とヒートマップデータをマップ位置へ結びつけています。</p>
+    </section>
+
+    <section class="guide-section" id="missables">
+      <h2>9. 第1章の区切りと取り逃しチェックリスト</h2>
+      <p>最も安全な習慣は、<a href="/ja/mission/tourist-trap/">『ツーリスト・トラップ』</a>を自由行動終盤の最後の警告として扱うことです。この前後のミッションはより密度の高い連続した物語を形成し、後で通常のキーズの探索へ戻っても、事前に終わらせた場合と同じ回収ができるとは限りません。</p>
+
+      <h3>第1章の最終盤へ進む前に</h3>
+      <ul class="checklist">
+        <li><b>保留中のフェンスと郵便受けの支払いを回収する。</b>連絡先の物語上の役割が終わりそうな場合、支払い済みのドロップをボックスや郵便受けに放置しないでください。</li>
+        <li><b>余剰現金を使うか保護する。</b>口座が解放された後、貯蓄したい金額をBuckMe／Family Savingsへ移し、残りは弾薬、アーマー、今後も使う武器に費やします。</li>
+        <li><b>トランク内の武器を回収する。</b>『ドンゴーン』でのドニーのH&amp;L .38が明確な例です。車が破壊される前にトランクを開けてください。</li>
+        <li><b>利用可能な違法拠点と隠し武器を終わらせる。</b>名前付き武器ケースは永続コレクションになるため、一般的な現金より価値が高い場合があります。</li>
+        <li><b>ミッション固有のアイテムを確認する。</b>一部の任意の記念品、衣類、ギフトは特定のミッションや会話選択に紐づきます。トロフィーや収集要素が重要なら、関連する<a href="/ja/walkthrough/">ミッション攻略</a>を確認してください。</li>
+        <li><b>別の手動セーブを作る。</b>リセット前の状態に戻りたい場合に備え、区切り前のオートセーブとは別に保存しておきましょう。</li>
+      </ul>
+
+      <div class="callout gold">
+        <b>焼けた家の現金をすぐ回収できなくても慌てないでください。</b>固定のRainy Day Fundは後で回収できますが、警察の存在が強いため早すぎる復帰は危険です。ただし、ミッションに紐づく武器や保留中のフェンス取引は同じではなく、区切りまでに処理する必要があります。
+      </div>
+
+      <h3>ポート・ゲルホーンへ移った後の優先事項</h3>
+      <ol>
+        <li>車両の仕事、強盗、相棒の切り替えが一通り紹介されるまで、ルシア／ジェイソンの第2章ミッションを進める。</li>
+        <li>すべてのマップアイコンを同時に追うのではなく、再現可能な金策ループを作る。違法拠点、スティックアップ、モーゼスの配送は、それぞれ異なる気分とリスクに対応します。</li>
+        <li>実際に使う装備を強化し、予備の服装を車のトランクに保管する。</li>
+        <li>手配レベルが上がる前に、<a href="/ja/category/atm/">ATM</a>、<a href="/ja/category/pay-n-spray/">ペイントスプレー</a>、<a href="/ja/category/garage/">ガレージ</a>、<a href="/ja/category/weapons/">武器店</a>のマップフィルターを開き、脱出ルートを計画する。</li>
+        <li>本編の中心ルートをクリアした後で<a href="/ja/trophies/">トロフィー・達成チェックリスト</a>を使う。多くの収集品は、移動手段とマップアクセスが増えた後の方が回収しやすくなります。</li>
+      </ol>
+    </section>
+
+    <section class="guide-section" id="faq">
+      <h2>10. GTA 6初心者FAQ</h2>
+      <div class="faq-block">
+        <div class="faq-item">
+          <h3>GTA 6で最初に何をすべきですか？</h3>
+          <p>自由行動とBuckMeが利用可能になるまで序盤ミッションを進め、現金をすべて持ち歩く代わりに床の隠し場所やATMを使い、序盤の密輸品をより高く買うフェンスに売り、ギャング拠点で名前付き武器を集めます。その後、弾薬と脱出用の移動手段を確保したペースで探索しましょう。</p>
+        </div>
+        <div class="faq-item">
+          <h3>銀行口座はいつ取得できますか？</h3>
+          <p>『バック・ミー』のミッション中です。GTA 6は従来のフルサービス銀行ではなくBuckMeを紹介し、ATMで現金を預けてから貯蓄へ送金する流れになります。</p>
+        </div>
+        <div class="faq-item">
+          <h3>第1章のお金はすべて失いますか？</h3>
+          <p>財布の現金と通常口座の残高は物語の移行で区切られ、床に隠した現金は家の火事で失われます。別枠の固定$5,000のRainy Day Fundは後で金属製の箱から回収できますが、火事の前に隠した全額が戻るわけではありません。</p>
+        </div>
+        <div class="faq-item">
+          <h3>Family Savingsにお金を入れるべきですか？</h3>
+          <p>ロックしてもよいお金だけにしてください。Family Savingsは資金を保護し、報告されている口座特典を解放しますが、すぐに引き出せる生活資金ではありません。武器、弾薬、車両のための運転資金は手元に残しましょう。</p>
+        </div>
+        <div class="faq-item">
+          <h3>ジェイソンとルシアを切り替えるには？</h3>
+          <p>第2章の『コーヒーブレイク』の後、方向キー右を長押ししてR1／RBを押します。一部のミッション、屋内シーン、手配中、もう一方のキャラクターが忙しい間は利用できません。</p>
+        </div>
+        <div class="faq-item">
+          <h3>ファストトラベルはありますか？</h3>
+          <p>マップワープ方式はありません。手動運転の代わりとして、タクシー、RydeMe、公共交通機関、キャラクター切り替えが主な移動手段です。</p>
+        </div>
+        <div class="faq-item">
+          <h3>フォーカスはどう使いますか？</h3>
+          <p>L3とR3を同時に押すか、左右のスティックを押し込みます。戦闘中は照準の流れが遅くなり、戦闘外では戦利品、手がかり、足跡、操作可能な物が強調されます。</p>
+        </div>
+        <div class="faq-item">
+          <h3>序盤でおすすめの武器は何ですか？</h3>
+          <p>Kingfishers W-22、Assassin Nipper .38、Smuggler Gorse 425、Crabshack VF5、Donnie's H&amp;L .38などの名前付きバリアントを探してください。正確な位置と性能は<a href="/ja/weapons/">武器ガイド</a>にまとめています。</p>
+        </div>
+        <div class="faq-item">
+          <h3>警察を早く振り切るには？</h3>
+          <p>視線を切り、捜索エリアから離れ、服装や見た目を変え、車両を乗り換えるかペイントスプレーを使い、相棒の手がかりが有効なら別行動を取ります。プロンプトがあれば、強盗から離れる前にローカルの監視カメラ映像を破棄してください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>初心者がチートコードを使ってもよいですか？</h3>
+          <p>トロフィーや通常の進行を目的としたセーブでは使用を避けてください。チートによって、そのセッションのトロフィーやセーブ機能が無効になる場合があり、多くのコードには個別の解放条件もあります。一覧は<a href="/ja/cheats/">GTA 6チートガイド</a>を参照してください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>すべてのマップ位置はどこで見られますか？</h3>
+          <p><a href="/ja/map/">インタラクティブマップ</a>でカテゴリフィルターを使うか、初心者に役立つ<a href="/ja/category/atm/">ATM</a>、<a href="/ja/category/fence/">フェンス</a>、<a href="/ja/category/gang-operation/">違法拠点</a>、<a href="/ja/category/payday-loan/">スティックアップ</a>、<a href="/ja/category/pay-n-spray/">ペイントスプレー</a>、<a href="/ja/animals/">狩猟動物</a>から始めてください。</p>
+        </div>
+        <div class="faq-item">
+          <h3>キャラクター切り替えはどのくらいロックされますか？</h3>
+          <p>『ブレックファスト ラン』と『コーヒーブレイク』の後、第2章前半のポート・ゲルホーンの流れで解放されます。正確なプレイ時間は、第1章の任意コンテンツをどれだけ進めるかによって変わります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <h2>探索を続ける</h2>
+      <p>この初心者ルートは全体の入口であり、データベースの終わりではありません。ポート・ゲルホーンに到達した後に役立つページは、<a href="/ja/money/">マネー攻略</a>、<a href="/ja/walkthrough/">ミッション攻略</a>、<a href="/ja/map/">インタラクティブマップ</a>、<a href="/ja/garage/">車両データベース</a>、<a href="/ja/animals/">野生動物ガイド</a>、<a href="/ja/trophies/">達成チェックリスト</a>です。</p>
+      <div class="callout">
+        <b>正確性について：</b>GTA 6はPlayStation 5およびXbox Series X|S向けに2026年11月19日発売されました。このページの仕組み、ミッション順、名前付き武器、マップカテゴリは、発売版と当サイトのローカルのミッション・武器・マップデータベースで確認しています。支払額や貯蓄のしきい値はパッチで調整される可能性があります。本ページは非公式のファンガイドであり、Rockstar Gamesとは関係ありません。
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="/assets/page-shell.js?v=20261211c"></script> <script>PageShell.mount('Guides');</script> <script src="/assets/search.js?v=20261217a" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

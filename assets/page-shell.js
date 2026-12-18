@@ -115,7 +115,7 @@
   }
 
   var NAV = [
-    [t.navG, u('index', '#guides'), 'Guides'],
+    [t.navG, u('guides'), 'Guides'],
     [t.navM, u('map'), 'Map'],
     [t.navV, u('garage'), 'Vehicles'],
     [t.navW, u('weapons'), 'Weapons'],

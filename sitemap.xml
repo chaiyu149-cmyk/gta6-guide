@@ -1,6 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://gta6lore.com/guides</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/de/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/es/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/fr/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/it/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/pl/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/ja/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/ko/guides/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/guides"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/guides/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/guides/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/guides"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/beginner-guide</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/de/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/es/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/fr/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/it/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/pl/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/ja/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/ko/beginner-guide/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/beginner-guide"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gta6lore.com/es/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gta6lore.com/it/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/beginner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/beginner-guide"/>
+  </url>
+<url>
     <loc>https://gta6lore.com/about</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/about"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://gta6lore.com/de/about/"/>
