@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 820" width="680" height="820" role="img" aria-labelledby="title desc">
+<title id="title">GTA 6 Vice City portal switch order</title>
+<desc id="desc">Schematic sequence from the Badger radio tower through twelve LPL substations to Reactor 02.</desc>
+<rect width="680" height="820" fill="#0d111b"/>
+<text x="340" y="38" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">VICE CITY PORTAL — SWITCH ORDER</text>
+<text x="340" y="60" fill="#8b93ad" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Schematic sequence aid · not to scale · press only the marked symbol</text>
+<rect x="190" y="84" width="300" height="52" rx="10" fill="#162033" stroke="#2ad8ff" stroke-width="1.5"/>
+<text x="340" y="108" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">START · BADGER R&D RADIO TOWER</text>
+<text x="340" y="126" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">Key Lento · power lever + TV button → Malibu logo</text>
+<line x1="340" y1="136" x2="340" y2="158" stroke="#2ad8ff" stroke-width="2"/>
+<g font-family="Arial,sans-serif">
+  <g fill="#111827" stroke="#2b3448">
+    <rect x="60" y="162" width="270" height="46" rx="8"/><rect x="350" y="162" width="270" height="46" rx="8"/>
+    <rect x="60" y="222" width="270" height="46" rx="8"/><rect x="350" y="222" width="270" height="46" rx="8"/>
+    <rect x="60" y="282" width="270" height="46" rx="8"/><rect x="350" y="282" width="270" height="46" rx="8"/>
+    <rect x="60" y="342" width="270" height="46" rx="8"/><rect x="350" y="342" width="270" height="46" rx="8"/>
+    <rect x="60" y="402" width="270" height="46" rx="8"/><rect x="350" y="402" width="270" height="46" rx="8"/>
+    <rect x="60" y="462" width="270" height="46" rx="8"/><rect x="350" y="462" width="270" height="46" rx="8"/>
+  </g>
+  <g fill="#ffd24a" font-size="14" font-weight="700">
+    <text x="76" y="190">01</text><text x="366" y="190">02</text>
+    <text x="76" y="250">03</text><text x="366" y="250">04</text>
+    <text x="76" y="310">05</text><text x="366" y="310">06</text>
+    <text x="76" y="370">07</text><text x="366" y="370">08</text>
+    <text x="76" y="430">09</text><text x="366" y="430">10</text>
+    <text x="76" y="490">11</text><text x="366" y="490">12</text>
+  </g>
+  <g fill="#d9dee9" font-size="12">
+    <text x="110" y="190">L · Southwest Downtown — D / Circle</text>
+    <text x="400" y="190">iF · West Balsero — D / Circle</text>
+    <text x="110" y="250">Ei · NE Key Lento — Dot / L1</text>
+    <text x="400" y="250">S · Penmarch Isle — A / Square</text>
+    <text x="110" y="310">P · West Bayside — Dot lever</text>
+    <text x="400" y="310">A · Port Gellhorn — A lever</text>
+    <text x="110" y="370">Ss · Hamlet — A / Square</text>
+    <text x="400" y="370">iN · NW Gloriana Key — A / Square</text>
+    <text x="110" y="430">G · Hamlet / Boone — Dot lever</text>
+    <text x="400" y="430">ME · Gellhorn raceway — W lever</text>
+    <text x="110" y="490">B · South Hamlet — D lever</text>
+    <text x="400" y="490">Y · N Mariana County — W lever</text>
+  </g>
+</g>
+<text x="340" y="540" fill="#46e08a" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">WALL LETTERS READ: LIFE IS PASSING ME BY</text>
+<line x1="340" y1="552" x2="340" y2="574" stroke="#46e08a" stroke-width="2"/>
+<rect x="150" y="578" width="380" height="58" rx="10" fill="#13251d" stroke="#46e08a" stroke-width="1.5"/>
+<text x="340" y="602" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">TXT: U-235 REACTOR2 19-06</text>
+<text x="340" y="622" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">Window is 19:00–06:00 in-game, not a coordinate</text>
+<line x1="340" y1="636" x2="340" y2="658" stroke="#46e08a" stroke-width="2"/>
+<rect x="150" y="662" width="380" height="58" rx="10" fill="#162033" stroke="#ffd24a" stroke-width="1.5"/>
+<text x="340" y="686" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">REACTOR 02 · T.H. POWER STATION</text>
+<text x="340" y="706" fill="#9fb0c9" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">North side · red door · lever on the left · enter as Jason</text>
+<line x1="340" y1="720" x2="340" y2="742" stroke="#ffd24a" stroke-width="2"/>
+<rect x="190" y="746" width="300" height="48" rx="10" fill="#2a2110" stroke="#ffd24a" stroke-width="1.5"/>
+<text x="340" y="776" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">PS2-STYLE MALIBU CLUB · 2002</text>
+</svg>

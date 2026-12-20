@@ -22676,4 +22676,14 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/news-patch-1-003-001/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/news-patch-1-003-001"/>
   </url>
+  <url>
+    <loc>https://gta6lore.com/vice-city-portal-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/vice-city-portal-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/vice-city-portal-guide"/>
+  </url>
+  <url>
+    <loc>https://gta6lore.com/alien-quest-guide</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gta6lore.com/alien-quest-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gta6lore.com/alien-quest-guide"/>
+  </url>
 </urlset>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" role="img" aria-labelledby="title desc">
+<title id="title">GTA 6 alien quest chain flow</title>
+<desc id="desc">Three ordered stages: abduction near Starlet Motel, dream aboard the ship, and rescue at South Point Airfield.</desc>
+<rect width="680" height="340" fill="#0d111b"/>
+<text x="340" y="36" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">GTA 6 ALIEN QUEST CHAIN</text>
+<text x="340" y="56" fill="#8b93ad" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">Three stages in order · the dream code unlocks the airfield door</text>
+<g font-family="Arial,sans-serif">
+  <rect x="34" y="90" width="184" height="154" rx="14" fill="#162033" stroke="#2ad8ff" stroke-width="1.5"/>
+  <text x="126" y="122" fill="#2ad8ff" font-size="12" font-weight="700" text-anchor="middle">STAGE 1</text>
+  <text x="126" y="148" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">UFO ABDUCTION</text>
+  <text x="126" y="172" fill="#aeb8cc" font-size="11" text-anchor="middle">Starlet Motel road</text>
+  <text x="126" y="190" fill="#aeb8cc" font-size="11" text-anchor="middle">Alone · about 2:00 a.m.</text>
+  <text x="126" y="215" fill="#ffd24a" font-size="11" text-anchor="middle">Trophy: The Truth Is</text>
+  <text x="126" y="231" fill="#ffd24a" font-size="11" text-anchor="middle">Out There</text>
+
+  <rect x="248" y="90" width="184" height="154" rx="14" fill="#162033" stroke="#ff9ec4" stroke-width="1.5"/>
+  <text x="340" y="122" fill="#ff9ec4" font-size="12" font-weight="700" text-anchor="middle">STAGE 2</text>
+  <text x="340" y="148" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">SHIP DREAM</text>
+  <text x="340" y="172" fill="#aeb8cc" font-size="11" text-anchor="middle">Sleep as abducted char.</text>
+  <text x="340" y="190" fill="#aeb8cc" font-size="11" text-anchor="middle">Crouch · count light bars</text>
+  <text x="340" y="215" fill="#ffd24a" font-size="11" text-anchor="middle">Your own 4-digit code</text>
+  <text x="340" y="231" fill="#ffd24a" font-size="11" text-anchor="middle">varies per player</text>
+
+  <rect x="462" y="90" width="184" height="154" rx="14" fill="#162033" stroke="#46e08a" stroke-width="1.5"/>
+  <text x="554" y="122" fill="#46e08a" font-size="12" font-weight="700" text-anchor="middle">STAGE 3</text>
+  <text x="554" y="148" fill="#fff" font-size="15" font-weight="700" text-anchor="middle">ALIEN RESCUE</text>
+  <text x="554" y="172" fill="#aeb8cc" font-size="11" text-anchor="middle">South Point Airfield</text>
+  <text x="554" y="190" fill="#aeb8cc" font-size="11" text-anchor="middle">Milk · skip middle door</text>
+  <text x="554" y="215" fill="#ffd24a" font-size="11" text-anchor="middle">Max Health / Stamina /</text>
+  <text x="554" y="231" fill="#ffd24a" font-size="11" text-anchor="middle">Focus permanently raised</text>
+
+  <g stroke="#6c7690" stroke-width="2" fill="none">
+    <path d="M218 167 L242 167"/><path d="M236 162 L243 167 L236 172"/>
+    <path d="M432 167 L456 167"/><path d="M450 162 L457 167 L450 172"/>
+  </g>
+  <text x="340" y="284" fill="#d9dee9" font-size="12" text-anchor="middle">Missing Tourists is a SEPARATE serial-killer chain — not part of this flow.</text>
+  <text x="340" y="308" fill="#8b93ad" font-size="11" text-anchor="middle">No alien weapon reward · no map marker at the airfield · not on the 100% checklist</text>
+</g>
+</svg>
