@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Guía de la misión alienígena de GTA 6: abducción en Starlet Motel, código personal del sueño, rescate en South Point Airfield y mejoras permanentes.">
+<meta name="theme-color" content="#0a0a12">
+<title>Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/es/alien-quest-guide/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+
+  .source-list{padding-left:1.1rem;margin:.8rem 0 1rem}
+  .source-list li{font-size:.84rem;line-height:1.7;color:#d2d6e8;margin:.45rem 0}
+  .map-pin-link{display:inline-block;margin-top:.45rem;font-size:.74rem;white-space:nowrap}
+  .source-contact{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1rem 0 0;font-size:.82rem;color:var(--muted-2)}
+  .source-contact a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate">
+<meta property="og:description" content="Guía de la misión alienígena de GTA 6: abducción en Starlet Motel, código personal del sueño, rescate en South Point Airfield y mejoras permanentes.">
+<meta property="og:image" content="https://gta6lore.com/assets/guides/alien-abduction-beam.jpg">
+<meta property="article:published_time" content="2026-12-20">
+<meta property="article:modified_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate">
+<meta name="twitter:description" content="Guía de la misión alienígena de GTA 6: abducción en Starlet Motel, código personal del sueño, rescate en South Point Airfield y mejoras permanentes.">
+<meta name="twitter:image" content="https://gta6lore.com/assets/guides/alien-abduction-beam.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/es/alien-quest-guide/#article","url":"https://gta6lore.com/es/alien-quest-guide/","headline":"Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate","description":"Guía de la misión alienígena de GTA 6: abducción en Starlet Motel, código personal del sueño, rescate en South Point Airfield y mejoras permanentes.","image":"https://gta6lore.com/assets/guides/alien-abduction-beam.jpg","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"es","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/es/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/es/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/es/alien-quest-guide/"},"citation":[{"@type":"CreativeWork","name":"PowerPyx — GTA 6 UFO Ubicación del huevo de Pascua de extraterrestres","url":"https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/"},{"@type":"CreativeWork","name":"GTA6Info — UFO Huevo de Pascua de Abducción","url":"https://gta6info.com/wiki/UFO_Abduction_Easter_Egg"},{"@type":"CreativeWork","name":"GTA6Info — Huevo de Pascua de Rescate Alienígena","url":"https://gta6info.com/wiki/Alien_Rescue_Easter_Egg"},{"@type":"CreativeWork","name":"Beebom — GTA 6 Búsqueda de sueños alienígenas","url":"https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/"},{"@type":"CreativeWork","name":"GTA Guía — Gellhorn's Missing Tourists","url":"https://gta.guide/gta-6/missions/gellhorns-missing-tourists"}]},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/es/alien-quest-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://gta6lore.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://gta6lore.com/es/guides/"},{"@type":"ListItem","position":3,"name":"Guía de la misión alienígena de GTA 6"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/es/alien-quest-guide/#faq","mainEntity":[{"@type":"Question","name":"¿Cómo comienzo la misión alienígena GTA 6?","acceptedAnswer":{"@type":"Answer","text":"La mayoría de los rastreadores de la comunidad sitúan el encuentro a partir del Capítulo 2 en adelante, mientras que una guía de lanzamiento lo informa después del Capítulo 1. Ve solo a los caminos rurales al noroeste del Starlet Motel y al este del Port Gellhorn después de aproximadamente las 2:00 a. m., encuentra el auto varado, sigue el brillo azul y ayuda a la mujer en el UFO."}},{"@type":"Question","name":"¿Qué es el código del teclado alienígena GTA 6?","acceptedAnswer":{"@type":"Answer","text":"No existe un código universal. Cuente las columnas de barras de luz en su propio sueño o consulte la pista guardada en Notas en ejecuciones que la almacenan allí. Los ejemplos publicados como 2134, 2314, 2341 y 3142 son ejemplos de otros guardados, no respuestas fijas."}},{"@type":"Question","name":"¿Dónde está GTA 6 Área 51?","acceptedAnswer":{"@type":"Answer","text":"El fan apodado Area 51 es South Point Airfield, también llamado Abandoned Site, al sur de Hamlet. Las direcciones de la comunidad también hacen referencia a Gullet Marsh, Manatee Motel, la larga pista de aterrizaje y un mástil de radio de celosía. No tiene marcador de mapa y no está en la lista de verificación del 100%."}},{"@type":"Question","name":"¿Qué obtienes por liberar al alienígena en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"El rescate aumenta permanentemente el máximo salud, resistencia y Focus para el personaje jugable secuestrado. La etapa 1 también desbloquea el trofeo The Truth Is Out There."}},{"@type":"Question","name":"¿Hay un arma alienígena en GTA 6?","acceptedAnswer":{"@type":"Answer","text":"No se ha informado de manera confiable ninguna recompensa de arma alienígena o de ciencia ficción. El búnker es una secuencia de rescate única, no una sala de armas cultivable."}},{"@type":"Question","name":"¿Necesito estar solo para la abducción OVNI?","acceptedAnswer":{"@type":"Answer","text":"Sí para el encuentro inicial: los informes dicen constantemente que despidas a tu compañero antes de acercarte a la carretera Starlet Motel. Se puede llevar a un compañero a la secuencia posterior del aeródromo para un diálogo adicional, pero las recompensas de estadísticas reportadas se aplican al personaje abducido."}},{"@type":"Question","name":"¿El secuestro es a las 2 a. m. o a las 2 p. m.?","acceptedAnswer":{"@type":"Answer","text":"Usa la ventana nocturna. La mayoría de los informes sitúan el coche aleatorio y UFO después de las 2:00 a. m., y algunas guías dan una ventana nocturna más amplia hacia las 4:00 a. m. El informe de la tarde es débil y no debe tratarse como una segunda ventana de generación confirmada."}},{"@type":"Question","name":"¿Cuánto tarda en desencadenarse el sueño?","acceptedAnswer":{"@type":"Answer","text":"Es aleatorio. Sigue durmiendo en una cama como el personaje secuestrado después del encuentro inicial; Pueden pasar varias noches de juego antes de que comience el sueño."}},{"@type":"Question","name":"¿Por qué no puedo abrir la puerta del aeródromo?","acceptedAnswer":{"@type":"Answer","text":"Debes usar el código del sueño del mismo personaje. Un número visto en línea o una marca en la pared no es un código universal independiente antes de que se active la pista del sueño. Si olvidaste el número, vuelve a dormir y repite el sueño."}},{"@type":"Question","name":"¿Los Turistas Desaparecidos son parte de la búsqueda alienígena?","acceptedAnswer":{"@type":"Answer","text":"No. Gellhorn's Missing Tourists es una investigación Strangers & Freaks separada que comienza con carteles de personas desaparecidas. Comparte el área Starlet Motel pero no proporciona el código de sueño UFO ni se conecta al rescate del aeródromo."}},{"@type":"Question","name":"¿Qué habitación debo evitar en el barco y en el búnker?","acceptedAnswer":{"@type":"Answer","text":"La puerta del medio. En el sueño drena salud y en el búnker se dice que es radiactivo. Tome leche de la habitación de la izquierda y use la máquina en la habitación de la derecha."}},{"@type":"Question","name":"¿La casa Ambrosia OVNI avanza en la búsqueda?","acceptedAnswer":{"@type":"Answer","text":"No. Los avistamientos separados de la casa por radar, la azotea y el garaje UFO son descubrimientos adicionales. Sólo la abducción Starlet Motel, el código onírico y el rescate South Point Airfield forman esta cadena."}}]},{"@type":"HowTo","@id":"https://gta6lore.com/es/alien-quest-guide/#howto","name":"Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate","inLanguage":"es","step":[{"@type":"HowToStep","position":1,"name":"Sea testigo del secuestro","text":"Ve solo a la carretera Starlet Motel a altas horas de la noche, ayuda a la mujer a acercarse a la UFO y regresa hacia su coche. El trofeo The Truth Is Out There se desbloquea en ese punto de regreso antes de que el UFO se lleve a tu personaje."},{"@type":"HowToStep","position":2,"name":"Lee el código del sueño","text":"Duerme como el personaje abducido, agáchate en la sala de huevos, inspecciona el modelo de la Tierra, cuenta las barras de luz del teclado y resuelve el panel de luz."},{"@type":"HowToStep","position":3,"name":"Rescata al extraterrestre","text":"Ingresa South Point Airfield con tu propio código, repite el panel y la secuencia de leche, recoge al alienígena y regresa corriendo al ascensor durante el escape de gas."}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261220a" defer></script>
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/alien-quest-guide">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/alien-quest-guide/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/alien-quest-guide/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/alien-quest-guide/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/alien-quest-guide/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/alien-quest-guide/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/alien-quest-guide/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/alien-quest-guide/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/alien-quest-guide">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/es/alien-quest-guide/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <div class="page-hero">
+    <img class="hero-art" width="1200" height="675" src="/assets/guides/alien-abduction-beam.jpg" alt="Un personaje observa a un UFO levantar a una mujer hacia un rayo azul cerca del Starlet Motel." loading="eager">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/es/">Inicio</a><span>›</span><a href="/es/guides/">Guías</a><span>›</span><span>Guía de la misión alienígena de GTA 6</span></div>
+      <div class="kicker">Abducción OVNI · Código del sueño · Rescate alienígena</div>
+      <h1>Guía de la misión alienígena de GTA 6: OVNI, código del sueño y rescate</h1>
+      <p class="lead">La cadena alienígena de GTA 6 tiene tres fases: encuentra la abducción aleatoria cerca de Starlet Motel, descifra el código en el sueño del personaje secuestrado y entra en el búnker de South Point Airfield para llevar al alienígena hasta el elevador. El rescate aumenta de forma permanente la salud, la resistencia y el Focus del personaje secuestrado, mientras que el primer encuentro desbloquea el trofeo The Truth Is Out There. Esta guía separa la cadena verificada del caso independiente Missing Tourists y de otros avistamientos de ovnis en Leonida.</p>
+      <div class="guide-meta-row"><span class="guide-pill">Informes del Capítulo 2</span><span class="guide-pill">Ve solo para comenzar</span><span class="guide-pill">El código es personal</span><span class="guide-pill">Un trofeo</span></div>
+      <div class="stat-row"><div class="st"><b>Etapas de cadena</b><small>3</small></div><div class="st"><b>Ventana nocturna</b><small>~2–4 AM</small></div><div class="st"><b>Estadísticas elevadas</b><small>3</small></div><div class="st"><b>Trofeo secreto</b><small>1</small></div></div>
+    </div>
+  </div>
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="Contenidos de la guía"><b>En esta página</b><a href="/es/alien-quest-guide/#quick-answer">1. Respuesta rápida</a><a href="/es/alien-quest-guide/#what-is-real">2. Qué es real y qué no lo es</a><a href="/es/alien-quest-guide/#abduction">3. Etapa 1: abducción OVNI</a><a href="/es/alien-quest-guide/#dream">4. Etapa 2: el sueño y el código</a><a href="/es/alien-quest-guide/#airfield">5. Etapa 3: South Point Airfield</a><a href="/es/alien-quest-guide/#rewards">6. Recompensas y mejoras de estadísticas</a><a href="/es/alien-quest-guide/#troubleshooting">7. Solución de problemas y códigos variables</a><a href="/es/alien-quest-guide/#tourists">8. El caso de los Turistas Desaparecidos es aparte</a><a href="/es/alien-quest-guide/#other-ufos">9. Otros descubrimientos ovni</a><a href="/es/alien-quest-guide/#faq">10. Preguntas frecuentes sobre misiones alienígenas</a><a href="/es/alien-quest-guide/#sources">11. Fuentes y precisión</a></nav>
+    <section class="guide-section" id="quick-answer"><h2>1. Respuesta rápida: la cadena alienígena de tres etapas</h2>
+<p>Conduce solo hacia los caminos rurales alrededor del<b>Starlet Motel</b>, al noroeste del motel y al este de Port Gellhorn, tarde en la noche después de las<b>2:00 a. m.</b>Encuentra el auto varado, sigue el sendero y el brillo azul hacia el bosque, y ayuda a la mujer debajo de la viga UFO. Sigue durmiendo como el personaje secuestrado hasta que comience el sueño del barco; cuente las barras luminosas para su<b>código personal de cuatro dígitos</b>. Luego ve al cercado<b>South Point Airfield / Abandoned Site</b>al sur de Hamlet, ingresa ese código, repite el rompecabezas de la leche y la máquina, rescata al extraterrestre y vuelve corriendo al ascensor.</p>
+<div class="callout gold"><b>No copie un número de teclado publicado como si fuera universal.</b>Códigos como 2134, 2314, 2341 y 3142 provienen de otros guardados. Lee las cuatro columnas de tu propio sueño; algunas ejecuciones también guardan la pista en Notas.</div>
+<p>El trofeo The Truth Is Out There se desbloquea cuando regresas al auto de la mujer en la etapa 1. La etapa 3 aumenta permanentemente el máximo de<b>salud, resistencia y Focus</b>para el personaje secuestrado. No hay recompensa de arma o vehículo alienígena.</p></section>
+<section class="guide-section" id="what-is-real"><h2>2. Qué existe y qué no</h2>
+<p>Rockstar no ha documentado oficialmente esta cadena, pero el encuentro inicial, la secuencia del sueño y el rescate en el aeródromo fueron ampliamente reproducidos por las imágenes de los jugadores y las bases de datos de guías después del lanzamiento. El apodo de fan<b>Area 51</b>se refiere a<b>South Point Airfield</b>, también denominado<b>Abandoned Site</b>, al sur de Hamlet. Las direcciones de la comunidad lo describen de diversas maneras como cerca de Gullet Marsh y Manatee Motel, la larga pista de aterrizaje, la orilla de un lago y un mástil de radio de celosía; Utilice la escena del modelo de la Tierra en el sueño como la pista de ubicación más fuerte. No tiene marcador de mapa y no está en la lista de verificación del 100%.</p>
+<table class="guide-table"><thead><tr><th>Reclamación</th><th>Estado</th><th>Qué esperar</th></tr></thead><tbody>
+<tr><td>Secuestro OVNI cerca de Starlet Motel</td><td>Confirmado en informes de jugadores</td><td>Encuentro nocturno aleatorio; desbloquea el trofeo The Truth Is Out There</td></tr>
+<tr><td>Enviar sueño con un código personal</td><td>Confirmado</td><td>El personaje abducido debe dormir y resolver las habitaciones de los sueños.</td></tr>
+<tr><td>Extranjero retenido por debajo de South Point Airfield</td><td>Confirmado</td><td>Repite el panel y la secuencia de la leche, luego escapa con el alienígena.</td></tr>
+<tr><td>Recompensa por arma alienígena o de ciencia ficción</td><td>No reportado</td><td>No se otorga ningún arma; no cultives el búnker por uno</td></tr>
+<tr><td>Turistas Desaparecidos son parte de la cadena alienígena</td><td>Incorrecto</td><td>Una investigación Strangers &amp; Freaks separada con un final diferente</td></tr>
+</tbody></table>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-abduction-beam.jpg" alt="Un rayo de UFO eleva a una mujer sobre un claro boscoso cerca de Starlet Motel" loading="lazy"><figcaption>La limpieza de la etapa uno. El coche varado, la ropa y el brillo azul son los marcadores de ruta; el encuentro es aleatorio en lugar de un marcador de misión fijo. Captura de pantalla: Rockstar Games vía Beebom.</figcaption></figure></section>
+<section class="guide-section" id="abduction"><h2>3. Etapa 1: el encuentro UFO cerca de Starlet Motel</h2>
+<p>La mayoría de las bases de datos ubican el evento desde el<b>Capítulo 2 en adelante</b>, aunque la guía de lanzamiento de GameSpot lo informó después de completar el Capítulo 1. Debido a que el estado de la historia puede afectar la aparición, avance el contenido actual de Port Gellhorn si el camino permanece vacío. PowerPyx y otras guías de ruta sitúan el lugar en caminos rurales<b>al noroeste del Starlet Motel</b>en Kelly County, a poca distancia al este de Port Gellhorn.</p>
+<p><a class="map-pin-link" href="/es/map/?focus=egg16" title="Abre el camino de abducción alienígena en el mapa interactivo">📍 Ver el camino de la abducción en el mapa interactivo</a></p>
+<h3>Momento, soledad y apariciones aleatorias</h3>
+<p>Los informes describen consistentemente un evento nocturno después de aproximadamente las<b>2:00 a. m.</b>; Las guías más amplias utilizan una ventana nocturna que se extiende aproximadamente hacia las 4:00 a. m. No pudimos verificar un desencadenante confiable de la tarde, así que trate las “2 p. m.” versión como un valor atípico en lugar de un segundo calendario de generación. Debes llegar<b>solo</b>; Despide o aléjate de tu pareja antes de esperar en la carretera.</p>
+<ol>
+<li>Busque un auto con luces intermitentes, puertas o baúl abierto y ropa esparcida cerca de la carretera.</li>
+<li>Si el coche está ausente, se marcha, pasa el tiempo y regresa otra noche; el encuentro se basa en el azar.</li>
+<li>Sigue el sendero de tierra hacia el brillo azul y el viento en aumento.</li>
+<li>Acérquese al rayo UFO. Deja caer a la mujer que estaba levantando; habla con ella y acepta recuperar su coche.</li>
+<li>Camine de regreso hacia el auto varado. El trofeo<b>The Truth Is Out There se desbloquea en este punto</b>, antes de que el UFO regrese para tu personaje.</li>
+<li>Después de la escena, tu personaje se despierta tres días después en el juego durante el día con resistencia agotado; La cadena de sueños ahora puede comenzar.</li>
+</ol>
+<div class="callout red">Evita trampas o modificaciones en una partida guardada donde quieras el trofeo. No te saltes el diálogo: el encuentro debe registrarse antes de que el sueño durmiente esté disponible.</div></section>
+<section class="guide-section" id="dream"><h2>4. Etapa 2: el sueño del barco y tu código personal</h2>
+<p>Sólo el personaje que fue tomado tiene el sueño. Sigue jugando y<b>durmiendo en una cama como ese personaje</b>; el desencadenante es aleatorio y es normal que haya varias noches de juego. Finalmente te despiertas en una habitación blanca a bordo del barco.</p>
+<h3>Habitación por habitación</h3>
+<table class="guide-table"><thead><tr><th>Área</th><th>Qué hacer</th><th>Error a evitar</th></tr></thead><tbody>
+<tr><td>Sala de huevos</td><td>Entra por la puerta negra, agáchate y mantente a la izquierda mientras das espacio a los huevos brillantes.</td><td>Romper demasiados huevos desencadena un tentáculo para agarrarlo y volver a intentarlo.</td></tr>
+<tr><td>Sala del planeta</td><td>Interactúa con el orbe terrestre para obtener una vista previa del complejo del aeródromo y sus puntos de referencia.</td><td>Saltarse el orbe hace que la ubicación posterior sea más difícil de reconocer.</td></tr>
+<tr><td>Teclado</td><td>Cuente las barras horizontales en cada una de las cuatro columnas de izquierda a derecha y guarde el número.</td><td>Copiar un número de un sitio web; Los códigos difieren entre partidas guardadas.</td></tr>
+<tr><td>Panel de control</td><td>Enciende cada botón y tira de la palanca. La secuencia de ejemplo informada es<b>4 → 3 → 4 → 3 → 1</b>, pero observe las luces en lugar de aplastarla a ciegas.</td><td>Tirando de la palanca antes de que se solucione el panel.</td></tr>
+<tr><td>Tres puertas</td><td>Tome la leche de la habitación<b>izquierda</b>, evite la habitación<b>intermedia</b>y use la máquina en la habitación<b>derecha</b>.</td><td>Entrando a la habitación del medio, que drena salud.</td></tr>
+</tbody></table>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-dream-keypad.jpg" alt="Jason cuenta cuatro columnas de barras luminosas sobre un teclado de ensueño" loading="lazy"><figcaption>Las barras sobre el teclado codifican el código del sueño para ese guardado. El 3142 mostrado es un ejemplo registrado, no una respuesta universal. Captura de pantalla: Rockstar Games vía Beebom.</figcaption></figure>
+<p>Cuando se acepta la leche, te despiertas nuevamente en la cama. El mismo código se utiliza en el teclado del búnker. Si lo olvidas, duerme como el personaje abducido y repite el sueño; Algunas ejecuciones también conservan el número en la aplicación Notas del juego.</p></section>
+<section class="guide-section" id="airfield"><h2>5. Etapa 3: South Point Airfield y el rescate alienígena</h2>
+<p>La ubicación final es el cercado<b>South Point Airfield / Abandoned Site</b>al sur de Hamlet, cerca de la pista de aterrizaje y el grupo de mástiles de radio que muestra el orbe terrestre. No tiene marcador de mapa. Las descripciones de la comunidad también lo ubican en relación con Gullet Marsh, Manatee Motel y el agua al lado del aeródromo, por lo que coincide con la vista previa del sueño en lugar de confiar en el nombre de un lago.</p>
+<p><a class="map-pin-link" href="/es/map/?focus=egg65" title="Abra la ubicación de recuperación del laboratorio alienígena en el mapa interactivo">📍 Vea el sitio de recuperación del laboratorio alienígena en el mapa interactivo</a></p>
+<h3>Entrar</h3>
+<p>Las entradas reportadas incluyen embestir la puerta principal, disparar a la cerradura, escalar la sección baja de la cerca o usar una escalera y una trampilla en el techo. Una vez dentro, desciende hasta el teclado e ingresa<b>el código de tu propio sueño</b>. Una marca en la pared o el código de otro jugador no es un atajo antes de que la pista del sueño esté activa.</p>
+<ol>
+<li>Tome el ascensor marcado para el sótano/instalaciones inferiores.</li>
+<li>Resuelva el panel de luz familiar y tire de la palanca.</li>
+<li>Abre la puerta<b>izquierda</b>y toma el recipiente de leche.</li>
+<li>Salta la puerta<b>del medio</b>; se informa como radiactivo.</li>
+<li>Usa la leche en la máquina o en la ranura brillante en la habitación<b>derecha</b>.</li>
+<li>Recoge al pequeño alienígena y luego corre directamente de regreso al ascensor mientras se activan el gas y las alarmas.</li>
+</ol>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-rescue.jpg" alt="Jason sostiene leche al lado de la máquina que abre la cápsula alienígena" loading="lazy"><figcaption>El búnker repite la secuencia de la máquina de leche de la puerta izquierda y de la puerta derecha del sueño antes del escape cronometrado. Captura de pantalla: Rockstar Games vía Beebom.</figcaption></figure>
+<div class="callout green">Afuera, el UFO regresa por el extraterrestre e interviene contra la respuesta armada que llega. Los informes describen una señal final de “gracias” en código Morse antes de partir.</div></section>
+<section class="guide-section" id="rewards"><h2>6. Recompensas: trofeos y mejoras permanentes de estadísticas</h2>
+<table class="guide-table"><thead><tr><th>Recompensa</th><th>Cuando se desbloquea</th><th>Notas</th></tr></thead><tbody>
+<tr><td>The Truth Is Out There trofeo / logro</td><td>Cuando regresas al auto de la mujer en la etapa 1</td><td>Consulta la<a href="/es/trophies/">guía de trofeos</a>para ver la lista completa</td></tr>
+<tr><td>Aumento máximo de salud</td><td>Rescate de la etapa 3 completado</td><td>Incremento permanente para el personaje secuestrado</td></tr>
+<tr><td>Aumento máximo de resistencia</td><td>Rescate de la etapa 3 completado</td><td>Incremento permanente para el personaje secuestrado</td></tr>
+<tr><td>Impulso máximo Focus</td><td>Rescate de la etapa 3 completado</td><td>Incremento permanente para el personaje secuestrado</td></tr>
+<tr><td>Arma o vehículo alienígena</td><td>—</td><td>Ninguno informado de manera confiable en la versión de lanzamiento</td></tr>
+</tbody></table>
+<p>El aumento de estadísticas está vinculado al personaje que experimentó la abducción y el sueño. Se puede llevar a un segundo protagonista al aeródromo para mantener un diálogo adicional en las carreras informadas, pero no se debe esperar que reciba los mismos tres impulsos permanentes. Esta sigue siendo la razón principal para terminar la cadena de varias noches a pesar de la espera aleatoria.</p></section>
+<section class="guide-section" id="troubleshooting"><h2>7. Solución de problemas: códigos, tiempos y activadores omitidos</h2>
+<table class="guide-table"><thead><tr><th>Problema</th><th>Razón probable</th><th>Qué hacer</th></tr></thead><tbody>
+<tr><td>Ningún coche varado en la carretera</td><td>Generación aleatoria, momento incorrecto o estado de la historia</td><td>Regreso tarde en la noche, aproximadamente después de las 2:00 a.m.; Conducir y regresar, y avanzar en el contenido del Capítulo 2 si es necesario.</td></tr>
+<tr><td>El trofeo no se desbloqueó</td><td>La vuelta al coche no terminó</td><td>Completa el diálogo y camina hasta el auto de la mujer; evitar trampas o un guardado modificado</td></tr>
+<tr><td>No hay sueños después de dormir</td><td>Retraso aleatorio o carácter incorrecto</td><td>Sigue durmiendo y jugando como el personaje que fue secuestrado.</td></tr>
+<tr><td>El teclado del aeródromo rechaza el número</td><td>Usar un ejemplo publicado o la pista del personaje equivocado</td><td>Vuelva a contar las barras en el sueño o las Notas del personaje correcto, luego repita el sueño si es necesario</td></tr>
+<tr><td>El panel de control no se reiniciará</td><td>No todas las luces están activas</td><td>Observe cómo se alterna cada botón; 4 → 3 → 4 → 3 → 1 es un ejemplo informado, no un sustituto de las luces</td></tr>
+<tr><td>Muerto en el sueño o búnker</td><td>Puerta del medio o demasiados huevos</td><td>Agáchate con espacio libre en la sala de huevos y nunca tomes la puerta del medio.</td></tr>
+</tbody></table>
+<p>La casa<b>Ambrosia UFO</b>y otros avistamientos en tejados/garajes no resuelven estos obstáculos. Son descubrimientos separados y no inician el sueño ni activan el teclado del aeródromo.</p></section>
+<section class="guide-section" id="tourists"><h2>8. El caso de los Turistas Desaparecidos es una línea de misiones separada</h2>
+<p><b>Gellhorn's Missing Tourists</b> es una investigación Strangers &amp; Freaks iniciada por carteles de personas desaparecidas en Port Gellhorn, incluido el pilar de recepción Starlet Motel. La ubicación compartida del motel es la única superposición: este caso de asesino en serie tiene <b>sin código de sueño UFO, acceso a un búnker alienígena o recompensa estadística </b>.</p>
+<h3>Versión corta del caso separado</h3>
+<ol>
+<li>Del Capítulo 2, examina un cartel de persona desaparecida para agregar la línea de información Kelly County.</li>
+<li>Ingresa al hangar largo frente a Moses' garage, gatea por la abertura lateral/trasera y fotografía las tres imágenes de los casilleros.</li>
+<li>Encuentra y reporta los tres cuerpos en cualquier orden:<b>Susanne Keeble</b>en el auto rosa en el depósito de chatarra al este del Pay 'N' Spray,<b>Patrick Murray</b>debajo del piso de un remolque junto a la torre de agua, y<b>Donald Miller</b>junto al auto hundido en el lago al oeste de la ciudad.</li>
+<li>Regresa al hangar después de los informes. El operador de la línea de información,<b>Alvan West</b>, es el asesino.</li>
+<li>Si tu compañero te acompaña interviene y allí se resuelve el enfrentamiento en el hangar. Si vas solo, el juego cambia al otro protagonista para el posterior rescate y persecución de la mina, así que trae o cambia a un personaje armado.</li>
+</ol>
+<p>El caso no tiene recompensa en efectivo. Los resultados informados incluyen Jason/Lucia progreso en la relación, crédito para el trofeo Strangers &amp; Freaks y vasos que se le pueden quitar a Alvan. Las ubicaciones completas del mapa se encuentran en la<a href="/es/secrets/">lista de secretos</a>y el<a href="/es/map/">mapa interactivo</a>; el cartel y los pines del cuerpo también están documentados por<a href="https://gta.guide/gta-6/missions/gellhorns-missing-tourists" target="_blank" rel="noopener noreferrer">GTA Guide</a>.</p>
+<div class="callout red">No enrute los dos casos juntos. La cadena alienígena necesita un encuentro nocturno en solitario, un código de sueño específico para el personaje y el aeródromo. Missing Tourists necesita carteles, fotografías de casilleros, tres informes corporales y el final del hangar/mina.</div></section>
+<section class="guide-section" id="other-ufos"><h2>9. Otros descubrimientos UFO no son etapas en cadena</h2>
+<p>Nuestra<a href="/es/secrets/">base de datos secreta</a>registra varios descubrimientos separados UFO adyacentes, incluido un avistamiento de radar/tejado y un evento de ascensor de garaje vinculado a rifles de francotirador únicos. Vale la pena encontrarlos mientras espera el temporizador aleatorio del sueño, pero no reemplazan el encuentro Starlet Motel y no proporcionan el código del teclado de South Point. La guía de ubicación 2 de</p>
+<p>Si una guía presenta cada avistamiento UFO como una misión conectada, comprueba si realmente incluye las habitaciones de los sueños, el código personal y el rescate del sótano. Esos tres ritmos son los que distinguen la cadena alienígena de los huevos de Pascua exclusivos de la atmósfera.</p></section>
+<section class="guide-section" id="faq"><h2>10. GTA 6 Preguntas frecuentes sobre misiones alienígenas</h2>
+<div class="faq-block">
+<div class="faq-item"><h3>¿Cómo comienzo la misión alienígena GTA 6?</h3><p>La mayoría de los rastreadores lo ubican desde el Capítulo 2 en adelante, y una guía de lanzamiento lo informa después del Capítulo 1. Ve solo a las carreteras al noroeste de Starlet Motel después de aproximadamente las 2:00 a. m., encuentra el auto que parpadea, sigue el brillo azul y ayuda a la mujer cerca del UFO.</p></div>
+<div class="faq-item"><h3>¿Qué es el código del teclado alienígena GTA 6?</h3><p>No existe un código universal. Cuente las columnas de la barra de luces en su propio sueño o consulte Notas si la pista se guardó allí. Los números de otros jugadores son sólo ejemplos.</p></div>
+<div class="faq-item"><h3>¿Dónde está GTA 6 Área 51?</h3><p>Es el apodo de los fans para South Point Airfield / Abandoned Site al sur de Hamlet, cerca de la pista de aterrizaje y el mástil de radio. No tiene marcador de mapa y no es necesario completarlo al 100%.</p></div>
+<div class="faq-item"><h3>¿Qué obtienes por liberar al extraterrestre?</h3><p>Aumentos máximos permanentes salud, resistencia y Focus para el personaje abducido, más el trofeo anterior The Truth Is Out There.</p></div>
+<div class="faq-item"><h3>¿Existe un arma alienígena?</h3><p>No se ha informado de manera confiable ninguna recompensa extraterrestre o de arma de ciencia ficción. La instalación es un escape de rescate único.</p></div>
+<div class="faq-item"><h3>¿Necesito estar solo?</h3><p>Para la apertura Starlet Motel, sí según los informes de los jugadores. Un compañero puede estar presente para la secuencia posterior del aeródromo, pero los aumentos de estadísticas se informan para el personaje secuestrado.</p></div>
+<div class="faq-item"><h3>¿Es a las 2 a. m. o a las 2 p. m.?</h3><p>Utilice la ventana nocturna después de las 2:00 a. m. aproximadamente; algunos informes lo extienden hasta las 4:00 a. m. El reclamo de la tarde no es una segunda ventana bien respaldada.</p></div>
+<div class="faq-item"><h3>¿Cuánto dura el sueño?</h3><p>Aleatorio. Sigue durmiendo como el personaje secuestrado; varias noches de juego es normal.</p></div>
+<div class="faq-item"><h3>¿Por qué el teclado del aeródromo rechaza el código?</h3><p>Usa el código del sueño del mismo personaje. Los ejemplos en línea y las marcas en las paredes no son respuestas universales previas al sueño. Dormir nuevamente y contar si es necesario.</p></div>
+<div class="faq-item"><h3>¿Son Missing Tourists parte de la búsqueda alienígena?</h3><p>No. Es una investigación separada del asesino en serie Strangers &amp; Freaks que comparte el área Starlet Motel pero no el código, el búnker o las recompensas UFO.</p></div>
+<div class="faq-item"><h3>¿Qué puerta debo evitar?</h3><p>La puerta del medio tanto en el sueño como en el búnker. Utilice el espacio de la izquierda para la leche y el de la derecha para la máquina.</p></div>
+<div class="faq-item"><h3>¿La casa Ambrosia OVNI avanza en la búsqueda?</h3><p>No. Los avistamientos UFO separados son contenido adicional; sólo el secuestro, el sueño y el rescate de South Point hacen avanzar esta cadena.</p></div>
+</div></section>
+<section class="guide-section" id="sources"><h2>11. Fuentes y precisión</h2>
+<h3 id="sources-list">Fuentes</h3>
+<ul class="source-list">
+<li>La guía de ubicación UFO de <a href="https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/" target="_blank" rel="noopener noreferrer">PowerPyx</a> documenta la carretera Starlet Motel, el requisito en solitario, el desove nocturno y la secuencia de trofeos de regreso al auto.</li>
+<li>La página de abducción de<a href="https://gta6info.com/wiki/UFO_Abduction_Easter_Egg" target="_blank" rel="noopener noreferrer">GTA6Info</a>y la<a href="https://gta6info.com/wiki/Alien_Rescue_Easter_Egg" target="_blank" rel="noopener noreferrer">Página de rescate alienígena</a>verifican las habitaciones de los sueños, la ruta South Point Airfield, las recompensas de estadísticas y los informes de capítulos contradictorios.</li>
+<li>El tutorial de Alien Dreams de<a href="https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/" target="_blank" rel="noopener noreferrer">Beebom</a>proporcionó las capturas de pantalla de los pasos y la secuencia de leche del búnker, cápsula y escape.</li>
+<li>El recorrido Missing Tourists de <a href="https://gta.guide/gta-6/missions/gellhorns-missing-tourists" target="_blank" rel="noopener noreferrer">GTA Guide</a> documenta los detalles separados del póster, el hangar, la ubicación del cuerpo y la sucursal final.</li>
+<li>Nuestro mapa interactivo rastrea el encuentro inicial como<b>egg16</b>y la posterior recuperación del laboratorio alienígena como<b>egg65</b>. Los nombres y límites del mapa pueden cambiar a medida que la comunidad refine la geografía de South Point y Gullet Marsh.</li>
+</ul>
+<p>Rockstar no ha documentado oficialmente esta cadena. Los códigos de sueño, las ventanas de generación, la disponibilidad de capítulos, el comportamiento de los compañeros y las recompensas son informados por los jugadores y pueden cambiar después de los parches. Esta es una guía para fans no oficial y no está afiliada a Rockstar Games.</p>
+<div class="source-contact" data-source-contact="true"><a href="/es/about/">About GTA VI Guide</a><span aria-hidden="true">·</span><a href="/es/contact/">Report a correction</a></div></section>
+    <section class="guide-section">
+      <h2>Sigue explorando</h2>
+      <p>Próximos pasos: la<a href="/es/secrets/">lista completa de secretos</a>, la<a href="/es/vice-city-portal-guide/">Vice City guía del portal</a>, el<a href="/es/map/">mapa interactivo</a>y el<a href="/es/guides/">centro de guías</a>.</p>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261220c" defer></script>
+<!-- i18n:dicts -->
+<script src="/es/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

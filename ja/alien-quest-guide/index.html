@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6のエイリアンクエスト攻略：Starlet Motelでの拉致、個人の夢コード、South Point Airfieldでの救出、ステータス強化、Missing Touristsとの違いを解説。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/alien-quest-guide/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+
+  .source-list{padding-left:1.1rem;margin:.8rem 0 1rem}
+  .source-list li{font-size:.84rem;line-height:1.7;color:#d2d6e8;margin:.45rem 0}
+  .map-pin-link{display:inline-block;margin-top:.45rem;font-size:.74rem;white-space:nowrap}
+  .source-contact{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1rem 0 0;font-size:.82rem;color:var(--muted-2)}
+  .source-contact a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出">
+<meta property="og:description" content="GTA 6のエイリアンクエスト攻略：Starlet Motelでの拉致、個人の夢コード、South Point Airfieldでの救出、ステータス強化、Missing Touristsとの違いを解説。">
+<meta property="og:image" content="https://gta6lore.com/assets/guides/alien-abduction-beam.jpg">
+<meta property="article:published_time" content="2026-12-20">
+<meta property="article:modified_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出">
+<meta name="twitter:description" content="GTA 6のエイリアンクエスト攻略：Starlet Motelでの拉致、個人の夢コード、South Point Airfieldでの救出、ステータス強化、Missing Touristsとの違いを解説。">
+<meta name="twitter:image" content="https://gta6lore.com/assets/guides/alien-abduction-beam.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/ja/alien-quest-guide/#article","url":"https://gta6lore.com/ja/alien-quest-guide/","headline":"GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出","description":"GTA 6のエイリアンクエスト攻略：Starlet Motelでの拉致、個人の夢コード、South Point Airfieldでの救出、ステータス強化、Missing Touristsとの違いを解説。","image":"https://gta6lore.com/assets/guides/alien-abduction-beam.jpg","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"ja","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/ja/alien-quest-guide/"},"citation":[{"@type":"CreativeWork","name":"PowerPyx — GTA 6 UFO エイリアンのイースターエッグの場所","url":"https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/"},{"@type":"CreativeWork","name":"GTA6Info — UFO 誘拐イースターエッグ","url":"https://gta6info.com/wiki/UFO_Abduction_Easter_Egg"},{"@type":"CreativeWork","name":"GTA6Info — エイリアン救出イースターエッグ","url":"https://gta6info.com/wiki/Alien_Rescue_Easter_Egg"},{"@type":"CreativeWork","name":"Beebom — GTA 6 エイリアン ドリーム クエスト","url":"https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/"},{"@type":"CreativeWork","name":"GTA ガイド — Gellhorn's Missing Tourists","url":"https://gta.guide/gta-6/missions/gellhorns-missing-tourists"}]},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/alien-quest-guide/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://gta6lore.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"GTA 6 エイリアンクエストガイド"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/ja/alien-quest-guide/#faq","mainEntity":[{"@type":"Question","name":"GTA 6 エイリアン クエストを開始するにはどうすればよいですか?","acceptedAnswer":{"@type":"Answer","text":"ほとんどのコミュニティトラッカーはこの遭遇を第 2 章以降としていますが、ある立ち上げガイドは第 1 章以降に報告しています。午前 2 時頃過ぎに、Starlet Motel の北西、Port Gellhorn 東の田舎道に一人で行き、立ち往生している車を見つけ、青い光をたどってUFOにいる女性を助けます。"}},{"@type":"Question","name":"GTA 6 エイリアン キーパッド コードとは何ですか?","acceptedAnswer":{"@type":"Answer","text":"ユニバーサルコードはありません。自分の夢の中でライトバーの列を数えたり、ノートに保存されている手がかりを実行中に確認したりしてください。 2134、2314、2341、3142 などの公開された例は、他の保存からの例であり、固定された回答ではありません。"}},{"@type":"Question","name":"GTA 6 エリア 51 はどこですか?","acceptedAnswer":{"@type":"Answer","text":"ファンの愛称Area 51は、Hamletの南にあるAbandoned Siteとも呼ばれるSouth Point Airfieldです。コミュニティの指示では、Gullet Marsh、Manatee Motel、長い滑走路、格子状の無線マストも参照されています。マップマーカーはなく、100% チェックリストにも載っていません。"}},{"@type":"Question","name":"GTA 6 でエイリアンを解放すると何が得られますか?","acceptedAnswer":{"@type":"Answer","text":"誘拐されたキャラクターの最大体力、最大スタミナ、Focusが永続的に上昇し、ステージ1ではThe Truth Is Out Thereトロフィーも解除されます。"}},{"@type":"Question","name":"GTA 6 にエイリアンの銃はありますか?","acceptedAnswer":{"@type":"Answer","text":"SF やエイリアンの武器の報酬について確実に報告されたものはありません。バンカーは 1 回限りの救出シーケンスであり、農場で使用できる武器の部屋ではありません。"}},{"@type":"Question","name":"UFO による誘拐には一人になる必要がありますか?","acceptedAnswer":{"@type":"Answer","text":"冒頭の遭遇については「はい」です。報告書では、Starlet Motel 道路に近づく前にパートナーを解散させるよう一貫して述べられています。追加の会話のためにコンパニオンを後の飛行場のシーケンスに連れて行くこともできますが、報告されたステータス報酬は誘拐されたキャラクターに適用されます。"}},{"@type":"Question","name":"誘拐は午前2時ですか、それとも午後2時ですか?","acceptedAnswer":{"@type":"Answer","text":"夜窓をご利用ください。ほとんどのレポートでは、ランダムな車と UFO が午前 2 時頃以降に配置されており、一部のガイドでは午前 4 時付近の深夜の幅が広いとされています。午後のレポートは弱いため、2 番目に確認されたスポーン ウィンドウとして扱うべきではありません。"}},{"@type":"Question","name":"夢が起こるまでどれくらいかかりますか?","acceptedAnswer":{"@type":"Answer","text":"ランダムです。オープニングの遭遇後、誘拐されたキャラクターとしてベッドで眠り続けます。夢が始まるまでに、ゲーム内で数晩が経過することがあります。"}},{"@type":"Question","name":"飛行場のドアが開かないのはなぜですか?","acceptedAnswer":{"@type":"Answer","text":"同じキャラクターの夢のコードを使用する必要があります。オンラインで見られる数字や壁のマークは、夢の手がかりがアクティブになる前は独立した普遍的なコードではありません。番号を忘れた場合は、もう一度寝て夢を繰り返してください。"}},{"@type":"Question","name":"行方不明の観光客はエイリアンの探求の一部ですか?","acceptedAnswer":{"@type":"Answer","text":"いいえ Gellhorn's Missing Tourists は、行方不明者の投稿者から始まる別の Strangers & Freaks 捜査です。 Starlet Motelエリアを共有していますが、UFOドリームコードを提供したり、飛行場の救助に接続したりすることはできません。"}},{"@type":"Question","name":"船とバンカーのどの部屋を避けるべきですか?","acceptedAnswer":{"@type":"Answer","text":"真ん中のドア。夢の中でそれは体力を排出し、バンカーでは放射性物質として報告されます。左側の部屋から牛乳を取り出し、右側の部屋で機械を使用します。"}},{"@type":"Question","name":"Ambrosia UFO ハウスはクエストを進めますか?","acceptedAnswer":{"@type":"Answer","text":"いいえ、独立したレーダーハウス、屋上、ガレージ UFO の目撃情報はおまけの発見です。この連鎖を形成するのは、Starlet Motelの誘拐、夢のコード、およびSouth Point Airfieldの救出だけです。"}}]},{"@type":"HowTo","@id":"https://gta6lore.com/ja/alien-quest-guide/#howto","name":"GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出","inLanguage":"ja","step":[{"@type":"HowToStep","position":1,"name":"誘拐を目撃する","text":"深夜、一人でStarlet Motelの道路に行き、UFOの近くにいる女性を助け、彼女の車の方へ戻ります。 The Truth Is Out There トロフィーは、UFO がキャラクターを連れて行く前に、そのリターンポイントでロックを解除します。"},{"@type":"HowToStep","position":2,"name":"夢のコードを読んでください","text":"誘拐されたキャラクターとして眠り、卵の部屋をしゃがみ、地球モデルを調べ、キーパッドのライト バーを数え、ライト パネルを解決します。"},{"@type":"HowToStep","position":3,"name":"エイリアンを救出する","text":"自分のコードで South Point Airfield を入力し、パネルとミルクのシーケンスを繰り返し、エイリアンを拾い上げ、ガス脱出中にリフトに走って戻ります。"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261220a" defer></script>
+
+
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/alien-quest-guide">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/alien-quest-guide/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/alien-quest-guide/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/alien-quest-guide/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/alien-quest-guide/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/alien-quest-guide/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/alien-quest-guide/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/alien-quest-guide/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/alien-quest-guide">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/alien-quest-guide/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="ko_KR">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <div class="page-hero">
+    <img class="hero-art" width="1200" height="675" src="/assets/guides/alien-abduction-beam.jpg" alt="キャラクターは、UFOがStarlet Motelの近くで女性を青いビームに持ち上げるのを見ています。" loading="eager">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/guides/">ガイド</a><span>›</span><span>GTA 6 エイリアンクエストガイド</span></div>
+      <div class="kicker">UFO拉致 · 夢のコード · エイリアン救出</div>
+      <h1>GTA 6 エイリアンクエストガイド：UFO、夢のコード、救出</h1>
+      <p class="lead">GTA 6のエイリアン秘密は3段階のチェーンです。<b>Starlet Motel</b>付近で発生するランダムな誘拐を見つけ、誘拐されたキャラクターの夢でキーパッドコードを解読し、<b>South Point Airfield</b>のバンカーに入ってエイリアンをリフトまで運びます。救出すると、そのキャラクターの最大体力、最大スタミナ、Focusが上昇し、序盤の遭遇では<b>The Truth Is Out There</b>トロフィーが解除されます。このガイドでは、検証されたチェーンと、無関係な<b>Missing Tourists</b>の事件、Leonidaの他のUFO目撃情報を区別して解説します。</p>
+      <div class="guide-meta-row"><span class="guide-pill">第 2 章のレポート</span><span class="guide-pill">一人で始めてください</span><span class="guide-pill">コードは個人用です</span><span class="guide-pill">トロフィー 1 つ</span></div>
+      <div class="stat-row"><div class="st"><b>チェーンステージ</b><small>3</small></div><div class="st"><b>夜窓</b><small>~2–4 AM</small></div><div class="st"><b>ステータスが上昇しました</b><small>3</small></div><div class="st"><b>秘密のトロフィー</b><small>1</small></div></div>
+    </div>
+  </div>
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="ガイド内容"><b>このページについて</b><a href="/ja/alien-quest-guide/#quick-answer">1.簡単な答え</a><a href="/ja/alien-quest-guide/#what-is-real">2.何が本物で、何が本物ではないのか</a><a href="/ja/alien-quest-guide/#abduction">3.ステージ 1: UFO 誘拐</a><a href="/ja/alien-quest-guide/#dream">4.ステージ 2: 夢とコード</a><a href="/ja/alien-quest-guide/#airfield">5.ステージ 3: South Point Airfield</a><a href="/ja/alien-quest-guide/#rewards">6.報酬とステータスブースト</a><a href="/ja/alien-quest-guide/#troubleshooting">7.トラブルシューティングと可変コード</a><a href="/ja/alien-quest-guide/#tourists">8.行方不明観光客のケースは別です</a><a href="/ja/alien-quest-guide/#other-ufos">9.その他のUFO発見</a><a href="/ja/alien-quest-guide/#faq">10.エイリアンクエスト FAQ</a><a href="/ja/alien-quest-guide/#sources">11.情報源と正確性</a></nav>
+    <section class="guide-section" id="quick-answer"><h2>1. 簡単な答え: 3 段階のエイリアンチェーン</h2>
+<p><b>Starlet Motel</b>の北西、Port Gellhornの東にある田舎道へ、午前<b>2:00</b>頃に一人で車を走らせます。立ち往生した車を探し、青い光まで続く道をたどって森へ入り、UFOのビームの下にいる女性を助けてください。船の夢が始まるまで、誘拐されたキャラクターのまま眠り続けます。夢の中で<b>自分専用の4桁コード</b>を光のバーから数え、その後、柵で囲まれた<b>South Point Airfield / Abandoned Site</b>へ行ってコードを入力し、ミルクと機械の手順を繰り返し、エイリアンを救出してリフトまで走り戻ります。</p>
+<div class="callout gold"><b>公開されたキーパッド番号をあたかも普遍的なものであるかのようにコピーしないでください。</b>2134、2314、2341、および 3142 などのコードは、他の保存からのものです。あなた自身の夢の中で 4 つのコラムを読んでください。一部の実行では、手がかりがメモに保存されます。</div>
+<p><b>The Truth Is Out There</b>トロフィーは、ステージ1で女性の車まで戻った時点で解除されます。ステージ3では、誘拐されたキャラクターの<b>最大体力、最大スタミナ、Focus</b>が永続的に上昇します。エイリアンの武器や乗り物の報酬はありません。</p></section>
+<section class="guide-section" id="what-is-real"><h2>2. 存在するものと存在しないもの</h2>
+<p>Rockstar はこの連鎖を公式に文書化していませんが、冒頭の遭遇、夢のシーケンス、飛行場の救出は、打ち上げ後のプレイヤーの映像やガイド データベースによって広く再現されました。ファンのニックネーム<b>Area 51</b>は、Hamletの南にある<b>South Point Airfield</b>を指し、<b>Abandoned Site</b>ともラベル付けされています。コミュニティの指示では、この場所をGullet MarshおよびManatee Motelの近く、長い滑走路、湖岸、格子状の無線マストの近くとしてさまざまに説明されています。夢の中の地球モデルのカットシーンを最も強力な場所のヒントとして使用します。マップマーカーはなく、100% チェックリストにも載っていません。</p>
+<table class="guide-table"><thead><tr><th>クレーム</th><th>ステータス</th><th>期待すること</th></tr></thead><tbody>
+<tr><td>Starlet Motel付近でUFOによる誘拐</td><td>プレイヤーレポートで確認</td><td>夜間のランダム遭遇。<b>The Truth Is Out There</b>トロフィーが解除されます。</td></tr>
+<tr><td>個人コードで夢を発送</td><td>確認しました</td><td>誘拐されたキャラクターは眠って夢の部屋を解決しなければなりません</td></tr>
+<tr><td>外国人はSouth Point Airfield以下に拘束されています</td><td>確認しました</td><td>パネルとミルクのシーケンスを繰り返し、エイリアンと一緒に逃げます</td></tr>
+<tr><td>エイリアンまたはSF武器の報酬</td><td>報告されていない</td><td>武器は授与されません。バンカーを一人で耕さないでください</td></tr>
+<tr><td>行方不明の観光客はエイリアンチェーンの一部</td><td>不正解</td><td>別のStrangers &amp; Freaks調査と異なる結末</td></tr>
+</tbody></table>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-abduction-beam.jpg" alt="UFO のビームがStarlet Motel 付近の樹木に覆われた空き地の上で女性を持ち上げる" loading="lazy"><figcaption>ステージ1クリア。立ち往生した車、衣服、青い光がルートマーカーです。遭遇は固定のミッションマーカーではなくランダムです。スクリーンショット: Beebom 経由の Rockstar Games。</figcaption></figure></section>
+<section class="guide-section" id="abduction"><h2>3. ステージ 1: Starlet Motel 付近での UFO の遭遇</h2>
+<p>多くのデータベースでは<b>チャプター2以降</b>に発生するとされていますが、GameSpotのローンチガイドではチャプター1完了後に報告されています。ストーリーの進行状況がスポーンに影響する可能性があるため、道路に車がない場合は現在のPort Gellhornのコンテンツを進めてください。PowerPyxなどのルートガイドは、Kelly Countyの<b>Starlet Motelの北西</b>、Port Gellhornから少し東に離れた田舎道にスポットがあるとしています。</p>
+<p><a class="map-pin-link" href="/ja/map/?focus=egg16" title="インタラクティブマップでエイリアン誘拐道路を開く">📍 インタラクティブマップで拉致道路を表示</a></p>
+<h3>タイミング、孤独、ランダムスポーン</h3>
+<p>報告書には一貫して、<b>午前2時頃</b>以降の夜の出来事が記載されています。より広範なガイドでは、およそ午前 4 時までの深夜枠が使用されています。信頼できる午後のトリガーを確認できなかったため、「午後 2 時」を扱います。バージョンは 2 番目のスポーン スケジュールではなく外れ値として表示されます。 <b>__一人で</b>に到着する必要があります。道路で待つ前に、パートナーを無視するか、パートナーから離れてください。</p>
+<ol>
+<li>ライトが点滅し、ドアやトランクが開いていて、道路の近くに衣服が散乱している車を探してください。</li>
+<li>車が不在の場合は、車で立ち去り、時間を過ごして別の夜に戻ります。出会いは偶然に基づいています。</li>
+<li>青い輝きと強まる風に向かって土の道を進みます。</li>
+<li>UFO ビームに接近します。それは持ち上げていた女性を落とします。彼女に話しかけ、車を回収することに同意します。</li>
+<li>動かなくなった車まで戻ります。<b>この時点でThe Truth Is Out Thereトロフィーが解除され</b>、その後UFOがキャラクターを連れ去ります。</li>
+<li>カットシーンの後、キャラクターはゲーム内で 3 日後の昼間、体力が消耗した状態で目覚めます。夢の連鎖が今始まる。</li>
+</ol>
+<div class="callout red">トロフィーを獲得したい場所では、チートや MOD を使用しないでください。対話をスキップしないでください。眠っている夢が利用可能になる前に、遭遇を登録する必要があります。</div></section>
+<section class="guide-section" id="dream"><h2>4. ステージ 2: 船の夢と個人コード</h2>
+<p>夢を見るのは奪われたキャラクターだけです。プレイを続けて、<b>そのキャラクターとしてベッドで寝てください</b>;トリガーはランダムで、ゲーム内で数回の夜が発生するのが通常です。やがてあなたは船上の白い部屋で目覚めます。</p>
+<h3>部屋ごとに</h3>
+<table class="guide-table"><thead><tr><th>エリア</th><th>何をすべきか</th><th>避けるべき間違い</th></tr></thead><tbody>
+<tr><td>卵室</td><td>黒い出入り口から入り、しゃがみ、光る卵のスペースを与えながら左に進みます。</td><td>卵を壊しすぎると、触手が掴まれて再試行されます。</td></tr>
+<tr><td>プラネットルーム</td><td>Earth Orb と対話して、飛行場敷地とそのランドマークをプレビューします。</td><td>オーブをスキップすると、後の場所が認識しにくくなります。</td></tr>
+<tr><td>キーパッド</td><td>4 つの列のそれぞれの横棒を左から右に数えて、数値を保存します。</td><td>Web サイトから番号をコピーする。コードは保存ご​​とに異なります。</td></tr>
+<tr><td>コントロールパネル</td><td>すべてのボタンを点灯させ、レバーを引きます。報告されているシーケンスの例は<b>4 → 3 → 4 → 3 → 1</b>ですが、やみくもにマッシュするのではなく、ライトに注意してください。</td><td>パネルが解ける前にレバーを引いてください。</td></tr>
+<tr><td>3 つのドア</td><td><b>左</b>の部屋から牛乳を取り出し、<b>中</b>の部屋を避け、<b>右</b>の部屋でマシンを使用します。</td><td>中央の部屋に入り、排水が体力になります。</td></tr>
+</tbody></table>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-dream-keypad.jpg" alt="Jason は、ドリーム キーパッドの上にある 4 列のライト バーを数えます" loading="lazy"><figcaption>キーパッドの上のバーは、その保存の夢のコードをエンコードしています。表示される 3142 は記録された一例であり、普遍的な答えではありません。スクリーンショット: Beebom 経由の Rockstar Games。</figcaption></figure>
+<p>ミルクを飲むと、ベッドに戻って目が覚めます。同じコードがバンカーのキーパッドでも使用されます。忘れてしまった場合は、誘拐されたキャラクターとして眠り、夢を繰り返してください。一部の実行では、ゲーム内のメモ アプリに番号が保持されます。</p></section>
+<section class="guide-section" id="airfield"><h2>5. ステージ 3: South Point Airfield とエイリアン救出</h2>
+<p>最終的な場所は、Hamlet の南にある柵で囲まれた<b>South Point Airfield / Abandoned Site</b>で、地球球によって示される滑走路と無線マスト クラスターの近くです。マップマーカーはありません。コミュニティの説明では、Gullet Marsh、Manatee Motel、および飛行場の横の水域に関連して記述されているため、1 つの湖の名前に依存するのではなく、夢のプレビューと一致します。</p>
+<p><a class="map-pin-link" href="/ja/map/?focus=egg65" title="インタラクティブマップ上でエイリアンラボの回収場所を開きます">📍 インタラクティブマップでエイリアンラボ回収サイトを表示</a></p>
+<h3>中に入る</h3>
+<p>報告されている侵入には、正門に体当たりする、錠前を撃つ、低いフェンス部分に登る、はしごや屋根のハッチを使用するなどが含まれます。中に入ったら、キーパッドに降りて、<b>自分の夢のコード</b>を入力します。夢の手がかりがアクティブになる前に、壁のマーキングや他のプレイヤーのコードはショートカットではありません。</p>
+<ol>
+<li>地下/低層施設行きとマークされたエレベーターに乗ります。</li>
+<li>おなじみのライトパネルを解いてレバーを引きます。</li>
+<li><b>左</b>のドアを開けて牛乳の容器を取ります。</li>
+<li><b>中央</b>のドアをスキップします。放射性物質として報告されています。</li>
+<li>牛乳をマシンまたは<b>右</b>部屋の光るスロットで使用します。</li>
+<li>小さなエイリアンを抱き上げ、ガスと警報が鳴る間にリフトに直接走って戻ります。</li>
+</ol>
+<figure class="guide-figure"><img width="1200" height="675" src="/assets/guides/alien-rescue.jpg" alt="Jasonはエイリアンのカプセルを開ける機械の横にミルクを置いています" loading="lazy"><figcaption>バンカーでは、時間制限された脱出の前に、夢の左ドアのミルクと右ドアのマシンのシーケンスが繰り返されます。スクリーンショット: Beebom 経由の Rockstar Games。</figcaption></figure>
+<div class="callout green">外では、UFO がエイリアンを迎えに戻り、到着する武力攻撃に対して介入する。報告書には、出発前の最後のモールス信号「ありがとう」信号について記載されています。</div></section>
+<section class="guide-section" id="rewards"><h2>6. 報酬: トロフィーと永続的なステータスブースト</h2>
+<table class="guide-table"><thead><tr><th>報酬</th><th>ロックが解除されたら</th><th>注意事項</th></tr></thead><tbody>
+<tr><td>The Truth Is Out There トロフィー / 実績</td><td>ステージ1で女性の車に戻ると</td><td>完全なリストについては、<a href="/ja/trophies/">トロフィー ガイド</a>を確認してください。</td></tr>
+<tr><td>最大体力ブースト</td><td>ステージ3救出完了</td><td>誘拐されたキャラクターの永続的な増加</td></tr>
+<tr><td>スタミナ最大ブースト</td><td>ステージ3救出完了</td><td>誘拐されたキャラクターの永続的な増加</td></tr>
+<tr><td>最大 Focus ブースト</td><td>ステージ3救出完了</td><td>誘拐されたキャラクターの永続的な増加</td></tr>
+<tr><td>エイリアンの武器または乗り物</td><td>—</td><td>発売バージョンでは確実に報告されたものはありません</td></tr>
+</tbody></table>
+<p>ステータスの増加は、誘拐と夢を経験したキャラクターに関連付けられています。 2 番目の主人公を飛行場に連れて行き、報告された実行で追加の会話を行うことができますが、同じ 3 つの永続的なブーストを期待するべきではありません。これは、ランダムな夢の待ち時間にもかかわらず、連泊チェーンを終了する最大の理由であり続けます。</p></section>
+<section class="guide-section" id="troubleshooting"><h2>7. トラブルシューティング: コード、タイミング、トリガーの失敗</h2>
+<table class="guide-table"><thead><tr><th>問題</th><th>考えられる理由</th><th>何をすべきか</th></tr></thead><tbody>
+<tr><td>道路に立ち往生している車はありません</td><td>ランダムスポーン、間違った時間またはストーリー状態</td><td>夜遅く、およそ午前 2 時過ぎに戻ります。車で走り去って戻ってきて、必要に応じて第 2 章のコンテンツを進めます</td></tr>
+<tr><td>トロフィーがロック解除されませんでした</td><td>車に戻るビートが終わらない</td><td>会話を完了し、女性の車までずっと歩いて戻ります。チートや改造されたセーブを避ける</td></tr>
+<tr><td>寝ても夢は見られない</td><td>ランダムな遅延または間違った文字</td><td>誘拐されたキャラクターとして寝てプレイし続ける</td></tr>
+<tr><td>飛行場のキーパッドが番号を拒否する</td><td>公開されている例や間違ったキャラクターの手がかりを使用する</td><td>正しいキャラクターの夢またはノートの小節を数え直し、必要に応じて夢を繰り返します。</td></tr>
+<tr><td>コントロールパネルがリセットされない</td><td>すべてのライトがアクティブになるわけではありません</td><td>各ボタンの切り替えを確認してください。 4 → 3 → 4 → 3 → 1 は報告された例であり、ライトの代替ではありません。</td></tr>
+<tr><td>夢またはバンカーで殺された</td><td>真ん中のドアまたは卵が多すぎます</td><td>卵室では隙間をあけてしゃがみ、決して真ん中のドアを取らないでください。</td></tr>
+</tbody></table>
+<p><b>Ambrosia UFO の家</b>やその他の屋上/ガレージの目撃情報では、これらの障害は解決されません。それらは別個の発見であり、夢が始まったり、飛行場のキーパッドが作動したりするものではありません。</p></section>
+<section class="guide-section" id="tourists"><h2>8. 行方不明観光客事件は別のクエストラインです</h2>
+<p><b>Gellhorn's Missing Tourists</b>は、Starlet Motelの受付柱を含むPort Gellhornの行方不明者投稿者によって開始されたStrangers &amp; Freaksの捜査です。共通のモーテルの場所が唯一の重複です。この連続殺人事件には、<b>4 ドリーム コード、エイリアン バンカーへのアクセス、ステータス報酬などはありません</b>。</p>
+<h3>別ケースのショートバージョン</h3>
+<ol>
+<li>第 2 章から、行方不明者のポスターを調べて、Kelly County ヒント ラインを追加します。</li>
+<li>Moses' garage の向かいにある長い格納庫に入り、側面/後部の開口部を通って 3 枚のロッカーの写真を撮影します。</li>
+<li>3 つの遺体を任意の順序で見つけて報告します: Pay 'N' Spray の東の廃品置き場にあるピンクの車の中で<b>Susanne Keeble</b>、給水塔のそばのトレーラーの床板の下で<b>Patrick Murray</b>、町の西の湖にある沈没した車のそばで<b>Donald Miller</b>。</li>
+<li>報告後は格納庫に戻ります。ヒントラインオペレーター<b>Alvan West</b>がキラーです。</li>
+<li>あなたのパートナーがあなたに同行している場合、彼らは介入し、格納庫の対立はそこで解決されます。一人で行く場合、ゲームは後の鉱山救出と追跡のために他の主人公に切り替わるので、武装したキャラクターを連れて行くか、武装したキャラクターに切り替えます。</li>
+</ol>
+<p>この事件には現金の報酬はありません。報告された結果には、Jason/Luciaの関係の進展、Strangers &amp; Freaksのトロフィーに対するクレジット、およびアルヴァンから奪えるメガネが含まれます。完全なマップの場所は、<a href="/ja/secrets/">秘密リスト</a> および <a href="/ja/map/">対話型マップ</a> にあります。ポスターとボディのピンは、<a href="https://gta.guide/gta-6/missions/gellhorns-missing-tourists" target="_blank" rel="noopener noreferrer">GTA Guide</a> にも記載されています。</p>
+<div class="callout red">2 つのケースを一緒に配線しないでください。エイリアンチェーンには、夜間の単独遭遇、キャラクター固有の夢のコード、および飛行場が必要です。 Missing Touristsには、ポスター、ロッカーの写真、3つの遺体報告書、格納庫/鉱山のフィナーレが必要です。</div></section>
+<section class="guide-section" id="other-ufos"><h2>9. 他のUFO発見は連鎖段階ではない</h2>
+<p>私たちの<a href="/ja/secrets/">秘密データベース</a>には、レーダー/屋上での目撃情報や、ユニークなスナイパーライフルに関連したガレージエレベーターの出来事など、いくつかの個別のUFOに隣接する発見が記録されています。それらは夢のランダムタイマーを待っている間に見つける価値がありますが、Starlet Motelエンカウントに代わるものではなく、サウスポイントのキーパッドコードを提供するものでもありません。</p>
+<p>ガイドがすべての UFO の目撃情報を 1 つの関連するクエストとして提示する場合は、その中に夢の部屋、個人コード、地下室の救出が実際に含まれているかどうかを確認してください。これら 3 つのビートが、エイリアン チェーンを雰囲気だけのイースター エッグと区別するものです。</p></section>
+<section class="guide-section" id="faq"><h2>10. GTA 6 エイリアンクエスト FAQ</h2>
+<div class="faq-block">
+<div class="faq-item"><h3>GTA 6 エイリアン クエストを開始するにはどうすればよいですか?</h3><p>ほとんどのトラッカーはそれを第 2 章以降に配置し、ある起動ガイドでは第 1 章以降にそれを報告しています。午前 2 時頃過ぎに Starlet Motel の北西の道路に一人で行き、点滅する車を見つけ、青い光を追って UFO の近くにいる女性を助けます。</p></div>
+<div class="faq-item"><h3>GTA 6 エイリアン キーパッド コードとは何ですか?</h3><p>ユニバーサルコードはありません。あなた自身の夢の中でライトバーの列を数えるか、そこに手がかりが保存されていないかメモを確認してください。他のプレイヤーの数値は単なる例です。</p></div>
+<div class="faq-item"><h3>GTA 6 エリア 51 はどこですか?</h3><p>Hamletの南、滑走路と無線マストの近くにあるSouth Point Airfield / Abandoned Siteのファンの愛称です。マップ マーカーはなく、100% 完了するためには必要ありません。</p></div>
+<div class="faq-item"><h3>エイリアンを解放すると何が得られますか?</h3><p>誘拐されたキャラクターの最大体力、最大スタミナ、Focusが永続的に上昇し、それより前にThe Truth Is Out Thereトロフィーも解除されます。</p></div>
+<div class="faq-item"><h3>エイリアンの銃はありますか？</h3><p>エイリアンや SF 兵器の報酬については、確実に報告されていません。この施設は1回限りの救助避難場所です。</p></div>
+<div class="faq-item"><h3>一人になる必要がありますか?</h3><p>Starlet Motel オープニングについては、プレイヤーのレポートによると、はい。コンパニオンは後の飛行場のシーケンスに存在することができますが、ステータスのブーストは誘拐されたキャラクターについて報告されます。</p></div>
+<div class="faq-item"><h3>今は午前2時ですか、それとも午後2時ですか？</h3><p>午前 2 時頃以降は深夜枠をご利用ください。一部の報道では午前4時まで延長されているが、午後の主張は第2の枠として十分に裏付けられているわけではない。</p></div>
+<div class="faq-item"><h3>夢を見るのにどれくらい時間がかかりますか?</h3><p>ランダム。誘拐されたキャラクターとして眠り続けます。ゲーム内で数晩過ごすのが普通です。</p></div>
+<div class="faq-item"><h3>飛行場のキーパッドがコードを拒否するのはなぜですか?</h3><p>同じキャラクターの夢のコードを使用してください。オンラインの例や壁のマークは、夢以前の普遍的な答えではありません。もう一度寝て、必要に応じて数え直してください。</p></div>
+<div class="faq-item"><h3>Missing Tourists はエイリアン クエストの一部ですか?</h3><p>いいえ。これは個別の Strangers &amp; Freaks シリアルキラー捜査であり、Starlet Motel エリアは共有しますが、UFO コード、バンカー、または報酬は共有しません。</p></div>
+<div class="faq-item"><h3>どのドアを避けるべきですか?</h3><p>夢とバンカーの真ん中の扉。左側の部屋をミルクに、右側の部屋を機械に使用します。</p></div>
+<div class="faq-item"><h3>Ambrosia UFO ハウスはクエストを進めますか?</h3><p>いいえ。個別の UFO 目撃情報はボーナス コンテンツです。誘拐、夢、そしてサウスポイントの救出だけがこの連鎖を前進させます。</p></div>
+</div></section>
+<section class="guide-section" id="sources"><h2>11. 出典と正確性</h2>
+<h3 id="sources-list">出典</h3>
+<ul class="source-list">
+<li><a href="https://www.powerpyx.com/gta-6-ufo-aliens-easter-egg-location/" target="_blank" rel="noopener noreferrer">PowerPyx の UFO ロケーション ガイド</a>には、Starlet Motel ロード、ソロ要件、夜間スポーン、および車に戻るトロフィー シーケンスが記載されています。</li>
+<li><a href="https://gta6info.com/wiki/UFO_Abduction_Easter_Egg" target="_blank" rel="noopener noreferrer">GTA6Info の誘拐ページ</a>と<a href="https://gta6info.com/wiki/Alien_Rescue_Easter_Egg" target="_blank" rel="noopener noreferrer">エイリアン救出ページ</a>で、夢の部屋、South Point Airfield ルート、ステータス報酬、矛盾する章のレポートをクロスチェックしてください。</li>
+<li><a href="https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/" target="_blank" rel="noopener noreferrer">Beebom の Alien Dreams ウォークスルー</a>では、ステップ スクリーンショットとバンカー ミルク、カプセル、エスケープ シーケンスが提供されています。</li>
+<li><a href="https://gta.guide/gta-6/missions/gellhorns-missing-tourists" target="_blank" rel="noopener noreferrer">GTA Guide の Missing Tourists ウォークスルー</a>には、個別のポスター、格納庫、遺体の位置、フィナーレ ブランチの詳細が記載されています。</li>
+<li>私たちのインタラクティブマップは、最初の遭遇を<b>egg16</b>として追跡し、その後のエイリアンラボの回収を<b>egg65</b>として追跡します。コミュニティがサウス ポイントと Gullet Marsh の地理を改良するにつれて、マップの名前と境界が変更される可能性があります。</li>
+</ul>
+<p>Rockstar はこのチェーンを正式に文書化していません。ドリームコード、スポーンウィンドウ、チャプターの利用可能性、コンパニオンの行動、報酬はプレイヤーによって報告され、パッチ後に変更される可能性があります。これは非公式のファンガイドであり、Rockstar Gamesとは関係ありません。</p>
+<div class="source-contact" data-source-contact="true"><a href="/ja/about/">About GTA VI Guide</a><span aria-hidden="true">·</span><a href="/ja/contact/">Report a correction</a></div></section>
+    <section class="guide-section">
+      <h2>探索を続けてください</h2>
+      <p>次のステップ:<a href="/ja/secrets/">完全なシークレット リスト</a>、<a href="/ja/vice-city-portal-guide/">Vice City ポータル ガイド</a>、<a href="/ja/map/">インタラクティブ マップ</a>、<a href="/ja/guides/">ガイド ハブ</a>。</p>
+    </section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261220c" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

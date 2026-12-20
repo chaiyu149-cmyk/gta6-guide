@@ -17,6 +17,16 @@
     return LOCAL[l] ? l : 'en';
   }
 
+  /* Pages that exist only in a subset of languages can declare
+     <meta name="available-languages" content="en">. Do not offer switches
+     to localized URLs that have not been published yet. */
+  function enabledLangs() {
+    var meta = document.querySelector('meta[name="available-languages"]');
+    if (!meta || !meta.content.trim()) return LANGS;
+    var allowed = meta.content.split(',').map(function (l) { return l.trim(); });
+    return LANGS.filter(function (l) { return allowed.indexOf(l) !== -1; });
+  }
+
   /* Work out the page slug from either URL shape:
      English:  /  /index.html  /vehicle.html
      Localized: /de/  /de/vehicle/  /ja/map/                          */
@@ -71,13 +81,16 @@
       document.head.appendChild(st);
     }
 
+    var langs = enabledLangs();
+    if (langs.length <= 1) return true;
+
     var cur = currentLang();
     var sel = document.createElement('select');
     sel.className = 'lang-select';
     sel.setAttribute('aria-label', 'Language');
     var html = '';
-    for (var i = 0; i < LANGS.length; i++) {
-      var l = LANGS[i];
+    for (var i = 0; i < langs.length; i++) {
+      var l = langs[i];
       html += '<option value="' + l + '"' + (l === cur ? ' selected' : '') + '>' + NAMES[l] + '</option>';
     }
     sel.innerHTML = html;

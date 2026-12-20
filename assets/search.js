@@ -171,12 +171,30 @@
     loadDictScript(P + '/dict-map.js?v=20261216b',
       mapDict, mapDictWaiters, 'Yellow Loot Boxes', cb);
   }
+  const guideI18n = { state: 0 };
+  const guideI18nWaiters = [];
+  function ensureGuideI18n(cb) {
+    if (!LP || window.GTA6_SEARCH_I18N) { cb(); return; }
+    guideI18nWaiters.push(cb);
+    if (guideI18n.state === 1) return;
+    guideI18n.state = 1;
+    const s = document.createElement('script');
+    s.src = '/assets/search-i18n.js?v=20261220c';
+    const finish = () => {
+      guideI18n.state = 2;
+      guideI18nWaiters.splice(0).forEach(fn => fn());
+    };
+    s.onload = finish;
+    s.onerror = finish;
+    document.head.appendChild(s);
+  }
   function ensureLocalDicts(cb) {
     if (!LP) { cb(); return; }
-    let pending = 2;
+    let pending = 3;
     const done = () => { if (--pending === 0) cb(); };
     ensureAnimalDict(done);
     ensureMapDict(done);
+    ensureGuideI18n(done);
   }
 
   let indexWaiters = [];
@@ -185,7 +203,7 @@
     indexWaiters.push(done);
     if (loading) return;
     loading = true;
-    let pending = 3;
+    let pending = 2;
     const finish = () => {
       if (--pending) return;
       loading = false;
@@ -193,7 +211,7 @@
       waiters.forEach(fn => fn());
     };
     const s = document.createElement('script');
-    s.src = '/assets/search-index.js?v=20261220b';
+    s.src = '/assets/search-index.js?v=20261220c';
     s.onload = () => { idx = window.SEARCH_INDEX || { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     s.onerror = () => { idx = { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     document.head.appendChild(s);
@@ -203,6 +221,10 @@
   /* Unicode-aware: the old [^a-z0-9] filter erased every kana / hangul /
      accented character, which is why CJK queries returned nothing at all. */
   const norm = s => String(s).toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/ß/g, 'ss')
+    .replace(/ł/g, 'l')
     .replace(/[^\p{L}\p{N} ]+/gu, ' ')
     .replace(/\s+/g, ' ').trim();
 
@@ -227,6 +249,37 @@
     return sc;
   }
 
+  function guideMeta(r) {
+    if (!LP || !window.GTA6_SEARCH_I18N) return null;
+    const byLang = window.GTA6_SEARCH_I18N[LP] || {};
+    return (byLang.guides && byLang.guides[r[0]]) || null;
+  }
+
+  function guideName(r) {
+    const meta = guideMeta(r);
+    return (meta && meta.name) || tr(r[0]);
+  }
+
+  function keywordScore(text, terms) {
+    const n = norm(text || '');
+    if (!n || !terms.every(t => n.includes(t))) return -1;
+    return 42 + Math.min(n.length, 80) / 100;
+  }
+
+  function guideScore(r, terms, q) {
+    const meta = guideMeta(r);
+    const localizedName = (meta && meta.name) || tr(r[0]);
+    let sc = score(localizedName, terms, q);
+    if (sc < 0 && localizedName !== r[0]) {
+      const en = score(r[0], terms, q);
+      if (en >= 0) sc = en + 4;
+    }
+    if (sc < 0) {
+      sc = keywordScore([r[2], r[3], meta && meta.keywords].filter(Boolean).join(' '), terms);
+    }
+    return sc;
+  }
+
   function search(q) {
     const terms = norm(q).split(' ').filter(Boolean);
     if (!terms.length || !idx) return [];
@@ -244,15 +297,25 @@
       if (key === 'e') pinned = new Set(out.filter(o => o.key === 'p').map(o => norm(o.r[0])));
       for (const r of rows) {
         if (key === 'e' && pinned.has(norm(r[0]))) continue;
-        let sc = bestName(r[0], terms, terms[0]);
+        let displayName = tr(r[0]);
+        let sc;
+        if (key === 'g') {
+          displayName = guideName(r);
+          sc = guideScore(r, terms, terms[0]);
+        } else {
+          sc = bestName(r[0], terms, terms[0]);
+        }
         if (sc < 0 && key === 'p' && r[1]) {
           sc = bestName(r[1], terms, terms[0]);           /* category names too */
           if (sc >= 0) sc += 5;
         }
+        /* Curated guides answer broad topic queries; give them a small tie-break
+           advantage over individual map pins once exact-prefix matches are ahead. */
+        if (key === 'g' && sc >= 0) sc = Math.max(0, sc - 8);
         if (sc < 0) continue;
         out.push({
           sc, key, r,
-          name: tr(r[0]),
+          name: displayName,
           meta: key === 'p' ? tr(r[1]) : key === 'm' ? r[2] : T.label(),
           url: T.url(r)
         });
