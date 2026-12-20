@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA 6 アップデート1.003.001（Xbox 1.0.3.1）が12月8日配信。ミッション、オートセーブ、グラフィックの13件の修正。money glitchは修正済み。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA 6 パッチ1.003.001 — 13件の修正、money glitchも静かに修正 | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/news-patch-1-003-001/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .hero-art{max-width:920px;margin:1.6rem auto .4rem;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .hero-art img{width:100%;height:auto;display:block}
+  .hero-art figcaption{font-size:.66rem;color:var(--muted-2);padding:.55rem .9rem;background:var(--panel);letter-spacing:.04em}
+  .meta-row{display:flex;gap:1rem;align-items:center;font-size:.72rem;color:var(--muted-2);letter-spacing:.1em;text-transform:uppercase;margin-top:.8rem;flex-wrap:wrap}
+  .meta-row .tag{font-size:.58rem;letter-spacing:.15em;font-weight:700;padding:.25rem .6rem;border-radius:4px;background:rgba(70,224,138,.16);color:#8fe6b1;border:1px solid rgba(70,224,138,.45);text-transform:uppercase}
+  .article{max-width:760px;margin:0 auto}
+  .article p{font-size:.92rem;color:#d5d8e8;line-height:1.8;margin:1rem 0}
+  .article p b,.article li b{color:#fff}
+  .article h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:2.4rem 0 .4rem;color:var(--text)}
+  .article h2 span{color:var(--green)}
+  .article ul{margin:.8rem 0;padding-left:1.25rem}
+  .article li{font-size:.88rem;color:#d5d8e8;line-height:1.8;margin:.4rem 0}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#ffd8dd;line-height:1.7}
+  .warn b{color:#fff}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#c9f2d9;line-height:1.7}
+  .ok b{color:#fff}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .bignum{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+  .bignum div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+  .bignum b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--green);line-height:1.1}
+  .bignum small{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-top:.35rem;display:block}
+  .fixlist{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+  .fixlist .f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+  .fixlist .f b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:.4rem}
+  .fixlist .f p{font-size:.78rem;color:var(--muted);line-height:1.6;margin:0}
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 2.5rem}
+  .relgrid a{display:flex;flex-direction:column;gap:.3rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;text-decoration:none;transition:.18s}
+  .relgrid a:hover{border-color:var(--green);transform:translateY(-2px)}
+  .relgrid b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400}
+  .relgrid small{font-size:.68rem;color:var(--muted-2)}
+  @media(max-width:980px){.bignum{grid-template-columns:1fr 1fr}.fixlist{grid-template-columns:1fr}.relgrid{grid-template-columns:1fr}}
+  @media(max-width:680px){.bignum{grid-template-columns:1fr 1fr}.article p{font-size:.88rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GTA 6 パッチ1.003.001 — 13件の修正、money glitchも静かに修正 | GTA VI Guide">
+<meta property="og:description" content="GTA 6 アップデート1.003.001（Xbox 1.0.3.1）が12月8日配信。ミッション、オートセーブ、グラフィックの13件の修正。money glitchは修正済み。">
+<meta property="og:image" content="https://gta6lore.com/assets/news/patch-1-003-001.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA 6 パッチ1.003.001 — 13件の修正、money glitchも静かに修正">
+<meta name="twitter:description" content="GTA 6 アップデート1.003.001（Xbox 1.0.3.1）が12月8日配信。ミッション、オートセーブ、グラフィックの13件の修正。money glitchは修正済み。">
+<meta name="twitter:image" content="/assets/news/patch-1-003-001.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/news-patch-1-003-001#article","headline":"GTA 6 パッチ1.003.001 — 13件の修正、money glitchも静かに修正","description":"GTA 6 アップデート1.003.001（Xbox 1.0.3.1）が12月8日配信。ミッション、オートセーブ、グラフィックの13件の修正。money glitchは修正済み。","datePublished":"2026-12-08","mainEntityOfPage":"https://gta6lore.com/ja/news-patch-1-003-001/","inLanguage":"ja","author":{"@id":"https://gta6lore.com/#org"},"publisher":{"@id":"https://gta6lore.com/#org"}},{"@type":"WebPage","@id":"https://gta6lore.com/news-patch-1-003-001#webpage","url":"https://gta6lore.com/ja/news-patch-1-003-001/","name":"GTA 6 パッチ1.003.001 — 13件の修正、money glitchも静かに修正","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"ja"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/news-patch-1-003-001#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ニュース","item":"https://gta6lore.com/ja/news/"},{"@type":"ListItem","position":3,"name":"パッチ1.003.001"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/news-patch-1-003-001">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/news-patch-1-003-001/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/news-patch-1-003-001/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/news-patch-1-003-001/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/news-patch-1-003-001/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/news-patch-1-003-001/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/news-patch-1-003-001/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/news-patch-1-003-001/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/news-patch-1-003-001">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/ja/news-patch-1-003-001/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pl_PL">
+<!-- /i18n:og -->
+<!-- i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+<div class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/news/">ニュース</a><span>›</span><span>パッチ1.003.001</span></div>
+    <div class="kicker">Leonida Dispatch · パッチ</div>
+    <h1>パッチ1.003.001は<span style="color:var(--green)">13件</span>を修正</h1>
+    <p class="lead">Rockstarの発売後3回目のアップデートが12月8日に配信されました。公式リストは短く、ミッションのブロッカー、オートセーブ、グラフィックの修正です。皆が話題にしている変更は載っていません。money glitchは消えました。</p>
+    <div class="meta-row"><span class="tag">パッチ</span><span>2026年12月8日</span><span>·</span><span>約5分で読めます</span><span>·</span><span>GTA VI Guide 編集部</span></div>
+  </div>
+</div>
+<div class="container">
+  <figure class="hero-art">
+    <img src="/assets/news/patch-1-003-001.jpg" width="900" height="506" alt="バイスシティのナイトクラブでルーシアとジェイソンを描いたGTA VIアップデート1.003.001の画像" loading="lazy">
+    <figcaption>タイトルアップデート1.003.001が2026年12月8日にPS5とXboxで配信された。</figcaption>
+  </figure>
+  <div class="article">
+    <div class="bignum">
+<div><b>13</b><small>記載された修正</small></div><div><b>12月8日</b><small>配信日</small></div><div><b>約612MB</b><small>PS5ダウンロード</small></div><div><b>約1.77GB</b><small>Xboxダウンロード</small></div>
+    </div>
+
+    <h2>ついに<span>完了するミッション</span></h2>
+    <p>この第3パッチは11月30日の117件修正アップデートの続きです。中心的な工作是ミッション固有のブロッカーです。<b>Fully Catered</b>はミッション一覧に二重表示されなくなり、完了時のクラッシュも解消。<b>Power Play</b>では目標物の撮影とホワイトボードの反転が再び可能に。<b>Cartel Heist</b>では死亡後も爆薬バッグが失われなくなりました。オートセーブもさらに改善されました。Rockstarが3パッチ連続で手を入れている問題です。</p>
+    <div class="fixlist"><div class="f"><b>安定性</b><p>オートセーブの改善、電話使用中にマップへ落下する問題、Joey's Mod Shopでの固まりを解消。</p></div><div class="f"><b>グラフィック</b><p>地平線の熱ゆらぎ、LODのポップイン、重なった／透明なプレイヤーモデルを修正。</p></div><div class="f"><b>ワールド</b><p>誤った手配度、多言語のゲームテキスト、複数のストアリンクを修正。</p></div><div class="f"><b>サイズ</b><p>PS5 約612MB（段階配信）、Xbox 約1.77GB（一括配信）。</p></div></div>
+
+    <h2><span>ノートに載っていない</span>修正</h2>
+    <p>Rockstarはエクスプロイトをパッチノートに書かずに静かに塞ぐ習慣があり、1.003.001も例外ではありません。コミュニティで最も使われた資金方法、<b>スタッシュバッグを落として拾い直して中身を複製する</b>手法は、このアップデートで使えなくなりました。Insider Gamingが配信翌日にXbox Series Xで確認し、この裏技は約3週間持続しました。Rockstarはこうした変更を発表しないため、どのグリッチガイドも暫定的と考えてください。</p>
+
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4v.01"/></svg>
+      <div><b>試す前にセーブしてください。</b> GTA 6は自動上書きされるセーブスロットが一つだけで、ミッションリプレイもありません。グリッチで進行が壊れる可能性があり、Rockstarは次の静的アップデートで削除できます。先に手動セーブを作るか、<a href="/money">正規の資金ルート</a>を使いましょう。</div>
+    </div>
+
+    <h2><span>まだ直っていない</span>もの</h2>
+    <p>多くの問題はパッチを生き延びました。12月18日までの報告では、一部セーブで天気が永久晴れになる問題、PS5のCE-108255-1クラッシュ、第4章のRaulからの電話が鳴らない問題、Ultimate Editionの衣装欠落、そして噂にもかかわらず<b>60fpsパフォーマンスモードはありません</b>。Rockstarは30fpsを意図的としています。データマイナーはLeonidaのファイルに雪を見つけましたが、ストーリー本編に公式の祭りアップデートはありません。出回っている雪はGTA Onlineのものです。</p>
+
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>次に確認する場所。</b> 12月18日時点で第4パッチは発表されていません。「1.004」の噂はプレイヤーの推測です。このページと<a href="/news">ニュースハブ</a>は、Rockstarが新しいノートを公開次第更新します。<a href="/secrets">イースターエッグ一覧</a>と<a href="/map">インタラクティブマップ</a>も各アップデートに合わせて更新されます。</div>
+    </div>
+
+    <section class="source">
+      <h2>出典・注記</h2>
+      <p>修正リスト、バージョン番号、ダウンロードサイズ：Rockstarサポートの公式ノート アップデート1.003.001（PS5）/ 1.0.3.1（Xbox）、2026年12月8日、パッチトラッカーと照合。money glitchの修正：Insider Gamingの再現テストと後続報道、2026年12月8〜9日。残存問題：2026年12月18日までのコミュニティ・報道。グリッチの状況はプレイヤー報告で公式確認ではなく、予告なく変わる可能性があります。非公式ファンサイト — Rockstar Gamesとは無関係です。</p>
+    </section>
+    <h2 class="sec-title">さらに<span style="color:var(--green)">読む</span></h2>
+    <div class="relgrid">
+<a href="/news-patch-117-fixes"><b>11月のパッチ</b><small>TU 930.087.001 — 117件の修正</small></a><a href="/money"><b>資金ガイド</b><small>章ごとの正規ルート</small></a><a href="/news-tga-awards"><b>TGA 2026</b><small>GTA 6が8部門受賞</small></a>
+    </div>
+  </div>
+</div>
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+<div class="container"><div class="sx-box">
+<h2>GTA VI Guideの他の記事</h2>
+<p>ミッションのブロッカーを追っていますか？<a href="/map">インタラクティブマップ</a>と<a href="/beginner-guide">入門ガイド</a>は各パッチに合わせて更新されます。</p>
+<p class="sx-note">GTA VI Guideは非公式ファンプロジェクトです — <a href="/about">概要</a>と<a href="/contact">お問い合わせ</a>をご覧ください。</p>
+</div></div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('News');</script>
+<script src="/assets/search.js?v=20261217a" defer></script>
+<!-- i18n:dicts -->
+<script src="/ja/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="L'aggiornamento 1.003.001 di GTA 6 (Xbox 1.0.3.1) è live l'8 dicembre con 13 correzioni per blocchi di missioni, salvataggio automatico e grafica. Il money glitch è stato corretto in silenzio.">
+<meta name="theme-color" content="#0a0a12">
+<title>Patch 1.003.001 — 13 correzioni e nerf silenzioso al money glitch | GTA VI Guide</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/it/news-patch-1-003-001/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .hero-art{max-width:920px;margin:1.6rem auto .4rem;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+  .hero-art img{width:100%;height:auto;display:block}
+  .hero-art figcaption{font-size:.66rem;color:var(--muted-2);padding:.55rem .9rem;background:var(--panel);letter-spacing:.04em}
+  .meta-row{display:flex;gap:1rem;align-items:center;font-size:.72rem;color:var(--muted-2);letter-spacing:.1em;text-transform:uppercase;margin-top:.8rem;flex-wrap:wrap}
+  .meta-row .tag{font-size:.58rem;letter-spacing:.15em;font-weight:700;padding:.25rem .6rem;border-radius:4px;background:rgba(70,224,138,.16);color:#8fe6b1;border:1px solid rgba(70,224,138,.45);text-transform:uppercase}
+  .article{max-width:760px;margin:0 auto}
+  .article p{font-size:.92rem;color:#d5d8e8;line-height:1.8;margin:1rem 0}
+  .article p b,.article li b{color:#fff}
+  .article h2{font-family:var(--font-display);font-weight:400;font-size:1.5rem;letter-spacing:.02em;margin:2.4rem 0 .4rem;color:var(--text)}
+  .article h2 span{color:var(--green)}
+  .article ul{margin:.8rem 0;padding-left:1.25rem}
+  .article li{font-size:.88rem;color:#d5d8e8;line-height:1.8;margin:.4rem 0}
+  .warn{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(255,59,92,.12),rgba(255,159,46,.07));border:1px solid rgba(255,59,92,.35);border-left:3px solid var(--red);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#ffd8dd;line-height:1.7}
+  .warn b{color:#fff}
+  .warn svg{flex:none;margin-top:3px;color:var(--red)}
+  .ok{display:flex;gap:.9rem;align-items:flex-start;background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(42,216,255,.05));border:1px solid rgba(70,224,138,.35);border-left:3px solid var(--green);border-radius:12px;padding:1rem 1.15rem;margin:1.4rem 0;font-size:.85rem;color:#c9f2d9;line-height:1.7}
+  .ok b{color:#fff}
+  .ok svg{flex:none;margin-top:3px;color:var(--green)}
+  .bignum{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+  .bignum div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+  .bignum b{display:block;font-family:var(--font-display);font-size:1.6rem;color:var(--green);line-height:1.1}
+  .bignum small{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-top:.35rem;display:block}
+  .fixlist{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+  .fixlist .f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.05rem}
+  .fixlist .f b{display:block;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:.4rem}
+  .fixlist .f p{font-size:.78rem;color:var(--muted);line-height:1.6;margin:0}
+  .source{margin:2.6rem 0 3rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.5rem;font-size:.78rem;color:var(--muted);line-height:1.75}
+  .source h2{font-family:var(--font-display);font-weight:400;letter-spacing:.04em;font-size:1.1rem;color:var(--text);margin-bottom:.5rem}
+  .relgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin:1.6rem 0 2.5rem}
+  .relgrid a{display:flex;flex-direction:column;gap:.3rem;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;text-decoration:none;transition:.18s}
+  .relgrid a:hover{border-color:var(--green);transform:translateY(-2px)}
+  .relgrid b{font-size:.82rem;color:var(--text);font-family:var(--font-display);font-weight:400}
+  .relgrid small{font-size:.68rem;color:var(--muted-2)}
+  @media(max-width:980px){.bignum{grid-template-columns:1fr 1fr}.fixlist{grid-template-columns:1fr}.relgrid{grid-template-columns:1fr}}
+  @media(max-width:680px){.bignum{grid-template-columns:1fr 1fr}.article p{font-size:.88rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Patch 1.003.001 — 13 correzioni e nerf silenzioso al money glitch | GTA VI Guide">
+<meta property="og:description" content="L'aggiornamento 1.003.001 di GTA 6 (Xbox 1.0.3.1) è live l'8 dicembre con 13 correzioni per blocchi di missioni, salvataggio automatico e grafica. Il money glitch è stato corretto in silenzio.">
+<meta property="og:image" content="https://gta6lore.com/assets/news/patch-1-003-001.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Patch 1.003.001 — 13 correzioni e nerf silenzioso al money glitch">
+<meta name="twitter:description" content="L'aggiornamento 1.003.001 di GTA 6 (Xbox 1.0.3.1) è live l'8 dicembre con 13 correzioni per blocchi di missioni, salvataggio automatico e grafica. Il money glitch è stato corretto in silenzio.">
+<meta name="twitter:image" content="/assets/news/patch-1-003-001.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/news-patch-1-003-001#article","headline":"Patch 1.003.001 — 13 correzioni e nerf silenzioso al money glitch","description":"L'aggiornamento 1.003.001 di GTA 6 (Xbox 1.0.3.1) è live l'8 dicembre con 13 correzioni per blocchi di missioni, salvataggio automatico e grafica. Il money glitch è stato corretto in silenzio.","datePublished":"2026-12-08","mainEntityOfPage":"https://gta6lore.com/it/news-patch-1-003-001/","inLanguage":"it","author":{"@id":"https://gta6lore.com/#org"},"publisher":{"@id":"https://gta6lore.com/#org"}},{"@type":"WebPage","@id":"https://gta6lore.com/news-patch-1-003-001#webpage","url":"https://gta6lore.com/it/news-patch-1-003-001/","name":"Patch 1.003.001 — 13 correzioni e nerf silenzioso al money glitch","isPartOf":{"@id":"https://gta6lore.com/#website"},"about":{"@id":"https://gta6lore.com/#videogame"},"inLanguage":"it"},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/news-patch-1-003-001#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gta6lore.com/it/"},{"@type":"ListItem","position":2,"name":"Notizie","item":"https://gta6lore.com/it/news/"},{"@type":"ListItem","position":3,"name":"Patch 1.003.001"}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261211c" defer></script>
+<!-- i18n:alts -->
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/news-patch-1-003-001">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/news-patch-1-003-001/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/news-patch-1-003-001/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/news-patch-1-003-001/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/news-patch-1-003-001/">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/news-patch-1-003-001/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/news-patch-1-003-001/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/news-patch-1-003-001/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/news-patch-1-003-001">
+<!-- /i18n:alts -->
+<!-- i18n:og -->
+<meta property="og:url" content="https://gta6lore.com/it/news-patch-1-003-001/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pl_PL">
+<!-- /i18n:og -->
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+<div class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="/it/">Home</a><span>›</span><a href="/it/news/">Notizie</a><span>›</span><span>Patch 1.003.001</span></div>
+    <div class="kicker">Leonida Dispatch · Patch</div>
+    <h1>La patch 1.003.001 corregge <span style="color:var(--green)">13 cose</span></h1>
+    <p class="lead">Il terzo aggiornamento di Rockstar dopo l'uscita è arrivato l'8 dicembre. La lista ufficiale è breve —blocchi di missioni, salvataggio automatico e una pulizia grafica—. Il cambiamento di cui tutti parlano non c'è: il money glitch è sparito.</p>
+    <div class="meta-row"><span class="tag">Patch</span><span>8 dicembre 2026</span><span>·</span><span>5 min di lettura</span><span>·</span><span>Dal team di GTA VI Guide</span></div>
+  </div>
+</div>
+<div class="container">
+  <figure class="hero-art">
+    <img src="/assets/news/patch-1-003-001.jpg" width="900" height="506" alt="Visivo dell'aggiornamento GTA VI 1.003.001 con Lucia e Jason in una discoteca di Vice City" loading="lazy">
+    <figcaption>L'aggiornamento 1.003.001 è stato rilasciato l'8 dicembre 2026 per PS5 e Xbox.</figcaption>
+  </figure>
+  <div class="article">
+    <div class="bignum">
+<div><b>13</b><small>Correzioni elencate</small></div><div><b>8 dic</b><small>Data di uscita</small></div><div><b>~612 MB</b><small>Download PS5</small></div><div><b>~1,77 GB</b><small>Download Xbox</small></div>
+    </div>
+
+    <h2>Missioni che <span>finalmente funzionano</span></h2>
+    <p>La terza patch è il seguito del grande aggiornamento da 117 correzioni del 30 novembre. Il lavoro principale è sbloccare missioni specifiche che i giocatori avevano segnalato come rotte: <b>Fully Catered</b> non compare più due volte nella lista missioni e non si chiude al completamento; <b>Power Play</b> permette di fotografare gli oggetti obiettivo e girare di nuovo la lavagna; e in <b>Cartel Heist</b> le borse di esplosivo non si perdono più dopo la morte. Il salvataggio automatico riceve un altro giro di migliorie —un tema che Rockstar ha affrontato in tre patch consecutive—.</p>
+    <div class="fixlist"><div class="f"><b>Stabilità</b><p>Salvataggi automatici migliori; niente più cadute attraverso la mappa con il telefono di gioco aperto; niente più bloccaggio dentro Joey's Mod Shop.</p></div><div class="f"><b>Grafica</b><p>Sfarfallio del calore all'orizzonte, comparsa tardiva dei LOD, modelli giocatore fusi o invisibili —tutto corretto—.</p></div><div class="f"><b>Mondo</b><p>Livelli di ricerca assegnati per errore, testi di gioco in diverse lingue e vari link allo store corretti.</p></div><div class="f"><b>Dimensioni</b><p>PS5 ~612 MB, rilascio graduale; Xbox ~1,77 GB, distribuito tutto insieme.</p></div></div>
+
+    <h2>La correzione <span>che manca nelle note</span></h2>
+    <p>Rockstar ha l'abitudine di chiudere gli exploit in silenzio senza scriverli nelle note della patch, e 1.003.001 non fa eccezione. Il metodo per soldi più usato dalla community —<b>lasciar cadere una borsa di bottino e raccoglierla di nuovo per duplicare il contenuto</b>— non funziona più con questo aggiornamento. I test di Insider Gaming su Xbox Series X l'hanno confermato il giorno dopo il rilascio; il trucco era durato circa tre settimane. Rockstar non annuncia questi cambiamenti, quindi tratta qualsiasi guida ai glitch come temporanea.</p>
+
+    <div class="warn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4m0 4v.01"/></svg>
+      <div><b>Salva prima la tua partita.</b> GTA 6 usa un unico slot di salvataggio sovrascritto automaticamente e senza replay delle missioni. I glitch possono rovinare il progresso, e Rockstar può rimuoverli con qualsiasi aggiornamento silenzioso. Fai prima una copia manuale —o usa le <a href="/money">rotte di guadagno legittime</a>.</div>
+    </div>
+
+    <h2>Cosa <span>è ancora rotto</span></h2>
+    <p>Molto sopravvive alla patch. I report fino al 18 dicembre citano ancora un meteo bloccato sul sole permanente in alcune partite, il crash PS5 CE-108255-1, una chiamata di Raul al capitolo 4 che non scatta mai, gli outfit dell'Ultimate Edition mancanti e —nonostante voci persistenti— <b>nessuna modalità prestazioni a 60 fps</b>. Rockstar definisce intenzionati i 30 fps. I data miner hanno trovato la neve nei file di Leonida, ma non esiste un aggiornamento festivo ufficiale per il gioco storia; la neve che gira è di GTA Online.</p>
+
+    <div class="ok">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <div><b>Dove controllare adesso.</b> Fino al 18 dicembre non è stata annunciata una quarta patch —le voci su una «1.004» sono speculazione—. Questa pagina e il nostro <a href="/news">hub notizie</a> si aggiorneranno quando Rockstar pubblicherà nuove note. La <a href="/secrets">lista dei segreti</a> e la <a href="/map">mappa interattiva</a> restano sincronizzate con ogni aggiornamento.</div>
+    </div>
+
+    <section class="source">
+      <h2>Fonti e note</h2>
+      <p>Elenco correzioni, numeri di versione e dimensioni di download: note ufficiali del supporto Rockstar per l'aggiornamento 1.003.001 (PS5) / 1.0.3.1 (Xbox), 8 dicembre 2026, confrontate con i tracker delle patch. Chiusura del money glitch: test di riproduzione di Insider Gaming e resoconti successivi, 8–9 dicembre 2026. Problemi rimasti: report della community e della stampa fino al 18 dicembre 2026. Gli stati dei glitch sono segnalazioni dei giocatori, non conferme ufficiali, e possono cambiare senza preavviso. Guida fan non ufficiale — non affiliata a Rockstar Games.</p>
+    </section>
+    <h2 class="sec-title">Continua a <span style="color:var(--green)">leggere</span></h2>
+    <div class="relgrid">
+<a href="/news-patch-117-fixes"><b>La patch di novembre</b><small>TU 930.087.001 — 117 correzioni</small></a><a href="/money"><b>Guida ai soldi</b><small>Rotte legittime per capitolo</small></a><a href="/news-tga-awards"><b>TGA 2026</b><small>GTA 6 vince otto premi</small></a>
+    </div>
+  </div>
+</div>
+<style>
+.sx-box{margin:.5rem 0 1.2rem;border:1px solid var(--line,#262636);border-left:3px solid var(--cyan,#2ad8ff);border-radius:12px;background:linear-gradient(160deg,var(--panel-2,var(--panel,#12121c)),transparent);padding:1.1rem 1.25rem}
+.sx-box h2{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan,#2ad8ff);margin:1.1rem 0 .6rem;font-weight:700}
+.sx-box h2:first-child{margin-top:0}
+.sx-box p{font-size:.84rem;line-height:1.68;color:var(--muted,#9aa0b8);margin:0 0 .55rem}
+.sx-box b{color:var(--text,#eee)}
+.sx-box a{color:var(--cyan,#2ad8ff);text-decoration:none;border-bottom:1px solid rgba(42,216,255,.3)}
+.sx-note{font-size:.72rem;color:var(--muted-2,#777c92);margin-top:.7rem}
+.sx-note a{color:var(--muted,#9aa0b8)}
+</style>
+<div class="container"><div class="sx-box">
+<h2>Altro da GTA VI Guide</h2>
+<p>Stai seguendo un blocco di missione? La <a href="/map">mappa interattiva</a> e la <a href="/beginner-guide">guida per principianti</a> si aggiornano con ogni patch.</p>
+<p class="sx-note">GTA VI Guide è un progetto fan non ufficiale — vedi <a href="/about">Chi siamo</a> e <a href="/contact">Contatti</a>.</p>
+</div></div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('News');</script>
+<script src="/assets/search.js?v=20261217a" defer></script>
+<!-- i18n:dicts -->
+<script src="/it/dict.js" defer></script>
+<!-- /i18n:dicts -->
+</body>
+</html>
