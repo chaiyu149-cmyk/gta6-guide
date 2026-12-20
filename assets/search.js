@@ -193,7 +193,7 @@
       waiters.forEach(fn => fn());
     };
     const s = document.createElement('script');
-    s.src = '/assets/search-index.js?v=20261216b';
+    s.src = '/assets/search-index.js?v=20261220a';
     s.onload = () => { idx = window.SEARCH_INDEX || { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     s.onerror = () => { idx = { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     document.head.appendChild(s);

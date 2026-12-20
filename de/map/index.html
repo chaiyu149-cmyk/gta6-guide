@@ -85,6 +85,30 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .bulk-row{display:flex;gap:.4rem;margin-top:.85rem}
 .bulk-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:.3rem;padding:.42rem .3rem;border:1px solid var(--line);border-radius:7px;background:var(--bg);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);transition:.16s}
 .bulk-btn:hover{background:rgba(255,255,255,.05);border-color:var(--line-2);color:var(--text)}
+/* ---- Found items (per-browser, localStorage) ---- */
+.bulk-found{display:flex;align-items:center;gap:.3rem;width:100%;margin-top:.4rem}
+.bulk-found .bulk-btn{flex:none;width:auto;padding:.4rem .7rem;display:flex;align-items:center;justify-content:center;gap:.35rem}
+.bulk-found .bulk-btn svg{width:13px;height:13px}
+.bulk-found .bulk-btn.on{color:var(--gold);border-color:rgba(255,210,74,.5);background:rgba(255,210,74,.09)}
+.found-count{font-size:.62rem;color:var(--muted-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.detail-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.62rem}
+.detail-found{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.34rem .6rem .34rem .42rem;border:1px solid var(--line-2);border-radius:9px;background:rgba(255,255,255,.03);color:var(--muted);font-size:.74rem;font-weight:700;letter-spacing:.02em;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
+.detail-found:hover{background:rgba(255,255,255,.07);color:var(--text)}
+.detail-found .found-box{flex:none;width:18px;height:18px;border:2px solid #cfd3e0;border-radius:5px;display:grid;place-items:center;background:transparent;transition:background .16s,border-color .16s}
+.detail-found .found-box svg{width:13px;height:13px;opacity:0;color:#fff;transition:opacity .16s}
+.detail-found.on{border-color:rgba(76,217,153,.55);color:#6ee7b7}
+.detail-found.on .found-box{background:rgba(76,217,153,.95);border-color:rgba(76,217,153,.95)}
+.detail-found.on .found-box svg{opacity:1;color:#fff}
+.found-note{position:fixed;inset:0;z-index:3000;display:none;align-items:center;justify-content:center;padding:1.2rem;background:rgba(4,4,10,.72);backdrop-filter:blur(4px)}
+.found-note.show{display:flex}
+.found-note .fn-box{width:min(420px,100%);background:var(--panel,#141420);border:1px solid var(--line-2);border-radius:14px;padding:1.25rem 1.3rem;box-shadow:0 26px 70px -18px rgba(0,0,0,.9)}
+.found-note .fn-box h3{margin:0 0 .55rem;font-size:.95rem;color:var(--text)}
+.found-note .fn-box p{margin:0 0 1.1rem;font-size:.82rem;line-height:1.6;color:var(--muted)}
+.found-note .fn-ok{display:block;width:100%;padding:.6rem;border:0;border-radius:9px;background:var(--gold,#ffd24a);color:#1a1a22;font-weight:800;font-size:.8rem;cursor:pointer}
+.found-note .fn-ok:hover{filter:brightness(1.06)}
+.copy-toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,14px);z-index:3200;display:flex;align-items:center;gap:.5rem;padding:.62rem .95rem;border:1px solid rgba(70,224,138,.45);border-radius:999px;background:rgba(19,19,32,.96);color:var(--green);font-size:.8rem;font-weight:700;letter-spacing:.02em;box-shadow:0 14px 40px -10px rgba(0,0,0,.85);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;white-space:nowrap;backdrop-filter:blur(6px)}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+.copy-toast svg{width:15px;height:15px;flex:none}
 #allOn:hover{border-color:rgba(255,210,74,.55);color:var(--gold)}
 .browse,.listview{display:flex;flex-direction:column;flex:1;min-height:0}
 .browse[hidden]{display:none}
@@ -106,7 +130,7 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .grp-eye:hover{color:var(--text);background:rgba(255,255,255,.06)}
 .grp-eye.on{color:var(--cyan)}
 .grp-eye svg{width:14px;height:14px}
-.cat-row{display:flex;align-items:center;border-radius:8px}
+.cat-row{position:relative;display:flex;align-items:center;border-radius:8px}
 .cat-row:hover{background:rgba(255,255,255,.045)}
 .cat-row.on{background:rgba(255,77,166,.09);box-shadow:inset 2px 0 0 rgba(255,77,166,.75)}
 .cat-main{display:flex;align-items:center;gap:.55rem;flex:1;min-width:0;padding:.34rem .45rem;text-align:left;border-radius:8px}
@@ -115,6 +139,12 @@ body.nav-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg
 .cat-row.on .cat-main span{color:var(--text)}
 .cat-main b{font-weight:600;font-size:.64rem;color:var(--muted-2);flex:none;font-variant-numeric:tabular-nums}
 .cat-row.on .cat-main b{color:var(--pink)}
+.cat-solo{position:absolute;right:.45rem;top:50%;transform:translateY(-50%);display:none;align-items:center;justify-content:center;gap:.25rem;padding:.16rem .42rem;border:1px solid rgba(255,210,74,.5);border-radius:6px;background:rgba(255,210,74,.1);color:var(--gold);font-size:.6rem;font-weight:700;letter-spacing:.02em;white-space:nowrap;cursor:pointer;z-index:2;transition:background .15s,border-color .15s}
+.cat-solo:hover{background:rgba(255,210,74,.2);border-color:var(--gold)}
+.cat-solo.all{border-color:rgba(70,224,138,.5);background:rgba(70,224,138,.12);color:var(--green)}
+.cat-solo.all:hover{background:rgba(70,224,138,.22);border-color:var(--green)}
+.cat-row:hover .cat-solo{display:inline-flex}
+.cat-row:hover .cat-main b{visibility:hidden}
 .cat-main span.cat-glyph{flex:none;width:22px;height:22px;display:grid;place-items:center;border:1px solid var(--line-2);border-radius:6px;font-size:.58rem;font-weight:700;letter-spacing:0;color:var(--muted-2);opacity:.9}
 .cat-main span.cat-swatch{flex:none;width:22px;height:22px;border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 0 8px -2px currentColor;opacity:.95}
 .cat-row.focus{background:rgba(255,77,166,.1);box-shadow:inset 2px 0 0 var(--pink)}
@@ -569,6 +599,12 @@ function catURL(id){
           <button type="button" class="bulk-btn" id="allOn" title="Schalten Sie jede Kategorie ein">Alle anzeigen</button>
           <button type="button" class="bulk-btn" id="allOff" title="Schalten Sie jede Kategorie aus">Alles ausblenden</button>
         </div>
+        <div class="bulk-found">
+          <button type="button" class="bulk-btn on" id="foundToggle" aria-pressed="true" title="Hide found items">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Found</span>
+          </button>
+          <span class="found-count" id="foundCount"></span>
+        </div>
       </div>
 
       <div class="browse" id="browseView">
@@ -602,9 +638,6 @@ function catURL(id){
         <img class="detail-photo" id="dPhoto" alt="">
         <div class="detail-tag-row">
           <span class="detail-tag" id="dTag">Klasse</span>
-          <button class="detail-share" id="dShare" aria-label="Link kopieren" title="Link zu diesem Ort kopieren">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          </button>
         </div>
         <h2 id="dName"><a id="dNameLink" class="detail-name-link" href="/de/map/#">Fahrzeug</a></h2>
         <div class="detail-area" id="dArea">—</div>
@@ -614,6 +647,12 @@ function catURL(id){
         <a class="detail-wlink" id="dHeatLink" href="/de/map/#" hidden><span>🚗 Vollständige Fahrzeugdetails<small>Statistiken, Klasse und alle Spawnpunkte</small></span><span>→</span></a>
         <a class="detail-wlink" id="dEggLink" href="/de/secrets/" hidden><span>🥚 Alle 68 Ostereier ansehen<small>Vollständige Liste: Auslöser, Belohnungen und wie man sie findet</small></span><span>→</span></a>
         <a class="detail-wlink" id="dCatLink" href="/de/map/#" hidden><span>📍Alle anzeigen<small>Vollständige Liste mit jedem Standort</small></span><span>→</span></a>
+                <div class="detail-foot">
+          <button class="detail-found" id="dFound" type="button" aria-pressed="false"><span class="found-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="found-label">Found</span></button>
+          <button class="detail-share" id="dShare" aria-label="Link kopieren" title="Link zu diesem Ort kopieren">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </button>
+        </div>
       </div>
     </div>
 
@@ -625,6 +664,14 @@ function catURL(id){
   </div>
 
   <div class="scrim" id="scrim"></div>
+  <div class="found-note" id="foundNote" role="dialog" aria-modal="true">
+    <div class="fn-box">
+      <h3 id="fnTitle">Saved on this device</h3>
+      <p id="fnText">Your “found” marks are stored only in this browser: switching phones or computers won't show them, and clearing browsing data or using private/incognito mode may erase them.</p>
+      <button class="fn-ok" id="fnOk">Got it</button>
+    </div>
+  </div>
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg><span id="copyToastText">Link copied</span></div>
 </div>
 
 <!-- ============ BROWSE BY TYPE (SEO + quick nav) ============ -->
@@ -737,6 +784,34 @@ function catURL(id){
    exposes the phrase table. English pages have no dictionary, so this is a
    no-op there and the source copy is used unchanged. */
 const tr = s => (window.GTA6_DICT && window.GTA6_DICT[s]) || s;
+/* ---------- Found items: per-browser, localStorage only ----------
+   Marks are keyed by a stable place id. No account, no server: the notice
+   below tells visitors the data lives only in this browser. */
+const FOUND_KEY='gta6FoundItems', FOUND_REVEAL_KEY='gta6FoundReveal', FOUND_NOTE_KEY='gta6FoundNoticeSeen';
+function readFound(){
+  try{ const a=JSON.parse(localStorage.getItem(FOUND_KEY)); return Array.isArray(a)?a:[]; }catch(e){ return []; }
+}
+let foundSet = new Set(readFound());
+function saveFound(){ try{ localStorage.setItem(FOUND_KEY, JSON.stringify([...foundSet])); }catch(e){} }
+let foundReveal = (()=>{ try{ return localStorage.getItem(FOUND_REVEAL_KEY)==='1'; }catch(e){ return false; } })();
+let foundId = null;   /* id of the card currently on screen */
+function syncFoundUI(){
+  const btn=document.getElementById('dFound');
+  if(btn){
+    const on=!!foundId && foundSet.has(foundId);
+    btn.classList.toggle('on',on);
+    btn.setAttribute('aria-pressed',String(on));
+    const label=btn.querySelector('.found-label');
+    if(label) label.textContent=tr('Found');
+    const tip=on?'Remove from found':'Mark as found';
+    btn.title=tr(tip);
+  }
+  const tg=document.getElementById('foundToggle');
+  if(tg){ tg.classList.toggle('on',!foundReveal); tg.setAttribute('aria-pressed',String(!foundReveal));
+    tg.title=tr(foundReveal?'Show found items':'Hide found items'); }
+  const cnt=document.getElementById('foundCount');
+  if(cnt) cnt.textContent = foundSet.size ? tr('{n} found').replace('{n}', foundSet.size) : '';
+}
 /* localized sentence templates: {n} / {name} / {all} placeholders */
 function viewAll(key, tpl, vars){
   const d = window.GTA6_DICT || {};
@@ -1058,6 +1133,11 @@ function heatPaintSheet(cells, posFn, w, h, sc, k){
 }
 
 function paintMarker(ctx, r, x, y){
+  /* found items dim to ~35% unless the visitor turned reveal on — the
+     sidebar toggle flips foundReveal and triggers a redraw. */
+  /* found items: dim by default; clicking the sidebar Found toggle
+     hides them completely (fully transparent) */
+  if (foundSet.has(r.id)) ctx.globalAlpha = foundReveal ? 0 : 0.35;
   if (r.label){
     const major = MAJOR_LABELS.has(r.name);
     ctx.font = (major ? '700 19px' : '700 12.5px') + ' var(--font-body, system-ui), sans-serif';
@@ -1082,6 +1162,7 @@ function paintMarker(ctx, r, x, y){
       ctx.drawImage(iconImg(r.cat), x - s / 2, y - s / 2, s, s);
     }
   }
+  ctx.globalAlpha = 1;
 }
 
 function baseCtx(w, h){
@@ -1333,6 +1414,7 @@ function hitTest(clientX, clientY){
   const lp = map.containerPointToLayerPoint(cp);
   let best = null, bestD = 1e9;
   for (const r of drawList){
+    if (foundReveal && foundSet.has(r.id)) continue;   /* hidden found dots are not clickable */
     const p = map.latLngToLayerPoint([r.lat, r.lng]);
     const dx = lp.x - p.x, dy = lp.y - p.y;
     const d = Math.sqrt(dx * dx + dy * dy);
@@ -1558,8 +1640,10 @@ function buildTree(){
         '<button class="cat-main" type="button" aria-pressed="false">' +
           thumb +
           '<span>' + escapeHtml(m.name) + '</span><b>' + m.n.toLocaleString('en-US') + '</b>' +
-        '</button>';
+        '</button>' +
+        '<button class="cat-solo" type="button" aria-label="Only show">Only show</button>';
       row.querySelector('.cat-main').addEventListener('click', () => toggleCat(cat));
+      row.querySelector('.cat-solo').addEventListener('click', ev => { ev.stopPropagation(); soloOnly(cat); });
       body.appendChild(row);
     });
 
@@ -1722,6 +1806,15 @@ function paintTree(){
     row.classList.toggle('focus', row.dataset.cat === focusCat);
     const btn = row.querySelector('.cat-main');
     if (btn) btn.setAttribute('aria-pressed', String(on));
+    const sb = row.querySelector('.cat-solo');
+    if (sb){
+      const solo = onCats.size === 1 && on;
+      const label = solo ? tr('Show all') : tr('Only show');
+      sb.textContent = (label && label !== (solo ? 'Show all' : 'Only show')) ? label : (solo ? 'All' : 'Only');
+      sb.classList.toggle('all', solo);
+      sb.setAttribute('aria-label', sb.textContent);
+      sb.title = sb.textContent;
+    }
   });
   const vc = document.getElementById('visCount');
   if (vc) vc.textContent = onCats.size + ' on';
@@ -1733,6 +1826,15 @@ function paintTree(){
   document.querySelectorAll('#browseGroups button[data-cat]').forEach(btn => {
     btn.classList.toggle('on', onCats.has(btn.dataset.cat));
   });
+}
+
+/* Per-category solo: show ONLY this category on the map; the same button
+   flips to 'Show all' and restores every category when clicked again. */
+function soloOnly(cat){
+  const solo = onCats.size === 1 && onCats.has(cat);
+  if (solo) setAllCats(true);
+  else { onCats.clear(); onCats.add(cat); saveCats(); syncMarkers(); paintTree(); }
+  if (window.matchMedia('(max-width:960px)').matches) setSide(false);
 }
 
 function toggleCat(cat){
@@ -1785,6 +1887,39 @@ document.getElementById('allOn').addEventListener('click', () => {
   if (window.matchMedia('(max-width:960px)').matches) setSide(false);
 });
 document.getElementById('allOff').addEventListener('click', () => setAllCats(false));
+/* ---- Found: mark current card, toggle reveal, first-time notice ---- */
+function redrawFound(){ scheduleRedraw(); }
+function showFoundNotice(){
+  const note=document.getElementById('foundNote');
+  if(note) note.classList.add('show');
+  try{ localStorage.setItem(FOUND_NOTE_KEY,'1'); }catch(e){}
+}
+document.getElementById('fnOk').addEventListener('click', () => {
+  document.getElementById('foundNote').classList.remove('show');
+});
+document.getElementById('foundNote').addEventListener('click', e => {
+  if(e.target.id==='foundNote') e.currentTarget.classList.remove('show');
+});
+document.getElementById('dFound').addEventListener('click', () => {
+  if(!foundId) return;
+  const fresh = !foundSet.has(foundId);
+  if(fresh){ foundSet.add(foundId); }
+  else { foundSet.delete(foundId); }
+  saveFound();
+  syncFoundUI();
+  redrawFound();
+  if(fresh){
+    try{
+      if(localStorage.getItem(FOUND_NOTE_KEY)!=='1') showFoundNotice();
+    }catch(e){ showFoundNotice(); }
+  }
+});
+document.getElementById('foundToggle').addEventListener('click', () => {
+  foundReveal = !foundReveal;
+  try{ localStorage.setItem(FOUND_REVEAL_KEY, foundReveal?'1':'0'); }catch(e){}
+  syncFoundUI();
+  redrawFound();
+});
 
 /* ---------- Sidebar: list view ---------- */
 const browseView = document.getElementById('browseView');
@@ -2072,6 +2207,7 @@ function showHeatCard(iid, latlng){
      detailCard from the document and getElementById inside it would fail */
   heatCardHost.appendChild(detailCard);
   heatCardId = iid;
+  foundId = iid;   /* heat items (vehicle/animal) can be marked found too */
   setShare('?heatitem=' + encodeURIComponent(iid));
   document.getElementById('dWlink').hidden = true;
   document.getElementById('dEggLink').hidden = true;
@@ -2124,6 +2260,7 @@ function showHeatCard(iid, latlng){
     /* nudge the view only if the heat centroid is off-screen — never zoom */
     if (!map.getBounds().pad(-.12).contains(c)) map.flyTo(c, map.getZoom(), { duration: .7 });
   }
+  syncFoundUI();   /* found button follows the card now on screen */
 }
 
 function select(id, fly){
@@ -2147,6 +2284,7 @@ function select(id, fly){
   const it = ITEM.get(id) || (isHeat ? heatItem(id) : null);
   if (!it) return;
   selectedId = id;
+  foundId = id;   /* found mark follows the place shown in the card */
 
   /* a marker from a hidden category still has to be on the map when picked from search */
   if (!onCats.has(it.cat)) { onCats.add(it.cat); saveCats(); syncMarkers(); paintTree(); }
@@ -2162,6 +2300,7 @@ function select(id, fly){
   document.querySelectorAll('.poi-item').forEach(el => el.classList.toggle('active', el.dataset.id === id));
   scheduleRedraw();   /* selected pin gets a gold glow, drawn on the canvas */
   setShare(isHeat ? '?heatitem=' + encodeURIComponent(it.cat) : '?focus=' + encodeURIComponent(id));
+  syncFoundUI();   /* found button must follow the card now on screen */
 
   if (fly){
     map.flyTo([it.y, it.x], Math.max(map.getZoom(), it.kind === 'vehicle' ? 6.5 : 5.6), { duration: .6 });
@@ -2212,6 +2351,8 @@ function closeDetail(){
   heatCardHost.classList.remove('show');
   heatCardId = null;
   selectedId = null;
+  foundId = null;
+  syncFoundUI();
   document.querySelectorAll('.poi-item').forEach(el => el.classList.remove('active'));
   scheduleRedraw();
 }
@@ -2227,6 +2368,16 @@ function setShare(query){
   shareUrl = query ? location.origin + location.pathname + query : null;
 }
 const SHARE_LINK_SVG = document.getElementById('dShare').innerHTML;
+let copyToastTimer = null;
+function showCopyToast(){
+  const el = document.getElementById('copyToast');
+  if(!el) return;
+  const span = el.querySelector('span');
+  if(span) span.textContent = tr('Link copied');
+  el.classList.add('show');
+  clearTimeout(copyToastTimer);
+  copyToastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+}
 const SHARE_CHECK_SVG = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>';
 function fallbackCopy(text, done){
   const ta = document.createElement('textarea');
@@ -2243,6 +2394,7 @@ document.getElementById('dShare').addEventListener('click', () => {
     const btn = document.getElementById('dShare');
     btn.classList.add('ok');
     btn.innerHTML = SHARE_CHECK_SVG;
+    showCopyToast();
     setTimeout(() => { btn.classList.remove('ok'); btn.innerHTML = SHARE_LINK_SVG; }, 1300);
   };
   if (navigator.clipboard && navigator.clipboard.writeText){
@@ -2341,6 +2493,7 @@ document.getElementById('sideFoot').textContent = 'Coordinates checked against i
 syncMarkers();
 paintTree();
 showBrowse();
+syncFoundUI();
 map.on('zoomend', syncMarkers);
 map.on('moveend', scheduleRedraw);   /* reposition the canvas for the new viewport */
 map.on('zoom', scheduleRedraw);      /* fractional frames from flyTo / pinch zoom */
@@ -2353,6 +2506,16 @@ function fitShell(){
 fitShell();
 window.addEventListener('resize', fitShell);
 window.addEventListener('load', fitShell);
+window.addEventListener('load', () => {
+  const set=(id,key,fallback)=>{ const el=document.getElementById(id); if(!el) return; const v=tr(key); el.textContent=(v && v!==key) ? v : fallback; };
+  set('fnTitle','Saved on this device','Saved on this device');
+  set('fnText','Your found marks are stored only in this browser','Your “found” marks are stored only in this browser: switching phones or computers won\'t show them, and clearing browsing data or using private/incognito mode may erase them.');
+  set('fnOk','Got it','Got it');
+  const tg=document.getElementById('foundToggle');
+  if(tg){ const s=tg.querySelector('span'); if(s) s.textContent=tr('Found')||'Found'; }
+  syncFoundUI();
+  paintTree();   /* refresh localized 'Only show / Show all' labels */
+});
 /* once layout settles, snap back to the full-island overview — unless a
    deep-link (?focus=) is about to fly: it wants the "whole map first,
    then track in" sequence instead */
