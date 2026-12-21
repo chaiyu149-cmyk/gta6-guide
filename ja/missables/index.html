@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA6で章の進行や時間制限で失う武器、車両、カード、現金、選択肢を章別に解説。第1章の資金リセット、VanessaのGrowler、1010壁画、限定ミッション。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA6 取り返しのつかない要素まとめ：章別チェックリスト</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/missables/">
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/missables">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/missables/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/missables/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/missables/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/missables/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/missables/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/missables/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/missables/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/missables">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="available-languages" content="en,ja,de,es,fr,it,ko,pl">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+
+  .source-list{padding-left:1.1rem;margin:.8rem 0 1rem}
+  .source-list li{font-size:.84rem;line-height:1.7;color:#d2d6e8;margin:.45rem 0}
+  .map-pin-link{display:inline-block;margin-top:.45rem;font-size:.74rem;white-space:nowrap}
+  .source-contact{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1rem 0 0;font-size:.82rem;color:var(--muted-2)}
+  .source-contact a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--gold);font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.guide-table td .sub{display:block;color:var(--muted-2);font-size:.74rem;line-height:1.5;margin-top:.22rem}
+.text-hero{min-height:auto!important;padding:7.2rem 0 3.1rem;background:radial-gradient(circle at 78% 12%,rgba(42,216,255,.16),transparent 34%),linear-gradient(115deg,rgba(13,14,25,.98),rgba(18,16,31,.94));border-bottom:1px solid var(--line)}
+.text-hero .lead{max-width:850px}
+.checklist li b{color:#fff}
+@media(max-width:720px){.text-hero{padding-top:6.2rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA6 取り返しのつかない要素まとめ：章別チェックリスト">
+<meta property="og:description" content="GTA6で章の進行や時間制限で失う武器、車両、カード、現金、選択肢を章別に解説。第1章の資金リセット、VanessaのGrowler、1010壁画、限定ミッション。">
+<meta property="og:image" content="https://gta6lore.com/assets/guides/intent-missables-police.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="615">
+<meta property="og:url" content="https://gta6lore.com/ja/missables/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA6 取り返しのつかない要素まとめ：章別チェックリスト">
+<meta name="twitter:description" content="GTA6で章の進行や時間制限で失う武器、車両、カード、現金、選択肢を章別に解説。第1章の資金リセット、VanessaのGrowler、1010壁画、限定ミッション。">
+<meta name="twitter:image" content="https://gta6lore.com/assets/guides/intent-missables-police.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/ja/missables/#article","url":"https://gta6lore.com/ja/missables/","headline":"GTA6 取り返しのつかない要素まとめ：章別チェックリスト","description":"GTA6で章の進行や時間制限で失う武器、車両、カード、現金、選択肢を章別に解説。第1章の資金リセット、VanessaのGrowler、1010壁画、限定ミッション。","image":"https://gta6lore.com/assets/guides/intent-missables-police.jpg","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"ja","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/ja/missables/"}},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/missables/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://gta6lore.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"取り逃し"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/ja/missables/#faq","mainEntity":[{"@type":"Question","name":"第1章終了前に最も重要な取り逃しは？","acceptedAnswer":{"@type":"Answer","text":"気をつけて観光を（Tourist Trap）を始める前に、手持ち現金、BuckMeの普通預金、ジェイソンの家の床の隠し金を家族貯蓄へ移すことです。家族貯蓄だけがリセット後も残ります。第1章の入金上限は5,000ドルで、引き出しはできません。"}},{"@type":"Question","name":"ドニーのリボルバーは車を燃やした後でも取れる？","acceptedAnswer":{"@type":"Answer","text":"さらばドニー（Don Gone）で車に火をつける前に、赤いBlistaのトランクからDonnie's H&L .38を回収してください。車が先に燃えると失われる場合があります。不確実な後日回収には頼らないのが安全です。"}},{"@type":"Question","name":"VanessaのGrowlerは期間限定ですか？","acceptedAnswer":{"@type":"Answer","text":"はい。カルテル強盗（The Cartel Heist）を始める前に、VanessaのノートPCとガレージ番号の連鎖を終える必要があります。強盗後のストーリー移動でアクセスできなくなる可能性があります。"}},{"@type":"Question","name":"取り逃しはすべて100%達成に影響する？","acceptedAnswer":{"@type":"Answer","text":"いいえ。期間限定のサブミッション、ユニーク武器、カード、関係イベントを失うものもあれば、任意のお使いは100%条件に含まれないものもあります。項目ごとに確認してください。"}},{"@type":"Question","name":"GTA 6にミッションリプレイはある？","acceptedAnswer":{"@type":"Answer","text":"発売時点で従来のミッションリプレイメニューは確認されていません。大きな選択、章の移行、時間制限ジョブの前に手動セーブを別枠で残してください。"}},{"@type":"Question","name":"家族貯蓄のお金は消える？","acceptedAnswer":{"@type":"Answer","text":"引き出せない代わりに、第1章の現金リセットでは失われません。貯蓄マイルストーンやエンディングの条件にも使われます。家が燃えた後に回収する別の緊急資金5,000ドルは、自分で入金したお金とは別です。"}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261220a" defer></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <section class="page-hero text-hero">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/guides/">ガイド</a><span>›</span><span>取り逃し</span></div>
+      <div class="kicker">取り逃し · 期限 · ユニーク装備</div>
+      <h1>GTA6 取り返しのつかない要素チェックリスト</h1>
+      <p class="lead">第1章の現金リセット、ユニーク武器や車両、期間限定サブミッション、章の選択肢を章順に整理。手動セーブのタイミングも確認できます。</p>
+      <div class="guide-meta-row"><span class="guide-pill">章別の期限</span><span class="guide-pill">ユニーク武器/車両</span><span class="guide-pill">時間制限ミッション</span><span class="guide-pill">手動セーブ</span></div>
+      <div class="stat-row"><div class="st"><b>第1章リセット</b><small>現金と隠し金</small></div><div class="st"><b>限定車両</b><small>Growler/Cheetah</small></div><div class="st"><b>時間制限</b><small>複数</small></div><div class="st"><b>ミッションリプレイ</b><small>未確認</small></div></div>
+    </div>
+  </section>
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="ガイド目次"><b>このページの内容</b><a href="/ja/missables/#intro">使い方</a><a href="/ja/missables/#chapter1">第1章</a><a href="/ja/missables/#chapter2">第2章</a><a href="/ja/missables/#chapter3">第3章</a><a href="/ja/missables/#chapter4_5">第4〜5章</a><a href="/ja/missables/#system">システム注意</a></nav>
+    <section class="guide-section" id="intro"><h2>1. このチェックリストの使い方</h2><p>GTA 6には広範なミッションリプレイがないため、章の移行前に時間制限を確認し、取り返しのつかない選択の前にセーブし、ユニーク武器や車両は初回配置で回収するのが安全です。このページでは現金リセット、期間限定ジョブ、ユニーク装備、ストーリー分岐を章順にまとめます。</p>
+<div class="callout red">章の終盤ミッションを始める前には、必ず<b>新しい手動セーブ枠</b>を作ってください。選択直後にオートセーブが上書きされると、車両、カード、武器、関係イベントを巻き戻せない可能性があります。</div></section><section class="guide-section" id="chapter1"><h2>2. 気をつけて観光を前の第1章リセット</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>項目 / イベント</th><th>期限</th><th>やること</th></tr></thead><tbody><tr><td>手持ち現金、BuckMe普通預金、床の隠し金</td><td>Tourist Trap開始前</td><td>ATMまたはBuckMeのBuck Yourselfで家族貯蓄へ移す。家族貯蓄以外はリセットされます。</td></tr><tr><td>第1章の家族貯蓄上限</td><td>第1章中</td><td>攻略記事では上限5,000ドルとされ、入金後は引き出せません。運転資金と分けてください。</td></tr><tr><td>焼けた家の緊急資金5,000ドル</td><td>第2章で家が焼けた後</td><td>自分の入金とは別の隠し金。写真の手がかりを使い、警察に注意しながら回収します。</td></tr><tr><td>Shirley's RumとFocusバフ</td><td>Tourist Trap開始前</td><td>Get Shirley's Rumを完了するとFocus +3%が報告されています。</td></tr><tr><td>Donnie's H&L .38リボルバー</td><td>Don Goneで車を燃やす前</td><td>赤いBlistaのトランクからリボルバーと弾薬を回収します。</td></tr><tr><td>Kingfishers Laird 350スナイパー</td><td>序盤のモーテル室内</td><td>他の物に触れる前に、入手プロンプトが出たら拾っておきます。</td></tr><tr><td>ジェイソンの家の本・雑誌</td><td>第1章終了前</td><td>家にある5冊を確認。4冊は第1章限定とされ、Off the Hook第54号は別場所でも入手できるとの報告があります。</td></tr><tr><td>自宅の瞑想イベント</td><td>現実の重みクリア後</td><td>ルシアの誘いを受ける。トロフィー対象はマップ上の瞑想スポットであり、この自宅イベント自体はトロフィー必須ではないとされます。</td></tr><tr><td>第1章限定のお使い</td><td>Tourist Trap開始前</td><td>Shirley's Rumとカート盗難のサブミッションを、すべて遊びたい場合に終わらせます。</td></tr></tbody></table></div></section><section class="guide-section" id="chapter2"><h2>3. チェックアウト前と第2章の選択</h2><ul><li><b>Checking Out</b>を始める前に、Starlet Motelの拠点に残っているカードや本、収集物を回収します。別場所にある収集品もありますが、モーテル内のものは入手できなくなります。</li><li><b>相棒</b>でKyleを殺すか逃がすかを選びます。殺すと5,000ドルの報酬と引き換えに再登場しないとされ、逃がすと後のFarm Fix襲撃で薬物、現金、ユニーク車両を戦闘なしで得られる展開が報告されています。</li><li>即時報酬と後の世界イベントを比較したい場合は、選択前に手動セーブを分けてください。</li></ul></section><section class="guide-section" id="chapter3"><h2>4. 第3章の車両、暗号資産、ユニーク報酬</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>取り逃し</th><th>期限 / 条件</th><th>選択と報酬</th></tr></thead><tbody><tr><td>VanessaのピンクGrowler</td><td>The Cartel Heist開始前</td><td>ノートPCを解き、Unknownのメッセージからガレージ番号92665を入手。登録しないとScooter Brosで呼び出せない場合があります。</td></tr><tr><td>1010壁画とGrotti Cheetah</td><td>第3章限定。進行度約50%で開始不能になるとの注意あり</td><td>コラボ投稿後に5枚の壁画を撮影し、報酬のガレージ番号1010をたどります。</td></tr><tr><td>Yagoとのレース</td><td>Bumper to Bumper後の時間制限マーカー</td><td>時間経過で消滅。100%必須ではないが、Strangers & Freaks関連の進行に影響する可能性があります。</td></tr><tr><td>Audacity / Dashityコイン</td><td>最終暗号資産ミッションAudacityの終了前</td><td>ミッション終盤まで保有すると価値が下がると報告。ヘリを降りた直後の売却窗口が挙げられています。</td></tr><tr><td>Furry DW-9</td><td>Paw Enforcementの報酬選択</td><td>武器収集を優先するなら12,500ドルではなく銃を選びます。現金を選ぶとその武器報酬を逃すとされます。</td></tr><tr><td>1972 Crowex Chronograph</td><td>Halifaxの最初の担保申し出</td><td>像の鑑定を依頼される場面でGiveを選びます。断ると任意の電話目標になり、確実な入手手段がなくなるとの報告。</td></tr><tr><td>Security Expertの高級腕時計</td><td>Nicoleのドアを開ける前</td><td>廊下向かいの寝室で腕時計を回収します。</td></tr><tr><td>Nicoleの生存分岐</td><td>The Cartel Heist</td><td>Nicoleを生存させると第4章のWorst Driverが出現しないとされます。どちらが正解ではないため、両方見たい場合はセーブを分けます。</td></tr></tbody></table></div></section><section class="guide-section" id="chapter4_5"><h2>5. 第4〜5章の時間制限とエンディングセーブ</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>項目</th><th>期限</th><th>注意</th></tr></thead><tbody><tr><td>Pick Up Shayna</td><td>Consult a Lawyer後、LuciaでHamlet周辺にいると発生する限定時間マーカー</td><td>砂時計アイコン付き。放置すると消滅し、売却が必要なバッグ品と現金の報酬を逃します。</td></tr><tr><td>Peteの飛行機ボーナス</td><td>各航空ジョブの終了まで</td><td>墜落や機体を無事に返却できないと、修理費として報酬から約3,000ドル差し引かれる例が報告されています。</td></tr><tr><td>親密度依存エンディング</td><td>Protective Custody / Meet Abe前</td><td>クリア後は親密度が固定されるとの報告。橋とエレベーターの選択を比較するセーブを残します。</td></tr><tr><td>犯罪プロファイル「更生不能」</td><td>暴力を続ける前</td><td>永久に戻せないプロファイル状態とされ、警察の反応やエンディング条件が厳しくなります。</td></tr></tbody></table></div></section><section class="guide-section" id="system"><h2>6. システム面で失わないために</h2><ul class="checklist"><li><b>家族貯蓄の入金は取り消せません。</b>リセットから守られますが、引き出しはできません。</li><li><b>手動セーブが唯一のリプレイ保険です。</b>章の開始・終了、時間制限イベント、最終選択の前に別枠へ保存します。</li><li><b>チート使用セッションではトロフィーとセーブが制限される</b>とされるため、トロフィー回収前にクリーンな手動セーブを残します。</li><li><b>ユニーク武器は拾得表示を確認します。</b>元の車や敵を破壊する前に回収してください。</li><li><b>ガレージ解放と車両登録は別です。</b>ガレージを開けても、登録済みでなければ呼び出せない場合があります。</li><li><b>限定時間マーカーを優先します。</b>砂時計やLimited Time表示は消滅する可能性があります。</li></ul>
+<p>ガレージや秘密のロックの番号は<a href="/ja/safe-codes/">暗証番号・ガレージ番号一覧</a>、最終分岐は<a href="/ja/endings/">エンディング分岐ガイド</a>を参照してください。</p></section>
+    <section class="guide-section" id="faq"><h2>よくある質問</h2><div class="faq-block"><div class="faq-item"><h3>第1章終了前に最も重要な取り逃しは？</h3><p>気をつけて観光を（Tourist Trap）を始める前に、手持ち現金、BuckMeの普通預金、ジェイソンの家の床の隠し金を家族貯蓄へ移すことです。家族貯蓄だけがリセット後も残ります。第1章の入金上限は5,000ドルで、引き出しはできません。</p></div><div class="faq-item"><h3>ドニーのリボルバーは車を燃やした後でも取れる？</h3><p>さらばドニー（Don Gone）で車に火をつける前に、赤いBlistaのトランクからDonnie's H&L .38を回収してください。車が先に燃えると失われる場合があります。不確実な後日回収には頼らないのが安全です。</p></div><div class="faq-item"><h3>VanessaのGrowlerは期間限定ですか？</h3><p>はい。カルテル強盗（The Cartel Heist）を始める前に、VanessaのノートPCとガレージ番号の連鎖を終える必要があります。強盗後のストーリー移動でアクセスできなくなる可能性があります。</p></div><div class="faq-item"><h3>取り逃しはすべて100%達成に影響する？</h3><p>いいえ。期間限定のサブミッション、ユニーク武器、カード、関係イベントを失うものもあれば、任意のお使いは100%条件に含まれないものもあります。項目ごとに確認してください。</p></div><div class="faq-item"><h3>GTA 6にミッションリプレイはある？</h3><p>発売時点で従来のミッションリプレイメニューは確認されていません。大きな選択、章の移行、時間制限ジョブの前に手動セーブを別枠で残してください。</p></div><div class="faq-item"><h3>家族貯蓄のお金は消える？</h3><p>引き出せない代わりに、第1章の現金リセットでは失われません。貯蓄マイルストーンやエンディングの条件にも使われます。家が燃えた後に回収する別の緊急資金5,000ドルは、自分で入金したお金とは別です。</p></div></div></section>
+    <section class="guide-section" id="sources"><h2>出典と確認方針</h2><ul class="source-list"><li>任意のお使いが100%達成に必須かどうかは項目ごとに異なります。また、パッチにより後日回収手段が追加される可能性もあるため、期限のある初回ルートでの回収を優先してください。</li><li>ミッション名は日本語表記と英語名を併記しています。公式日本語名が未確認の一部の固有名詞は英語のまま残しています。</li></ul>
+      <div class="source-contact" data-source-contact="true"><a href="/ja/about/">GTA VI Guideについて</a><span aria-hidden="true">·</span><a href="/ja/contact/">修正を報告</a></div>
+    </section>
+    <section class="guide-section"><h2>次に読む</h2><p><a href="/ja/safe-codes/">暗証番号一覧</a>、<a href="/ja/endings/">エンディング分岐</a>、<a href="/ja/money/">金稼ぎ</a>、<a href="/ja/trophies/">トロフィー攻略</a>、<a href="/ja/guides/">ガイド一覧</a>。</p></section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261220c" defer></script>
+<script src="/ja/dict.js" defer></script>
+</body>
+</html>

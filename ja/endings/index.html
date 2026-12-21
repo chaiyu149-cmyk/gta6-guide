@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GTA6のエンディング分岐を解説。メンデスを撃つか取引するか、「泳ぐ」「抵抗する」「ジェイソンをかばう」「抵抗しない」と家族貯蓄200万ドルの影響。">
+<meta name="theme-color" content="#0a0a12">
+<title>GTA6 エンディング分岐条件：親密度・家族貯蓄・犯罪プロファイル</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://gta6lore.com/ja/endings/">
+<link rel="alternate" hreflang="en" href="https://gta6lore.com/endings">
+<link rel="alternate" hreflang="ja" href="https://gta6lore.com/ja/endings/">
+<link rel="alternate" hreflang="de" href="https://gta6lore.com/de/endings/">
+<link rel="alternate" hreflang="es" href="https://gta6lore.com/es/endings/">
+<link rel="alternate" hreflang="fr" href="https://gta6lore.com/fr/endings/">
+<link rel="alternate" hreflang="it" href="https://gta6lore.com/it/endings/">
+<link rel="alternate" hreflang="ko" href="https://gta6lore.com/ko/endings/">
+<link rel="alternate" hreflang="pl" href="https://gta6lore.com/pl/endings/">
+<link rel="alternate" hreflang="x-default" href="https://gta6lore.com/endings">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="available-languages" content="en,ja,de,es,fr,it,ko,pl">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/pages.css?v=20261212a">
+<style>
+  .guide-wrap{max-width:980px}
+  .guide-toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;margin:1.5rem 0 2.2rem}
+  .guide-toc b{grid-column:1/-1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);margin-bottom:.2rem}
+  .guide-toc a{color:#cfd3e6;text-decoration:none;font-size:.82rem;line-height:1.45;border-bottom:1px dotted rgba(255,255,255,.16);padding-bottom:.25rem}
+  .guide-toc a:hover{color:#fff;border-color:var(--cyan)}
+  .guide-section{margin:2.4rem 0}
+  .guide-section h2{font-family:var(--font-display);font-weight:400;font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.08;letter-spacing:.01em;margin:0 0 .85rem;text-transform:uppercase}
+  .guide-section h3{font-size:1.02rem;color:#fff;margin:1.35rem 0 .45rem}
+  .guide-section p{font-size:.9rem;line-height:1.78;color:#d2d6e8;margin:.7rem 0}
+  .guide-section ul,.guide-section ol{padding-left:1.25rem;margin:.7rem 0 1rem;display:flex;flex-direction:column;gap:.42rem}
+  .guide-section li{font-size:.88rem;line-height:1.7;color:#d2d6e8}
+  .guide-section li b,.guide-section p b{color:#fff}
+  .guide-section a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+  .guide-section a:hover{color:#fff;border-bottom-color:#fff}
+  .guide-table{width:100%;border-collapse:collapse;margin:1.15rem 0 1.4rem;font-size:.82rem;overflow:hidden;border-radius:12px}
+  .guide-table th{font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);text-align:left;padding:.72rem .8rem;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.025)}
+  .guide-table td{padding:.78rem .8rem;border-bottom:1px solid var(--line);color:#d2d6e8;line-height:1.62;vertical-align:top}
+  .guide-table tr:last-child td{border-bottom:0}
+  .guide-table td:first-child{color:#fff;font-weight:700}
+  .heat-cell{display:flex;align-items:center;gap:.65rem;white-space:nowrap}
+  .heat-icon{width:32px;height:32px;flex:0 0 auto;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(255,59,92,.22))}
+  .callout{border:1px solid var(--line);border-left:3px solid var(--cyan);background:linear-gradient(100deg,rgba(42,216,255,.09),rgba(42,216,255,.025));border-radius:12px;padding:1rem 1.15rem;margin:1.2rem 0;font-size:.84rem;line-height:1.7;color:#d8f3fb}
+  .callout.gold{border-left-color:var(--gold);background:linear-gradient(100deg,rgba(255,210,74,.11),rgba(255,210,74,.025));color:#ffedb5}
+  .callout.red{border-left-color:var(--red);background:linear-gradient(100deg,rgba(255,59,92,.11),rgba(255,59,92,.025));color:#ffd9df}
+  .callout.green{border-left-color:var(--green);background:linear-gradient(100deg,rgba(70,224,138,.1),rgba(70,224,138,.025));color:#d2f7e1}
+  .callout b{color:#fff}
+  .guide-figure{margin:1.4rem 0 1.7rem;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+  .guide-figure img{display:block;width:100%;height:auto;aspect-ratio:602/339;object-fit:cover}
+  .guide-figure figcaption{padding:.72rem .95rem;font-size:.74rem;line-height:1.5;color:var(--muted-2);border-top:1px solid var(--line)}
+  .checklist{list-style:none;padding-left:0!important;display:grid;gap:.55rem;margin:1rem 0}
+  .checklist li{position:relative;padding:.72rem .85rem .72rem 2.55rem;background:var(--panel);border:1px solid var(--line);border-radius:11px;font-size:.84rem;line-height:1.6}
+  .checklist li::before{content:"";position:absolute;left:.9rem;top:.92rem;width:15px;height:15px;border:2px solid var(--cyan);border-radius:4px;background:rgba(42,216,255,.08)}
+  .faq-block{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .faq-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:1rem 1.15rem}
+  .faq-item h3{margin:0 0 .42rem;font-size:.92rem;color:#fff}
+  .faq-item p{margin:0;font-size:.84rem;line-height:1.7}
+  .guide-meta-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.1rem 0 0}
+  .guide-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--muted);border-radius:999px;padding:.34rem .72rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+  @media(max-width:720px){.guide-toc{grid-template-columns:1fr}.guide-table{display:block;overflow-x:auto;white-space:normal}.guide-section p,.guide-section li{font-size:.84rem}}
+
+  .source-list{padding-left:1.1rem;margin:.8rem 0 1rem}
+  .source-list li{font-size:.84rem;line-height:1.7;color:#d2d6e8;margin:.45rem 0}
+  .map-pin-link{display:inline-block;margin-top:.45rem;font-size:.74rem;white-space:nowrap}
+  .source-contact{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin:1rem 0 0;font-size:.82rem;color:var(--muted-2)}
+  .source-contact a{color:var(--cyan);text-decoration:none;border-bottom:1px dotted rgba(42,216,255,.55)}
+
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--gold);font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.guide-table td .sub{display:block;color:var(--muted-2);font-size:.74rem;line-height:1.5;margin-top:.22rem}
+.text-hero{min-height:auto!important;padding:7.2rem 0 3.1rem;background:radial-gradient(circle at 78% 12%,rgba(42,216,255,.16),transparent 34%),linear-gradient(115deg,rgba(13,14,25,.98),rgba(18,16,31,.94));border-bottom:1px solid var(--line)}
+.text-hero .lead{max-width:850px}
+.checklist li b{color:#fff}
+@media(max-width:720px){.text-hero{padding-top:6.2rem}}
+</style>
+<meta property="og:site_name" content="GTA VI Guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA6 エンディング分岐条件：親密度・家族貯蓄・犯罪プロファイル">
+<meta property="og:description" content="GTA6のエンディング分岐を解説。メンデスを撃つか取引するか、「泳ぐ」「抵抗する」「ジェイソンをかばう」「抵抗しない」と家族貯蓄200万ドルの影響。">
+<meta property="og:image" content="https://gta6lore.com/assets/guides/intent-endings-night.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="615">
+<meta property="og:url" content="https://gta6lore.com/ja/endings/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:modified_time" content="2026-12-21">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GTA6 エンディング分岐条件：親密度・家族貯蓄・犯罪プロファイル">
+<meta name="twitter:description" content="GTA6のエンディング分岐を解説。メンデスを撃つか取引するか、「泳ぐ」「抵抗する」「ジェイソンをかばう」「抵抗しない」と家族貯蓄200万ドルの影響。">
+<meta name="twitter:image" content="https://gta6lore.com/assets/guides/intent-endings-night.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://gta6lore.com/ja/endings/#article","url":"https://gta6lore.com/ja/endings/","headline":"GTA6 エンディング分岐条件：親密度・家族貯蓄・犯罪プロファイル","description":"GTA6のエンディング分岐を解説。メンデスを撃つか取引するか、「泳ぐ」「抵抗する」「ジェイソンをかばう」「抵抗しない」と家族貯蓄200万ドルの影響。","image":"https://gta6lore.com/assets/guides/intent-endings-night.jpg","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"ja","author":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"publisher":{"@type":"Organization","name":"GTA VI Guide","url":"https://gta6lore.com/ja/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://gta6lore.com/ja/endings/"}},{"@type":"BreadcrumbList","@id":"https://gta6lore.com/ja/endings/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://gta6lore.com/ja/"},{"@type":"ListItem","position":2,"name":"ガイド","item":"https://gta6lore.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"エンディング分岐"}]},{"@type":"FAQPage","@id":"https://gta6lore.com/ja/endings/#faq","mainEntity":[{"@type":"Question","name":"GTA 6にはエンディングが何種類ありますか？","acceptedAnswer":{"@type":"Answer","text":"海外コミュニティでは、2つの主要な最終ミッションルートに、親密度、家族貯蓄、犯罪プロファイル、最後の選択肢が組み合わさり、13以上のシーン変化があると報告されています。固定された番号付きエンディング集というより、主要分岐とエピローグ差分として理解するのが安全です。"}},{"@type":"Question","name":"報告されているベストエンドの条件は？","acceptedAnswer":{"@type":"Answer","text":"複数の攻略サイトが、親密度4/4、2人とも犯罪プロファイルがProfessional、家族貯蓄200万ドル、メンデスを撃ち、橋で「泳ぐ」を選ぶルートを、再会につながるクリーンな例として挙げています。"}},{"@type":"Question","name":"メンデスは殺すべき？","acceptedAnswer":{"@type":"Answer","text":"最初の大きな分岐です。撃てば橋のシーンへ進み、取引に応じるとペントハウスとエレベーターのシーンへ進みます。条件によっては沼地での裏切り分岐も報告されています。"}},{"@type":"Question","name":"家族貯蓄はエンディングに影響する？","acceptedAnswer":{"@type":"Answer","text":"はい。複数の報告で200万ドルがエピローグの重要なしきい値とされ、ロレーナやトーマスへの資金の受け渡し、その後の生活シーンが変化します。"}},{"@type":"Question","name":"エンディングは後から全部見られる？","acceptedAnswer":{"@type":"Answer","text":"最終ミッション前の手動セーブを別枠で残してください。クリア後も終盤付近に戻れるとの報告はありますが、クリア後に親密度が固定されるため、分岐の比較には分けたセーブが確実です。"}},{"@type":"Question","name":"犯罪プロファイルは最後の選択に影響する？","acceptedAnswer":{"@type":"Answer","text":"はい。暴力的、サイコパス、更生不能の状態では、投降や逃亡が成立せず警察に撃たれるシーンが報告されています。更生不能は永久に戻せない最悪の状態として扱われています。"}},{"@type":"Question","name":"これらの条件はRockstarが公式発表したもの？","acceptedAnswer":{"@type":"Answer","text":"いいえ。2026年12月時点でRockstarは公式のエンディング相関表を公開していません。200万ドル、親密度、プロファイル条件はプレイヤーの検証と攻略サイトの報告に基づき、パッチや追加差分で変わる可能性があります。"}}]}]}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NDMCTJ49"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GTM-NDMCTJ49');</script>
+<script src="/assets/lang-switch.js?v=20261220a" defer></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main id="mainContent">
+  <section class="page-hero text-hero">
+    <div class="container guide-wrap">
+      <div class="crumbs"><a href="/ja/">ホーム</a><span>›</span><a href="/ja/guides/">ガイド</a><span>›</span><span>エンディング分岐</span></div>
+      <div class="kicker">エンディング · ネタバレ注意</div>
+      <h1>GTA6 エンディング分岐ガイド</h1>
+      <p class="lead">メンデスとの最終決断、親密度、家族貯蓄、犯罪プロファイル、最後の選択肢が結末をどう変えるのか。報告されている主要ルートとセーブの注意点をまとめます。</p>
+      <div class="guide-meta-row"><span class="guide-pill">ストーリー重大ネタバレ</span><span class="guide-pill">2つの最終ルート</span><span class="guide-pill">200万ドルの差分</span><span class="guide-pill">終盤前セーブ</span></div>
+      <div class="stat-row"><div class="st"><b>最初の大分岐</b><small>メンデス対応</small></div><div class="st"><b>主要貯蓄額</b><small>200万ドル</small></div><div class="st"><b>最終選択</b><small>4種類</small></div><div class="st"><b>更新</b><small>2026年12月</small></div></div>
+    </div>
+  </section>
+  <div class="container guide-wrap">
+    <nav class="guide-toc" aria-label="ガイド目次"><b>このページの内容</b><a href="/ja/endings/#spoiler">最初に</a><a href="/ja/endings/#tree">2つのルート</a><a href="/ja/endings/#variables">パラメータ</a><a href="/ja/endings/#bridge">橋ルート</a><a href="/ja/endings/#penthouse">ペントハウス</a><a href="/ja/endings/#prepare">準備</a></nav>
+    <section class="guide-section" id="spoiler"><h2>1. ネタバレ前の短い結論</h2><div class="callout red">このページには最終ミッション、キャラクターの生死、エピローグのネタバレが含まれます。最終決断の前には<b>別枠の手動セーブ</b>を作り、最後の選択肢だけで分岐が決まると思わないでください。</div>
+<p>エンディングは主に4つの要素で決まると報告されています。<b>『身柄の保護』でのメンデスへの対応</b>、ジェイソンとルシアの<b>親密度</b>、<b>家族貯蓄</b>の額、それぞれの<b>犯罪プロファイル</b>です。その後、橋やエレベーターで「泳ぐ」「抵抗する」「ジェイソンをかばう」「抵抗しない」といった選択が続きます。</p>
+<p>家族が再会する報告上のクリーンなルートは、<b>親密度4</b>、<b>家族貯蓄<span class="code">200万ドル</span></b>、2人とも<b>プロフェッショナル</b>、メンデスを撃ち、橋で<b>「泳ぐ」</b>を選ぶ構成です。親密度や貯蓄、プロファイルが低い場合でも生存ルートは存在しますが、投獄、別居、逃亡など結末の形は変わります。</p></section><section class="guide-section" id="tree"><h2>2. 2つの主要な最終シーン</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>分岐点</th><th>選択</th><th>向かう先</th></tr></thead><tbody><tr><td>『身柄の保護』で装甲トラック後</td><td>メンデスを撃つ</td><td>キーレント南の橋シーン。「泳ぐ / 抵抗する」へ。</td></tr><tr><td>同じ場面</td><td>待って取引に応じる</td><td>ペントハウス掃討と建設エレベーターのシーン。「抵抗しない / ジェイソンをかばう」へ。</td></tr><tr><td>取引ルートで条件を満たす場合</td><td>メンデスの連鎖を進める</td><td>沼地での裏切り・処刑分岐。正確なプロファイルや貯蓄条件は未確定とする資料もあります。</td></tr></tbody></table></div>
+<div class="callout gold">取引のプロンプトはすぐに出ないことがあります。撃たずに少し待ち、画面の指示を確認してください。</div></section><section class="guide-section" id="variables"><h2>3. 各パラメータの影響</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>要素</th><th>準備方法</th><th>報告されている影響</th></tr></thead><tbody><tr><td>親密度</td><td>終盤までに会話、カップル行動、関係に関わる選択を進める。クリア後は固定されるとの報告。</td><td>二人が一緒にいるか、別れた状態で終盤を迎えるか、低親密度の逃亡・逮捕分岐に入るかに関わります。</td></tr><tr><td>家族貯蓄</td><td>BuckMeで入金する。一度入れると引き出せないが、第1章の現金リセットからは保護される。</td><td>200万ドルがエピローグの主要なしきい値として複数の攻略で言及されています。</td></tr><tr><td>犯罪プロファイル</td><td>不要な殺害や破壊を避けるとProfessional/Calm寄り、暴力を続けるとViolent/Psycho寄り。</td><td>警察の対応、投降や逮捕、逃亡の成否、即時発砲に影響します。更生不能は永久に戻せないとされます。</td></tr><tr><td>最後の選択肢</td><td>プロンプトを読み、確定連打を避ける。</td><td>橋とエレベーターの生死演出を直接分岐させます。</td></tr></tbody></table></div></section><section class="guide-section" id="bridge"><h2>4. 橋ルート：メンデスを撃つ</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>報告される分岐</th><th>主な条件</th><th>内容</th></tr></thead><tbody><tr><td>再会に近いルート</td><td>親密度4、200万ドル、両者Professional、「泳ぐ」</td><td>ルシアが水中へ逃げ、ジェイソンは逮捕されます。貯蓄の権利が確定し、後のエピローグでは釈放と再会が描かれると報告されています。</td></tr><tr><td>生存・逮捕ルート</td><td>高親密度だが貯蓄やプロファイルが異なる例、「泳ぐ」</td><td>ジェイソンがルシアを先に逃がして投降し、ルシアは司法取引で自由になる。投獄期間やその後の演出が変わります。</td></tr><tr><td>サイコ状態での「泳ぐ」</td><td>Psycho/Irredeemable、交際状態、「泳ぐ」</td><td>武装して車を降りたと解釈され、警察に射殺される展開。200万ドル達成時はクレジットで資金が届く描写が追加されます。</td></tr><tr><td>「抵抗する」</td><td>基本的にプロファイル不問の例あり</td><td>警察の封鎖へ突っ込み、二人が死亡する古典的な逃避行エンド。Professionalと200万ドルでクレジット後半が変化する報告もあります。</td></tr></tbody></table></div>
+<p>親密度4でHardenedの生存例が報告される一方、親密度3・Professional・少額の家族貯蓄でのノーマル分岐も報告されています。プロファイルの境界値はパッチやシーンで変わる可能性があるため、「きれいなプロファイルほど逮捕・司法取引・逃亡が成立しやすく、最悪状態では射殺されやすい」という傾向として覚えてください。</p></section><section class="guide-section" id="penthouse"><h2>5. ペントハウスルート：取引に応じる</h2><div style="overflow-x:auto"><table class="guide-table"><thead><tr><th>報告される分岐</th><th>選択 / 条件</th><th>内容</th></tr></thead><tbody><tr><td>ルシアが抵抗しない</td><td>エレベーター後の発砲で「抵抗しない」を選ぶ</td><td>ルシアは司法取引に応じて生き残り、ジェイソンの末路と家族の描写は親密度、貯蓄、プロファイルで変化します。</td></tr><tr><td>ジェイソンをかばう</td><td>「ジェイソンをかばう」を選ぶ</td><td>ルシアも銃を取り、暴力的なプロファイルでは二人がその場で射殺される分岐が報告されています。</td></tr><tr><td>低親密度のProfessional分岐</td><td>最悪の親密度、両者Professional、高額貯蓄など</td><td>二人は別々の道を選び、ルシアは司法取引で自由に。ジェイソンは逃亡しながら家族を見守る展開です。メンデスの生死がルート表で資料間で異なるため、条件は断言しすぎないでください。</td></tr><tr><td>沼地の裏切り</td><td>低親密度で『身柄の保護』の取引に応じる</td><td>メンデスが二人を沼地へ連行して処刑する分岐。プロファイル・親密度・貯蓄の詳細は未確認の項目があります。</td></tr></tbody></table></div></section><section class="guide-section" id="prepare"><h2>6. 見たい分岐に入るための準備</h2><ol><li>『身柄の保護』を始める前に、手動セーブを別枠へ保存する。</li><li>クリーンな逮捕・再会を狙うなら、両者の犯罪プロファイルを確認する。</li><li>親密度が必要な分岐では、利用可能なカップルイベントや選択を終えておく。</li><li>家族貯蓄は引き出せないため、武器や車両に使う現金と分けて入金する。</li><li>メンデス戦後は、撃つか取引を待つかを意識して選ぶ。</li><li>最後のプロンプトでは、目的の選択肢をよく確認してから決定する。</li></ol>
+<div class="callout gold">エンディング後のフリーロームで収集やトロフィーを進められる場合でも、親密度依存の分岐をその状態からやり直せるとは限りません。主要な選択の前のセーブを使って比較してください。</div></section>
+    <section class="guide-section" id="faq"><h2>よくある質問</h2><div class="faq-block"><div class="faq-item"><h3>GTA 6にはエンディングが何種類ありますか？</h3><p>海外コミュニティでは、2つの主要な最終ミッションルートに、親密度、家族貯蓄、犯罪プロファイル、最後の選択肢が組み合わさり、13以上のシーン変化があると報告されています。固定された番号付きエンディング集というより、主要分岐とエピローグ差分として理解するのが安全です。</p></div><div class="faq-item"><h3>報告されているベストエンドの条件は？</h3><p>複数の攻略サイトが、親密度4/4、2人とも犯罪プロファイルがProfessional、家族貯蓄200万ドル、メンデスを撃ち、橋で「泳ぐ」を選ぶルートを、再会につながるクリーンな例として挙げています。</p></div><div class="faq-item"><h3>メンデスは殺すべき？</h3><p>最初の大きな分岐です。撃てば橋のシーンへ進み、取引に応じるとペントハウスとエレベーターのシーンへ進みます。条件によっては沼地での裏切り分岐も報告されています。</p></div><div class="faq-item"><h3>家族貯蓄はエンディングに影響する？</h3><p>はい。複数の報告で200万ドルがエピローグの重要なしきい値とされ、ロレーナやトーマスへの資金の受け渡し、その後の生活シーンが変化します。</p></div><div class="faq-item"><h3>エンディングは後から全部見られる？</h3><p>最終ミッション前の手動セーブを別枠で残してください。クリア後も終盤付近に戻れるとの報告はありますが、クリア後に親密度が固定されるため、分岐の比較には分けたセーブが確実です。</p></div><div class="faq-item"><h3>犯罪プロファイルは最後の選択に影響する？</h3><p>はい。暴力的、サイコパス、更生不能の状態では、投降や逃亡が成立せず警察に撃たれるシーンが報告されています。更生不能は永久に戻せない最悪の状態として扱われています。</p></div><div class="faq-item"><h3>これらの条件はRockstarが公式発表したもの？</h3><p>いいえ。2026年12月時点でRockstarは公式のエンディング相関表を公開していません。200万ドル、親密度、プロファイル条件はプレイヤーの検証と攻略サイトの報告に基づき、パッチや追加差分で変わる可能性があります。</p></div></div></section>
+    <section class="guide-section" id="sources"><h2>出典と確認方針</h2><ul class="source-list"><li>エンディング数と低親密度・取引ルートの正確な条件は、資料間で一致していない部分があります。本ページでは未確定なしきい値を断定せず、主要な傾向としてまとめています。</li><li>直前のミッションは<a href="/ja/mission/protective-custody/">『身柄の保護』攻略</a>と<a href="/ja/walkthrough/">メインストーリー攻略</a>を参照してください。</li></ul>
+      <div class="source-contact" data-source-contact="true"><a href="/ja/about/">GTA VI Guideについて</a><span aria-hidden="true">·</span><a href="/ja/contact/">修正を報告</a></div>
+    </section>
+    <section class="guide-section"><h2>次に読む</h2><p><a href="/ja/missables/">エンディング前の取り逃し</a>、<a href="/ja/safe-codes/">暗証番号一覧</a>、<a href="/ja/walkthrough/">ストーリー攻略</a>、<a href="/ja/guides/">ガイド一覧</a>。</p></section>
+  </div>
+</main>
+<div id="siteFooter"></div>
+<script src="/assets/page-shell.js?v=20261218b"></script>
+<script>PageShell.mount('Guides');</script>
+<script src="/assets/search.js?v=20261220c" defer></script>
+<script src="/ja/dict.js" defer></script>
+</body>
+</html>
