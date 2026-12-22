@@ -179,7 +179,7 @@
     if (guideI18n.state === 1) return;
     guideI18n.state = 1;
     const s = document.createElement('script');
-    s.src = '/assets/search-i18n.js?v=20261220c';
+    s.src = '/assets/search-i18n.js?v=20261222a';
     const finish = () => {
       guideI18n.state = 2;
       guideI18nWaiters.splice(0).forEach(fn => fn());
@@ -211,7 +211,7 @@
       waiters.forEach(fn => fn());
     };
     const s = document.createElement('script');
-    s.src = '/assets/search-index.js?v=20261220c';
+    s.src = '/assets/search-index.js?v=20261222a';
     s.onload = () => { idx = window.SEARCH_INDEX || { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     s.onerror = () => { idx = { g: [], a: [], p: [], v: [], w: [], m: [], e: [] }; finish(); };
     document.head.appendChild(s);
