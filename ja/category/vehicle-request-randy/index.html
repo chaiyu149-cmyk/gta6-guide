@@ -344,7 +344,7 @@ body{overflow-anchor:none}
     <div class="kicker" id="catKicker">強盗</div>
     <h1 id="pageTitle">GTA 6 ランディのウィッシュリスト：配達のコツと最終報酬</h1>
     <p class="lead" id="pageLead">RandyのヒントとWAiNKの対象表示を使い、納車前に修理してボーナスを確保。Delivery Day後はRaul's TempestaとDomestic Timbersガレージを受け取れます。</p>
-    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>最短の答え</b><p>RandyのヒントとWAiNKの対象表示を使い、納車前に修理してボーナスを確保。Delivery Day後はRaul's TempestaとDomestic Timbersガレージを受け取れます。</p></li></ul></section>
+    <section class="cat-guide" id="catGuide"><h2>ガイド</h2><ul><li><b>最短の答え</b><p>RandyのヒントとWAiNKの対象表示を使い、納車前に修理してボーナスを確保。Delivery Day後はRaul's TempestaとDomestic Timbersガレージを受け取れます。</p></li></ul></section>
     <div class="stat-row" id="heroStats"><div class="st"><b>22</b><small>場所</small></div><div class="st"><b>11</b><small>グループ内のシリーズ</small></div></div>
   </div>
 </div>
@@ -388,7 +388,7 @@ body{overflow-anchor:none}
 
 
 <div class="container">
-  <h2 class="sec-title">すべて <span style="color:var(--cyan)" id="secName">ランディのウィッシュリスト</span> <span class="n" id="secCount">/ 22</span></h2>
+  <h2 class="sec-title"><span style="color:var(--cyan)" id="secName">ランディのウィッシュリスト</span> <span class="n" id="secCount">/ 22</span></h2>
   <div class="vtab-row"><div class="filters vtab-scroll" id="filters" style="display: none;" data-tab-ready="1"></div><button type="button" class="vtab-expand" aria-expanded="false">展開する ▾</button></div>
   <div class="searchbar"><input type="search" id="q" placeholder="このカテゴリ内を検索…" aria-label="検索エントリ"></div>
   <p class="subcat-note" id="subcatNote"></p>
@@ -706,7 +706,7 @@ function renderGuide(key){
   const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
   const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
   if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
-  host.innerHTML = '<h2>Guide</h2><ul>' +
+  host.innerHTML = '<h2>ガイド</h2><ul>' +
     rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
   host.hidden = false;
 }

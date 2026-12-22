@@ -344,7 +344,7 @@ body{overflow-anchor:none}
     <div class="kicker" id="catKicker">Gang Operations / データ40件</div>
     <h1 id="pageTitle">GTA 6 ギャング拠点と報酬</h1>
     <p class="lead" id="pageLead">40件の違法操業マップピンから、金庫・武器・腕時計・車両の報酬を確認。関連する暗証番号、売却、保管ページへ素早く移動できます。</p>
-    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>報酬まとめ</b><p>40件中、金庫36件、武器28件、腕時計8件。</p></li></ul></section>
+    <section class="cat-guide" id="catGuide"><h2>ガイド</h2><ul><li><b>報酬まとめ</b><p>40件中、金庫36件、武器28件、腕時計8件。</p></li></ul></section>
     <div class="stat-row" id="heroStats"><div class="st"><b>40</b><small>OPERATIONS</small></div><div class="st"><b>36</b><small>SAFES</small></div><div class="st"><b>28</b><small>WEAPONS</small></div></div>
   </div>
 </div>
@@ -379,7 +379,7 @@ body{overflow-anchor:none}
 
 
 <div class="container">
-  <h2 class="sec-title">すべて <span style="color:var(--cyan)" id="secName">違法操業</span> <span class="n" id="secCount">/ 40</span></h2>
+  <h2 class="sec-title"><span style="color:var(--cyan)" id="secName">違法操業</span> <span class="n" id="secCount">/ 40</span></h2>
   <div class="vtab-row"><div class="filters vtab-scroll" id="filters" style="display: none;" data-tab-ready="1"></div><button type="button" class="vtab-expand" aria-expanded="false">展開する ▾</button></div>
   <div class="searchbar"><input type="search" id="q" placeholder="このカテゴリ内を検索…" aria-label="検索エントリ"></div>
   <p class="subcat-note" id="subcatNote"></p>
@@ -660,7 +660,7 @@ function renderGuide(key){
   const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
   const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
   if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
-  host.innerHTML = '<h2>Guide</h2><ul>' +
+  host.innerHTML = '<h2>ガイド</h2><ul>' +
     rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
   host.hidden = false;
 }

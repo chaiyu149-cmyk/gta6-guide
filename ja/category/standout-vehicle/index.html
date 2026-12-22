@@ -344,7 +344,7 @@ body{overflow-anchor:none}
     <div class="kicker" id="catKicker">Standout / データ280件</div>
     <h1 id="pageTitle">GTA 6 スタンドアウト車両：280台の一覧と探し方</h1>
     <p class="lead" id="pageLead">シリーズ、メーカー、エリアで絞り込み、各カードで場所とロック情報を確認。レア車をRandyに渡す前に、保管と納車の違いを確認しましょう。</p>
-    <section class="cat-guide" id="catGuide"><h2>Guide</h2><ul><li><b>データ件数</b><p>280件（車グループ198、バイク/ボート/航空機82）。261件に速度ステータス、24種類の命名コレクションがあります。</p></li><li><b>探し方と保管</b><p>クラスタブと検索で絞り込み、詳細カードで場所とロック情報を確認。通常トラッカーはPay ’n’ Sprayとガレージ、高度なセキュリティにはキークローナー進行を使います。<a href="/ja/category/standout-vehicle/#standout-guide">詳しいガイド</a>。</p></li><li><b>Randyとの重複</b><p>スタンドアウト車をRandyに納車できる場合でも、ユニーク車は消費されます。残したいなら通常個体を使ってください。</p></li></ul></section>
+    <section class="cat-guide" id="catGuide"><h2>ガイド</h2><ul><li><b>データ件数</b><p>280件（車グループ198、バイク/ボート/航空機82）。261件に速度ステータス、24種類の命名コレクションがあります。</p></li><li><b>探し方と保管</b><p>クラスタブと検索で絞り込み、詳細カードで場所とロック情報を確認。通常トラッカーはPay ’n’ Sprayとガレージ、高度なセキュリティにはキークローナー進行を使います。<a href="/ja/category/standout-vehicle/#standout-guide">詳しいガイド</a>。</p></li><li><b>Randyとの重複</b><p>スタンドアウト車をRandyに納車できる場合でも、ユニーク車は消費されます。残したいなら通常個体を使ってください。</p></li></ul></section>
     <div class="stat-row" id="heroStats"><div class="st"><b>280</b><small>STANDOUTS</small></div><div class="st"><b>261</b><small>WITH STATS</small></div><div class="st"><b>24</b><small>COLLECTIONS</small></div></div>
   </div>
 </div>
@@ -382,7 +382,7 @@ body{overflow-anchor:none}
 
 
 <div class="container">
-  <h2 class="sec-title">すべて <span style="color:var(--cyan)" id="secName">注目車両</span> <span class="n" id="secCount">/ 280</span></h2>
+  <h2 class="sec-title"><span style="color:var(--cyan)" id="secName">注目車両</span> <span class="n" id="secCount">/ 280</span></h2>
   <div class="vtab-row"><div class="filters vtab-scroll" id="filters" data-tab-ready="1"><button data-sel="All" class="on">すべての傑出した作品 <b>280</b></button><button data-sel="super" class="">スーパーカー <b>21</b></button><button data-sel="sport" class="">スポーツカー <b>12</b></button><button data-sel="coupe" class="">クーペ <b>20</b></button><button data-sel="muscle" class="">マッスル <b>44</b></button><button data-sel="offroad" class="">オフロード <b>10</b></button><button data-sel="pickup" class="">ピックアップ <b>22</b></button><button data-sel="sedan" class="">セダン <b>13</b></button><button data-sel="suv" class="">SUV <b>18</b></button><button data-sel="van" class="">バン <b>18</b></button><button data-sel="Motorcycles &amp; Bikes" class="">オートバイとバイク <b>46</b></button><button data-sel="Watercraft" class="">ボートと水上バイク <b>19</b></button><button data-sel="Aircraft" class="">航空機 <b>17</b></button></div><button type="button" class="vtab-expand" aria-expanded="false">展開する ▾</button></div>
   <div class="searchbar"><input type="search" id="q" placeholder="このカテゴリ内を検索…" aria-label="検索エントリ"></div>
   <p class="subcat-note" id="subcatNote">ヒント: スーパー、スポーツ、クーペにはそれぞれ独自のタグがあります。1 つを選択してそのクラスのみを表示するか、280 台全体のすべての傑出したものを表示します。</p>
@@ -2344,7 +2344,7 @@ function renderGuide(key){
   const groupMeta = MAP_CATS[key] && MAP_CATS[key].group;
   const rows = CAT_GUIDES[key] || (groupMeta && CAT_GUIDES[groupMeta]) || null;
   if (!rows) { host.hidden = true; host.innerHTML = ''; return; }
-  host.innerHTML = '<h2>Guide</h2><ul>' +
+  host.innerHTML = '<h2>ガイド</h2><ul>' +
     rows.map(r => `<li><b>${r[0]}</b><p>${r[1]}</p></li>`).join('') + '</ul>';
   host.hidden = false;
 }
